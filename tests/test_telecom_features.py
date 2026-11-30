@@ -48,6 +48,16 @@ class FeatureRules(unittest.TestCase):
         self.assertEqual(tr.feature_for(row(summary='Complete applications are reviewed within five business days.'))['feature'], 'decision_time')
         self.assertEqual(tr.feature_for(row(summary='Within 30 days the city must approve or deny the application.', evidence='within 30 days'))['feature_value'], 30.0)
 
+    def test_rate_or_example_amount_sets_no_value(self):
+        rate = tr.feature_for(row(title='Additive fee', evidence='Additive Fee- (example $10 per each 100 linear feet of underground parallel utility)'))
+        self.assertEqual((rate['feature'], rate['feature_value'], rate['feature_units'], rate['feature_value_type']), ('permit_fee', None, None, 'qualitative'))
+        self.assertIsNone(tr.feature_for(row(title='Permit fee', evidence='are $25.00 per individual permitted activity'))['feature_value'])
+        self.assertIsNone(tr.feature_for(row(title='Permit fee', evidence='for example, a $50 fee'))['feature_value'])
+        flat = tr.feature_for(row(title='Permit fee', evidence='The application fee for an excavation permit is $100.'))
+        self.assertEqual((flat['feature_value'], flat['feature_units']), (100.0, 'USD'))
+        line = tr.feature_for(row(title='Right-of-way use fee', evidence='Right of Way Use Fee $1.05 per access line'))
+        self.assertEqual((line['feature_value'], line['feature_units']), (1.05, 'USD per access line'))
+
     def test_reviewed_metric_is_kept(self):
         p = row(title='Longitudinal service connection length limit', summary='no more than 500 feet; cover applies', evidence='not to exceed 500 feet in length',
                 feature='Districtwide longitudinal service connection length', value=500, units='ft', comparator='<=')

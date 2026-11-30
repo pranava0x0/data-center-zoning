@@ -70,6 +70,9 @@ NUMBERS = [(re.compile(r'\$\s?([\d,]+(?:\.\d+)?)'), 'USD'), (re.compile(r'(\d+(?
 # Features that need more than a keyword (a decision deadline needs a period of time next to a review action).
 PATTERNS = {f['key']: re.compile('|'.join(f['patterns'])) for f in FEATURES if f.get('patterns')}
 
+RATE = re.compile(r'\s*(?:per\b|/|each\b|for each\b|an?\s+(?:day|week|month|year|foot|linear|square)\b)', re.I)
+EXAMPLE = re.compile(r'\b(?:example|e\.g\.|for instance|such as|illustrat\w*)', re.I)
+
 
 def first(text):
     """First specific dictionary feature whose terms appear; the generic permit_required is the caller's default."""
@@ -99,6 +102,11 @@ def feature_for(p):
         if m and any(u.startswith(unit) for u in units):
             if unit == 'USD' and re.search(r'per access line', p['evidence'], re.I):
                 unit = 'USD per access line'
+            # "$10 per each 100 linear feet" is a rate, and "(example $10 ...)" is an illustration. Neither is a flat
+            # amount in the feature's units, so the number stays in the quote and no value is set.
+            elif RATE.match(p['evidence'][m.end():]) or EXAMPLE.search(p['evidence'][:m.start()]):
+                return dict(feature=key, feature_value=None, feature_units=None, feature_comparator=None, feature_value_type='qualitative',
+                            feature_basis='keyword rule on title and summary, then category; the quoted amount is a rate or an example, so no value is set')
             q = p['evidence'].lower()
             comparator = '>=' if re.search(r'minimum|at least|not less than', q) else '<=' if re.search(r'maximum|not exceed|no more than|not later than|within', q) else '='
             return dict(feature=key, feature_value=float(m[1].replace(',', '')), feature_units=unit, feature_comparator=comparator, feature_value_type='stated in quote', feature_basis='keyword rule on title and summary, then category; number read from the quote')
