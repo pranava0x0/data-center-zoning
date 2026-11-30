@@ -26,10 +26,10 @@ The [COMPASS cross-check](../output/compass_crosscheck.json) reconciles 34,466 f
 
 | Viewport | Cold open | Filter change | Local history |
 |---|---:|---:|---:|
-| desktop | 194 ms | 11 ms | 273 ms |
-| tablet | 127 ms | 5 ms | 239 ms |
-| phone | 109 ms | 4 ms | 197 ms |
-| small-phone | 134 ms | 4 ms | 409 ms |
+| desktop | 158 ms | 10 ms | 211 ms |
+| tablet | 110 ms | 3 ms | 198 ms |
+| phone | 107 ms | 4 ms | 202 ms |
+| small-phone | 118 ms | 5 ms | 212 ms |
 
 | Task | Maximum actions / swipes / navigations across measured viewports |
 |---|---:|

@@ -60,13 +60,20 @@ LARGE_LOAD = re.compile(r'large[\s-]*loads?|high[\s-]*(?:energy|load)|megawatt|\
 
 
 FEATURES = json.loads((D / 'feature_dictionary.json').read_text())['features']
+# Terms match whole words (with a plural), so "fee" does not match "feet"; a trailing * marks a stem ("restor*").
+TERMS = {f['key']: re.compile('|'.join(r'\b' + re.escape(t.rstrip('*')) + (r'\w*' if t.endswith('*') else r'(?:e?s)?\b') for t in f['terms'])) for f in FEATURES if f['terms']}
 NUMBERS = [(re.compile(r'\$\s?([\d,]+(?:\.\d+)?)'), 'USD'), (re.compile(r'(\d+(?:\.\d+)?)\s?(?:percent|%)'), 'percent'),
            (re.compile(r'(\d+)(?:st|nd|rd|th)? (?:calendar |business |working )?days?\b', re.I), 'days'),
            (re.compile(r'(\d+(?:\.\d+)?)\s?(?:inches|inch|in\.)', re.I), 'in'), (re.compile(r'(\d+(?:\.\d+)?)\s?(?:feet|foot|ft\.?)\b', re.I), 'ft')]
 
 
 def feature_for(p):
-    """Dictionary feature by keyword rule; value only when the quote states a number in that feature's units."""
+    """Dictionary feature by keyword rule; value only when the quote states a number in that feature's units.
+
+    A metric a reviewer recorded on the research row (feature, value, units, comparator) is kept as written."""
+    if p.get('feature'):
+        return dict(feature=p['feature'], feature_value=p.get('value'), feature_units=p.get('units'), feature_comparator=p.get('comparator'),
+                    feature_value_type='reviewed metric', feature_basis='metric recorded on the reviewed research row')
     if p['scope_class'] != 'general':
         key = 'data_center_condition'
     elif p.get('framework_role') == 'state_framework' and not re.search(r'small cell|network node|wireless', p['title'] + p['summary'], re.I):
@@ -75,7 +82,7 @@ def feature_for(p):
         text = (p['title'] + ' ' + p['category'] + ' ' + p['summary']).lower()
         # A one-time application or permit fee is not the recurring right-of-way use fee.
         one_time = re.search(r'application fee|permit fee|non-?refundable|inspection fee', text + ' ' + p['evidence'].lower()) and not re.search(r'access line|per node|annual', p['evidence'], re.I)
-        key = 'permit_fee' if one_time else next((f['key'] for f in FEATURES if any(t in text for t in f['terms'])), 'permit_required')
+        key = 'permit_fee' if one_time else next((k for k, pattern in TERMS.items() if pattern.search(text)), 'permit_required')
     units = next((f.get('units', []) for f in FEATURES if f['key'] == key), [])
     for pattern, unit in NUMBERS:
         m = pattern.search(p['evidence'])

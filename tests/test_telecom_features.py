@@ -1,0 +1,40 @@
+import importlib.util
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('telecom_row', ROOT / 'scripts/collectors/virginia/statewide/telecom_right_of_way.py')
+tr = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(tr)
+
+
+def row(**k):
+    p = dict(title='', category='', summary='', evidence='', scope_class='general')
+    p.update(k)
+    return p
+
+
+class FeatureRules(unittest.TestCase):
+    def test_feet_is_not_a_fee(self):
+        p = row(title='Open-cut restoration: repave 10 feet each side', category='Restoration', evidence='Replacing all disturbed street markings.')
+        self.assertEqual(tr.feature_for(p)['feature'], 'restoration')
+        self.assertEqual(tr.feature_for(row(title='Lead time for projects of 50 feet or more'))['feature'], 'permit_required')
+
+    def test_fee_and_plural_still_match(self):
+        self.assertEqual(tr.feature_for(row(title='Schedule of fees'))['feature'], 'permit_fee')
+        self.assertEqual(tr.feature_for(row(title='Permit fee', evidence='a fee of $100'))['feature_value'], 100.0)
+
+    def test_stem_terms_match_inflections(self):
+        self.assertEqual(tr.feature_for(row(summary='The permittee must indemnify the city.'))['feature'], 'insurance')
+        self.assertEqual(tr.feature_for(row(summary='Coverage area of the service.'))['feature'], 'permit_required')
+
+    def test_reviewed_metric_is_kept(self):
+        p = row(title='Longitudinal service connection length limit', summary='no more than 500 feet; cover applies', evidence='not to exceed 500 feet in length',
+                feature='Districtwide longitudinal service connection length', value=500, units='ft', comparator='<=')
+        f = tr.feature_for(p)
+        self.assertEqual((f['feature'], f['feature_value'], f['feature_units'], f['feature_comparator'], f['feature_value_type']),
+                         ('Districtwide longitudinal service connection length', 500, 'ft', '<=', 'reviewed metric'))
+
+
+if __name__ == '__main__':
+    unittest.main()
