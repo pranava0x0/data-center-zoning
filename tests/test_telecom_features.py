@@ -80,6 +80,15 @@ class FeatureRules(unittest.TestCase):
         self.assertEqual(tr.feature_for(row(summary='Lines must have 36 inches of cover over the conduit.'))['feature'], 'depth_of_cover')
         self.assertEqual(tr.feature_for(row(summary='Cable is installed underground at approved depths and locations.'))['feature'], 'depth_of_cover')
 
+    def test_title_decides_over_a_fee_mentioned_in_the_summary(self):
+        f = tr.feature_for(row(title='ROW permit surety set at 120% of estimated cost', category='Bonds and insurance',
+                               summary='The application requires a surety; a $100 permit fee also applies.', evidence='Obligation Amount (120% of estimated cost)'))
+        self.assertEqual((f['feature'], f['feature_value'], f['feature_units']), ('bond', 120.0, 'percent'))
+
+    def test_quote_naming_a_fee_keeps_its_number_a_fee(self):
+        f = tr.feature_for(row(title='Right-of-way utilization permit application and bond', evidence='A $100.00 Right-A-Way application fee and the Bond Guaranty of'))
+        self.assertEqual((f['feature'], f['feature_value']), ('permit_fee', 100.0))
+
     def test_reviewed_metric_is_kept(self):
         p = row(title='Longitudinal service connection length limit', summary='no more than 500 feet; cover applies', evidence='not to exceed 500 feet in length',
                 feature='Districtwide longitudinal service connection length', value=500, units='ft', comparator='<=')
