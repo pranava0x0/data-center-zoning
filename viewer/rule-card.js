@@ -16,6 +16,7 @@ function card(r){const panel=el('article',null,'rowcard'),head=el('div',null,'ca
  for(const [k,label] of [['primary_document','Governing document'],['corroborating_url','Corroborating source']])if(r[k])src.append(' · ',linkTo(label+' ↗',r[k]));
  appendField(dl,'Source document',src);appendField(dl,'Where in the source',r.locator);
  if(r.evidence){const q=el('blockquote','“'+r.evidence+'”','quote');appendField(dl,'Quote',q)}
+ if(r.capture_method)appendField(dl,'Source capture',r.capture_method);
  const cond=conditions(r);if(cond.length)appendField(dl,'Conditions and exceptions',cond.length===1?cond[0]:listNode(cond));
  if(r.summary&&r.summary!==r.card_sentence)appendField(dl,'Summary',r.summary);
  if(r.card_process)appendField(dl,'How it is decided',r.card_process.replace(/^./,m=>m.toUpperCase()));

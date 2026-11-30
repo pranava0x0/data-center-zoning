@@ -4,7 +4,9 @@
 
 The file is hashed and stored in the evidence cache exactly like a fetched source, so the build's passage check,
 review pins and change detection treat it the same way. The index entry records that it was captured by hand,
-how, by whom and when; the viewer and exports carry that capture method. A capture never replaces a newer
+how, by whom and when. The build copies the capture method onto each rule that cites the source (``capture_method``:
+``manual: <method>`` here, ``HTTP response`` for an automated fetch), so the card and the public exports show it. Who
+saved the page stays in the source index and fetch history, which are not published. A capture never replaces a newer
 automated fetch silently: an existing entry with different bytes is kept as ``previous_sha256``.
 
 A capture is evidence of what the page said when saved. It does not show that the page is the edition in force.

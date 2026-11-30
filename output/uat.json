@@ -475,11 +475,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 179,
-      "coldAssetBytes": 2807192,
+      "coldReadyMs": 186,
+      "coldAssetBytes": 2807597,
       "portableByteBudget": 2864450,
-      "localHistoryMs": 209,
-      "filterMs": 7
+      "localHistoryMs": 208,
+      "filterMs": 9
     },
     "tablet": {
       "journeys": {
@@ -954,11 +954,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 100,
-      "coldAssetBytes": 2807192,
+      "coldReadyMs": 99,
+      "coldAssetBytes": 2807597,
       "portableByteBudget": 2864450,
-      "localHistoryMs": 197,
-      "filterMs": 4
+      "localHistoryMs": 198,
+      "filterMs": 3
     },
     "phone": {
       "journeys": {
@@ -1433,8 +1433,8 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 109,
-      "coldAssetBytes": 2807192,
+      "coldReadyMs": 103,
+      "coldAssetBytes": 2807597,
       "portableByteBudget": 2864450,
       "localHistoryMs": 198,
       "filterMs": 3
@@ -1912,10 +1912,10 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 106,
-      "coldAssetBytes": 2807192,
+      "coldReadyMs": 107,
+      "coldAssetBytes": 2807597,
       "portableByteBudget": 2864450,
-      "localHistoryMs": 200,
+      "localHistoryMs": 201,
       "filterMs": 3
     }
   },

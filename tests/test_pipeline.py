@@ -16,6 +16,10 @@ class Pipeline(unittest.TestCase):
      data=b'alpha must apply before construction.';h=c.digest(data);(c.CACHE/(h+'.bin')).write_bytes(data);(c.CACHE/(h+'.txt')).write_bytes(data)
      url='https://example.org/statute';r=dict(id='x',url=url,evidence='must apply',summary='conditional');idx={url:dict(sha256=h,text_sha256=h,adapter='html')};pin={}
      self.assertEqual(build.audit(r,idx,pin,True)['check'],'snapshot_match')
+     self.assertEqual(build.audit(r,idx,pin,False)['capture_method'],'HTTP response')
+     manual={url:dict(idx[url],capture_method='manual: browser save as HTML',captured_by='ab')};saved=build.audit(r,manual,pin,False)
+     self.assertEqual((saved['check'],saved['capture_method']),('snapshot_match','manual: browser save as HTML'));self.assertNotIn('captured_by',saved)
+     self.assertIsNone(build.audit(r,{},pin,False)['capture_method'])
      self.assertEqual(build.audit(dict(r,summary='unconditional'),idx,pin,True)['check'],'changed_since_review')
      self.assertEqual(build.audit(dict(r,evidence='may apply'),idx,pin,False)['check'],'passage_not_matched')
      (c.CACHE/(h+'.bin')).write_bytes(b'bad')
