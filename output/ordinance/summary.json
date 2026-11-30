@@ -1,0 +1,40 @@
+{
+  "targets": {
+    "denominator": 272,
+    "cutoff": "2026-11-29",
+    "status_counts": {
+      "blocked": 22,
+      "no_dc_provision_found": 7,
+      "no_zoning_authority": 10,
+      "not_reviewed": 195,
+      "partial": 15,
+      "pathway_table": 16,
+      "pending_only": 7
+    },
+    "with_pathway_table": 16,
+    "with_any_dc_rule": 31,
+    "completed_or_explained": 33,
+    "statement": "16 of 272 target jurisdictions have a reviewed data-center pathway table; 33 of 272 have a table or a recorded reason none applies."
+  },
+  "editions": {
+    "published": 323,
+    "adopted": 32,
+    "effective": 16,
+    "expires": 18,
+    "ordinance_no": 80,
+    "supersedes": 0
+  },
+  "moratoria": {
+    "as_of": "2026-11-29",
+    "measures": 24,
+    "complete": 10,
+    "actions": 31,
+    "verified_actions": 22,
+    "dc_specific": {
+      "True": 19,
+      "broader": 5
+    }
+  },
+  "pending": 28,
+  "review_queue": 0
+}

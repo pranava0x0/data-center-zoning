@@ -84,16 +84,6 @@
   {
     "history_review": "not searched",
     "source_id": null,
-    "id": "ohio-municipal-row",
-    "state": "OH",
-    "jurisdiction": "Columbus, New Albany and other municipalities",
-    "authority": "Ohio municipalities (public way owners)",
-    "source_review": "not reviewed",
-    "limitation": "Street-opening and public-way permit registers for Ohio municipalities have not been searched; consent under R.C. 4939.03 is issued by each municipality."
-  },
-  {
-    "history_review": "not searched",
-    "source_id": null,
     "id": "ohio-canton-code",
     "state": "OH",
     "jurisdiction": "Canton",
@@ -130,16 +120,6 @@
     "authority": "City of Mesquite",
     "source_review": "verified",
     "limitation": "Ordinance 5259 recorded as passed July 20, 2026. Only the sections that name telecommunications were recorded; the rest of section 3.514 is in the ordinance atlas."
-  },
-  {
-    "history_review": "not searched",
-    "source_id": null,
-    "id": "texas-municipal-row",
-    "state": "TX",
-    "jurisdiction": "Dallas, Fort Worth, Austin, San Antonio, Abilene",
-    "authority": "Texas municipalities (public right-of-way owners)",
-    "source_review": "not reviewed",
-    "limitation": "Right-of-way, street-cut and network node permit registers have not been searched. Texas data center ordinances other than Mesquite were not read for fiber language."
   },
   {
     "history_review": "not applicable",
@@ -250,5 +230,405 @@
     "history_review": "not searched",
     "source_id": "codex-virginia-beach-row",
     "limitation": "Official ROW guidance archived; no permit-register census, current code reconciliation or road-specific ownership determination. Guidance is excluded from adopted features."
+  },
+  {
+    "id": "oregon-governor",
+    "state": "OR",
+    "jurisdiction": "Oregon",
+    "authority": "Office of the Governor of Oregon",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "or-gov-dc-state-land",
+    "limitation": "Governor's announcement archived; no separate directive text found. News reports say ODOT held fiber-optic right-of-way permit applications after the directive; no ODOT record was archived, so no permit is recorded and no fiber application is linked to a data center."
+  },
+  {
+    "id": "oh-statute-4939",
+    "state": "OH",
+    "jurisdiction": "Ohio",
+    "authority": "Ohio General Assembly (R.C. chapter 4939)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "oh-4939-05",
+    "limitation": "R.C. 4939.02 and 4939.05 recorded here; 4939.03, 4939.0311 and 4939.0313 are already in data/telecom/provisions.json. 4939.0314 and the chapter index were archived but not recorded. All general rules for public way use; none mention data centers or large loads."
+  },
+  {
+    "id": "oh-odot",
+    "state": "OH",
+    "jurisdiction": "Ohio",
+    "authority": "Ohio Department of Transportation (state highways)",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-5515-01",
+    "limitation": "Statute R.C. 5515.01 recorded. ODOT's utility permit rules and Utilities Manual were not found: OAC 5501:2 chapters 1, 2, 6 and 7 are not utility accommodation rules, and transportation.ohio.gov utility pages tried returned 404. The permit rule text itself is therefore unread."
+  },
+  {
+    "id": "oh-county-roads",
+    "state": "OH",
+    "jurisdiction": "Ohio",
+    "authority": "Boards of county commissioners and county engineers (R.C. 5547)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "oh-5547-04",
+    "limitation": "Statutes R.C. 5547.03 and 5547.04 recorded. Individual county engineer permit rules were not read except Union County's application form."
+  },
+  {
+    "id": "oh-township-roads",
+    "state": "OH",
+    "jurisdiction": "Ohio",
+    "authority": "Boards of township trustees (R.C. 5571.16)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "oh-5571-16",
+    "limitation": "Statute recorded; township resolutions that actually adopt a permit requirement were not searched."
+  },
+  {
+    "id": "oh-union-county",
+    "state": "OH",
+    "jurisdiction": "Union County",
+    "authority": "Union County Engineer",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-union-county-rw",
+    "limitation": "Only the permit application form was read; the referenced Requirements for Work Within Road Rights-of-Way document was not located. Union County contains Marysville and Plain City areas."
+  },
+  {
+    "id": "oh-columbus",
+    "state": "OH",
+    "jurisdiction": "Columbus",
+    "authority": "City of Columbus Department of Public Service",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "oh-columbus-903-rules",
+    "limitation": "Director's Chapter 903 rules read (8 pages). City Code chapters 903 and 906 on codelibrary.amlegal.com were not read (HTTP 403). Plan Routing Manual and permit page archived but not cited. No data center language."
+  },
+  {
+    "id": "oh-new-albany",
+    "state": "OH",
+    "jurisdiction": "New Albany",
+    "authority": "City of New Albany",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-newalbany-notes",
+    "limitation": "ROW standard notes (March 2025) and ROW web page read. Chapter 907 (rights-of-way) on amlegal not read (HTTP 403). The May 2026 data center zoning information sheet was read: it mentions utility conduits only as a visual-screening standard in district architecture rules, not as a ROW or fiber rule."
+  },
+  {
+    "id": "oh-dublin",
+    "state": "OH",
+    "jurisdiction": "Dublin",
+    "authority": "City of Dublin",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-dublin-ord-41-18",
+    "limitation": "Chapter 99 small cell text read from Ordinance 41-18 (13 MB PDF with several copies of the chapter). Chapter 98 right-of-way management returned HTTP 403 on amlegal and was not read."
+  },
+  {
+    "id": "oh-hilliard",
+    "state": "OH",
+    "jurisdiction": "Hilliard",
+    "authority": "City of Hilliard Engineering Division",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-hilliard-design",
+    "limitation": "Engineering Design Manual (2023 file name) read; it reproduces right-of-way provider language. Hilliard Codified Ordinances chapter 905 not read."
+  },
+  {
+    "id": "oh-cincinnati",
+    "state": "OH",
+    "jurisdiction": "Cincinnati",
+    "authority": "City of Cincinnati Department of Transportation and Engineering",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-cincinnati-row-ord",
+    "limitation": "Read the ordinance enacting Chapter 722 as hosted by DOTE; its enactment date and later amendments are unknown. The 2026 ROW and Street Restoration Manual was archived but not read in detail. Municipal Code chapters 718 to 723 were not read directly."
+  },
+  {
+    "id": "oh-cleveland",
+    "state": "OH",
+    "jurisdiction": "Cleveland",
+    "authority": "City of Cleveland Division of Engineering and Construction",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-cleveland-row-reg",
+    "limitation": "Only the ROW contractor registration application was read. Codified Ordinances chapters 503, 505 and 510 on amlegal returned HTTP 403."
+  },
+  {
+    "id": "oh-akron",
+    "state": "OH",
+    "jurisdiction": "Akron",
+    "authority": "City of Akron Plans and Permits",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-akron-row-regs",
+    "limitation": "2021 right-of-way regulations read. ROW Ordinance (Akron Codified Ordinances 98.200 to 98.223) not read. Utility plan notes archived but not cited."
+  },
+  {
+    "id": "oh-canton",
+    "state": "OH",
+    "jurisdiction": "Canton",
+    "authority": "City of Canton",
+    "source_review": "blocked",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "A search result summary says Canton Codified Ordinances chapter 1148 requires new electrical, fiber optic and telecommunications lines for data centers to be underground. codelibrary.amlegal.com chapters 1148 and 962 returned HTTP 403, so the rule is unverified and nothing was recorded. This is the only lead for a data-center-specific fiber rule in Ohio."
+  },
+  {
+    "id": "oh-findlay",
+    "state": "OH",
+    "jurisdiction": "Findlay",
+    "authority": "City of Findlay",
+    "source_review": "blocked",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Proposed data center zoning ordinance page on findlayohio.gov returned HTTP 403 and was not read. A proposed ordinance would be pending, not adopted."
+  },
+  {
+    "id": "oh-johnstown",
+    "state": "OH",
+    "jurisdiction": "Johnstown",
+    "authority": "City of Johnstown",
+    "source_review": "blocked",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Chapter 931 Comprehensive Rights of Way Ordinance on amlegal returned HTTP 403. A search surfaced only a public hearing notice on a data center planned development amendment."
+  },
+  {
+    "id": "oh-plain-city",
+    "state": "OH",
+    "jurisdiction": "Plain City",
+    "authority": "Village of Plain City",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Searches found only news about a proposed data center ordinance and moratorium. The September 28, 2026 council packet was retrieved but contained no right-of-way or fiber ordinance text and was not cited."
+  },
+  {
+    "id": "oh-marysville",
+    "state": "OH",
+    "jurisdiction": "Marysville",
+    "authority": "City of Marysville",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "No Marysville right-of-way code or permit page was located by search. Union County's form covers county roads only."
+  },
+  {
+    "id": "oh-lima",
+    "state": "OH",
+    "jurisdiction": "Lima",
+    "authority": "City of Lima",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Search found only news of an 18-month data center moratorium. No right-of-way rule was read."
+  },
+  {
+    "id": "oh-datacenter-search",
+    "state": "OH",
+    "jurisdiction": "Ohio",
+    "authority": "Search for Ohio telecom or fiber right-of-way rules naming data centers or large loads",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "oh-newalbany-dc-sheet",
+    "limitation": "See search-log.json. No adopted Ohio rule naming data centers in a telecom, fiber or right-of-way provision was verified. Canton chapter 1148 remains an unverified lead (blocked). A draft McDonald village data center zoning text (hosted by New Albany) treats fiber optic only as an accessory building use and is a draft, not adopted."
+  },
+  {
+    "id": "tx-lg283",
+    "state": "TX",
+    "jurisdiction": "Texas",
+    "authority": "Texas Legislature (Local Gov't Code chapter 283)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "tx-hb1777-enrolled",
+    "limitation": "Recorded from the 1999 enrolled text of H.B. 1777. statutes.capitol.texas.gov returns a script shell, so later amendments (for example 2019 S.B. 1152 to 283.051) are not checked. PUC rules at 16 TAC chapter 26 subchapter R not read."
+  },
+  {
+    "id": "tx-lg284",
+    "state": "TX",
+    "jurisdiction": "Texas",
+    "authority": "Texas Legislature (Local Gov't Code chapter 284)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "tx-sb1004",
+    "limitation": "Recorded from the 2017 enrolled text of S.B. 1004. Amendments after 2017 are not checked. Four new records added here; three network node records already exist in data/telecom/provisions.json."
+  },
+  {
+    "id": "tx-puc",
+    "state": "TX",
+    "jurisdiction": "Texas",
+    "authority": "Public Utility Commission of Texas",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "tx-puc-283",
+    "limitation": "Only the PUC municipal ROW overview page was read; the commission's 16 TAC chapter 26 subchapter R rule text was not retrieved."
+  },
+  {
+    "id": "tx-txdot",
+    "state": "TX",
+    "jurisdiction": "Texas",
+    "authority": "Texas Department of Transportation",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "tx-txdot-dev-guideline",
+    "limitation": "43 TAC chapter 21 subchapter C (sections 21.31 to 21.56) could not be archived: texreg.sos.state.tx.us now returns a redirect page to a script portal and txdot.gov manual pages carry only summaries. Records rely on a TxDOT Austin District guideline and 2022 Utility Week slides, which are agency guidance, not rule text."
+  },
+  {
+    "id": "tx-dallas",
+    "state": "TX",
+    "jurisdiction": "Dallas",
+    "authority": "City of Dallas Public Works",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "tx-dallas-row-page",
+    "limitation": "Public Works ROW page and Small Cell Design Manual read. Dallas City Code chapter 43 on amlegal returned HTTP 403."
+  },
+  {
+    "id": "tx-fort-worth",
+    "state": "TX",
+    "jurisdiction": "Fort Worth",
+    "authority": "City of Fort Worth Transportation and Public Works",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "tx-fw-registration",
+    "limitation": "ROW registration form read; the utility street use permit application archived (form only, no rules). Code chapter 12.5 on amlegal returned HTTP 403. The data center commission page was read: it covers zoning, water, noise and incentives and contains no fiber, conduit or right-of-way rule. Data center page archived as source tx-fw-datacenters."
+  },
+  {
+    "id": "tx-austin",
+    "state": "TX",
+    "jurisdiction": "Austin",
+    "authority": "City of Austin Transportation and Public Works",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "tx-austin-rowman",
+    "limitation": "ROW management page read. The 2025 ROW Management Guidebook and 2015 standard notes returned HTTP 404 at their search-result URLs. City Code chapter 14-11 and the Transportation Criteria Manual were not read."
+  },
+  {
+    "id": "tx-san-antonio",
+    "state": "TX",
+    "jurisdiction": "San Antonio",
+    "authority": "City of San Antonio Public Works Department",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "tx-sa-row-types",
+    "limitation": "Permit types and fiber deployment pages read; Utility Excavation Criteria Manual archived but not cited. City Code was not read."
+  },
+  {
+    "id": "tx-houston",
+    "state": "TX",
+    "jurisdiction": "Houston",
+    "authority": "City of Houston Administration and Regulatory Affairs and Public Works",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "tx-houston-fiber",
+    "limitation": "Franchise and permit pages read. Code of Ordinances chapter 40 articles V, XIV and XXI on Municode returned HTTP 403, and the Network Facilities application PDF returned 404."
+  },
+  {
+    "id": "tx-round-rock",
+    "state": "TX",
+    "jurisdiction": "Round Rock",
+    "authority": "City of Round Rock",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "tx-roundrock-ord-5461",
+    "limitation": "Ordinance O-2018-5461 (network nodes) read in full for the permit rule. Later amendments and the general ROW code not read. No data center language."
+  },
+  {
+    "id": "tx-arlington",
+    "state": "TX",
+    "jurisdiction": "Arlington",
+    "authority": "City of Arlington",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "tx-arlington-row",
+    "limitation": "Not on the requested list; added because the ROW management chapter (Ord. 22-051, with older versions in the same PDF) is on the city's own site. Design manual and construction manual not read."
+  },
+  {
+    "id": "tx-irving",
+    "state": "TX",
+    "jurisdiction": "Irving",
+    "authority": "City of Irving",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "No Irving right-of-way code or permit page was located by search; only a traffic signal locate page surfaced."
+  },
+  {
+    "id": "tx-plano",
+    "state": "TX",
+    "jurisdiction": "Plano",
+    "authority": "City of Plano",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "No Plano right-of-way code or permit page was located by search."
+  },
+  {
+    "id": "tx-garland",
+    "state": "TX",
+    "jurisdiction": "Garland",
+    "authority": "City of Garland",
+    "source_review": "blocked",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Chapter 51 article VII (Use of Right-of-Way by Public Utilities) is hosted on ecode360.com, which returned HTTP 403."
+  },
+  {
+    "id": "tx-abilene",
+    "state": "TX",
+    "jurisdiction": "Abilene",
+    "authority": "City of Abilene",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "No Abilene right-of-way code or permit page was located by search."
+  },
+  {
+    "id": "tx-temple",
+    "state": "TX",
+    "jurisdiction": "Temple",
+    "authority": "City of Temple",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "No Temple right-of-way code or permit page was located by search."
+  },
+  {
+    "id": "tx-red-oak",
+    "state": "TX",
+    "jurisdiction": "Red Oak",
+    "authority": "City of Red Oak",
+    "source_review": "blocked",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "A secondary news summary says June 2025 Red Oak ordinances 25-027 and 25-028 let Project Cardinal data center developers install overhead low-voltage conduit raceway structures between buildings for fiber. If true it would be a data center specific conduit rule, but it is a private-property planned development rule, not a public right-of-way rule. The ordinance text was not located: the city's zoning ordinance PDF has no data center text, ecode360 returned HTTP 403, and the agenda center pages gave no packet. Nothing recorded."
+  },
+  {
+    "id": "tx-midlothian",
+    "state": "TX",
+    "jurisdiction": "Midlothian",
+    "authority": "City of Midlothian",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "No Midlothian right-of-way rule was located by search."
+  },
+  {
+    "id": "tx-sb6-large-load",
+    "state": "TX",
+    "jurisdiction": "Texas",
+    "authority": "Texas Legislature (S.B. 6, 89th Legislature, large load interconnection)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "tx-sb6-enrolled",
+    "limitation": "Enrolled text read in full (29 uses of large load). It contains no occurrence of right-of-way, fiber, telecom or underground, so it creates no right-of-way or fiber rule. Recorded as a negative finding; no provision created."
+  },
+  {
+    "id": "tx-datacenter-search",
+    "state": "TX",
+    "jurisdiction": "Texas",
+    "authority": "Search for Texas telecom or fiber right-of-way rules naming data centers or large loads",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "tx-sb6-enrolled",
+    "limitation": "See search-log.json. The only adopted Texas record in the repo that pairs data centers with telecommunications is Mesquite Ordinance 5259 (already recorded; utility capacity, not a right-of-way rule). No Texas telecom right-of-way rule naming data centers was found."
   }
 ]

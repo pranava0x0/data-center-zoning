@@ -18,7 +18,7 @@ def rec(**k):
 class RuleIdentity(unittest.TestCase):
     def test_every_published_rule_has_a_reviewed_identity(self):
         rules = [r for r in json.loads((ROOT / 'output/rules.json').read_text()) if r['check'] in OK]
-        self.assertEqual(len(rules), 312)
+        self.assertEqual(len(rules), 323)
         for r in rules:
             self.assertEqual(r['card_identity'], 'reviewed', r['id'])
             self.assertIn(r['card_role'], ci.RULE_ROLES - {'unreported'}, r['id'])  # every rule names the office that issues, decides or adopts it

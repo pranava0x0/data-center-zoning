@@ -529,12 +529,14 @@
       {
         "path": "permitted use",
         "district_or_area": "Route 28 CB; CI",
-        "qualifier": "Prior election and applicable standards required"
+        "qualifier": "Prior election and applicable standards required",
+        "trigger": "Valid pre-December 13, 2023 election; only the elected district applies."
       },
       {
         "path": "special exception",
         "district_or_area": "Route 28 CO",
-        "qualifier": "Prior election and applicable standards required"
+        "qualifier": "Prior election and applicable standards required",
+        "trigger": "Valid pre-December 13, 2023 election; only the elected district applies."
       }
     ],
     "map_geoid": "51107",
@@ -577,7 +579,8 @@
       {
         "path": "special exception",
         "district_or_area": "IP; GI; MR-HI",
-        "qualifier": "March 2025 change; prior approvals and eligible legacy parcels require separate review"
+        "qualifier": "March 2025 change; prior approvals and eligible legacy parcels require separate review",
+        "trigger": ""
       }
     ],
     "map_geoid": "51107",
@@ -622,7 +625,8 @@
       {
         "path": "special exception",
         "district_or_area": "OP; IP; GI; MR-HI",
-        "qualifier": "Principal use under the current use table; check footnotes and approved plans"
+        "qualifier": "Principal use under the current use table; check footnotes and approved plans",
+        "trigger": ""
       }
     ],
     "map_geoid": "51107",
@@ -664,7 +668,8 @@
       {
         "path": "permitted use",
         "district_or_area": "RAM",
-        "qualifier": "County identifies Greenfield; town limits have separate zoning"
+        "qualifier": "County identifies Greenfield; town limits have separate zoning",
+        "trigger": ""
       }
     ],
     "map_geoid": "51023",
@@ -708,7 +713,8 @@
       {
         "path": "conditional use permit",
         "district_or_area": "B-1",
-        "qualifier": "Board recap of case 26-037; confirm signed conditions"
+        "qualifier": "Board recap of case 26-037; confirm signed conditions",
+        "trigger": ""
       }
     ],
     "map_geoid": "51025",
@@ -751,12 +757,14 @@
       {
         "path": "conditional use permit",
         "district_or_area": "M-1; M-2",
-        "qualifier": "Outside Coastal Virginia Commerce Park"
+        "qualifier": "Outside Coastal Virginia Commerce Park",
+        "trigger": ""
       },
       {
         "path": "permitted use",
         "district_or_area": "Coastal Virginia Commerce Park",
-        "qualifier": "Check the governing approval and separate public-service requirements"
+        "qualifier": "Check the governing approval and separate public-service requirements",
+        "trigger": ""
       }
     ],
     "map_geoid": "51550",
@@ -845,7 +853,8 @@
       {
         "path": "conditional use permit",
         "district_or_area": "County zoning jurisdiction",
-        "qualifier": "New projects; parcel-specific prior approvals require review"
+        "qualifier": "New projects; parcel-specific prior approvals require review",
+        "trigger": ""
       }
     ],
     "map_geoid": "51041",
@@ -1029,7 +1038,8 @@
       {
         "path": "special exception",
         "district_or_area": "C-3; C-4",
-        "qualifier": "Building exceeds 40000 square feet of gross floor area"
+        "qualifier": "Building exceeds 40000 square feet of gross floor area",
+        "trigger": "Building GFA >40,000 ft²."
       }
     ],
     "map_geoid": "51059",
@@ -1084,7 +1094,8 @@
       {
         "path": "special exception",
         "district_or_area": "I-2; I-3; I-4",
-        "qualifier": "Building exceeds 80000 square feet of gross floor area"
+        "qualifier": "Building exceeds 80000 square feet of gross floor area",
+        "trigger": "Building GFA >80,000 ft²."
       }
     ],
     "map_geoid": "51059",
@@ -1131,7 +1142,8 @@
       {
         "path": "permitted use",
         "district_or_area": "Regional Enterprise Park",
-        "qualifier": "Listed as a permitted district use; does not issue an individual construction permit."
+        "qualifier": "Listed as a permitted district use; does not issue an individual construction permit.",
+        "trigger": ""
       }
     ],
     "map_geoid": "51067",
@@ -1184,7 +1196,8 @@
       {
         "path": "permitted use",
         "district_or_area": "TOD",
-        "qualifier": "Campus on at least 150 contiguous acres after overlay designation"
+        "qualifier": "Campus on at least 150 contiguous acres after overlay designation",
+        "trigger": "Campus within designated overlay on ≥150 contiguous acres."
       }
     ],
     "map_geoid": "51630",
@@ -1375,7 +1388,8 @@
       {
         "path": "provisional use permit",
         "district_or_area": "M-1; M-2; M-3",
-        "qualifier": "P in this jurisdiction denotes a provisional permit"
+        "qualifier": "P in this jurisdiction denotes a provisional permit",
+        "trigger": ""
       }
     ],
     "map_geoid": "51087",
@@ -1547,7 +1561,8 @@
       {
         "path": "special use permit",
         "district_or_area": "M-2",
-        "qualifier": "Industrial principal-use provision"
+        "qualifier": "Industrial principal-use provision",
+        "trigger": ""
       }
     ],
     "map_geoid": "51095",
@@ -1591,7 +1606,8 @@
       {
         "path": "special exception",
         "district_or_area": "PEC",
-        "qualifier": "Confirm town limits and governing approvals"
+        "qualifier": "Confirm town limits and governing approvals",
+        "trigger": ""
       }
     ],
     "map_geoid": "5144984",
@@ -1816,20 +1832,21 @@
     "reader_brief": "Noise at a neighboring property line may not exceed 70 dBA, with listed exceptions."
   },
   {
-    "id": "va-pwc-outside",
+    "id": "va-pwc-dc-sup-outside-overlay",
     "state": "VA",
     "jurisdiction": "Prince William County",
     "level": "county",
-    "topic": "use-permission",
-    "scope": "data-center-specific",
-    "summary": "Outside the overlay, a new data center in the enumerated business, office or industrial districts, or in designated office/industrial land bays of PBD or PMD, requires a special use permit.",
-    "status": "adopted",
-    "locator": "Ord. 26-67; DPA2026-00006, County summary of outside-overlay district permissions",
-    "url": "https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod",
-    "authority": "Prince William County Planning Office",
-    "evidence": "must now proceed through the Special Use Permit",
-    "district": "B-1; O(L); O(H); O(M); O(F); M-1; M-2; M/T; designated PBD/PMD land bays outside overlay",
     "geoid": "51153",
+    "topic": "special exception",
+    "scope": "data center specific",
+    "summary": "Outside the amended Data Center Opportunity Zone Overlay, a new data center must go through the special use permit process. The county summary does not list the districts; the district list was read only in the staff draft.",
+    "status": "official_adoption_summary",
+    "locator": "Ord. No. 26-67 (DPA2026-00006), county adoption summary",
+    "url": "https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod",
+    "authority": "Prince William Board of County Supervisors",
+    "evidence": "must now proceed through the Special Use Permit (SUP) process",
+    "adopted": "2026-09-22",
+    "ordinance_no": "26-67",
     "check": "retrieval_unavailable",
     "sha256": null,
     "visual_review": null,
@@ -1837,42 +1854,45 @@
     "adapter": null,
     "fetch_error": "ValueError: robots preflight HTTP 403",
     "category": "Land use & zoning",
-    "document_status": "adopted",
+    "document_status": "official_adoption_summary",
     "scope_class": "data_center_specific",
     "pathways": [
       {
         "path": "special use permit",
-        "district_or_area": "Listed districts and designated office/industrial land bays outside overlay",
-        "qualifier": "See complete district list in the record"
+        "district_or_area": "County zoning jurisdiction outside DCOZOD",
+        "qualifier": "New data centers outside the overlay; the district list was read only in the staff draft, not the adopted Ord. 26-67",
+        "trigger": ""
       }
     ],
     "map_geoid": "51153",
-    "reader_brief": "Outside the overlay, a new data center in the enumerated business, office or industrial districts, or in designated office/industrial land bays of PBD or PMD, requires a special use permit.",
-    "card_title": "Use-permission",
-    "card_issuer": "Prince William County Planning Office",
-    "card_role": "unreported",
+    "reader_brief": "Outside the amended Data Center Opportunity Zone Overlay, a new data center must go through the special use permit process.",
+    "card_role_evidence": "Ord. No. 26-67 (DPA2026-00006), county adoption summary | https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod",
+    "card_role_quote": "authority field",
+    "card_title": "Special use permit: new data center outside the overlay",
+    "card_issuer": "Prince William Board of County Supervisors",
+    "card_role": "decides",
     "card_process": "",
-    "card_identity": "fallback",
-    "card_sentence": "Outside the overlay, a new data center in the enumerated business, office or industrial districts, or in designated office/industrial land bays of PBD or PMD, requires a special use permit.",
+    "card_identity": "reviewed",
+    "card_sentence": "Outside the amended Data Center Opportunity Zone Overlay, a new data center must go through the special use permit process.",
     "card_sentence_basis": "first sentence of the rule summary",
-    "reader_title": "Use-permission"
+    "reader_title": "Special use permit: new data center outside the overlay"
   },
   {
-    "id": "va-pwc-overlay",
+    "id": "va-pwc-dc-overlay-retained-byright",
     "state": "VA",
     "jurisdiction": "Prince William County",
     "level": "county",
-    "topic": "use-permission",
-    "scope": "data-center-specific",
-    "summary": "Properties already within the overlay that qualify under one of the five retention paths can keep existing by-right permissions. No expansion of the overlay; for certain pending applications the final quality-control acceptance window closes December 21, 2026. Do not qualify a parcel from the old map alone.",
-    "status": "adopted",
-    "locator": "Ord. 26-67; § 32-509.03(2), especially (e); adopted September 22, 2026",
-    "url": "https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod",
-    "authority": "Prince William County Planning Office",
-    "evidence": "existing by-right data center development permissions",
-    "district": "Retained DCOZOD parcels",
-    "trigger": "Previously in overlay on 2026-09-21 plus one of five statutory eligibility paths.",
     "geoid": "51153",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "Parcels that stay in the closed overlay under one of five eligibility pathways keep their existing by-right data center permissions. The overlay cannot expand.",
+    "status": "official_adoption_summary",
+    "locator": "Ord. No. 26-67; Sec. 32-509.03(2)(e), county adoption summary",
+    "url": "https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod",
+    "authority": "Prince William Board of County Supervisors",
+    "evidence": "may continue to exercise existing by-right data center development permissions",
+    "adopted": "2026-09-22",
+    "ordinance_no": "26-67",
     "check": "retrieval_unavailable",
     "sha256": null,
     "visual_review": null,
@@ -1880,25 +1900,28 @@
     "adapter": null,
     "fetch_error": "ValueError: robots preflight HTTP 403",
     "category": "Land use & zoning",
-    "document_status": "adopted",
+    "document_status": "official_adoption_summary",
     "scope_class": "data_center_specific",
     "pathways": [
       {
         "path": "permitted use",
-        "district_or_area": "DCOZOD retained parcels",
-        "qualifier": "Existing permissions only on qualifying parcels; confirm retention path"
+        "district_or_area": "Retained DCOZOD parcels",
+        "qualifier": "meets one of five eligibility pathways in Sec. 32-509.03(2)",
+        "trigger": "eligibility; pending applications accepted for QC by 2026-12-21"
       }
     ],
     "map_geoid": "51153",
-    "reader_brief": "Properties already within the overlay that qualify under one of the five retention paths can keep existing by-right permissions.",
-    "card_title": "Use-permission",
-    "card_issuer": "Prince William County Planning Office",
-    "card_role": "unreported",
+    "reader_brief": "Parcels that stay in the closed overlay under one of five eligibility pathways keep their existing by-right data center permissions.",
+    "card_role_evidence": "Ord. No. 26-67; Sec. 32-509.03(2)(e), county adoption summary | https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod",
+    "card_role_quote": "authority field",
+    "card_title": "By-right data center use: retained overlay parcels",
+    "card_issuer": "Prince William Board of County Supervisors",
+    "card_role": "sets_standard",
     "card_process": "",
-    "card_identity": "fallback",
-    "card_sentence": "Properties already within the overlay that qualify under one of the five retention paths can keep existing by-right permissions.",
+    "card_identity": "reviewed",
+    "card_sentence": "Parcels that stay in the closed overlay under one of five eligibility pathways keep their existing by-right data center permissions.",
     "card_sentence_basis": "first sentence of the rule summary",
-    "reader_title": "Use-permission"
+    "reader_title": "By-right data center use: retained overlay parcels"
   },
   {
     "id": "va-pulaski-industry",
@@ -1931,7 +1954,8 @@
       {
         "path": "permitted use",
         "district_or_area": "Light Industrial; Industrial; Planned Industrial",
-        "qualifier": "The airport overlay needs a separate underlying-zone check."
+        "qualifier": "The airport overlay needs a separate underlying-zone check.",
+        "trigger": ""
       }
     ],
     "map_geoid": "51155",
@@ -2012,7 +2036,8 @@
       {
         "path": "prohibited",
         "district_or_area": "All town zoning districts",
-        "qualifier": "Dedicated facilities as defined in §240-95 within town limits"
+        "qualifier": "Dedicated facilities as defined in §240-95 within town limits",
+        "trigger": ""
       }
     ],
     "map_geoid": "5179472",
@@ -2463,6 +2488,51 @@
     "reader_title": "Surface water withdrawal permit: 9VAC25-210 exclusion thresholds"
   },
   {
+    "id": "tx-redoak-pd191-dc",
+    "state": "TX",
+    "jurisdiction": "City of Red Oak",
+    "level": "city",
+    "geoid": "4861196",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "Ordinance 26-014 rezones about 800 acres from AG to PD-191 and adds Data Center as a primary use in the planned development, prohibits crypto-currency mining, requires 135-ft building setbacks and caps operational noise at 70 dBA/70 dBZ at the lot boundary. Site-specific, not citywide.",
+    "status": "adopted",
+    "locator": "Ord. No. 26-014 (ZC26-07), Sec. 4 and Exhibit C Planned Development Standards 6.13.1",
+    "url": "https://ecode360.com/RE6455/laws/LF2738431.pdf",
+    "authority": "Red Oak City Council",
+    "evidence": "Crypto-currency mining uses are specifically prohibited.",
+    "ordinance_no": "26-014",
+    "check": "snapshot_match",
+    "sha256": "d8154565c05bc03606d5509ebafbc45c535034217039e73bbe01c9b769c2081e",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:48:32+00:00",
+    "adapter": "pdf",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "adopted",
+    "scope_class": "data_center_specific",
+    "pathways": [
+      {
+        "path": "planned development",
+        "district_or_area": "PD-191 (about 800.4 acres, formerly AG)",
+        "qualifier": "Data Center listed as primary use added to Table 6.1 uses; accessory uses by right only if accessory to a data center",
+        "trigger": "site-specific rezoning ordinance"
+      }
+    ],
+    "map_geoid": "4861196",
+    "card_role_evidence": "Ord. No. 26-014 (ZC26-07), Sec. 4 and Exhibit C Planned Development Standards 6.13.1 | https://ecode360.com/RE6455/laws/LF2738431.pdf",
+    "card_role_quote": "authority field",
+    "card_title": "Planned development: data center campus in PD-191",
+    "card_issuer": "Red Oak City Council",
+    "card_role": "adopted_by",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "Ordinance 26-014 adds data centers as a primary use in the 800-acre PD-191 and prohibits cryptocurrency mining there.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Planned development: data center campus in PD-191",
+    "reader_brief": "Ordinance 26-014 adds data centers as a primary use in the 800-acre PD-191 and prohibits cryptocurrency mining there."
+  },
+  {
     "id": "tx-college-station-use",
     "state": "TX",
     "jurisdiction": "College Station",
@@ -2721,7 +2791,8 @@
       {
         "path": "special use permit",
         "district_or_area": "Light Industrial; Warehouse; Heavy Industrial",
-        "qualifier": "Site review still required"
+        "qualifier": "Site review still required",
+        "trigger": ""
       }
     ],
     "map_geoid": "4842508",
@@ -2767,7 +2838,8 @@
       {
         "path": "conditional use",
         "district_or_area": "I-2",
-        "qualifier": "Only the I-2 column has a conditional-use mark on the data center row."
+        "qualifier": "Only the I-2 column has a conditional-use mark on the data center row.",
+        "trigger": ""
       }
     ],
     "map_geoid": "4845384",
@@ -2860,7 +2932,8 @@
       {
         "path": "special use permit",
         "district_or_area": "C-2; I-1; I-2",
-        "qualifier": "New data center over 10000 square feet"
+        "qualifier": "New data center over 10000 square feet",
+        "trigger": "Floor area > 10,000 square feet"
       }
     ],
     "map_geoid": "4852356",
@@ -2907,7 +2980,8 @@
       {
         "path": "special use permit",
         "district_or_area": "C-1; C-2; I-1; I-2",
-        "qualifier": "New data center at or below 10000 square feet"
+        "qualifier": "New data center at or below 10000 square feet",
+        "trigger": "Floor area <= 10,000 square feet"
       }
     ],
     "map_geoid": "4852356",
@@ -2952,7 +3026,8 @@
       {
         "path": "prohibited",
         "district_or_area": "All city zoning districts",
-        "qualifier": "Check vested or approved cases; do not extend to the ETJ"
+        "qualifier": "Check vested or approved cases; do not extend to the ETJ",
+        "trigger": ""
       }
     ],
     "map_geoid": "4865600",
@@ -2995,7 +3070,8 @@
       {
         "path": "conditional use permit",
         "district_or_area": "Eligible districts not identified in published caption",
-        "qualifier": "Do not infer citywide eligibility"
+        "qualifier": "Do not infer citywide eligibility",
+        "trigger": ""
       }
     ],
     "map_geoid": "4871756",
@@ -3085,6 +3161,94 @@
     "card_sentence": "TCEQ reported on October 19, 2026 that it paused permits for data center infrastructure and is screening applications.",
     "card_sentence_basis": "shortened from the reviewed brief",
     "reader_title": "Pause on permits for infrastructure directly supporting data centers"
+  },
+  {
+    "id": "oh-dublin-tf-dc-use",
+    "state": "OH",
+    "jurisdiction": "City of Dublin",
+    "level": "city",
+    "geoid": "3922694",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "A city-hosted copy of Zoning Code 153.044 lists data center as a permitted (P) use in the Technology Flex district. It is a section PDF, not the live codified text.",
+    "status": "guidance",
+    "locator": "Zoning Code 153.044(B)(4) Table of uses, PDF p.1",
+    "url": "https://dublinohiousa.gov/dev/dev/wp-content/uploads/2021/03/C4_153.044-Technology-Flex-District.pdf",
+    "authority": "Dublin City Council",
+    "evidence": "Uses denoted as \"P\" in Table 153.044(B)(4) indicate that the land use is allowed by right",
+    "check": "snapshot_match",
+    "sha256": "a304cad908a5fc54eb19342a6d7b5e54e46c9914d823ca5a9d51bb8eba9064cf",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:16+00:00",
+    "adapter": "pdf",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "agency_guidance",
+    "scope_class": "data_center_specific",
+    "pathways": [
+      {
+        "path": "permitted use",
+        "district_or_area": "Technology Flex (TF) District",
+        "qualifier": "P = Permitted per table legend \"P=Permitted C=Conditional S=Size Limited T=Time Limited\"; Data Center row: P",
+        "trigger": ""
+      }
+    ],
+    "map_geoid": "3922694",
+    "card_role_evidence": "Zoning Code 153.044(B)(4) Table of uses, PDF p.1 | https://dublinohiousa.gov/dev/dev/wp-content/uploads/2021/03/C4_153.044-Technology-Flex-District.pdf",
+    "card_role_quote": "authority field",
+    "card_title": "Permitted use: data center in Technology Flex",
+    "card_issuer": "Dublin City Council",
+    "card_role": "sets_standard",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "A city-hosted copy of Zoning Code 153.044 lists data center as a permitted (P) use in the Technology Flex district.",
+    "card_sentence_basis": "first sentence of the rule summary",
+    "reader_title": "Permitted use: data center in Technology Flex",
+    "reader_brief": "A city-hosted copy of Zoning Code 153.044 lists data center as a permitted (P) use in the Technology Flex district."
+  },
+  {
+    "id": "oh-hilliard-grener-pud-dc-use",
+    "state": "OH",
+    "jurisdiction": "City of Hilliard",
+    "level": "city",
+    "geoid": "3935476",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "The Grener Planned Unit Development (104 acres, 4678 Cosgray Road, rezoned from S-1) lists data centers and accessory uses as permitted uses and sets data-center-only facade, screening and buffer standards (6-ft berm).",
+    "status": "adopted",
+    "locator": "Grener PUD Development Plan Text (dated June 4, 2020), Permitted Uses item 2; Development Standards item 2, PDF pp.1-3",
+    "url": "https://hilliardohio.gov/wp-content/uploads/2020/09/Grener-PUD-Text-Final.pdf",
+    "authority": "Hilliard City Council / Planning and Zoning Commission",
+    "evidence": "PERMITTED USES: 1. All permitted uses in the S-1 District, and accessory uses to a primary use 2. Data centers and accessory uses",
+    "check": "snapshot_match",
+    "sha256": "dc9e8bbe132746f578eec1e01476c63689b16c2167bc4f7aa21d6ecd1470f87c",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:12+00:00",
+    "adapter": "pdf",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "adopted",
+    "scope_class": "data_center_specific",
+    "pathways": [
+      {
+        "path": "planned development",
+        "district_or_area": "Grener PUD, 4678 Cosgray Road (parcels 050-009807, 050-011197, 050-011455)",
+        "qualifier": "Data centers permitted outright within the PUD; final development plan reviewed as Level B site plan; council ordinance number not located",
+        "trigger": ""
+      }
+    ],
+    "map_geoid": "3935476",
+    "card_role_evidence": "Grener PUD Development Plan Text (dated June 4, 2020), Permitted Uses item 2; Development Standards item 2, PDF pp.1-3 | https://hilliardohio.gov/wp-content/uploads/2020/09/Grener-PUD-Text-Final.pdf",
+    "card_role_quote": "authority field",
+    "card_title": "Planned unit development: data centers in the Grener PUD",
+    "card_issuer": "Hilliard City Council",
+    "card_role": "adopted_by",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "The Grener planned unit development permits data centers and sets data-center facade, screening and buffer standards.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Planned unit development: data centers in the Grener PUD",
+    "reader_brief": "The Grener planned unit development permits data centers and sets data-center facade, screening and buffer standards."
   },
   {
     "id": "oh-greenfield-zoning",
@@ -3382,7 +3546,8 @@
       {
         "path": "permitted use",
         "district_or_area": "GE; TMD",
-        "qualifier": "Base text only; site-specific rezoning can exclude primary data centers"
+        "qualifier": "Base text only; site-specific rezoning can exclude primary data centers",
+        "trigger": ""
       }
     ],
     "map_geoid": "3953970",
@@ -3539,7 +3704,8 @@
       {
         "path": "temporary pause",
         "district_or_area": "Ohio Township in Clermont County",
-        "qualifier": "Dated township moratorium; check later action"
+        "qualifier": "Dated township moratorium; check later action",
+        "trigger": "Twelve months; check for amendment or termination."
       }
     ],
     "map_geoid": "3902557960",
@@ -3847,7 +4013,8 @@
       {
         "path": "permitted use",
         "district_or_area": "M-1; M-2",
-        "qualifier": "Subject to supplemental standards"
+        "qualifier": "Subject to supplemental standards",
+        "trigger": ""
       }
     ],
     "map_geoid": "22089",
@@ -4066,7 +4233,8 @@
       {
         "path": "conditional use permit",
         "district_or_area": "City zoning jurisdiction",
-        "qualifier": "Check the moratorium before treating applications as available"
+        "qualifier": "Check the moratorium before treating applications as available",
+        "trigger": ""
       }
     ],
     "map_geoid": "3260600",
@@ -4110,7 +4278,8 @@
       {
         "path": "temporary pause",
         "district_or_area": "City of Reno",
-        "qualifier": "Acceptance of data-center CUP applications; check early replacement"
+        "qualifier": "Acceptance of data-center CUP applications; check early replacement",
+        "trigger": "New data center conditional use permit application"
       }
     ],
     "map_geoid": "3260600",
@@ -4267,7 +4436,8 @@
       {
         "path": "planned development",
         "district_or_area": "PAD",
-        "qualifier": "Primary use only; designation alone is insufficient"
+        "qualifier": "Primary use only; designation alone is insufficient",
+        "trigger": ""
       }
     ],
     "map_geoid": "0412000",
@@ -4311,7 +4481,8 @@
       {
         "path": "rezoning",
         "district_or_area": "Specific plan area",
-        "qualifier": "Principal data center must be explicitly approved"
+        "qualifier": "Principal data center must be explicitly approved",
+        "trigger": ""
       }
     ],
     "map_geoid": "0444270",
@@ -4364,6 +4535,105 @@
     "card_sentence": "Developers must identify a different supply for cooling and humidity control.",
     "card_sentence_basis": "first sentence of the reviewed brief",
     "reader_title": "Potable water restriction: data center cooling and humidity control"
+  },
+  {
+    "id": "az-maricopa-county-dc-definition",
+    "state": "AZ",
+    "jurisdiction": "Maricopa County",
+    "level": "county",
+    "geoid": "04013",
+    "topic": "definition",
+    "scope": "data center specific",
+    "summary": "The county zoning ordinance defines data center broadly, expressly including cryptocurrency mining, AI training, cloud computing, co-location and telecom hotels.",
+    "status": "adopted",
+    "locator": "Maricopa County Zoning Ordinance (Dec. 10, 2025), Chapter 2 definition of DATA CENTER",
+    "url": "https://www.maricopa.gov/DocumentCenter/View/4785/P-18---Zoning-Ordinance-PDF",
+    "authority": "Maricopa County Board of Supervisors",
+    "evidence": "A facility primarily used for the processing, management, or storage of digital information, housing computer servers, data storage equipment, and related infrastructure",
+    "adopted": "2025-12-10",
+    "effective": "2026-01-09",
+    "ordinance_no": "TA25001",
+    "check": "snapshot_match",
+    "sha256": "e5276ceea6aa07c783c555531ced5eac31e201efbdfb097a69f228161f5f75ee",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:49+00:00",
+    "adapter": "pdf",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "adopted",
+    "scope_class": "data_center_specific",
+    "pathways": [],
+    "map_geoid": "04013",
+    "card_role_evidence": "Maricopa County Zoning Ordinance (Dec. 10, 2025), Chapter 2 definition of DATA CENTER | https://www.maricopa.gov/DocumentCenter/View/4785/P-18---Zoning-Ordinance-PDF",
+    "card_role_quote": "authority field",
+    "card_title": "Definition: data center in the county zoning ordinance",
+    "card_issuer": "Maricopa County Board of Supervisors",
+    "card_role": "adopted_by",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "The county defines data centers broadly, including cryptocurrency mining, AI training, cloud computing and colocation.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Definition: data center in the county zoning ordinance",
+    "reader_brief": "The county defines data centers broadly, including cryptocurrency mining, AI training, cloud computing and colocation."
+  },
+  {
+    "id": "az-maricopa-county-dc-pod-ind",
+    "state": "AZ",
+    "jurisdiction": "Maricopa County",
+    "level": "county",
+    "geoid": "04013",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "The Chapter 6 use table lists 'Data Centers with compensatory power generation' with plan of development (POD) approval in IND-2 and IND-3 and no entry in IND-1. Data centers without on-site generation are not separately listed.",
+    "status": "adopted",
+    "locator": "Chapter 6 use table, Industrial - General Industrial, p. 6-14; legend 'POD - Plan of Development'; Sec. 305 POD process",
+    "url": "https://www.maricopa.gov/DocumentCenter/View/4785/P-18---Zoning-Ordinance-PDF",
+    "authority": "Maricopa County Board of Supervisors",
+    "evidence": "Data Centers with compensatory power generation",
+    "adopted": "2025-12-10",
+    "effective": "2026-01-09",
+    "ordinance_no": "TA25001",
+    "check": "snapshot_match",
+    "sha256": "e5276ceea6aa07c783c555531ced5eac31e201efbdfb097a69f228161f5f75ee",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:49+00:00",
+    "adapter": "pdf",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "adopted",
+    "scope_class": "data_center_specific",
+    "pathways": [
+      {
+        "path": "permitted use",
+        "district_or_area": "IND-2",
+        "qualifier": "plan of development (POD) approval required; cell mapped from PDF column position",
+        "trigger": "data center with compensatory power generation"
+      },
+      {
+        "path": "permitted use",
+        "district_or_area": "IND-3",
+        "qualifier": "plan of development (POD) approval required; cell mapped from PDF column position",
+        "trigger": "data center with compensatory power generation"
+      },
+      {
+        "path": "silent",
+        "district_or_area": "IND-1",
+        "qualifier": "row has no entry in the IND-1 column of the page-6-14 table; other districts' columns on that page also blank",
+        "trigger": ""
+      }
+    ],
+    "map_geoid": "04013",
+    "card_role_evidence": "Chapter 6 use table, Industrial - General Industrial, p. 6-14; legend 'POD - Plan of Development'; Sec. 305 POD process | https://www.maricopa.gov/DocumentCenter/View/4785/P-18---Zoning-Ordinance-PDF",
+    "card_role_quote": "authority field",
+    "card_title": "Plan of development approval: data center with on-site generation in IND-2 or IND-3",
+    "card_issuer": "Maricopa County Board of Supervisors",
+    "card_role": "decides",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "Data centers with on-site power generation need plan of development approval in IND-2 and IND-3.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Plan of development approval: data center with on-site generation in IND-2 or IND-3",
+    "reader_brief": "Data centers with on-site power generation need plan of development approval in IND-2 and IND-3."
   },
   {
     "id": "az-mesa-parking",
@@ -4435,7 +4705,8 @@
       {
         "path": "planned development",
         "district_or_area": "GI; HI",
-        "qualifier": "Principal use requires council authorization in the PAD overlay"
+        "qualifier": "Principal use requires council authorization in the PAD overlay",
+        "trigger": ""
       }
     ],
     "map_geoid": "0446000",
@@ -4479,7 +4750,8 @@
       {
         "path": "special use permit",
         "district_or_area": "A-D; M-1; M-2; M-X",
-        "qualifier": "Each district lists data centers as a special use."
+        "qualifier": "Each district lists data centers as a special use.",
+        "trigger": ""
       }
     ],
     "map_geoid": "04015",
@@ -4774,7 +5046,8 @@
       {
         "path": "temporary pause",
         "district_or_area": "County jurisdiction",
-        "qualifier": "Covered project at or above 1 MW; exclusions and vesting apply"
+        "qualifier": "Covered project at or above 1 MW; exclusions and vesting apply",
+        "trigger": "Proposed aggregate IT load ≥1 MW; exceptions in §§2, 4, 6."
       }
     ],
     "map_geoid": "35049",
@@ -5061,7 +5334,8 @@
       {
         "path": "permitted use",
         "district_or_area": "Technical Industrial Park",
-        "qualifier": "Subject to site and building review"
+        "qualifier": "Subject to site and building review",
+        "trigger": ""
       }
     ],
     "map_geoid": "2862520",
@@ -5105,7 +5379,8 @@
       {
         "path": "temporary pause",
         "district_or_area": "Metropolitan permitting jurisdiction",
-        "qualifier": "Through the date specified by the amended measure; check subsequent action"
+        "qualifier": "Through the date specified by the amended measure; check subsequent action",
+        "trigger": "Covered data center development in Nashville and Davidson County; temporal overlay."
       }
     ],
     "map_geoid": "47037",
@@ -5149,12 +5424,14 @@
       {
         "path": "special exception",
         "district_or_area": "IR; IG",
-        "qualifier": "Large data centers as defined; check separate temporary pause"
+        "qualifier": "Large data centers as defined; check separate temporary pause",
+        "trigger": ""
       },
       {
         "path": "prohibited",
         "district_or_area": "All zoning districts",
-        "qualifier": "Only the separately defined campus category"
+        "qualifier": "Only the separately defined campus category",
+        "trigger": ""
       }
     ],
     "map_geoid": "47037",
@@ -5329,7 +5606,8 @@
       {
         "path": "temporary pause",
         "district_or_area": "Unincorporated county zoning jurisdiction",
-        "qualifier": "Date bounded; internal IT facilities excluded"
+        "qualifier": "Date bounded; internal IT facilities excluded",
+        "trigger": "Covered application during the stated moratorium"
       }
     ],
     "map_geoid": "18011",
@@ -5590,7 +5868,8 @@
       {
         "path": "special exception",
         "district_or_area": "M-1; M-2",
-        "qualifier": "Unincorporated county; additional application requirements"
+        "qualifier": "Unincorporated county; additional application requirements",
+        "trigger": ""
       }
     ],
     "map_geoid": "18089",
@@ -5873,6 +6152,51 @@
     "card_sentence_basis": "synthesized from rule summary",
     "reader_title": "Construction stormwater general permit",
     "reader_brief": "Construction disturbing at least one acre, including aggregated smaller phases of one development, needs coverage under the construction general permit."
+  },
+  {
+    "id": "ca-sandiego-dc-moratorium",
+    "state": "CA",
+    "jurisdiction": "City of San Diego",
+    "level": "city",
+    "geoid": "0666000",
+    "topic": "moratorium",
+    "scope": "data center specific",
+    "summary": "San Diego City Council unanimously ratified a temporary citywide moratorium on data center development (interim ordinance under Gov. Code 65858) after the Mayor's Oct. 22, 2026 Executive Order 2026-2, while the city studies permanent rules.",
+    "status": "official_adoption_summary",
+    "locator": "Mayor press release Oct. 27, 2026 (council vote Oct. 26); Executive Order 2026-2; CEQA Notice of Exemption SCH 2026101138 (posted 10/29/2026)",
+    "url": "https://www.sandiego.gov/mayor/mayor-gloria-statement-city-councils-unanimous-vote-ratify-data-center-moratorium-san-diego",
+    "authority": "San Diego City Council",
+    "evidence": "voted unanimously to ratify a temporary moratorium on data center development in San Diego",
+    "adopted": "2026-10-26",
+    "check": "snapshot_match",
+    "sha256": "0a98c0e7f8deb884e1c2d319c3174f02cfb5612ebb6a0815abb7701fb12d7711",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:15+00:00",
+    "adapter": "html",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "official_adoption_summary",
+    "scope_class": "data_center_specific",
+    "pathways": [
+      {
+        "path": "temporary pause",
+        "district_or_area": "Citywide",
+        "qualifier": "Interim urgency moratorium on data center development, establishment, intensification and expansion; ordinance number and duration not in sources read (Gov. Code 65858 interim ordinances start at 45 days, extendable)",
+        "trigger": ""
+      }
+    ],
+    "map_geoid": "0666000",
+    "card_role_evidence": "Mayor press release Oct. 27, 2026 (council vote Oct. 26); Executive Order 2026-2; CEQA Notice of Exemption SCH 2026101138 (posted 10/29/2026) | https://www.sandiego.gov/mayor/mayor-gloria-statement-city-councils-unanimous-vote-ratify-data-center-moratorium-san-diego",
+    "card_role_quote": "authority field",
+    "card_title": "Moratorium on data center development: San Diego",
+    "card_issuer": "San Diego City Council",
+    "card_role": "adopted_by",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "The City Council unanimously ratified a temporary citywide moratorium on data center development in October 2026.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Moratorium on data center development: San Diego",
+    "reader_brief": "The City Council unanimously ratified a temporary citywide moratorium on data center development in October 2026."
   },
   {
     "id": "ca-sj-west-ip",
@@ -6471,7 +6795,8 @@
       {
         "path": "special use permit",
         "district_or_area": "OI; LI; LI-R; HI",
-        "qualifier": "Applies to the unincorporated county and the use defined in the NAICS 518210 row."
+        "qualifier": "Applies to the unincorporated county and the use defined in the NAICS 518210 row.",
+        "trigger": ""
       }
     ],
     "map_geoid": "13097",
@@ -6601,7 +6926,8 @@
       {
         "path": "special use permit",
         "district_or_area": "County zoning jurisdiction",
-        "qualifier": "Applies to primary and qualifying ancillary uses."
+        "qualifier": "Applies to primary and qualifying ancillary uses.",
+        "trigger": ""
       }
     ],
     "map_geoid": "13137",
@@ -7096,7 +7422,7 @@
     "visual_review": null,
     "fetched_at": null,
     "adapter": null,
-    "fetch_error": null,
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
     "category": "Land use & zoning",
     "document_status": "adopted",
     "scope_class": "data_center_specific",
@@ -7374,6 +7700,222 @@
     "reader_brief": "A data center is now a special use in both the Light Industry and Heavy Industry districts."
   },
   {
+    "id": "il-chicago-eo-dc-noise",
+    "state": "IL",
+    "jurisdiction": "City of Chicago",
+    "level": "city",
+    "geoid": "1714000",
+    "topic": "noise",
+    "scope": "data center specific",
+    "summary": "The Mayor's August 2026 executive order directs new data-center-specific rules for noise from cooling equipment, generators and other mechanical systems; it is an executive order, not a zoning ordinance, and the press release gives no numeric limits.",
+    "status": "guidance",
+    "locator": "Mayor press release, Aug. 11, 2026 (Executive Order 2026-5 per city budget overview; order text not retrieved)",
+    "url": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2026/august/data-center-order.html",
+    "authority": "Mayor of Chicago (Executive Order 2026-5)",
+    "evidence": "rules for regulating noise produced by cooling equipment, generators, and other mechanical systems",
+    "adopted": "2026-08-11",
+    "ordinance_no": "Executive Order 2026-5",
+    "check": "snapshot_match",
+    "sha256": "8dc5c9985a1d73cf40c68751a7c7de2df0c199158271ccbc8c8aa5c833de65bb",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:13+00:00",
+    "adapter": "html",
+    "fetch_error": null,
+    "category": "Site standards",
+    "document_status": "agency_guidance",
+    "scope_class": "data_center_specific",
+    "pathways": [],
+    "map_geoid": "1714000",
+    "card_role_evidence": "Mayor press release, Aug. 11, 2026 (Executive Order 2026-5 per city budget overview; order text not retrieved) | https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2026/august/data-center-order.html",
+    "card_role_quote": "authority field",
+    "card_title": "Executive order: data center equipment noise rules",
+    "card_issuer": "Mayor of Chicago",
+    "card_role": "adopted_by",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "A mayoral executive order directs new noise rules for data center cooling equipment and generators; no limits are set yet.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Executive order: data center equipment noise rules",
+    "reader_brief": "A mayoral executive order directs new noise rules for data center cooling equipment and generators; no limits are set yet."
+  },
+  {
+    "id": "il-chicago-eo-dc-pd-review",
+    "state": "IL",
+    "jurisdiction": "City of Chicago",
+    "level": "city",
+    "geoid": "1714000",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "The executive order sets a cross-departmental review of Planned Developments that include data centers (electricity, water, generator noise and emissions, cumulative burdens). It is an interim administrative review layer, not a change to the use table.",
+    "status": "guidance",
+    "locator": "Mayor press release, Aug. 11, 2026",
+    "url": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2026/august/data-center-order.html",
+    "authority": "Mayor of Chicago (Executive Order 2026-5)",
+    "evidence": "review process for Planned Developments that include data centers",
+    "adopted": "2026-08-11",
+    "ordinance_no": "Executive Order 2026-5",
+    "check": "snapshot_match",
+    "sha256": "8dc5c9985a1d73cf40c68751a7c7de2df0c199158271ccbc8c8aa5c833de65bb",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:13+00:00",
+    "adapter": "html",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "agency_guidance",
+    "scope_class": "data_center_specific",
+    "pathways": [],
+    "map_geoid": "1714000",
+    "card_role_evidence": "Mayor press release, Aug. 11, 2026 | https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2026/august/data-center-order.html",
+    "card_role_quote": "authority field",
+    "card_title": "Executive order: review of planned developments with data centers",
+    "card_issuer": "Mayor of Chicago",
+    "card_role": "reviews",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "A mayoral executive order adds city review of planned developments that include data centers.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Executive order: review of planned developments with data centers",
+    "reader_brief": "A mayoral executive order adds city review of planned developments that include data centers."
+  },
+  {
+    "id": "il-chicago-pd553-dc-use",
+    "state": "IL",
+    "jurisdiction": "City of Chicago",
+    "level": "city",
+    "geoid": "1714000",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "Riveredge-Manufacturing Planned Development 553 (2800 S. Ashland Ave.) permits data centers, with customary accessory generators and chillers, in Subareas A and B under Statement 5.",
+    "status": "adopted",
+    "locator": "PD 553 amendment ordinance (Application 22536, SO2024-0012184) Statement 5, PDF p.7",
+    "url": "https://gisapps.chicago.gov/gisimages/zoning_pds/PD553.pdf",
+    "authority": "Chicago City Council (Planned Development 553)",
+    "evidence": "data centers, including customary data center accessory uses such as backup generators, air-cooled chillers, water storage tanks",
+    "adopted": "2024-12-11",
+    "ordinance_no": "SO2024-0012184",
+    "check": "snapshot_match",
+    "sha256": "006dad4c637b671f4ed7fca0f4a5360dd438b7b21a59e4ae426f1f3e6d9f078b",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:16+00:00",
+    "adapter": "pdf",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "adopted",
+    "scope_class": "data_center_specific",
+    "pathways": [
+      {
+        "path": "planned development",
+        "district_or_area": "PD 553 Subareas A and B (2800 S. Ashland Ave.)",
+        "qualifier": "Permitted use within the planned development statements",
+        "trigger": ""
+      }
+    ],
+    "map_geoid": "1714000",
+    "card_role_evidence": "PD 553 amendment ordinance (Application 22536, SO2024-0012184) Statement 5, PDF p.7 | https://gisapps.chicago.gov/gisimages/zoning_pds/PD553.pdf",
+    "card_role_quote": "authority field",
+    "card_title": "Planned development: data centers in PD 553",
+    "card_issuer": "Chicago City Council",
+    "card_role": "adopted_by",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "Planned Development 553 at 2800 South Ashland permits data centers with accessory generators and chillers.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Planned development: data centers in PD 553",
+    "reader_brief": "Planned Development 553 at 2800 South Ashland permits data centers with accessory generators and chillers."
+  },
+  {
+    "id": "il-chicago-pd675-dc-use",
+    "state": "IL",
+    "jurisdiction": "City of Chicago",
+    "level": "city",
+    "geoid": "1714000",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "Business Planned Development 675 permits data centers and carrier hotels in Subareas 1 and 2 and requires each data center owner to name an on-site contact for neighbor noise and air-quality concerns (Statement 16).",
+    "status": "adopted",
+    "locator": "PD 675 Statements 5 and 16, as adopted 1998 and amended 2014 (SO2014-1448)",
+    "url": "https://gisapps.chicago.gov/gisimages/zoning_pds/PD675.pdf",
+    "authority": "Chicago City Council (Planned Development 675)",
+    "evidence": "Subarea 1: High Technology Office; Electronic Data Storage Center; Data Centers/\"carrier hotels\" for internet service providers",
+    "adopted": "1998-05-20",
+    "ordinance_no": "PD 675 adoption 1998-05-20; amended 2014-04-30",
+    "check": "snapshot_match",
+    "sha256": "a402967e7bd01cfee0081dbce7c01b11098abac044a16e6132e52f4cb45b9afc",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:19+00:00",
+    "adapter": "pdf",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "adopted",
+    "scope_class": "data_center_specific",
+    "pathways": [
+      {
+        "path": "planned development",
+        "district_or_area": "PD 675 Subareas 1 and 2",
+        "qualifier": "Permitted use within the planned development statements",
+        "trigger": ""
+      }
+    ],
+    "map_geoid": "1714000",
+    "card_role_evidence": "PD 675 Statements 5 and 16, as adopted 1998 and amended 2014 (SO2014-1448) | https://gisapps.chicago.gov/gisimages/zoning_pds/PD675.pdf",
+    "card_role_quote": "authority field",
+    "card_title": "Planned development: data centers and carrier hotels in PD 675",
+    "card_issuer": "Chicago City Council",
+    "card_role": "adopted_by",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "Planned Development 675 permits data centers and carrier hotels and requires an on-site contact for neighbors.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Planned development: data centers and carrier hotels in PD 675",
+    "reader_brief": "Planned Development 675 permits data centers and carrier hotels and requires an on-site contact for neighbors."
+  },
+  {
+    "id": "il-dekalb-dc-permitted-industrial",
+    "state": "IL",
+    "jurisdiction": "City of DeKalb",
+    "level": "city",
+    "geoid": "1719161",
+    "topic": "use permission",
+    "scope": "data center specific",
+    "summary": "Ordinance 2020-026 amended the Unified Development Ordinance (Municipal Code Chapter 23) to add \"Data Center\" to the permitted uses in the city's industrial zoning districts, alongside the Project Ventus rezoning to PD-I for a roughly 970,000 sq ft data center.",
+    "status": "official_adoption_summary",
+    "locator": "Ordinance 2020-026 (title as listed in the city 2020 ordinance index); amends UDO Chapter 23; scanned ordinance PDF has no text layer",
+    "url": "https://cityofdekalb.com/1321/2020-Ordinances",
+    "authority": "DeKalb City Council",
+    "evidence": "to Add “Data Center” into the List of Permitted Uses Allowed within the City’s Industrial Zoning Districts",
+    "adopted": "2020-04-27",
+    "ordinance_no": "Ordinance 2020-026",
+    "check": "snapshot_match",
+    "sha256": "e10e417da80c875d99e8a6fb0506f238459c21b5f6783b5edb6f33d5d673eda5",
+    "visual_review": null,
+    "fetched_at": "2026-11-30T03:47:10+00:00",
+    "adapter": "html",
+    "fetch_error": null,
+    "category": "Land use & zoning",
+    "document_status": "official_adoption_summary",
+    "scope_class": "data_center_specific",
+    "pathways": [
+      {
+        "path": "permitted use",
+        "district_or_area": "Industrial zoning districts of the UDO (specific district codes not read; ordinance PDF is a scan)",
+        "qualifier": "Ordinance text image not machine-readable; later UDO amendments not checked (codified UDO not retrievable)",
+        "trigger": ""
+      }
+    ],
+    "map_geoid": "1719161",
+    "card_role_evidence": "Ordinance 2020-026 (title as listed in the city 2020 ordinance index); amends UDO Chapter 23; scanned ordinance PDF has no text layer | https://cityofdekalb.com/1321/2020-Ordinances",
+    "card_role_quote": "authority field",
+    "card_title": "Permitted use: data center in industrial districts",
+    "card_issuer": "DeKalb City Council",
+    "card_role": "adopted_by",
+    "card_process": "",
+    "card_identity": "reviewed",
+    "card_sentence": "Ordinance 2020-026 added data centers to the permitted uses in DeKalb industrial districts.",
+    "card_sentence_basis": "written from the reviewed summary",
+    "reader_title": "Permitted use: data center in industrial districts",
+    "reader_brief": "Ordinance 2020-026 added data centers to the permitted uses in DeKalb industrial districts."
+  },
+  {
     "id": "il-state-construction-water-screen",
     "state": "IL",
     "jurisdiction": "Illinois",
@@ -7449,7 +7991,8 @@
       {
         "path": "special use permit",
         "district_or_area": "O/R; M-1; M",
-        "qualifier": "The O/R-1 column does not allow the same use."
+        "qualifier": "The O/R-1 column does not allow the same use.",
+        "trigger": ""
       }
     ],
     "map_geoid": "1780645",
@@ -7913,7 +8456,8 @@
       {
         "path": "conditional use",
         "district_or_area": "Commercial Business; Industrial Business",
-        "qualifier": "Township approval required; minimum 50 acres."
+        "qualifier": "Township approval required; minimum 50 acres.",
+        "trigger": "minimum lot area >= 50 acres"
       }
     ],
     "map_geoid": "4213324936",
@@ -8549,7 +9093,8 @@
       {
         "path": "conditional use",
         "district_or_area": "Highway Commercial",
-        "qualifier": "Pike County township; see §11.804."
+        "qualifier": "Pike County township; see §11.804.",
+        "trigger": ""
       }
     ],
     "map_geoid": "4210357728",
@@ -8910,7 +9455,7 @@
     "visual_review": null,
     "fetched_at": null,
     "adapter": null,
-    "fetch_error": null,
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
     "category": "Site standards",
     "document_status": "adopted",
     "scope_class": "data_center_specific",
@@ -8946,7 +9491,7 @@
     "visual_review": null,
     "fetched_at": null,
     "adapter": null,
-    "fetch_error": null,
+    "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
     "category": "Site standards",
     "document_status": "adopted",
     "scope_class": "data_center_specific",
@@ -9638,7 +10183,8 @@
       {
         "path": "conditional district rezoning",
         "district_or_area": "HI-CD",
-        "qualifier": "Heavy Industrial Conditional District; not by-right in general industrial zoning."
+        "qualifier": "Heavy Industrial Conditional District; not by-right in general industrial zoning.",
+        "trigger": ""
       }
     ],
     "map_geoid": "37151",
@@ -9682,7 +10228,8 @@
       {
         "path": "special use permit",
         "district_or_area": "C-3 Commercial",
-        "qualifier": "Applies to remote data processing as defined."
+        "qualifier": "Applies to remote data processing as defined.",
+        "trigger": ""
       }
     ],
     "map_geoid": "3758920",
@@ -10064,7 +10611,8 @@
       {
         "path": "permitted use",
         "district_or_area": "Light Industrial; General Industrial",
-        "qualifier": "Under 50 kW in unincorporated Boulder County."
+        "qualifier": "Under 50 kW in unincorporated Boulder County.",
+        "trigger": "permitted scale < 50 kW"
       }
     ],
     "map_geoid": "08013",
@@ -10229,7 +10777,8 @@
       {
         "path": "permitted use",
         "district_or_area": "Commercial; Light Industrial & Warehousing",
-        "qualifier": "Village definition excludes ordinary offices."
+        "qualifier": "Village definition excludes ordinary offices.",
+        "trigger": ""
       }
     ],
     "map_geoid": "2650620",
@@ -13213,7 +13762,8 @@
       {
         "path": "conditional use permit",
         "district_or_area": "H-I; AG-P",
-        "qualifier": "See petition requirements; a separate county building permit is also required."
+        "qualifier": "See petition requirements; a separate county building permit is also required.",
+        "trigger": ""
       }
     ],
     "map_geoid": "46013",

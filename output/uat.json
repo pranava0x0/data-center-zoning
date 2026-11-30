@@ -475,11 +475,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 275,
-      "coldAssetBytes": 2731360,
-      "portableByteBudget": 2733650,
-      "localHistoryMs": 480,
-      "filterMs": 16
+      "coldReadyMs": 234,
+      "coldAssetBytes": 2757502,
+      "portableByteBudget": 2781650,
+      "localHistoryMs": 517,
+      "filterMs": 13
     },
     "tablet": {
       "journeys": {
@@ -954,11 +954,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 168,
-      "coldAssetBytes": 2731360,
-      "portableByteBudget": 2733650,
-      "localHistoryMs": 442,
-      "filterMs": 7
+      "coldReadyMs": 176,
+      "coldAssetBytes": 2757502,
+      "portableByteBudget": 2781650,
+      "localHistoryMs": 502,
+      "filterMs": 11
     },
     "phone": {
       "journeys": {
@@ -1433,11 +1433,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 165,
-      "coldAssetBytes": 2731360,
-      "portableByteBudget": 2733650,
-      "localHistoryMs": 443,
-      "filterMs": 10
+      "coldReadyMs": 218,
+      "coldAssetBytes": 2757502,
+      "portableByteBudget": 2781650,
+      "localHistoryMs": 481,
+      "filterMs": 7
     },
     "small-phone": {
       "journeys": {
@@ -1912,10 +1912,10 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 175,
-      "coldAssetBytes": 2731360,
-      "portableByteBudget": 2733650,
-      "localHistoryMs": 441,
+      "coldReadyMs": 211,
+      "coldAssetBytes": 2757502,
+      "portableByteBudget": 2781650,
+      "localHistoryMs": 448,
       "filterMs": 6
     }
   },
@@ -7564,6 +7564,12 @@
     "telecom: print action is visible in map mode 360",
     "telecom: print includes selected map and metric 360",
     "telecom: telecom category deep link applies on first load and excludes held proffers",
+    "telecom: removing telecom category from the URL restores all categories without a reload",
+    "telecom: invalid telecom category clears a previously active category",
+    "telecom: map metric switches clear scope between rules and history",
+    "telecom: history metric changes preserve scope within the same collection",
+    "telecom: switching from history metrics to rules clears the history workflow scope",
+    "telecom: filtered history CSV uses the same workflow labels as the bulk dataset",
     "telecom: published telecom requirements exclude six research holds",
     "telecom: Loudoun cable requirements retain county authority and limited provider class",
     "telecom: Leesburg charter power does not complete blocked permit-process review",

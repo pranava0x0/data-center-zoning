@@ -155,7 +155,7 @@ AZ,counties,04007,Gila County,Census government unit,https://www.gilacountyaz.go
 AZ,counties,04009,Graham County,Census government unit,https://www.graham.az.gov/,Website unavailable,0,0,0
 AZ,counties,04011,Greenlee County,Census government unit,https://www.co.greenlee.az.us/,Website unavailable,0,0,0
 AZ,counties,04012,La Paz County,Census government unit,https://www.co.lapaz.az.us,Website unavailable,0,0,0
-AZ,counties,04013,Maricopa County,Census government unit,https://www.maricopa.gov/,No mention on pages read,3,0,0
+AZ,counties,04013,Maricopa County,Census government unit,https://www.maricopa.gov/,Cited ordinance or permit rule,3,0,2
 AZ,counties,04015,Mohave County,Census government unit,https://www.co.mohave.az.us/,Cited ordinance or permit rule,0,0,1
 AZ,counties,04017,Navajo County,Census government unit,https://www.co.navajo.az.us/,Website unavailable,0,0,0
 AZ,counties,04019,Pima County,Census government unit,https://www.pima.gov/,No mention on pages read,1,0,0
@@ -6583,7 +6583,7 @@ CA,place,0665042,San Buenaventura (Ventura) city,UScityURL exact GEOID,https://w
 CA,place,0665070,San Carlos city,Census government unit,https://www.cityofsancarlos.org,No mention on pages read,2,0,0
 CA,place,0665084,San Clemente city,Census government unit,https://san-clemente.org/,No mention on pages read,2,0,0
 CA,place,0665112,Sand City city,UScityURL exact GEOID,https://www.sandcity.org/,No mention on pages read,2,0,0
-CA,place,0666000,San Diego city,Census government unit,https://www.sandiego.gov/,No mention on pages read,3,0,0
+CA,place,0666000,San Diego city,Census government unit,https://www.sandiego.gov/,Cited ordinance or permit rule,3,0,1
 CA,statistical place,0666004,San Diego Country Estates CDP,,,Statistical geography; no government assumed,0,0,0
 CA,place,0666070,San Dimas city,Census government unit,https://cityofsandimas.com,Website unavailable,0,0,0
 CA,place,0666140,San Fernando city,Census government unit,https://www.ci.san-fernando.ca.us/,Website unavailable,0,0,0
@@ -9991,7 +9991,7 @@ IL,place,1713074,Cherry Valley village,Census government unit,https://www.cherry
 IL,place,1713139,Chester city,Census government unit,https://www.chesterill.com,Website unavailable,0,0,0
 IL,place,1713165,Chesterfield village,,,No municipal source joined,0,0,0
 IL,statistical place,1713230,Chestnut CDP,,,Statistical geography; no government assumed,0,0,0
-IL,place,1714000,Chicago city,Census government unit,https://www.cityofchicago.org,No mention on pages read,2,0,0
+IL,place,1714000,Chicago city,Census government unit,https://www.cityofchicago.org,Cited ordinance or permit rule,2,0,4
 IL,place,1714026,Chicago Heights city,Census government unit,https://www.chicagoheights.net/,Website unavailable,0,0,0
 IL,place,1714065,Chicago Ridge village,Census government unit,https://www.chicagoridge.org/,No mention on pages read,2,0,0
 IL,place,1714117,Chillicothe city,Census government unit,https://www.ci.chillicothe.il.us/,Website unavailable,0,0,0
@@ -10076,7 +10076,7 @@ IL,place,1718940,Deer Creek village,Census government unit,https://www.deercreek
 IL,place,1718992,Deerfield village,Census government unit,https://www.deerfield.il.us,No mention on pages read,1,0,0
 IL,place,1719031,Deer Grove village,,,No municipal source joined,0,0,0
 IL,place,1719083,Deer Park village,Census government unit,https://www.villageofdeerpark.com,No mention on pages read,2,0,0
-IL,place,1719161,DeKalb city,UScityURL exact GEOID,https://www.cityofdekalb.com/,Possible mention on pages read,3,1,0
+IL,place,1719161,DeKalb city,UScityURL exact GEOID,https://www.cityofdekalb.com/,Cited ordinance or permit rule,3,1,1
 IL,place,1719200,De Land village,,,No municipal source joined,0,0,0
 IL,place,1719226,Delavan city,Census government unit,https://www.delavanil.org,No mention on pages read,3,0,0
 IL,place,1719499,De Pue village,UScityURL exact GEOID,https://villageofdepue.com/,Website unavailable,0,0,0
@@ -24428,7 +24428,7 @@ OH,place,3922610,Dresden village,UScityURL exact GEOID,https://www.villageofdres
 OH,statistical place,3922624,Drexel CDP,,,Statistical geography; no government assumed,0,0,0
 OH,statistical place,3922660,Dry Ridge CDP,,,Statistical geography; no government assumed,0,0,0
 OH,statistical place,3922674,Dry Run CDP,,,Statistical geography; no government assumed,0,0,0
-OH,place,3922694,Dublin city,Census government unit,https://www.dublin.oh.us/,No mention on pages read,3,0,0
+OH,place,3922694,Dublin city,Census government unit,https://www.dublin.oh.us/,Cited ordinance or permit rule,3,0,1
 OH,statistical place,3922820,Duncan Falls CDP,,,Statistical geography; no government assumed,0,0,0
 OH,statistical place,3922848,Dundee CDP,,,Statistical geography; no government assumed,0,0,0
 OH,place,3922946,Dunkirk village,Census government unit,https://www.villageofdunkirk.community.officelive.com,Website unavailable,0,0,0
@@ -24601,7 +24601,7 @@ OH,place,3935252,Highland Heights city,Census government unit,https://www.highla
 OH,place,3935255,Highland Hills village,Census government unit,https://www.vhhohio.org,No mention on pages read,1,0,0
 OH,statistical place,3935256,Highland Holiday CDP,,,Statistical geography; no government assumed,0,0,0
 OH,statistical place,3935322,Highpoint CDP,,,Statistical geography; no government assumed,0,0,0
-OH,place,3935476,Hilliard city,Census government unit,https://www.hilliardohio.gov,No mention on pages read,1,0,0
+OH,place,3935476,Hilliard city,Census government unit,https://www.hilliardohio.gov,Cited ordinance or permit rule,1,0,1
 OH,place,3935532,Hills and Dales village,,,No municipal source joined,0,0,0
 OH,place,3935560,Hillsboro city,Census government unit,https://www.hillsboroohio.net,No mention on pages read,1,0,0
 OH,statistical place,3935613,Hilltop CDP,,,Statistical geography; no government assumed,0,0,0
@@ -31544,7 +31544,7 @@ TX,statistical place,4861040,Redfield CDP,,,Statistical geography; no government
 TX,statistical place,4861076,Redford CDP,,,Statistical geography; no government assumed,0,0,0
 TX,statistical place,4861124,Redland CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4861172,Red Lick city,UScityURL exact GEOID,https://www.cityofredlicktx.com/,No mention on pages read,2,0,0
-TX,place,4861196,Red Oak city,Census government unit,https://www.redoaktx.org,No mention on pages read,3,0,0
+TX,place,4861196,Red Oak city,Census government unit,https://www.redoaktx.org,Cited ordinance or permit rule,3,0,1
 TX,statistical place,4861280,Red Rock CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4861340,Redwater city,Census government unit,https://www.redwatertexas.com,No mention on pages read,1,0,0
 TX,statistical place,4861352,Redwood CDP,,,Statistical geography; no government assumed,0,0,0

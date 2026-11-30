@@ -21,8 +21,10 @@ def main():
     for phrase in ['source checked','backed by a reviewed source','permitted in the ram district','screened only','field edition','reviewed against the cited','deciding office not reported','issuing office not reported','evidence & conditions','issued by:','standard set by','acting body','adopted by:','decision:']:
         if phrase in public.lower():raise ValueError('Unclear site copy: '+phrase)
     base=c.R/'scripts/pipeline/copy_checks'
-    for name,args in [('writing',['--profile','public-copy',str(artifact)]),('design',[str(htmlfile),str(c.R/'viewer/style.css')])]:
-        p=subprocess.run([sys.executable,str(base/('slop_'+name+'.py')),'--no-review','--json',str(c.OUT/(name+'-check.json')),*args],cwd=c.R,capture_output=True,text=True)
+    # Repo-relative paths: the checkers skip any path segment named .claude, which includes worktree checkouts.
+    rel=lambda p:str(p.relative_to(c.R))
+    for name,args in [('writing',['--profile','public-copy',rel(artifact)]),('design',[rel(htmlfile),'viewer/style.css'])]:
+        p=subprocess.run([sys.executable,str(base/('slop_'+name+'.py')),'--no-review','--json',rel(c.OUT/(name+'-check.json')),*args],cwd=c.R,capture_output=True,text=True)
         if p.returncode:
             print(p.stdout);print(p.stderr);raise SystemExit(p.returncode)
         print(name+': '+p.stdout.strip().splitlines()[-1])

@@ -23,6 +23,7 @@ power,1,TX,4822612,Edgewood town,place,matched source,audit remaining topics and
 power,1,TX,4842508,Lewisville city,place,matched source,audit remaining topics and monitor changes,https://cityoflewisvilletx.gov,https://cityoflewisville.legistar.com/View.ashx?M=F&ID=15521612&GUID=84DADB7F-9895-4C27-9065-FE4D9F3422DD,3
 power,1,TX,4845384,McAllen city,place,matched source,audit remaining topics and monitor changes,https://www.mcallen.net/,https://www.mcallen.net/docs/default-source/planning-files/udc_adopted-02-09-2026.pdf,3
 power,1,TX,4852356,North Richland Hills city,place,matched source,audit remaining topics and monitor changes,,https://nrhtx.legistar.com/View.ashx?M=F&ID=15705650&GUID=59EE1769-D60A-4F18-BB55-43249655A2B7,3
+power,1,TX,4861196,Red Oak city,place,matched source,audit remaining topics and monitor changes,https://www.redoaktx.org/,https://ecode360.com/RE6455/laws/LF2738431.pdf,3
 power,1,TX,4865600,San Marcos city,place,matched source,audit remaining topics and monitor changes,https://sanmarcostx.gov,https://www.sanmarcostx.gov/4772/June-16-2026-City-Council-Recap,3
 power,1,TX,4871756,Talty town,place,matched source,audit remaining topics and monitor changes,,https://www.taltytexas.com/page/article/76,3
 power,1,TX,48,Texas,state,matched source,audit remaining topics and monitor changes,,https://www.tceq.texas.gov/permitting/stormwater/construction/TXR15_AIR.html | https://www.tceq.texas.gov/downloads/response/tceq-response-gov-abbott-dc-directive.pdf,3
@@ -931,7 +932,6 @@ power,1,TX,4860836,Raymondville city,place,screened: limited discovery,inspect f
 power,1,TX,48383,Reagan County,counties,screened: limited discovery,inspect full local code or request records,https://www.co.reagan.tx.us/,,4
 power,1,TX,48385,Real County,counties,screened: limited discovery,inspect full local code or request records,https://www.co.real.tx.us,,4
 power,1,TX,4861172,Red Lick city,place,screened: limited discovery,inspect full local code or request records,https://www.cityofredlicktx.com/,,4
-power,1,TX,4861196,Red Oak city,place,screened: limited discovery,inspect full local code or request records,https://www.redoaktx.org/,,4
 power,1,TX,48387,Red River County,counties,screened: limited discovery,inspect full local code or request records,https://www.co.red-river.tx.us/,,4
 power,1,TX,4861340,Redwater city,place,screened: limited discovery,locate a readable government source,https://www.redwatertexas.com/,,4
 power,1,TX,48389,Reeves County,counties,retrieval failed,locate a readable government source,https://reevescountytx.gov/,,4
@@ -1864,7 +1864,9 @@ power,3,OH,3968686,Rossford city,place,screened: candidate only,review candidate
 power,3,OH,3973068,South Bloomfield village,place,screened: candidate only,review candidate passage,https://www.southbloomfieldoh.com/,https://www.southbloomfieldoh.com/government/ordinances___resolutions.php,1
 power,3,OH,3908969456,St. Albans township,cousubs,screened: candidate only,review candidate passage,https://www.stalbanstwp.org/,https://www.stalbanstwp.org/ | https://www.stalbanstwp.org/pdf/DATA-CENTER-PACKET.pdf,1
 power,3,OH,3904177336,Trenton township,cousubs,screened: candidate only,review candidate passage,https://www.trentontwp.com/,https://www.trentontwp.com/ | https://www.trentontwp.com/pdf/2026-Data-Center-rezone-letter.pdf,1
+power,3,OH,3922694,Dublin city,place,matched source,audit remaining topics and monitor changes,https://dublinohiousa.gov/,https://dublinohiousa.gov/dev/dev/wp-content/uploads/2021/03/C4_153.044-Technology-Flex-District.pdf,3
 power,3,OH,3904532060,Greenfield township,cousubs,matched source,audit remaining topics and monitor changes,https://www.greenfieldtwp.org,https://www.greenfieldtwp.org/pdf/Zoning-Code-Book.pdf,3
+power,3,OH,3935476,Hilliard city,place,matched source,audit remaining topics and monitor changes,https://hilliardohio.gov/,https://hilliardohio.gov/wp-content/uploads/2020/09/Grener-PUD-Text-Final.pdf,3
 power,3,OH,3908939102,Jersey township,cousubs,matched source,audit remaining topics and monitor changes,https://www.jerseytownship.us/,https://www.jerseytownship.us/zoning-resolution-book.html,3
 power,3,OH,3945626,Lyons village,place,matched source,audit remaining topics and monitor changes,https://www.lyons-ohio.com/,https://www.lyons-ohio.com/uploads/8/2/3/6/8236971/revised_zoning_ordinances_2026__2_.pdf,3
 power,3,OH,3949238,Metamora village,place,matched source,audit remaining topics and monitor changes,https://www.metamoraohio.org/,https://www.metamoraohio.org/_files/ugd/d09914_07e51592b7364a39b02609963a951d6d.pdf,3
@@ -2221,7 +2223,6 @@ power,3,OH,3915722470,Dover township,cousubs,screened: limited discovery,inspect
 power,3,OH,3915922484,Dover township,cousubs,screened: limited discovery,inspect full local code or request records,https://dovertownshipunionoh.gov/,,4
 power,3,OH,3922568,Doylestown village,place,screened: limited discovery,inspect full local code or request records,https://www.doylestown.com/,,4
 power,3,OH,3922610,Dresden village,place,screened: limited discovery,inspect full local code or request records,https://www.villageofdresden.com/,,4
-power,3,OH,3922694,Dublin city,place,screened: limited discovery,inspect full local code or request records,https://dublinohiousa.gov/,,4
 power,3,OH,3901122722,Duchouquet township,cousubs,screened: limited discovery,inspect full local code or request records,https://www.duchouquettownship.com/,,4
 power,3,OH,3922946,Dunkirk village,place,screened: limited discovery,inspect full local code or request records,https://dunkirkoh.govoffice3.com/,,4
 power,3,OH,3916323100,Eagle township,cousubs,no local website identified,locate a readable government source,https://eagletwp.com/,,4
@@ -2444,7 +2445,6 @@ power,3,OH,39071,Highland County,counties,screened: limited discovery,inspect fu
 power,3,OH,3935252,Highland Heights city,place,screened: limited discovery,inspect full local code or request records,https://highlandhtsohio.gov/,,4
 power,3,OH,3935255,Highland Hills village,place,screened: limited discovery,inspect full local code or request records,https://www.vhhohio.org/,,4
 power,3,OH,3908335462,Hilliar township,cousubs,screened: limited discovery,inspect full local code or request records,https://www.hilliartownship.org/,,4
-power,3,OH,3935476,Hilliard city,place,screened: limited discovery,inspect full local code or request records,https://hilliardohio.gov/,,4
 power,3,OH,3935560,Hillsboro city,place,screened: limited discovery,inspect full local code or request records,https://www.hillsboroohio.net/,,4
 power,3,OH,3910335644,Hinckley township,cousubs,retrieval failed,locate a readable government source,https://hinckleytwpoh.gov/,,4
 power,3,OH,3913335672,Hiram township,cousubs,screened: limited discovery,inspect full local code or request records,https://www.hiramtownship.org,,4
@@ -4307,6 +4307,7 @@ power,4,NM,3585160,Willard village,place,no local website identified,find or con
 power,5,AZ,04,Arizona,state,matched source,audit remaining topics and monitor changes,,https://static.azdeq.gov/permits/cgp/2025permit.pdf | https://www.azleg.gov/ars/45/00512.htm,3
 power,5,AZ,0412000,Chandler city,place,matched source,audit remaining topics and monitor changes,https://chandleraz.gov,https://www.chandleraz.gov/news-center/chandlers-data-center-ordinance-now-effect,3
 power,5,AZ,0444270,Marana town,place,matched source,audit remaining topics and monitor changes,https://maranaaz.gov,https://public.destinyhosted.com/marandocs/2024/CCREG/20241203_3069/3916_Exhibit_A_to_Resolution_No._2024-108.pdf,3
+power,5,AZ,04013,Maricopa County,counties,matched source,audit remaining topics and monitor changes,https://maricopa.gov/,https://www.maricopa.gov/DocumentCenter/View/4785/P-18---Zoning-Ordinance-PDF,3
 power,5,AZ,0446000,Mesa city,place,matched source,audit remaining topics and monitor changes,https://mesaaz.gov,https://mesa.legistar.com/View.ashx?M=F&ID=14327029&GUID=5FD9E3FA-BBFB-43F9-A492-5E57CF3B0C72,3
 power,5,AZ,04015,Mohave County,counties,matched source,audit remaining topics and monitor changes,https://mohave.gov/,https://www.mohave.gov/media/ll1dxipp/mohave-county-zoning-ordinance.pdf,3
 power,5,AZ,0455000,Phoenix city,place,matched source,audit remaining topics and monitor changes,https://cityofphoenix.gov/,https://www.phoenix.gov/newsroom/pdd-news/city-of-phoenix-updates-zoning-to-safeguard-health-and-safety-as.html,3
@@ -4358,7 +4359,6 @@ power,5,AZ,04012,La Paz County,counties,screened: limited discovery,inspect full
 power,5,AZ,0439370,Lake Havasu City city,place,screened: limited discovery,inspect full local code or request records,https://www.lhcaz.gov/,,4
 power,5,AZ,0441330,Litchfield Park city,place,screened: limited discovery,inspect full local code or request records,https://www.litchfield-park.org/,,4
 power,5,AZ,0443990,Mammoth town,place,retrieval failed,locate a readable government source,https://mammothaz.gov/,,4
-power,5,AZ,04013,Maricopa County,counties,screened: limited discovery,inspect full local code or request records,https://maricopa.gov/,,4
 power,5,AZ,0444410,Maricopa city,place,retrieval failed,locate a readable government source,https://maricopa-az.gov/,,4
 power,5,AZ,0446350,Miami town,place,screened: limited discovery,inspect full local code or request records,https://miamiaz.gov/,,4
 power,5,AZ,04017,Navajo County,counties,retrieval failed,locate a readable government source,https://navajocountyaz.gov/,,4

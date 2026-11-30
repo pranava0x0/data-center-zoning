@@ -7,13 +7,13 @@ State order follows operating, under-construction and planned listings in the [d
 | State or territory | Listed sites | Leading county (markers) | Leading city or town (markers) | Rules | History rows | Federal subset |
 |---|---:|---|---|---:|---:|---:|
 | [Virginia](../viewer/index.html#view=permits&state=VA) | 591 | Loudoun County (228) | Manassas city (4) | 45 | 3544 | 632 |
-| [Texas](../viewer/index.html#view=permits&state=TX) | 561 | Bexar County (58) | San Antonio city (46) | 14 | 962 | 214 |
-| [California](../viewer/index.html#view=permits&state=CA) | 343 | Santa Clara County (74) | Santa Clara city (53) | 9 | 547 | 113 |
-| [Ohio](../viewer/index.html#view=permits&state=OH) | 238 | Franklin County (32) | New Albany city (38) | 13 | 273 | 122 |
+| [Texas](../viewer/index.html#view=permits&state=TX) | 561 | Bexar County (58) | San Antonio city (46) | 15 | 962 | 214 |
+| [California](../viewer/index.html#view=permits&state=CA) | 343 | Santa Clara County (74) | Santa Clara city (53) | 10 | 547 | 113 |
+| [Ohio](../viewer/index.html#view=permits&state=OH) | 238 | Franklin County (32) | New Albany city (38) | 15 | 273 | 122 |
 | [Georgia](../viewer/index.html#view=permits&state=GA) | 232 | Douglas County (22) | Alpharetta city (9) | 15 | 364 | 228 |
-| [Arizona](../viewer/index.html#view=permits&state=AZ) | 176 | Maricopa County (69) | Mesa city (17) | 11 | 509 | 90 |
+| [Arizona](../viewer/index.html#view=permits&state=AZ) | 176 | Maricopa County (69) | Mesa city (17) | 13 | 509 | 90 |
 | [New York](../viewer/index.html#view=permits&state=NY) | 168 | Niagara County (13) | Niagara Falls city (12) | 4 | 506 | 0 |
-| [Illinois](../viewer/index.html#view=permits&state=IL) | 164 | Cook County (36) | Elk Grove Village village (21) | 8 | 403 | 153 |
+| [Illinois](../viewer/index.html#view=permits&state=IL) | 164 | Cook County (36) | Elk Grove Village village (21) | 13 | 403 | 153 |
 | [Florida](../viewer/index.html#view=permits&state=FL) | 141 | Miami-Dade County (4), Orange County (4) | Eatonville town (3) | 3 | 51 | 4 |
 | [Pennsylvania](../viewer/index.html#view=permits&state=PA) | 132 | Venango County (32) | Green Tree borough (1), Philadelphia city (1), Pittsburgh city (1) | 29 | 142 | 14 |
 | [Washington](../viewer/index.html#view=permits&state=WA) | 117 | Grant County (33) | Quincy city (33) | 4 | 91 | 14 |

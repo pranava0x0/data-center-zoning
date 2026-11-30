@@ -101,7 +101,7 @@ class Publication(unittest.TestCase):
         held={r['id'] for r in self.csv('telecom-held.csv')}
         self.assertFalse(published & held)
         self.assertEqual(published | held,set(all_rows))
-        self.assertEqual(len(published),42)
+        self.assertEqual(len(published),98)
         self.assertEqual(len(held),6)
         features=json.loads((self.d/'features.json').read_text())
         feature_ids={r['rule_id'] for r in features if r['technology']=='fiber_telecom'}
@@ -130,7 +130,9 @@ class Publication(unittest.TestCase):
         self.assertEqual(len(rows),323)
         self.assertEqual(len({r['authority_id'] for r in rows}),323)
         self.assertTrue(all(r['state']=='VA' and r['roster_vintage']=='2022' for r in rows))
-        self.assertTrue(all('ownership' in r['row_control'] or 'Not established' in r['row_control'] for r in rows))
+        self.assertTrue(all(r['row_control']==r['road_maintenance_summary'] and 'not fee ownership' in r['road_maintenance_limits'] for r in rows))
+        self.assertEqual({r['road_maintenance'] for r in rows},{'locality_maintained','county_maintained','vdot_presumed','vdot_agency'})
+        self.assertTrue(all(r['road_maintenance_evidence']=='inferred from absence' for r in rows if r['road_maintenance']=='vdot_presumed'))
         leesburg=next(r for r in rows if r['authority']=='Town Of Leesburg')
         self.assertEqual(leesburg['source_review'],'partial')
         self.assertIn('leesburg',json.loads(leesburg['blocked_check_ids']))
@@ -153,7 +155,8 @@ class Publication(unittest.TestCase):
         policy=json.loads((R/'tests/uat-budgets.json').read_text())
         scale=policy['portableScale']
         rows=len(self.csv('data-center-history.csv'))+sum(len(self.t[k]) for k in ('provisions','instruments','events'))
-        limit=min(scale['hardCapBytes'],policy['max']['coldAssetBytes']+max(0,rows-scale['baselineRows'])*scale['bytesPerAdditionalRow'])
+        requirements=len(json.loads((R/'output/rules.json').read_text()))+len(self.t['provisions'])
+        limit=min(scale['hardCapBytes'],policy['max']['coldAssetBytes']+max(0,rows-scale['baselineRows'])*scale['bytesPerAdditionalRow']+max(0,requirements-scale['baselineRequirements'])*scale['bytesPerAdditionalRequirement'])
         self.assertLessEqual((self.site/'index.html').stat().st_size,limit)
 
     def test_csv_cells_do_not_execute_formulas(self):

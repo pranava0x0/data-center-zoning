@@ -1,0 +1,3283 @@
+{
+  "method": "Published rows only. The defining term is searched in the quote, within 1,500 characters of it in the archived text, then on the cited page. A specific label with no term anywhere in the archived instrument fails.",
+  "counts": {
+    "general": 86,
+    "general: reviewed classification row": 1,
+    "specific: scanned page, visual review only": 33,
+    "specific: term elsewhere in instrument": 2,
+    "specific: term in quote": 63,
+    "specific: term on cited page": 3,
+    "specific: term within 1500 characters of quote": 135
+  },
+  "failed": [],
+  "repeated_quotes": [
+    "alt-brown-utility",
+    "alt-mancelona-district",
+    "alt-mancelona-parking",
+    "az-marana-principal",
+    "az-srpmic-conditional",
+    "fl-volusia-rating",
+    "ga-habersham-sound",
+    "ga-state-construction-water-screen",
+    "il-chicago-pd553-dc-use",
+    "il-westmont-special",
+    "in-wabash-pause",
+    "la-st-charles-industrial",
+    "mi-hillman-noise",
+    "mn-barry-pine-prohibition",
+    "nc-charlotte-pause",
+    "nd-bismarck-threshold",
+    "oh-orange-flex",
+    "oh-township-geographic-limit",
+    "ok-tulsa-classification",
+    "or-hillsboro-west-interim",
+    "pa-cherrytree-conditional",
+    "pa-grid-local",
+    "pa-palmyra-pike-conditional",
+    "pa-summit-erie-special",
+    "tx-lewisville-sup",
+    "ut-state-water-notify",
+    "va-henrico-accessory",
+    "va-jcc-industrial",
+    "va-jcc-policy",
+    "va-lou-grandfather-admin",
+    "va-pulaski-industry",
+    "va-va-sound",
+    "va-va-surface-discharge",
+    "wa-seattle-moratorium",
+    "wi-madison-moratorium"
+  ],
+  "repeated_quotes_note": "The quote appears more than once in the archived text; the locator, not the quote alone, identifies the cited passage.",
+  "rows": [
+    {
+      "id": "va-lou-commercial-build",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Commercial Permits: Requirements and Additional Permits",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-lou-fire",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Data Centers: Public Safety & Security; see also Fire Prevention Permits > Permits",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-lou-grade",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Land Disturbance: Do I Need a Grading Permit?",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-lou-gis-regime",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "County GIS, COL/Districts MapServer, Layers: Rt 28 Tax District, Rt 28 Elected OD (13), Rt 28 Optional OD",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-lou-tax28",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "About the Loudoun County Zoning Ordinance; first exception",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-lou-towns",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "About the Loudoun County Zoning Ordinance; third exception",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-lou-grandfather-admin",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Signed resolution ¶¶2–3, 6–7, 9–12; application guide administrative pathway pp. 2–3",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "va-lou-grandfather-leg",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Signed March 18 resolution, ¶¶1, 4–5, 8, 10–12; searchable application guide p. 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-lou-heuf-site",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "high_energy_facility",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "High Energy Use Facility Land Use Applications, October 23, 2026",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-lou-phase1",
+      "state": "VA",
+      "jurisdiction": "Loudoun County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "ZOAM-2024-0001, March 18, 2025; county Phase 1 adoption record",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-botetourt-ram",
+      "state": "VA",
+      "jurisdiction": "Botetourt County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "November 26, 2024: Zoning Ordinance Amendment Approved (county timeline)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-ches-cup",
+      "state": "VA",
+      "jurisdiction": "Chesapeake",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "August 18, 2026 action; 'City Council Action' and 'By-Right In CoVAC?'",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-ches-water",
+      "state": "VA",
+      "jurisdiction": "Chesapeake",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term on cited page",
+      "note": "",
+      "locator": "PLN-TXT-2026-001, § 13-3400(D), p. 6",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "va-chesterfield-cup",
+      "state": "VA",
+      "jurisdiction": "Chesterfield County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Data Center Development in Chesterfield; county account of zoning update; effective January 1, 2026 (ZO-2025-001)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-clarksville-districts",
+      "state": "VA",
+      "jurisdiction": "Clarksville",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Town zoning ordinance, industrial use table, printed p. 052; legend P = permitted as of right; PDF p. 53",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-fx-noise",
+      "state": "VA",
+      "jurisdiction": "Fairfax County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "ZO 112.2-2024-8, §§ 4102.6.A(6), 8101.2.E(12), 8101.3.D(8)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-fx-setback",
+      "state": "VA",
+      "jurisdiction": "Fairfax County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "ZO 112.2-2024-8, § 4102.6.A(4)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-fx-commercial-gfa",
+      "state": "VA",
+      "jurisdiction": "Fairfax County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "ZO 112.2-2024-8, § 4102.6.A(2), PDF p. 3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-fx-industrial-gfa",
+      "state": "VA",
+      "jurisdiction": "Fairfax County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "ZO 112.2-2024-8, § 4102.6.A(3), PDF p. 3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-franklin-enterprise-park",
+      "state": "VA",
+      "jurisdiction": "Franklin County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Regional Enterprise Park district, §25-411, pp. 1–2",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-greene-hosted-computing",
+      "state": "VA",
+      "jurisdiction": "Greene County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "November 9, 2026 edition, definition of DATA CENTER, p. 165",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-henrico-generators",
+      "state": "VA",
+      "jurisdiction": "Henrico County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ord. 1343, § 24-4328(B)(2), p. 3 (local operating schedule, separate from DEQ)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-henrico-accessory",
+      "state": "VA",
+      "jurisdiction": "Henrico County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ord. 1343, § 24-4438(A)–(B), p. 5; consult table 4402 for permitted districts",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "va-henrico-principal",
+      "state": "VA",
+      "jurisdiction": "Henrico County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ord. 1343, § 24-4205, principal use table and legend; industrial services",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-henrico-water",
+      "state": "VA",
+      "jurisdiction": "Henrico County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ord. 1343, § 24-4328(B)(3), p. 3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-jcc-definition",
+      "state": "VA",
+      "jurisdiction": "James City County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Adopted Ord. 31A-364, art. 1, § 24-2, p. 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-jcc-policy",
+      "state": "VA",
+      "jurisdiction": "James City County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Adopted Board Policy to Address Data Center Facilities, introduction and ¶ 1(b), p. 1",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "va-jcc-industrial",
+      "state": "VA",
+      "jurisdiction": "James City County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Adopted Ord. 31A-364, arts. III, §§ 24-411, 24-436, 24-418, 24-536.4; General Industrial M-2 row, p. 2",
+      "quote_occurrences": 4
+    },
+    {
+      "id": "va-lw-reclaimed",
+      "state": "VA",
+      "jurisdiction": "Loudoun Water",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Reclaimed Water Program → Reclaimed Water Connections",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-water-pretreatment",
+      "state": "VA",
+      "jurisdiction": "Loudoun Water",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Industrial Pretreatment Program FAQ: What is a Significant Industrial User?",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-meck-sound-control",
+      "state": "VA",
+      "jurisdiction": "Mecklenburg County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§7.1-8(D)(2); PDF p. 121",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-meck-buffer",
+      "state": "VA",
+      "jurisdiction": "Mecklenburg County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§7.1-8(C)(2); PDF p. 120",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-meck-noise",
+      "state": "VA",
+      "jurisdiction": "Mecklenburg County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "County zoning ordinance (Oct. 13, 2026), §7.1-8(D)(1); PDF p. 121",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-pulaski-industry",
+      "state": "VA",
+      "jurisdiction": "Pulaski County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "September 2026 ordinance, Table 4.1, pp. 49 and 58; §4.17(B), p. 33",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "va-spotsylvania-pretreatment",
+      "state": "VA",
+      "jurisdiction": "Spotsylvania County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Utilities – Water Reuse Project FAQ → How is the County protecting infrastructure from cooling water discharges from Data Centers?",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-troutville-prohibition",
+      "state": "VA",
+      "jurisdiction": "Troutville",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Town ordinances, art. XVIII §§ 240-95–96",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-vebc-accessibility",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "13VAC5-63-432.5, §§402–404",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-va-air-bact",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Va. Code § 10.1-1322.6(A)–(C)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-va-construction-gp",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "9VAC25-875-470(A)(3)–(4); registration: 9VAC25-875-530, 9VAC25-880-30; DEQ CGP program",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-usbc-demolition",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "13VAC5-63-80 A (108.1), item 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-va-utility-form",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "high_energy_facility",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Va. Code § 15.2-2209.5(A), (C), (E), (F)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-va-sound",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "high_energy_facility",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Va. Code § 15.2-2209.5(A), (B), (F)",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "va-va-surface-discharge",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "9VAC25-196-70: VPDES general permit for noncontact cooling water; enrollment in § 196-50",
+      "quote_occurrences": 4
+    },
+    {
+      "id": "va-va-groundwater",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Va. Code § 62.1-259 (i), (ix); withdrawal program and exclusions",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "va-va-surface-water",
+      "state": "VA",
+      "jurisdiction": "Virginia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "9VAC25-210-310(A)(11), (B); see also 9VAC25-210-320",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-redoak-pd191-dc",
+      "state": "TX",
+      "jurisdiction": "City of Red Oak",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ord. No. 26-014 (ZC26-07), Sec. 4 and Exhibit C Planned Development Standards 6.13.1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-college-station-use",
+      "state": "TX",
+      "jurisdiction": "College Station",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "UDO amendment (data center definition); compare UDO §§6.3.C, 11.2",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ocr-edgewood-district",
+      "state": "TX",
+      "jurisdiction": "Edgewood",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against enacting ordinance, p. 1. Signed June 8, 2026 on p. 1. Cover designates section 25; the incorporated exhibit labels itself section 24. Cite the exhibit letters for the technical standards.",
+      "locator": "Ordinance 060826-2, enacting ordinance, p. 1",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-edgewood-batteries",
+      "state": "TX",
+      "jurisdiction": "Edgewood",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against exhibit H, PDF p. 4. Signed June 8, 2026 on p. 1. Cover designates section 25; the incorporated exhibit labels itself section 24. Cite the exhibit letters for the technical standards.",
+      "locator": "Ordinance 060826-2, exhibit H, PDF p. 4",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-edgewood-noise",
+      "state": "TX",
+      "jurisdiction": "Edgewood",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against exhibit F(4), PDF p. 4. Signed June 8, 2026 on p. 1. Cover designates section 25; the incorporated exhibit labels itself section 24. Cite the exhibit letters for the technical standards.",
+      "locator": "Ordinance 060826-2, exhibit F(4), PDF p. 4",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-edgewood-services",
+      "state": "TX",
+      "jurisdiction": "Edgewood",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against exhibit I(1)–(7), PDF p. 5. Signed June 8, 2026 on p. 1. Cover designates section 25; the incorporated exhibit labels itself section 24. Cite the exhibit letters for the technical standards.",
+      "locator": "Ordinance 060826-2, exhibit I(1)–(7), PDF p. 5",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "tx-lewisville-sup",
+      "state": "TX",
+      "jurisdiction": "Lewisville",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 0847-26-ORD, §2, Exhibit VII.2-3-4, p. 4; June 15 adoption confirmed by city notice",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "tx-mcallen-industrial-approval",
+      "state": "TX",
+      "jurisdiction": "McAllen",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "February 9, 2026 code, Article 3.1 use table, printed p. 40",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-mcallen-parking",
+      "state": "TX",
+      "jurisdiction": "McAllen",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Article 3.1 use table, printed p. 40, minimum parking ratios",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-nrh-use-general",
+      "state": "TX",
+      "jurisdiction": "North Richland Hills",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "July 27 meeting memo (Current Definitions + Proposed Changes) paired with confirmed adoption of Ordinance 3965; Ch. 118",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-nrh-use-small",
+      "state": "TX",
+      "jurisdiction": "North Richland Hills",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "July 27 meeting memo (Current Definitions + Proposed Changes) paired with confirmed adoption of Ordinance 3965; Ch. 118",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-san-marcos-districts",
+      "state": "TX",
+      "jurisdiction": "San Marcos",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "June 16 council recap, item 17; ordinance 2026-08",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-talty-cup",
+      "state": "TX",
+      "jurisdiction": "Talty",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "City caption of Ordinance 2026-04; zoning ordinance 99-08, §§2.21–2.22",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-construction-runoff",
+      "state": "TX",
+      "jurisdiction": "Texas",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Am I regulated? → construction activities",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tx-tceq-pause",
+      "state": "TX",
+      "jurisdiction": "Texas",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "October 19 response, p. 1; screening of permits and claimed authorizations",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-dublin-tf-dc-use",
+      "state": "OH",
+      "jurisdiction": "City of Dublin",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Zoning Code 153.044(B)(4) Table of uses, PDF p.1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-hilliard-grener-pud-dc-use",
+      "state": "OH",
+      "jurisdiction": "City of Hilliard",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Grener PUD Development Plan Text (dated June 4, 2020), Permitted Uses item 2; Development Standards item 2, PDF pp.1-3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-greenfield-zoning",
+      "state": "OH",
+      "jurisdiction": "Greenfield Township (Fairfield County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "§355.04(8); approval and effective dates on p. 2; PDF p. 78",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-greenfield-homes",
+      "state": "OH",
+      "jurisdiction": "Greenfield Township (Fairfield County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§355.04(8)(B)(6); PDF p. 79",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-greenfield-water",
+      "state": "OH",
+      "jurisdiction": "Greenfield Township (Fairfield County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "§355.04(8)(B)(4); PDF p. 79",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-jersey-county-building",
+      "state": "OH",
+      "jurisdiction": "Jersey Township",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Zoning Resolution §2.04, Building Permits Required",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-jersey-zoning-before-use",
+      "state": "OH",
+      "jurisdiction": "Jersey Township",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Zoning Resolution §2.00, Zoning Permits Required",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-lyons-ban",
+      "state": "OH",
+      "jurisdiction": "Lyons",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Village zoning ordinance, 2026 update, §1430; PDF p. 66",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-metamora-use",
+      "state": "OH",
+      "jurisdiction": "Metamora",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "2026 zoning ordinance, §1427, passed June 1, 2026; PDF p. 67",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-new-albany-use",
+      "state": "OH",
+      "jurisdiction": "New Albany",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "FAQ → What kind of zoning code has New Albany adopted?; annexation/zoning discussion",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-stormwater",
+      "state": "OH",
+      "jurisdiction": "Ohio",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Ohio EPA Permit OHC000006, Part I.B.1, printed p. 3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-consumptive-use",
+      "state": "OH",
+      "jurisdiction": "Ohio",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Ohio Revised Code §1521.23(A)–(E)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-township-geographic-limit",
+      "state": "OH",
+      "jurisdiction": "Ohio",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Ohio Revised Code §519.02(A)",
+      "quote_occurrences": 5
+    },
+    {
+      "id": "oh-clermont-ohio-twp-pause",
+      "state": "OH",
+      "jurisdiction": "Ohio Township (Clermont County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning → Resolution 2026-58",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "oh-orange-flex",
+      "state": "OH",
+      "jurisdiction": "Orange Township (Delaware County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Resolution adopted Feb. 3, 2026, Art. 5 use table (printed p. 49); Art. 16 district name; PDF p. 59",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "la-state-construction-water-screen",
+      "state": "LA",
+      "jurisdiction": "Louisiana",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction General Permits FAQ: LAR100000 and LAR200000",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "la-industrial-area",
+      "state": "LA",
+      "jurisdiction": "Louisiana",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "La. R.S. 33:130.12",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "la-stcharles-onsite-power",
+      "state": "LA",
+      "jurisdiction": "St. Charles Parish",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Independently read rendered signed ordinance, page 2 and adoption signatures/vote on page 4; no embedded text.",
+      "locator": "Signed Ordinance 26-6-3 §IV; Appendix A §VII, Data Centers (a), (a)(i), PDF p. 2",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "la-stcharles-landscape-plan",
+      "state": "LA",
+      "jurisdiction": "St. Charles Parish",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Independently read rendered signed ordinance, page 3 and adoption signatures/vote on page 4; no embedded text.",
+      "locator": "Signed Ordinance 26-6-3 §IV; Appendix A §VII, Data Centers (c)(v)–(vii), PDF p. 3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "la-stcharles-noise-testing",
+      "state": "LA",
+      "jurisdiction": "St. Charles Parish",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Independently read rendered signed ordinance, page 3 and adoption signatures/vote on page 4; no embedded text.",
+      "locator": "Signed Ordinance 26-6-3 §IV; Appendix A §VII, Data Centers (e)(i)–(ii), PDF p. 3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "la-st-charles-industrial",
+      "state": "LA",
+      "jurisdiction": "St. Charles Parish",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ordinance 26-6-3, Appendix A §VI.D and §VII; final action June 1, 2026",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "la-stcharles-buffer",
+      "state": "LA",
+      "jurisdiction": "St. Charles Parish",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Independently read rendered signed ordinance, page 2 and adoption signatures/vote on page 4; no embedded text.",
+      "locator": "Signed Ordinance 26-6-3 §IV; Appendix A §VII, Data Centers (b), (c)(i), PDF p. 2",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "la-stcharles-screening",
+      "state": "LA",
+      "jurisdiction": "St. Charles Parish",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Independently read rendered signed ordinance, page 3 and adoption signatures/vote on page 4; no embedded text.",
+      "locator": "Signed Ordinance 26-6-3 §IV; Appendix A §VII, Data Centers (d)(i)–(iv), PDF p. 3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "nv-state-construction-water-screen",
+      "state": "NV",
+      "jurisdiction": "Nevada",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Sites – One Acre or More: who needs a permit and approval process",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nv-water-appropriation",
+      "state": "NV",
+      "jurisdiction": "Nevada",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "NRS 533.325(1)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nv-reno-cup",
+      "state": "NV",
+      "jurisdiction": "Reno",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Data Center Text Amendment and Moratorium",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nv-reno-pause",
+      "state": "NV",
+      "jurisdiction": "Reno",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "June 1, 2026 resolution discussion",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-nonexempt-well",
+      "state": "AZ",
+      "jurisdiction": "Arizona",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "A.R.S. §45-512",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-chandler-noise",
+      "state": "AZ",
+      "jurisdiction": "Chandler",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "City summary → Chapter 35 §2214, approved provisions",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-chandler-primary-use",
+      "state": "AZ",
+      "jurisdiction": "Chandler",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "City summary → Chapter 35 §2214",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-marana-principal",
+      "state": "AZ",
+      "jurisdiction": "Marana",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 2024.029 and Resolution 2024-108, Exhibit A, §17-6-13(A)–(C)",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "az-marana-water",
+      "state": "AZ",
+      "jurisdiction": "Marana",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 2024.029 and Resolution 2024-108, Exhibit A, §17-6-13(H)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-maricopa-county-dc-definition",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Maricopa County Zoning Ordinance (Dec. 10, 2025), Chapter 2 definition of DATA CENTER",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-maricopa-county-dc-pod-ind",
+      "state": "AZ",
+      "jurisdiction": "Maricopa County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Chapter 6 use table, Industrial - General Industrial, p. 6-14; legend 'POD - Plan of Development'; Sec. 305 POD process",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-mesa-parking",
+      "state": "AZ",
+      "jurisdiction": "Mesa",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 5957 §5, Table 11-32-3.A",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-mesa-pad",
+      "state": "AZ",
+      "jurisdiction": "Mesa",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 5957 §2, Table 11-7-2, note 18; confirmed by city September 2025 bulletin",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-mohave-special",
+      "state": "AZ",
+      "jurisdiction": "Mohave County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "County Zoning Ordinance §§14.D.8, 32.D.3, 33.D.3, 34.D.5; PDF pp. 40–41, 86, 89, 92–93",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-navajo-minor-air",
+      "state": "AZ",
+      "jurisdiction": "Navajo Nation (Arizona portion)",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Air Quality Control Program → Minor Source Program → program deadlines",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-phoenix-zoning",
+      "state": "AZ",
+      "jurisdiction": "Phoenix",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "July 2, 2025 adoption announcement; G-7396",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "az-srpmic-conditional",
+      "state": "AZ",
+      "jurisdiction": "Salt River Pima-Maricopa Indian Community",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Community Zoning Ordinance, SRO-467-2015, §§2.8.1–2.8.3, PDF p. 21",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "nm-air-construction",
+      "state": "NM",
+      "jurisdiction": "New Mexico",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Types of Permits → Minor Source Construction Permit (Part 72)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nm-santafe-scope",
+      "state": "NM",
+      "jurisdiction": "Santa Fe County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Recorded Ordinance 2026-06 §2(D)–(E), PDF pp. 1–2",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nm-santafe-exempt",
+      "state": "NM",
+      "jurisdiction": "Santa Fe County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Recorded Ordinance 2026-06 §§4(B)–(C), 6, PDF pp. 4–5",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nm-santa-fe-moratorium",
+      "state": "NM",
+      "jurisdiction": "Santa Fe County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read signed/recorded scan: page 1 §2(E) threshold; page 4 §§4–6 exceptions and bar; page 6 §10 duration/recording; county clerk stamp July 9, 2026. The apparent §2(G) cross-reference in §4(A) does not match the §2(E) definition; retain the discrepancy for legal review.",
+      "locator": "Ordinance 2026-06 §§2(E), 4–6, 10; recorded July 9, 2026",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "nm-santafe-moratorium",
+      "state": "NM",
+      "jurisdiction": "Santa Fe County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Recorded Ordinance 2026-06 §§5, 10, PDF pp. 4 and 6",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nm-epa-construction-authority",
+      "state": "NM",
+      "jurisdiction": "U.S. EPA (New Mexico coverage areas)",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "CGP and MSGP Coverage Areas → New Mexico row, Construction General Permit",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ms-air",
+      "state": "MS",
+      "jurisdiction": "Mississippi",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Environmental Permitting in Mississippi → Air Permitting",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ms-state-construction-water-screen",
+      "state": "MS",
+      "jurisdiction": "Mississippi",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Stormwater: large and small general permits",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ms-water",
+      "state": "MS",
+      "jurisdiction": "Mississippi",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Environmental Permitting in Mississippi → Water Use",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ms-ridgeland-plan-review",
+      "state": "MS",
+      "jurisdiction": "Ridgeland",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Permits and Inspections → application sequence",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ms-ridgeland-by-right",
+      "state": "MS",
+      "jurisdiction": "Ridgeland",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ordinance 2023-09 §§2–4; §520.02(I)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tn-nashville-pause",
+      "state": "TN",
+      "jurisdiction": "Metropolitan Nashville and Davidson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "BL2026-1448 as amended, Amendment No. 1 §1; see July 2026 council action and DCB Nashville case, October 6 order",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tn-nashville-use",
+      "state": "TN",
+      "jurisdiction": "Metropolitan Nashville and Davidson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "BL2026-1391 §2; Metropolitan Code §17.08.030",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tn-nashville-water",
+      "state": "TN",
+      "jurisdiction": "Metropolitan Nashville and Davidson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "BL2026-1391; Metropolitan Code §17.40.575(B)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tn-state-construction-water-screen",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "NPDES Stormwater Construction Permit: who needs coverage",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "tn-water-register",
+      "state": "TN",
+      "jurisdiction": "Tennessee",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "TDEC Data Centers → Water Withdrawal Registration",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "in-boone-pause",
+      "state": "IN",
+      "jurisdiction": "Boone County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Rendered and read pages 1–2 of the cached county scan. Page 1 describes unincorporated coverage and internal-IT exception; p. 2 §§2–3 states the application freeze and June 16, 2026–June 15, 2027 dates.",
+      "locator": "Ordinance 2026-08, §§1–3, pp. 1–2",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "in-hammond-parking",
+      "state": "IN",
+      "jurisdiction": "Hammond",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§20.45.04, PDF p. 144",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "in-hammond-i1",
+      "state": "IN",
+      "jurisdiction": "Hammond",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Title XI §11.10(28), PDF pp. 79–80",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "in-state-construction-water-screen",
+      "state": "IN",
+      "jurisdiction": "Indiana",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Applicability of the CSGP: Construction Activity",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "in-withdrawal-registration",
+      "state": "IN",
+      "jurisdiction": "Indiana",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Significant Water Withdrawal Facility Registration; IC 14-25-7-15",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "in-lake-electric",
+      "state": "IN",
+      "jurisdiction": "Lake County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read scanned page 4, §154-8-090(A)(4)(a)–(c): written verification from the named utility; capacity, sizing and interference.",
+      "locator": "Ordinance 2590 §4, §154-8-090.A.4",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "in-lake-special-exception",
+      "state": "IN",
+      "jurisdiction": "Lake County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read scanned page 3: subsection 3 and table columns M-1/M-2 (S/S), using the S legend.",
+      "locator": "Ordinance 2590 §3, UDO §154-4-020.A, Table 4-2",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "in-parke-cooling",
+      "state": "IN",
+      "jurisdiction": "Parke County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read rendered page 2, ¶2(c), including both tanked bulk water and non-evaporating loop, prohibited local sources, and dated approvals at foot.",
+      "locator": "Ordinance 2026-11, ¶2(c), p. 2",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "in-parke-accessory",
+      "state": "IN",
+      "jurisdiction": "Parke County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read rendered page 2, permitted-use exceptions list (c), and commissioner approval on same page.",
+      "locator": "Ordinance 2026-11, ¶1(c), p. 2",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "in-wabash-pause",
+      "state": "IN",
+      "jurisdiction": "Wabash County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 2026-85-08; enacted instrument §§2–4, pp. 1–2",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "in-warren-cooling",
+      "state": "IN",
+      "jurisdiction": "Warren County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read rendered page 1, §§1–2 defining closed loop and V(D)(2)(a) requiring water AND energy savings for an alternative; commissioner satisfaction controls.",
+      "locator": "Ordinance 2026-0803B, §§1–2, replacing V(D)(2)(a)",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "in-warren-water-study",
+      "state": "IN",
+      "jurisdiction": "Warren County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read rendered page 2, V(D)(2)(b) study at application and (e) two-year recurrence only for nonpublic sources.",
+      "locator": "Ordinance 2026-0803B, §2, V(D)(2)(b),(e)",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ca-state-construction-water-screen",
+      "state": "CA",
+      "jurisdiction": "California",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "2022 CGP FAQs: when coverage is required",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ca-sandiego-dc-moratorium",
+      "state": "CA",
+      "jurisdiction": "City of San Diego",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Mayor press release Oct. 27, 2026 (council vote Oct. 26); Executive Order 2026-2; CEQA Notice of Exemption SCH 2026101138 (posted 10/29/2026)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ca-sj-west-ip",
+      "state": "CA",
+      "jurisdiction": "San Jose",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Planning Director’s July 8, 2026 Holger permit record, Attachment A p. 1; IP district",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ca-sc-west-generator",
+      "state": "CA",
+      "jurisdiction": "Santa Clara",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "City staff report 25-448; Updated Zoning Code, Light Industrial",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ca-sc-west-cup",
+      "state": "CA",
+      "jurisdiction": "Santa Clara",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "2026 City Council report 26-1037, Zoning Code",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ca-sc-west-ancillary",
+      "state": "CA",
+      "jurisdiction": "Santa Clara",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "2026 City Council report 26-1037, Zoning Code",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ca-santa-clara-light",
+      "state": "CA",
+      "jurisdiction": "Santa Clara",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term on cited page",
+      "note": "",
+      "locator": "Title 18, §18.60.090(C)(2), p. 1",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ca-santa-clara-noise",
+      "state": "CA",
+      "jurisdiction": "Santa Clara",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term on cited page",
+      "note": "",
+      "locator": "Title 18, §18.60.090(C)(3), p. 1",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ca-sc-west-architecture",
+      "state": "CA",
+      "jurisdiction": "Santa Clara",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "2026 City Council report 26-1037, Zoning Code",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ca-sc-west-recycled",
+      "state": "CA",
+      "jurisdiction": "Santa Clara",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "City Code §13.15.160 as described in report 26-1037",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-atlanta-beltline",
+      "state": "GA",
+      "jurisdiction": "Atlanta",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Plan A, printed p. 75 / PDF p. 122, 24-O-1218",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-atlanta-transit",
+      "state": "GA",
+      "jurisdiction": "Atlanta",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Plan A (adopted city comprehensive plan), printed p. 75 / PDF p. 122, 24-O-1222",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-bowdon-hi",
+      "state": "GA",
+      "jurisdiction": "Bowdon",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ch. IV Heavy Industrial, printed p. 50; Table 4.3, PDF p. 30",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-douglas-residential-buffer",
+      "state": "GA",
+      "jurisdiction": "Douglas County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§352(c)(2) and (2)(a), PDF p. 277",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-douglas-residential-adjacency",
+      "state": "GA",
+      "jurisdiction": "Douglas County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§352(c)(1), PDF p. 277",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-douglas-application-materials",
+      "state": "GA",
+      "jurisdiction": "Douglas County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§352(a)–(b), PDF p. 277",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-douglas-special-use",
+      "state": "GA",
+      "jurisdiction": "Douglas County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§105(a), PDF p. 34; Table 2.2, NAICS 518210, printed p. 44 of 76 (PDF p. 101), including legend",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-state-construction-water-screen",
+      "state": "GA",
+      "jurisdiction": "Georgia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "GAR100001, Part I.A; stand-alone projects; PDF p. 10",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "ga-grayson-districts",
+      "state": "GA",
+      "jurisdiction": "Grayson",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning ordinance revised Feb. 17, 2025, industrial/manufacturing row, §11; legend PDF p. 62; PDF p. 70",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-habersham-special-use",
+      "state": "GA",
+      "jurisdiction": "Habersham County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§4.2.10.3(A), p. 96",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-habersham-sound",
+      "state": "GA",
+      "jurisdiction": "Habersham County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§4.2.10.3(B)(5)(a), pp. 96–97",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "ga-habersham-residences",
+      "state": "GA",
+      "jurisdiction": "Habersham County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§4.2.10.3(B)(3), p. 96",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-habersham-lot",
+      "state": "GA",
+      "jurisdiction": "Habersham County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "§4.2.10.3(B)(1), p. 96",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-monroe-outreach",
+      "state": "GA",
+      "jurisdiction": "Monroe",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Zoning ordinance, use-table note (34), p. 66",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ga-monroe-home-distance",
+      "state": "GA",
+      "jurisdiction": "Monroe",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Zoning ordinance, use-table note (34), p. 66",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ny-state-construction-water-screen",
+      "state": "NY",
+      "jurisdiction": "New York",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Activity Permit: introductory applicability and NYC watershed exceptions",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ny-state-eo62",
+      "state": "NY",
+      "jurisdiction": "New York",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Executive Order 62 (July 14, 2026), Data Center Permitting Moratorium and Generic Environmental Impact Statement; Definitions",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ny-oneonta-pause",
+      "state": "NY",
+      "jurisdiction": "Oneonta (Otsego County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "May 13, 2026 Town Board minutes, 08:47 moratorium motion; §4, pp. 17–18",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ny-oneonta-existing",
+      "state": "NY",
+      "jurisdiction": "Oneonta (Otsego County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "May 13, 2026 Town Board minutes, 08:47 moratorium motion; §6, p. 18",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-aurora-cooling",
+      "state": "IL",
+      "jurisdiction": "Aurora",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "File 26-0112, adopted exhibit A, §49-104.3(c)(25)(b)(i), p. 6",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-aurora-water-ratio",
+      "state": "IL",
+      "jurisdiction": "Aurora",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "File 26-0112, exhibit A, §49-104.3(c)(25)(d)(iv), p. 10",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-aurora-baseline",
+      "state": "IL",
+      "jurisdiction": "Aurora",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "File 26-0112, exhibit A, §49-104.3(c)(25)(a)(i)–(ii), p. 3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-aurora-chiller-setback",
+      "state": "IL",
+      "jurisdiction": "Aurora",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "File 26-0112, exhibit A, §49-104.3(c)(25)(b)(iii), pp. 6–7",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-aurora-water-model",
+      "state": "IL",
+      "jurisdiction": "Aurora",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "File 26-0112, exhibit A, §49-104.3(c)(25)(a)(iii), pp. 3–5",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ocr-belleville-il-special",
+      "state": "IL",
+      "jurisdiction": "Belleville",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ordinance 9460-2026, §§162.308(O) and 162.323(P), PDF p. 4",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "il-chicago-eo-dc-noise",
+      "state": "IL",
+      "jurisdiction": "City of Chicago",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Mayor press release, Aug. 11, 2026 (Executive Order 2026-5 per city budget overview; order text not retrieved)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-chicago-eo-dc-pd-review",
+      "state": "IL",
+      "jurisdiction": "City of Chicago",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Mayor press release, Aug. 11, 2026",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-chicago-pd553-dc-use",
+      "state": "IL",
+      "jurisdiction": "City of Chicago",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "PD 553 amendment ordinance (Application 22536, SO2024-0012184) Statement 5, PDF p.7",
+      "quote_occurrences": 6
+    },
+    {
+      "id": "il-chicago-pd675-dc-use",
+      "state": "IL",
+      "jurisdiction": "City of Chicago",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "PD 675 Statements 5 and 16, as adopted 1998 and amended 2014 (SO2014-1448)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-dekalb-dc-permitted-industrial",
+      "state": "IL",
+      "jurisdiction": "City of DeKalb",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ordinance 2020-026 (title as listed in the city 2020 ordinance index); amends UDO Chapter 23; scanned ordinance PDF has no text layer",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-state-construction-water-screen",
+      "state": "IL",
+      "jurisdiction": "Illinois",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "NPDES Permit for Construction Activities; Phase I and Phase II",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-westmont-special",
+      "state": "IL",
+      "jurisdiction": "Westmont",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Article VI §6.01 Allowed Uses, PDF p. 72 (VI-3); §6.05(B), p. 88",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "fl-state-construction-water-screen",
+      "state": "FL",
+      "jurisdiction": "Florida",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Activity: CGP applicability, Section 8.3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "fl-volusia-rating",
+      "state": "FL",
+      "jurisdiction": "Volusia County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 2026-22 §II; County Code §72-301, packet pp. 26–27; final adoption Oct. 20",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "fl-walton-ban",
+      "state": "FL",
+      "jurisdiction": "Walton County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 2026-08, Appendix C §§4.10.00–4.10.01(a), pp. 2–3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-cherrytree-conditional",
+      "state": "PA",
+      "jurisdiction": "Cherrytree Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§4.03(C)(7), (D)(5)",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "ocr-damascus-district",
+      "state": "PA",
+      "jurisdiction": "Damascus Township (Wayne County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against §435.1, PDF p. 4. Read p. 18 signature and five-day effective clause; signed October 19, 2026.",
+      "locator": "Ordinance 5-2026, §435.1, PDF p. 4",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-damascus-generation",
+      "state": "PA",
+      "jurisdiction": "Damascus Township (Wayne County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against §435.5(A), PDF p. 6. Read p. 18 signature and five-day effective clause; signed October 19, 2026.",
+      "locator": "Ordinance 5-2026, §435.5(A), PDF p. 6",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-damascus-renewable",
+      "state": "PA",
+      "jurisdiction": "Damascus Township (Wayne County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against §435.4(C), PDF p. 6. Read p. 18 signature and five-day effective clause; signed October 19, 2026.",
+      "locator": "Ordinance 5-2026, §435.4(C), PDF p. 6",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-damascus-dimensional",
+      "state": "PA",
+      "jurisdiction": "Damascus Township (Wayne County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against §435.3(A)–(C), PDF p. 4. Read p. 18 signature and five-day effective clause; signed October 19, 2026.",
+      "locator": "Ordinance 5-2026, §435.3(A)–(C), PDF p. 4",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-damascus-wastewater",
+      "state": "PA",
+      "jurisdiction": "Damascus Township (Wayne County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against §435.7(H), PDF p. 8. Read p. 18 signature and five-day effective clause; signed October 19, 2026.",
+      "locator": "Ordinance 5-2026, §435.7(H), PDF p. 8",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "pa-fairview-conditional",
+      "state": "PA",
+      "jurisdiction": "Fairview Township (York County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ord. 2025-03, § 300-72(E)(3) and Table 5-2.B.2; PDF pp. 2–3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "pa-fairview-noise",
+      "state": "PA",
+      "jurisdiction": "Fairview Township (York County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ord. 2025-03, § 300-72(E)(7); PDF pp. 2–3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "pa-fairview-setback",
+      "state": "PA",
+      "jurisdiction": "Fairview Township (York County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Compared PDF pages 1–5, district table and signed enactment. Ord. 2025-03, § 300-72(E)(9); PDF p. 3",
+      "locator": "Ord. 2025-03, § 300-72(E)(9); PDF p. 3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "pa-fairview-service",
+      "state": "PA",
+      "jurisdiction": "Fairview Township (York County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Compared PDF pages 1–5, district table and signed enactment. Ord. 2025-03, § 300-72(E)(1); PDF p. 1",
+      "locator": "Ord. 2025-03, § 300-72(E)(1); PDF p. 1",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-franklin-york-industrial",
+      "state": "PA",
+      "jurisdiction": "Franklin Township (York County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against §2 and §419A(A), PDF p. 3. The cover is an earlier proposed notice. The clerk certifies final adoption on June 10, 2026 in the executed packet, p. 14.",
+      "locator": "Ordinance 2026-2, §2 and §419A(A), PDF p. 3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-franklin-york-threshold",
+      "state": "PA",
+      "jurisdiction": "Franklin Township (York County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against §419A(B)(1)–(2), PDF p. 3. The cover is an earlier proposed notice. The clerk certifies final adoption on June 10, 2026 in the executed packet, p. 14.",
+      "locator": "Ordinance 2026-2, §419A(B)(1)–(2), PDF p. 3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "pa-ligonier-permits",
+      "state": "PA",
+      "jurisdiction": "Ligonier Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "§120-50A(E)(1)–(2)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-ligonier-conditional",
+      "state": "PA",
+      "jurisdiction": "Ligonier Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§120-50A(B)–(C)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-ligonier-setback",
+      "state": "PA",
+      "jurisdiction": "Ligonier Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§120-50A(D)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-ligonier-water",
+      "state": "PA",
+      "jurisdiction": "Ligonier Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "§120-50A, utilities (b), PDF p. 53",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ocr-north-centre-fire",
+      "state": "PA",
+      "jurisdiction": "North Centre Township (Columbia County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against (2)(d), PDF p. 3 (printed 171). The township’s ordinance adoption notice records July 15, 2026. Physical PDF pages 2–3 correspond to printed pages 170–171.",
+      "locator": "Zoning ordinance §27-456, (2)(d), PDF p. 3 (printed 171)",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-north-centre-noise",
+      "state": "PA",
+      "jurisdiction": "North Centre Township (Columbia County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against (2)(f), PDF p. 3 (printed 171). The township’s ordinance adoption notice records July 15, 2026. Physical PDF pages 2–3 correspond to printed pages 170–171.",
+      "locator": "Zoning ordinance §27-456, (2)(f), PDF p. 3 (printed 171)",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-north-centre-buffer",
+      "state": "PA",
+      "jurisdiction": "North Centre Township (Columbia County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against (2)(e), PDF p. 3 (printed 171). The township’s ordinance adoption notice records July 15, 2026. Physical PDF pages 2–3 correspond to printed pages 170–171.",
+      "locator": "Zoning ordinance §27-456, (2)(e), PDF p. 3 (printed 171)",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ocr-north-centre-infra",
+      "state": "PA",
+      "jurisdiction": "North Centre Township (Columbia County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the rendered page against (2)(a), PDF p. 2 (printed 170). The township’s ordinance adoption notice records July 15, 2026. Physical PDF pages 2–3 correspond to printed pages 170–171.",
+      "locator": "Zoning ordinance §27-456, (2)(a), PDF p. 2 (printed 170)",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "pa-palmyra-pike-conditional",
+      "state": "PA",
+      "jurisdiction": "Palmyra Township (Pike County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Article IV, HC Highway Commercial, printed p. 54 / PDF p. 60; §11.804",
+      "quote_occurrences": 9
+    },
+    {
+      "id": "pa-state-construction-water-screen",
+      "state": "PA",
+      "jurisdiction": "Pennsylvania",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Stormwater: activities requiring permits",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-grid-local",
+      "state": "PA",
+      "jurisdiction": "Pennsylvania",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Executive Order 2026-05, DEP directives, p. 4, paragraph (b)",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "pa-summit-erie-emissions",
+      "state": "PA",
+      "jurisdiction": "Summit Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§401.41, emissions standards, PDF p. 131",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-summit-erie-special",
+      "state": "PA",
+      "jurisdiction": "Summit Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§311.10 Industrial table, §401.41(A), PDF pp. 74, 127",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "pa-summit-erie-cooling",
+      "state": "PA",
+      "jurisdiction": "Summit Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "§401.41(K), PDF p. 133",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-summit-erie-water",
+      "state": "PA",
+      "jurisdiction": "Summit Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§401.41(H), PDF p. 132",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-trappe-sound",
+      "state": "PA",
+      "jurisdiction": "Trappe Borough",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term elsewhere in instrument",
+      "note": "read the heading and applicability clause",
+      "locator": "§340-254(B)(1)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pa-trappe-setback",
+      "state": "PA",
+      "jurisdiction": "Trappe Borough",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§340-254(A)(1)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wa-quincy-matrix",
+      "state": "WA",
+      "jurisdiction": "Quincy",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ordinance 26-652, §3, Exhibit B (PDF p. 14); QMC §20.40.010, district use chart",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wa-seattle-moratorium",
+      "state": "WA",
+      "jurisdiction": "Seattle",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Signed Ordinance 127447 §§2–4, pp. 3–5",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "wa-seattle-expansion",
+      "state": "WA",
+      "jurisdiction": "Seattle",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Signed Ordinance 127447 §2, p. 4",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wa-state-construction-water-screen",
+      "state": "WA",
+      "jurisdiction": "Washington",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Stormwater General Permit: sites required to apply",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nj-franklin-ban",
+      "state": "NJ",
+      "jurisdiction": "Franklin Township (Gloucester County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance O-5-2026, §§1–2, code §§253-3 and 253-96(G), p. 2; adoption cross-check NJ Pinelands Commission",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nj-state-construction-water-screen",
+      "state": "NJ",
+      "jurisdiction": "New Jersey",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "NJDEP's Stormwater Discharger Permit: permit 5G3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "or-hillsboro-west-interim",
+      "state": "OR",
+      "jurisdiction": "Hillsboro",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "City Community Development Code Amendments, July 27, 2026 action",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "or-state-construction-water-screen",
+      "state": "OR",
+      "jurisdiction": "Oregon",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Water Quality Permits FAQ: Is a DEQ permit required for construction activities?",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nc-charlotte-pause",
+      "state": "NC",
+      "jurisdiction": "Charlotte",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Oct. 26 extension, §§1, 2(2)–(3), 6, pp. 2–4; Council matter 30195",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "nc-charlotte-internal",
+      "state": "NC",
+      "jurisdiction": "Charlotte",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Oct. 26 extension, §1, p. 2; Council matter 30195",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nc-state-construction-water-screen",
+      "state": "NC",
+      "jurisdiction": "North Carolina",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "NPDES Construction Program: NCG01 and NCG25 permits",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-pitt-separation",
+      "state": "NC",
+      "jurisdiction": "Pitt County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 14 §8(UUUU)(2)–(3), PDF p. 160; §15 definition, p. 218",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-pitt-application",
+      "state": "NC",
+      "jurisdiction": "Pitt County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ordinance 14 §8(UUUU)(4), PDF p. 160; §15 definition, p. 218",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-randolph-power",
+      "state": "NC",
+      "jurisdiction": "Randolph County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Art. 600 §621, Required Plans (i)–(j), PDF p. 208",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-randolph-water",
+      "state": "NC",
+      "jurisdiction": "Randolph County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Art. 600 §621, Required Plans (g), PDF pp. 207–208",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-randolph-setback",
+      "state": "NC",
+      "jurisdiction": "Randolph County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Art. 600 §621, Site Considerations, PDF p. 207",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-randolph-district",
+      "state": "NC",
+      "jurisdiction": "Randolph County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Art. 600 §621, Data Processing Facility, PDF p. 207",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-saluda-district",
+      "state": "NC",
+      "jurisdiction": "Saluda",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Zoning Ordinance, C-3 use-specific requirements, (2)(B), PDF p. 43; definition p. 87",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-saluda-application",
+      "state": "NC",
+      "jurisdiction": "Saluda",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Zoning Ordinance, C-3 (2)(B)(i), PDF p. 43",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-saluda-power",
+      "state": "NC",
+      "jurisdiction": "Saluda",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Zoning Ordinance, C-3 (2)(B)(ii)(c), PDF p. 43",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mn-barry-pine-prohibition",
+      "state": "MN",
+      "jurisdiction": "Barry Township",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ord. 2026-1 §§4, 20, PDF pp. 5, 23",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "mn-eagan-building",
+      "state": "MN",
+      "jurisdiction": "Eagan",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Interim-use ordinance, City Code §12.09(F)(1)(i)–(iv), p. 2",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mn-eagan-pause",
+      "state": "MN",
+      "jurisdiction": "Eagan",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Interim-use ordinance, City Code §12.09(B), (D), (F)(2)–(5), pp. 1–3; Feb. 17 minutes",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mn-state-construction-water-screen",
+      "state": "MN",
+      "jurisdiction": "Minnesota",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Minnesota Rules, chapter 7090: construction activity definition",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mn-sherburne-industrial",
+      "state": "MN",
+      "jurisdiction": "Sherburne County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ord. 292 §7, use matrix, printed p. 58",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mo-state-construction-water-screen",
+      "state": "MO",
+      "jurisdiction": "Missouri",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction or Land Disturbance: land disturbance permits",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "co-boulder-size",
+      "state": "CO",
+      "jurisdiction": "Boulder County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Nov. 13 adoption notice, describing changes effective Nov. 10",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "co-state-construction-water-screen",
+      "state": "CO",
+      "jurisdiction": "Colorado",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "2026 Colorado Revised Statutes, §25-8-501(1): permits required for discharge of pollutants",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mi-hillman-impact",
+      "state": "MI",
+      "jurisdiction": "Hillman",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§7.33(I), printed p. 7-69",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mi-hillman-noise",
+      "state": "MI",
+      "jurisdiction": "Hillman",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term elsewhere in instrument",
+      "note": "read the heading and applicability clause",
+      "locator": "§7.33(J), printed p. 7-70",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "alt-mancelona-district",
+      "state": "MI",
+      "jurisdiction": "Mancelona",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning Ordinance §§3.7.2, 3.8.2 and 14.6, PDF pp. 65, 69 and 180",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "alt-mancelona-parking",
+      "state": "MI",
+      "jurisdiction": "Mancelona",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Zoning Ordinance §§3.7.2 and 3.8.2, MAXIMUM PARKING column, PDF pp. 65, 69",
+      "quote_occurrences": 12
+    },
+    {
+      "id": "mi-state-construction-water-screen",
+      "state": "MI",
+      "jurisdiction": "Michigan",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Stormwater overview: permit by rule",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mi-rochester-pause",
+      "state": "MI",
+      "jurisdiction": "Rochester Hills",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Code §138-5.301(b), Ordinance Extension, pp. 1–2; adopted by RES0224-2026, August 24 minutes p. 6",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ut-em-qts-work",
+      "state": "UT",
+      "jurisdiction": "Eagle Mountain",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "QTS development agreement, Project Approvals exhibit: Site Plan, Excavation and Building Permit Approval",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ut-state-construction-water-screen",
+      "state": "UT",
+      "jurisdiction": "Utah",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "UPDES Permits: Storm Water; What type of permit do I need?",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ut-state-water-construction",
+      "state": "UT",
+      "jurisdiction": "Utah",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§73-5-8.3(1), (3)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ut-state-water-notify",
+      "state": "UT",
+      "jurisdiction": "Utah",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "§73-5-8.3(1), (2)",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "ia-dnr-storm",
+      "state": "IA",
+      "jurisdiction": "Iowa",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Stormwater",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ia-dnr-waste",
+      "state": "IA",
+      "jurisdiction": "Iowa",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Wastewater",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ia-dnr-water",
+      "state": "IA",
+      "jurisdiction": "Iowa",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Water Use",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "md-fred-overlay",
+      "state": "MD",
+      "jurisdiction": "Frederick County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Annual Planning Report 2025, p. 8; Bill 25-09 and adopted CDI zoning map amendment",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "md-state-construction-water-screen",
+      "state": "MD",
+      "jurisdiction": "Maryland",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "20-CP General Permit FAQ: General Background; PDF p. 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ok-cherokee-nation-consult",
+      "state": "OK",
+      "jurisdiction": "Cherokee Nation",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Official Cherokee Nation policy announcement, August 5, 2026",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ok-cherokee-nation-land",
+      "state": "OK",
+      "jurisdiction": "Cherokee Nation",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Official Cherokee Nation policy announcement, August 5, 2026",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ok-state-construction-water-screen",
+      "state": "OK",
+      "jurisdiction": "Oklahoma",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "OKR10 Construction Stormwater: who needs a permit?",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ok-tulsa-tower",
+      "state": "OK",
+      "jurisdiction": "Tulsa",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Tulsa Zoning Code §40.420-E.2.c, ZCA-31",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ok-tulsa-classification",
+      "state": "OK",
+      "jurisdiction": "Tulsa",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "November 4 planning packet, PDF p. 3; ZCA-31 / §35.070-A.4",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "ok-tulsa-pause",
+      "state": "OK",
+      "jurisdiction": "Tulsa",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "November 4 planning packet, PDF p. 3, background on Council action",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ok-tulsa-parking",
+      "state": "OK",
+      "jurisdiction": "Tulsa",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Tulsa Zoning Code §55.050-M, ZCA-31",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ma-lowell-nonconform",
+      "state": "MA",
+      "jurisdiction": "Lowell",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Data Centers, Q&A re existing Markley use, MGL Ch 40A §6; district of existing facility",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wi-madison-moratorium",
+      "state": "WI",
+      "jurisdiction": "Madison",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Temporary Data Center Moratorium: What Does the Moratorium Do?; Frequently Asked Questions",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "ocr-marshfield-fdl-classification",
+      "state": "WI",
+      "jurisdiction": "Marshfield (Fond du Lac County)",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ordinance 2026-005, §11.8(1)(b), (2)(b),(k), (3)(k),(n), PDF p. 2",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "wi-state-construction-water-screen",
+      "state": "WI",
+      "jurisdiction": "Wisconsin",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction site storm water permit overview; Wis. Admin. Code NR 216 subch. III",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ne-state-construction-water-screen",
+      "state": "NE",
+      "jurisdiction": "Nebraska",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "NER210000: regulated small and large construction activity; PDF p. 4",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ne-sarpy-permitted",
+      "state": "NE",
+      "jurisdiction": "Sarpy County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning Regulations, Resolution 2024-030 (approved 2024-01-23), §21.1.7, BGH; §22.1.9, IL",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ne-sarpy-special",
+      "state": "NE",
+      "jurisdiction": "Sarpy County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning Regulations, Resolution 2024-030 (approved 2024-01-23), §20.2.4, General Business district; §40",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ky-louisville-reuse",
+      "state": "KY",
+      "jurisdiction": "Jefferson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read signed final instrument pp. 1–3; operative scope on p. 2 and mayor approval on p. 3. No embedded text.",
+      "locator": "Signed Ordinance 151, Series 2026, §§II–III, p. 2; signatures p. 3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ky-louisville-pause",
+      "state": "KY",
+      "jurisdiction": "Jefferson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read signed final instrument pp. 1–3; operative scope on p. 2 and mayor approval on p. 3. No embedded text.",
+      "locator": "Signed Ordinance 151, Series 2026, §§I, III, p. 2; signatures p. 3",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ky-state-construction-water-screen",
+      "state": "KY",
+      "jurisdiction": "Kentucky",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Stormwater General Construction Permit fact sheet; applicability; PDF p. 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ky-louisville-hearing-exception",
+      "state": "KY",
+      "jurisdiction": "Louisville/Jefferson County Metro Government",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "O-135-26, Ord. 151, Series 2026, §I",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wy-laramie-switchgrass-lots",
+      "state": "WY",
+      "jurisdiction": "Laramie County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "BOCC file 25-478; Switchgrass Industrial Park PUD rules, Exhibit B §A.a.ii(1), PDF p. 28",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wy-state-construction-water-screen",
+      "state": "WY",
+      "jurisdiction": "Wyoming",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Large and Small Construction General Permit: LCGP and SCGP",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nd-bismarck-generators",
+      "state": "ND",
+      "jurisdiction": "Bismarck",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Land Development Code §14-10-05.2.d.ii(6)(c)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nd-bismarck-threshold",
+      "state": "ND",
+      "jurisdiction": "Bismarck",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Land Development Code §14-10-05.2.d.i(1)–(3)",
+      "quote_occurrences": 3
+    },
+    {
+      "id": "nd-bismarck-noise",
+      "state": "ND",
+      "jurisdiction": "Bismarck",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Land Development Code §14-10-05.2.d.ii(6)(a)–(b)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nd-bismarck-residential",
+      "state": "ND",
+      "jurisdiction": "Bismarck",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Land Development Code §14-10-05.2.d.ii(7)(b)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nd-bismarck-site",
+      "state": "ND",
+      "jurisdiction": "Bismarck",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Land Development Code §14-10-05.2.d.ii(2)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nd-bismarck-micro",
+      "state": "ND",
+      "jurisdiction": "Bismarck",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Land Development Code §14-10-05.2.d.ii(1)(c)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nd-bismarck-permission",
+      "state": "ND",
+      "jurisdiction": "Bismarck",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Land Development Code §14-10-05.2.d.ii(1)(a)–(b)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nd-bismarck-utilities",
+      "state": "ND",
+      "jurisdiction": "Bismarck",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Land Development Code §14-10-05.2.d.ii(8)(a)–(b)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nd-state-construction-water-screen",
+      "state": "ND",
+      "jurisdiction": "North Dakota",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "General Construction Stormwater Permit FAQ, question 1; PDF p. 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ks-desoto-classification",
+      "state": "KS",
+      "jurisdiction": "De Soto",
+      "scope_class": "general",
+      "basis": "general: reviewed classification row",
+      "note": "NAICS industry title in a general use-classification table; the row records how a general category is applied.",
+      "locator": "Zoning Regulations, Appendix A, permitted uses table; NAICS 518, legend and district column heads",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ks-desoto-m1",
+      "state": "KS",
+      "jurisdiction": "De Soto",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "City data-center zoning explanation, “Why are data centers allowed in De Soto?”",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ks-state-construction-water-screen",
+      "state": "KS",
+      "jurisdiction": "Kansas",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "2025 Kansas Session Laws, ch. 67 §4; K.S.A. 75-5676",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ks-sedgwick-extension",
+      "state": "KS",
+      "jurisdiction": "Sedgwick County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "September 2, 2026 board actions; Res. 014-2026 as extended; earlier Res. 095-2026 §§1–3",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "sc-state-construction-water-screen",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Stormwater Construction Activities: which construction sites are regulated?",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-springdale-office",
+      "state": "SC",
+      "jurisdiction": "Springdale",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning Ordinance, commercial use types, paragraph U (Office), PDF p. 113",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "al-state-construction-water-screen",
+      "state": "AL",
+      "jurisdiction": "Alabama",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Do I need permit coverage? Site criteria and Lake Martin special designation",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ct-state-construction-water-screen",
+      "state": "CT",
+      "jurisdiction": "Connecticut",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Stormwater GP: applicability table, locally approvable construction",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wv-hidc-local-building",
+      "state": "WV",
+      "jurisdiction": "West Virginia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "W.Va. Code §5B-2-21B(d)(2)–(3)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wv-state-construction-water-screen",
+      "state": "WV",
+      "jurisdiction": "West Virginia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Stormwater General Permit: program overview",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wv-hidc-definition",
+      "state": "WV",
+      "jurisdiction": "West Virginia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "W.Va. Code §11-6N-2(b)(4), (6)(A)–(E)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wv-hidc-application",
+      "state": "WV",
+      "jurisdiction": "West Virginia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "145 CSR 20 §§10.1–10.1.3; effective April 1, 2026",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wv-hidc-local-preemption",
+      "state": "WV",
+      "jurisdiction": "West Virginia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "W.Va. Code §5B-2-21B(c)–(d)(1)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nh-aot-disturbed-area",
+      "state": "NH",
+      "jurisdiction": "New Hampshire",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Env-Wq\n1502.60(b), significant terrain alteration; Env-Wq 1503 for permit procedures",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nh-nottingham-west-moratorium",
+      "state": "NH",
+      "jurisdiction": "Nottingham",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Special Town Election, Sept. 8, 2026, official result PDF, ballot question",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nh-portsmouth-west-site",
+      "state": "NH",
+      "jurisdiction": "Portsmouth",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Portsmouth Site Plan Review Regulations, October 2026, §§1.2.1–1.2.2",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nh-portsmouth-west-pease",
+      "state": "NH",
+      "jurisdiction": "Portsmouth",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "City planning department, Pease Development Authority Land Use Controls",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "hi-state-construction-water-screen",
+      "state": "HI",
+      "jurisdiction": "Hawaii",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction General Permit FAQ, questions 1–3; PDF p. 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ar-state-construction-water-screen",
+      "state": "AR",
+      "jurisdiction": "Arkansas",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "ARR150000, cover and Parts I.B.6 and definitions; PDF p. 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ar-conway-cup",
+      "state": "AR",
+      "jurisdiction": "Conway",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "O-23-72 §1, permitted use table and §1302 definitions (pp. 1–2)",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "ar-conway-noise",
+      "state": "AR",
+      "jurisdiction": "Conway",
+      "scope_class": "data_center_specific",
+      "basis": "specific: scanned page, visual review only",
+      "note": "Read the 2023 city ordinance, p. 1 recording certificate and definitions; on p. 2 checked each entry in the Limited/General use table and both conditional-use application requirements.",
+      "locator": "O-23-72 §2, city zoning §802.2(Q), p. 2",
+      "quote_occurrences": 0
+    },
+    {
+      "id": "id-bannock-grading",
+      "state": "ID",
+      "jurisdiction": "Bannock County",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Planning and Development FAQ, “Do I need a permit for excavating and/or grading?”",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "id-bannock-existing",
+      "state": "ID",
+      "jurisdiction": "Bannock County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ord. 2026-02 §3; instrument 22609310",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "id-bannock-pause",
+      "state": "ID",
+      "jurisdiction": "Bannock County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ord. 2026-02 §§2, 5; instrument 22609310",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "id-state-construction-water-screen",
+      "state": "ID",
+      "jurisdiction": "Idaho",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "IPDES Permits: Stormwater — Construction General Permit (CGP)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ak-state-construction-water-screen",
+      "state": "AK",
+      "jurisdiction": "Alaska",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Final AKR100000 fact sheet; covered construction and discharge receptors; PDF p. 12",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mt-missoula-county-pause",
+      "state": "MT",
+      "jurisdiction": "Missoula County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "County confirmation October 21, 2026; July 9 interim zoning action",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mt-state-construction-water-screen",
+      "state": "MT",
+      "jurisdiction": "Montana",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "MPDES, Stormwater Construction (SWC) — MTR100000",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-brown-permits",
+      "state": "SD",
+      "jurisdiction": "Brown County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Title 4 §4.3802, PDF p. 206",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-brown-distance",
+      "state": "SD",
+      "jurisdiction": "Brown County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Title 4 §§4.3803(1), 4.3805(1), PDF pp. 206–207",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "alt-brown-utility",
+      "state": "SD",
+      "jurisdiction": "Brown County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Title 4 §4.3804(1)(A)–(C), PDF p. 207",
+      "quote_occurrences": 2
+    },
+    {
+      "id": "sd-mcpherson-materials",
+      "state": "SD",
+      "jurisdiction": "McPherson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ord. 2025-1, §5.33.07(1)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "sd-mcpherson-acoustics",
+      "state": "SD",
+      "jurisdiction": "McPherson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ord. 2025-1, §5.33.12(3)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "sd-mcpherson-conditional",
+      "state": "SD",
+      "jurisdiction": "McPherson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ord. 2025-1, §4.01.03 and Art. II, PDF pp. 5–8",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "sd-mcpherson-grid",
+      "state": "SD",
+      "jurisdiction": "McPherson County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Ord. 2025-1, §5.33.02",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "sd-state-construction-water-screen",
+      "state": "SD",
+      "jurisdiction": "South Dakota",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Stormwater Permit for Construction Activities: covered activity",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "de-state-construction-water-screen",
+      "state": "DE",
+      "jurisdiction": "Delaware",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Sediment and Stormwater: construction general permit",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "me-state-construction-water-screen",
+      "state": "ME",
+      "jurisdiction": "Maine",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Maine Revised Statutes, Title 38 §420-D: opening prohibition and scope",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ri-state-construction-water-screen",
+      "state": "RI",
+      "jurisdiction": "Rhode Island",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "250-RICR-150-10-1 §1.4(A)(112): small construction activity",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "dc-commercial-energy-review",
+      "state": "DC",
+      "jurisdiction": "District of Columbia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Energy and Green Worksheets Workbook, first paragraph and commercial exception",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "dc-occupancy",
+      "state": "DC",
+      "jurisdiction": "District of Columbia",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Overview of Permitting Process, Certificate of Occupancy",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "pr-single-operating-permit",
+      "state": "PR",
+      "jurisdiction": "Puerto Rico",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "OGPe manual for a new Permiso Único, PDF p. 12",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "vt-state-construction-water-screen",
+      "state": "VT",
+      "jurisdiction": "Vermont",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Construction Stormwater Discharge Permits: when coverage is required",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "as-land-use",
+      "state": "AS",
+      "jurisdiction": "American Samoa",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "American Samoa Administrative Code § 26.0207(A)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "gu-building",
+      "state": "GU",
+      "jurisdiction": "Guam",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Guam Development Guidebook, Business License and Permit Center",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mp-coastal",
+      "state": "MP",
+      "jurisdiction": "Northern Mariana Islands",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "DCRM, The Permitting Process; opening guidance and Public Comment",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mp-saipan-conditional",
+      "state": "MP",
+      "jurisdiction": "Saipan Municipality",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Saipan Zoning Law, Art. 7 §§701(b), 702, PDF p. 1",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "vi-tier1",
+      "state": "VI",
+      "jurisdiction": "U.S. Virgin Islands",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "DPNR, Coastal Zone Permitting, opening paragraph",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "vi-state-construction-water-screen",
+      "state": "VI",
+      "jurisdiction": "United States Virgin Islands",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "Directions for applying for the territorial construction general permit, page 1; PDF p. 1",
+      "quote_occurrences": 1
+    }
+  ]
+}

@@ -378,17 +378,17 @@ Mecklenburg County
 
 Noise at a neighboring property line may not exceed 70 dBA, with listed exceptions.
 
-Use-permission
+Special use permit: new data center outside the overlay
 
-Prince William County Planning Office
+Prince William Board of County Supervisors
 
-Outside the overlay, a new data center in the enumerated business, office or industrial districts, or in designated office/industrial land bays of PBD or PMD, requires a special use permit.
+Outside the amended Data Center Opportunity Zone Overlay, a new data center must go through the special use permit process.
 
-Use-permission
+By-right data center use: retained overlay parcels
 
-Prince William County Planning Office
+Prince William Board of County Supervisors
 
-Properties already within the overlay that qualify under one of the five retention paths can keep existing by-right permissions.
+Parcels that stay in the closed overlay under one of five eligibility pathways keep their existing by-right data center permissions.
 
 Permitted use: data center in Light Industrial, Industrial and PID districts
 
@@ -467,6 +467,12 @@ Surface water withdrawal permit: 9VAC25-210 exclusion thresholds
 Virginia State Water Control Board
 
 Withdrawals of 10,000 gallons a day or more from nontidal waters, or 2 million from tidal waters, are not small.
+
+Planned development: data center campus in PD-191
+
+Red Oak City Council
+
+Ordinance 26-014 adds data centers as a primary use in the 800-acre PD-191 and prohibits cryptocurrency mining there.
 
 Definition of data center: College Station UDO
 
@@ -551,6 +557,18 @@ Pause on permits for infrastructure directly supporting data centers
 Texas Commission on Environmental Quality
 
 TCEQ reported on October 19, 2026 that it paused permits for data center infrastructure and is screening applications.
+
+Permitted use: data center in Technology Flex
+
+Dublin City Council
+
+A city-hosted copy of Zoning Code 153.044 lists data center as a permitted (P) use in the Technology Flex district.
+
+Planned unit development: data centers in the Grener PUD
+
+Hilliard City Council
+
+The Grener planned unit development permits data centers and sets data-center facade, screening and buffer standards.
 
 Conditional use: data center in Industrial district
 
@@ -737,6 +755,18 @@ Potable water restriction: data center cooling and humidity control
 Town of Marana
 
 Developers must identify a different supply for cooling and humidity control.
+
+Definition: data center in the county zoning ordinance
+
+Maricopa County Board of Supervisors
+
+The county defines data centers broadly, including cryptocurrency mining, AI training, cloud computing and colocation.
+
+Plan of development approval: data center with on-site generation in IND-2 or IND-3
+
+Maricopa County Board of Supervisors
+
+Data centers with on-site power generation need plan of development approval in IND-2 and IND-3.
 
 Parking minimum: data center 1 space per 5,000 sq ft, then 1 per 10,000
 
@@ -948,6 +978,12 @@ California State Water Resources Control Board
 
 Construction disturbing at least one acre, including aggregated smaller phases of one development, needs coverage under the construction general permit.
 
+Moratorium on data center development: San Diego
+
+San Diego City Council
+
+The City Council unanimously ratified a temporary citywide moratorium on data center development in October 2026.
+
 Special use permit: data center in Industrial Park (IP) district
 
 San Jose Planning Director, appealable to City Council
@@ -1151,6 +1187,36 @@ Special use: data center in Light Industry and Heavy Industry districts
 City of Belleville City Council, after Zoning Board of Appeals advisory report
 
 A data center is now a special use in both the Light Industry and Heavy Industry districts.
+
+Executive order: data center equipment noise rules
+
+Mayor of Chicago
+
+A mayoral executive order directs new noise rules for data center cooling equipment and generators; no limits are set yet.
+
+Executive order: review of planned developments with data centers
+
+Mayor of Chicago
+
+A mayoral executive order adds city review of planned developments that include data centers.
+
+Planned development: data centers in PD 553
+
+Chicago City Council
+
+Planned Development 553 at 2800 South Ashland permits data centers with accessory generators and chillers.
+
+Planned development: data centers and carrier hotels in PD 675
+
+Chicago City Council
+
+Planned Development 675 permits data centers and carrier hotels and requires an on-site contact for neighbors.
+
+Permitted use: data center in industrial districts
+
+DeKalb City Council
+
+Ordinance 2020-026 added data centers to the permitted uses in DeKalb industrial districts.
 
 Construction stormwater general permit
 

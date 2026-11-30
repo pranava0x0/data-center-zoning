@@ -16,7 +16,7 @@ AZ,04007,counties,Gila County,33.789618,-110.81187,gilacountyaz.gov,screened: li
 AZ,04009,counties,Graham County,32.931828,-109.87831,,retrieval failed,0,https://www.graham.az.gov/,0,0
 AZ,04011,counties,Greenlee County,33.238872,-109.242323,,screened: limited discovery,0,https://greenlee.az.gov/ova_dep/planning-and-zoning/,0,2
 AZ,04012,counties,La Paz County,33.72761,-114.038806,lapaz.gov,screened: limited discovery,0,https://lapaz.gov/346/Community-Development---GIS,0,3
-AZ,04013,counties,Maricopa County,33.345176,-112.49893,maricopa.gov,screened: limited discovery,0,https://www.maricopa.gov/797/Planning-Development,0,3
+AZ,04013,counties,Maricopa County,33.345176,-112.49893,maricopa.gov,matched source,2,https://www.maricopa.gov/797/Planning-Development,0,3
 AZ,04015,counties,Mohave County,35.717705,-113.749689,mohave.gov,matched source,1,https://mohave.gov/,0,0
 AZ,04017,counties,Navajo County,35.390785,-110.321025,navajocountyaz.gov|navajocountysheriff.gov,retrieval failed,0,https://www.co.navajo.az.us/,0,0
 AZ,04019,counties,Pima County,32.128038,-111.783657,,screened: limited discovery,0,https://www.pima.gov/,0,1
@@ -2492,7 +2492,7 @@ OH,3922288,place,Donnelsville village,39.915404,-83.94297,,no local website iden
 OH,3922456,place,Dover city,40.530048,-81.481028,,screened: limited discovery,0,https://www.doverohio.com/,0,1
 OH,3922568,place,Doylestown village,40.970003,-81.695695,,screened: limited discovery,0,https://www.doylestown.com/,0,1
 OH,3922610,place,Dresden village,40.122226,-82.013446,,screened: limited discovery,0,https://villageofdresden.com/ordinances-%26-resolutions,0,2
-OH,3922694,place,Dublin city,40.113304,-83.145774,,screened: limited discovery,0,https://dublinohiousa.gov/calendar-events/board-of-zoning-appeals/?occurrence=2026-11-19&time=1795113000,0,3
+OH,3922694,place,Dublin city,40.113304,-83.145774,,matched source,1,https://dublinohiousa.gov/calendar-events/board-of-zoning-appeals/?occurrence=2026-11-19&time=1795113000,0,3
 OH,3922946,place,Dunkirk village,40.788135,-83.642567,,screened: limited discovery,0,https://villageofdunkirk.com/ordinances,0,3
 OH,3922974,place,Dupont village,41.055364,-84.300798,,no local website identified,0,,0,0
 OH,3923324,place,East Canton village,40.789011,-81.285015,eastcantonohio.gov,retrieval failed,0,https://www.eastcantonvillage.com,0,0
@@ -2619,7 +2619,7 @@ OH,3935168,place,Higginsport village,38.789761,-83.966967,,no local website iden
 OH,3935210,place,Highland village,39.343946,-83.600079,,no local website identified,0,,0,0
 OH,3935252,place,Highland Heights city,41.551783,-81.469127,highlandhtsohio.gov,screened: limited discovery,0,https://highlandhtsohio.gov/Calendar.aspx?EID=1790,0,2
 OH,3935255,place,Highland Hills village,41.449692,-81.519098,,screened: limited discovery,0,https://www.vhhohio.org/,0,1
-OH,3935476,place,Hilliard city,40.034719,-83.157788,hilliardohio.gov,screened: limited discovery,0,https://hilliardohio.gov/,0,1
+OH,3935476,place,Hilliard city,40.034719,-83.157788,hilliardohio.gov,matched source,1,https://hilliardohio.gov/,0,1
 OH,3935532,place,Hills and Dales village,40.829118,-81.444012,,no local website identified,0,,0,0
 OH,3935560,place,Hillsboro city,39.212287,-83.611182,,screened: limited discovery,0,https://www.hillsboroohio.net/,0,1
 OH,3935658,place,Hiram village,41.311453,-81.142868,hiramvlgohio.gov,retrieval failed,0,https://hiramvlgohio.gov/,0,0
@@ -4436,7 +4436,7 @@ TX,4860672,place,Ransom Canyon town,33.530315,-101.685343,,retrieval failed,0,ht
 TX,4860752,place,Ravenna city,33.670474,-96.240886,,retrieval failed,0,https://www.ravennatexas.com/,0,0
 TX,4860836,place,Raymondville city,26.475708,-97.777744,,screened: limited discovery,0,https://raymondvilletx.us/city-hall/,0,2
 TX,4861172,place,Red Lick city,33.485081,-94.161474,,screened: limited discovery,0,https://cityofredlicktx.com/wp-content/uploads/2026/11/Ordinance-2026-STR-1.docx,0,2
-TX,4861196,place,Red Oak city,32.509552,-96.78398,,screened: limited discovery,0,https://www.redoaktx.org/Calendar.aspx?EID=4906,0,3
+TX,4861196,place,Red Oak city,32.509552,-96.78398,,matched source,1,https://www.redoaktx.org/Calendar.aspx?EID=4906,0,3
 TX,4861340,place,Redwater city,33.358722,-94.253693,,screened: limited discovery,0,https://www.redwatertexas.com,0,1
 TX,4861436,place,Refugio town,28.307445,-97.274981,,no local website identified,0,,0,0
 TX,4861508,place,Reklaw city,31.86659,-94.981549,,retrieval failed,0,https://cityofreklaw.org/,0,0
@@ -7361,6 +7361,7 @@ SD,46089,counties,McPherson County,45.784249,-99.211421,,matched source,4,,0,0
 WA,53017,counties,Douglas County,47.741763,-119.694622,,evidence held,2,,0,0
 WY,56021,counties,Laramie County,41.29283,-104.660395,,matched source,1,,0,0
 AR,0515190,place,Conway city,35.074404,-92.467004,,matched source,2,,0,0
+CA,0666000,place,San Diego city,32.830391,-117.120923,,matched source,1,,0,0
 CA,0668000,place,San Jose city,37.296011,-121.814552,,matched source,1,,0,0
 CA,0669084,place,Santa Clara city,37.364621,-121.967973,,matched source,7,,0,0
 GA,1304000,place,Atlanta city,33.762909,-84.422675,,matched source,2,,0,0
@@ -7369,6 +7370,8 @@ GA,1334596,place,Grayson city,33.890751,-83.958148,,matched source,1,,0,0
 GA,1352192,place,Monroe city,33.797481,-83.718728,,matched source,2,,0,0
 IL,1703012,place,Aurora city,41.763455,-88.290099,,matched source,5,,0,0
 IL,1704845,place,Belleville city,38.515973,-89.989779,,matched source,1,,0,0
+IL,1714000,place,Chicago city,41.837045,-87.684939,,matched source,4,,0,0
+IL,1719161,place,DeKalb city,41.928186,-88.747585,,matched source,1,,0,0
 IL,1780645,place,Westmont village,41.794371,-87.97286,,matched source,1,,0,0
 IA,1922395,place,Dubuque city,42.498901,-90.707258,,evidence held,1,,0,0
 KS,2017850,place,De Soto city,38.941825,-94.985296,,matched source,2,,0,0

@@ -1295,5 +1295,49 @@
   "va-fx-industrial-gfa": {
     "sha256": "c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25",
     "record_sha256": "be745e572302bc549fe87181477bf89c487445ca47a65d242b56dbb1e4ee6951"
+  },
+  "tx-redoak-pd191-dc": {
+    "sha256": "d8154565c05bc03606d5509ebafbc45c535034217039e73bbe01c9b769c2081e",
+    "record_sha256": "e5d0c1d9bd3690857ffdf7bbb99e5b30f16e56d24e29e6ad9102f796448319f2"
+  },
+  "az-maricopa-county-dc-definition": {
+    "sha256": "e5276ceea6aa07c783c555531ced5eac31e201efbdfb097a69f228161f5f75ee",
+    "record_sha256": "ced076762329ba2288239c44fac6031899963d0e28f52330eebc6cd074ed05a6"
+  },
+  "az-maricopa-county-dc-pod-ind": {
+    "sha256": "e5276ceea6aa07c783c555531ced5eac31e201efbdfb097a69f228161f5f75ee",
+    "record_sha256": "b605a09174929cac69e6aa6a96ebfb966d4f9086f302dd99c332c0fb6b6d7f87"
+  },
+  "oh-dublin-tf-dc-use": {
+    "sha256": "a304cad908a5fc54eb19342a6d7b5e54e46c9914d823ca5a9d51bb8eba9064cf",
+    "record_sha256": "f131dadd3ee9e3b9b402ef6ce7fcc59cc0ce603473e9c33b794e092d9e6136a7"
+  },
+  "oh-hilliard-grener-pud-dc-use": {
+    "sha256": "dc9e8bbe132746f578eec1e01476c63689b16c2167bc4f7aa21d6ecd1470f87c",
+    "record_sha256": "0246d5df1f772e6642d377ad8439ebe76da4e05b73555f593658f3b1f46ab109"
+  },
+  "il-dekalb-dc-permitted-industrial": {
+    "sha256": "e10e417da80c875d99e8a6fb0506f238459c21b5f6783b5edb6f33d5d673eda5",
+    "record_sha256": "c472e4bfe03ccd94a5ebe7e436d09831a16af1c13dc9b4d6d5e1e518b287f6cf"
+  },
+  "il-chicago-eo-dc-noise": {
+    "sha256": "8dc5c9985a1d73cf40c68751a7c7de2df0c199158271ccbc8c8aa5c833de65bb",
+    "record_sha256": "005f020fe367449c2e7521fc0318e68638b6e6bcd2a79f8eaae6f9dda6d8063b"
+  },
+  "il-chicago-eo-dc-pd-review": {
+    "sha256": "8dc5c9985a1d73cf40c68751a7c7de2df0c199158271ccbc8c8aa5c833de65bb",
+    "record_sha256": "fcf4752ded7c07a26cb73c5bb985fdf53d3a38090363352347d5878ff36bfb22"
+  },
+  "il-chicago-pd553-dc-use": {
+    "sha256": "006dad4c637b671f4ed7fca0f4a5360dd438b7b21a59e4ae426f1f3e6d9f078b",
+    "record_sha256": "9cc0ee4a6370e62813a21335bf0366c449b9aac5eeeb17e69d3adbc807dd07fa"
+  },
+  "il-chicago-pd675-dc-use": {
+    "sha256": "a402967e7bd01cfee0081dbce7c01b11098abac044a16e6132e52f4cb45b9afc",
+    "record_sha256": "30077cba58ec0ec0c3e99768144c5d5a5566bb1b79638f6cd9fe3e96973307ce"
+  },
+  "ca-sandiego-dc-moratorium": {
+    "sha256": "0a98c0e7f8deb884e1c2d319c3174f02cfb5612ebb6a0815abb7701fb12d7711",
+    "record_sha256": "2ff38600f770608e0fb8b7a06f93892cbacbab07197201c8a8c7cbadc85a2804"
   }
 }

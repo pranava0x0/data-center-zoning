@@ -65,3 +65,15 @@ point-in-time snapshot into a dated record of amendments and moratoria.
 ## Depends on
 
 Direction 1 for the review-time estimate and the accuracy scores. Feeds directions 2, 4 and 9.
+
+## Status, 2026-11-29
+
+Built; see [ordinance-depth.md](../ordinance-depth.md).
+
+- Target list frozen: 272 jurisdictions. 16 of 272 have a reviewed data-center pathway table; 33 of 272 have a table or a recorded reason none applies. Status counts: blocked 22, no_dc_provision_found 7, no_zoning_authority 10, not_reviewed 195, partial 15, pathway_table 16, pending_only 7.
+- Specificity audit: every published row labeled data-center specific has the defining term in or near its quote, on its cited page, or (2 rows) elsewhere in the instrument; none fails.
+- Pathways: `trigger` column and `silent` value added; changes accepted through a logged review.
+- Editions: adopted, effective, expires, ordinance number and supersedes exported for every rule, `unknown` when not established.
+- Moratorium register: 24 measures, 31 actions (22 matched to archived text), 10 with a verified start and end. 5 cover a class broader than data centers.
+- Source-change review items with passage diffs, a pending-change queue (28 items) and a manual-capture tool.
+- Not done: the viewer "amended since" filter and moratorium timeline; most Texas, California and Georgia city codes are blocked by their publishers and need manual capture.

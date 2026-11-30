@@ -14,7 +14,9 @@ import re
 import io
 from datetime import datetime
 from lib.discovery import HTML, dump
-from lib.telecom_coverage import assess
+from lib.telecom_coverage import assess, authority_frame
+from lib.telecom_row_control import assess as road_maintenance, URBAN_SOURCE as ROAD_URBAN, COUNTY_SOURCE as ROAD_COUNTY, pdf_lines
+from collections import Counter
 
 R = Path(__file__).resolve().parents[4]
 D = R / 'data/telecom'
@@ -50,8 +52,40 @@ def parse_vdot(raw):
 
 DC_WORDS = re.compile(r'data[\s_-]*cent(?:er|re)|datacent|hyperscale|colocation', re.I)
 LOCALITIES = {'Loudoun County': ('VA', '51107'), 'Fairfax County': ('VA', '51059'), 'Prince William County': ('VA', '51153')}
-STATES = {'VA': 'Virginia', 'OH': 'Ohio', 'TX': 'Texas'}
+STATES = {'VA': 'Virginia', 'OH': 'Ohio', 'TX': 'Texas', 'OR': 'Oregon'}
 NO_DC_LINK = 'The archived sources do not establish that this work serves a data center.'
+SCOPES = ('data_center_specific', 'large_load_specific', 'general')
+LARGE_LOAD = re.compile(r'large[\s-]*loads?|high[\s-]*(?:energy|load)|megawatt|\bMW\b', re.I)
+
+
+def framework_role(p):
+    """State law that caps fees, sets shot clocks or limits local authority is kept apart from the local rule it bounds."""
+    if p['category'] == 'Data center network equipment':
+        return 'state_tax_incentive'
+    if p['record_type'] == 'rezoning_proffer':
+        return 'project_condition'
+    if p['jurisdiction_type'] == 'state':
+        return {'statute': 'state_framework', 'historical_session_law': 'state_framework', 'regulation': 'state_agency_rule', 'executive_directive': 'state_executive_directive'}.get(p['record_type'], 'state_agency_guidance')
+    return 'local_guidance' if p['record_type'] == 'agency_guidance' else 'local_rule'
+
+
+def scope_check(p, source):
+    """Hold the scope label to the text. A specific label needs the defining term in the quoted passage, the cited
+    page, or the cited section's own heading (named in scope_basis); a general label must not quote a specific term."""
+    term = DC_WORDS if p['scope_class'] == 'data_center_specific' else LARGE_LOAD
+    if p['scope_class'] == 'general':
+        if DC_WORDS.search(p['evidence']) or LARGE_LOAD.search(p['evidence']):
+            raise ValueError('General scope but the quote names data centers or large loads: ' + p['id'])
+        return 'general: quote names no data center or large-load term'
+    if term.search(p['evidence']):
+        return 'specific: term in quoted passage'
+    if p.get('page') and term.search(source_text(source, p['page'])) and term.search(p['scope_basis']):
+        return 'specific: term on cited page and in the scope basis'
+    whole = source_text(source)
+    for m in re.finditer(re.escape(p['evidence']), whole):
+        if term.search(whole[max(0, m.start() - 1500):m.end() + 1500]):
+            return 'specific: term within 1,500 characters of the quote'
+    raise ValueError('Specific scope without the defining term in the quote or cited page: ' + p['id'])
 
 
 def source_text(source, page=None):
@@ -103,9 +137,17 @@ def build():
             raise ValueError('Proffer adoption requires separate reviewed evidence: ' + p['id'])
         if p['evidence'] not in source_text(s, p.get('page')):
             raise ValueError('Evidence no longer matches: ' + p['id'])
-        if len(p['evidence'].split()) > 25 or p['scope_class'] not in ('data_center_specific', 'general') or not p.get('scope_basis'):
+        if len(p['evidence'].split()) > 25 or p['scope_class'] not in SCOPES or not p.get('scope_basis'):
             raise ValueError('Quote too long or scope missing: ' + p['id'])
+        p['scope_check'] = scope_check(p, s)
+        p['framework_role'] = framework_role(p)
         p.update(technology='fiber_telecom', url=s['url'], source_title=s['title'], source_sha256=s['sha256'], retrieved_at=s['retrieved_at'], source_capture_method=s.get('capture_method','HTTP response'))
+    frameworks = {}
+    for p in provisions:
+        if p['framework_role'] == 'state_framework' and p['publication_status'] == 'published':
+            frameworks.setdefault(p['state'], []).append(p['id'])
+    for p in provisions:
+        p['state_framework_ids'] = frameworks.get(p['state'], []) if p['framework_role'].startswith('local') else []
     instruments, events, locations = [], [], []
     for key, source in sources.items():
         if not re.fullmatch(r'vdot-\d+', key) or source['status'] != 'retrieved':
@@ -147,9 +189,21 @@ def build():
         e['state'] = state_by_instrument[e['instrument_id']]
     coverage = json.loads((D / 'coverage.json').read_text())
     coverage_summary, authorities = assess(coverage, sources)
+    road = road_maintenance(authority_frame(), pdf_lines(R / sources[ROAD_URBAN]['path']), pdf_lines(R / sources[ROAD_COUNTY]['path']), sources)
+    for a in authorities:
+        a.update(road[a['authority_id']])
+        a['row_control'] = a['road_maintenance_summary']
+    coverage_summary['other_states'] = {st: dict(sorted(Counter(c['source_review'] for c in coverage if c['state'] == st).items()))
+                                        for st in sorted({c['state'] for c in coverage} - {'VA'})}
+    coverage_summary['other_states_measure'] = 'Authority source checks outside Virginia. No government roster denominator is set for these states; counts are reviewed authorities, not coverage.'
+    coverage_summary['road_maintenance'] = dict(
+        counts=dict(sorted(Counter(r['road_maintenance'] for r in road.values()).items())),
+        measure='Who maintains public streets, from the FY 2026 CTB maintenance payment resolutions. Maintenance decides whose street permit applies; it is not ownership, easement or franchise.',
+        inferred_from_absence=sum(r['road_maintenance_evidence'] == 'inferred from absence' for r in road.values()))
     result = dict(schema_version='1.1.0', as_of='2026-11-21', provisions=provisions, instruments=sorted(instruments, key=lambda x: x['id']), events=sorted(events, key=lambda x: x['id']), locations=locations, coverage=coverage, coverage_summary=coverage_summary, authority_coverage=authorities)
     O.mkdir(parents=True, exist_ok=True)
     dump(O / 'release.json', result)
+    csv_write(O / 'row_control.csv', [dict(authority=a['authority'], jurisdiction_type=a['jurisdiction_type'], **road[a['authority_id']]) for a in authorities])
     for name in ['provisions', 'instruments', 'events', 'locations', 'coverage', 'authority_coverage']:
         csv_write(O / (name + '.csv'), result[name])
     fields = list(dict.fromkeys(k for p in provisions for k in p))
@@ -158,10 +212,12 @@ def build():
         csv_write(O/(name+'.csv'),rows,fields)
     # The 323-entry follow-up queue is downloadable. It is not startup map data.
     viewer_result = {k:v for k,v in result.items() if k not in ('authority_coverage','coverage')}
+    # Framework links are download-only; they repeat a state's statute IDs on every local row.
+    viewer_result['provisions'] = [{k:v for k,v in p.items() if k != 'state_framework_ids'} for p in provisions]
     viewer_result['coverage_summary'] = {name:{key:coverage_summary[name][key] for key in ('numerator','denominator','percent')} for name in ('pilot','virginia')}
     viewer_result['coverage_summary']['roster_vintage'] = coverage_summary['roster_vintage']
+    viewer_result['coverage_summary']['road_maintenance'] = coverage_summary['road_maintenance']['counts']
     (R / 'viewer/telecom.js').write_text('window.TELECOM=' + json.dumps(viewer_result, ensure_ascii=False, separators=(',', ':')) + ';\n')
-    from collections import Counter
     print(f"Telecom: {len(provisions)} requirements, {len(instruments)} instruments/applications, {len(events)} events")
     print('requirements by state/scope:', dict(sorted(Counter((p['state'], p['scope_class']) for p in provisions).items())))
     state_of = {l['instrument_id']: l['state'] for l in locations}

@@ -1,9 +1,9 @@
 {
-  "known_positive_localities": 103,
+  "known_positive_localities": 110,
   "outcomes": {
+    "no candidate from source screen": 46,
     "no readable linked pages": 40,
-    "no candidate from source screen": 40,
-    "mention discovered": 23
+    "mention discovered": 24
   },
   "states": [
     "AR",

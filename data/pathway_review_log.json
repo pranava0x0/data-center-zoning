@@ -1,0 +1,135 @@
+[
+  {
+    "rule_id": "co-boulder-size",
+    "previous": "1be99057890f8b525366be24fd0cb1816396c2b678eea6b8762a0a8b0bae1462",
+    "accepted": "ef14a4467c3697140e201ae0b2face8add55d6831e19f7a88b95505728fbbbc3",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "in-boone-pause",
+    "previous": "a93c6bc92d3e94461dd589be899f4b26461de3eaa129be3f1e62e6a2ab07ba25",
+    "accepted": "cd3d4c5a9e7aa1b46e78bb6f5e948f1173cb195d7272be59f34da3ca9e881b7b",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "nm-santa-fe-moratorium",
+    "previous": "be7ba80e94ae8b7bdcefe13ad59d4b9971a8c2d29a93ae9af5e33a7204ba3cf2",
+    "accepted": "15ce7a5460a1be092e2f336aedde1680d026f9d259cb45e3d295e994cc082846",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "nv-reno-pause",
+    "previous": "4827bd02631ec28beee5da83869f253d35a9eae4adefcce73d4e262734ad0021",
+    "accepted": "2c3245d895e9e5ef1e0d3406402e36f32272d9033490a461837d674beb0ea441",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "oh-clermont-ohio-twp-pause",
+    "previous": "7fe520448547bd5bbfcac4cf2f20bc08611d5875e152b23e2d07559f9295bd63",
+    "accepted": "c730a0d1de741e8eeba9907b9d5584abe452e5405bd8ce14b855ea15c687d557",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "pa-fairview-conditional",
+    "previous": "00296a3a7c4ac42c7d3d8f548d83b89f693be228cfd7352bdfd37855558c3b89",
+    "accepted": "af6757b5aecab050ce0e260cc30bd450b966149cd56018ec4bf4af5e954748c0",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "tn-nashville-pause",
+    "previous": "9c36c6013d964cb266845c5b4bb5339502688424914e213cb4db4dd02715b5c2",
+    "accepted": "4f30ed2214f18df4c96feaf1538897e9a2109ab137259727ca5bb2b0ab18f464",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "tx-nrh-use-general",
+    "previous": "01104799a91efcf72f48b813eec0f61cd14fd09f90e30c1414ecb2be90e69fca",
+    "accepted": "7e590ecd5af1498b7ac4bd0d6cf7a40d57a7b858c64f09270ffb2545200cff68",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "tx-nrh-use-small",
+    "previous": "e48e0e4dde5368457ccf4343913c84b8594ba70f55b727990a42057206fa5f70",
+    "accepted": "8cc295599a5aac384fd22bf47df252e79b63cf40affdf6675f5f9afd839ce8e9",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "va-fx-commercial-gfa",
+    "previous": "68ef5951e239b150845912dfa72d786026e9344da5c1910569c220cf9e5b0102",
+    "accepted": "5ad5748eae7184c4ab98c5e6787506f798a72d907fbad7f10cab8876c1175d19",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "va-fx-industrial-gfa",
+    "previous": "1e6e5391c0114f968c46fb44985545e5ef99626ba7de7779266a0e9e0068ac1a",
+    "accepted": "bbd99d3851d4c2d0e5411aac75a10650060eb71102b32050ecfc31a7229b2dd3",
+    "reason": "Trigger column backfilled from the same rule's reviewed trigger or threshold field (direction 3, 2026-11-29); path, district and qualifier unchanged.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "az-maricopa-county-dc-pod-ind",
+    "previous": null,
+    "accepted": "1e8a89653c8f5c5ae3843ee0f91f6eb9a3636e013947a14f68e63bfd2321a832",
+    "reason": "New direction 3 hotspot rules (2026-11-29): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Maricopa IND columns were mapped from PDF text positions.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "ca-sandiego-dc-moratorium",
+    "previous": null,
+    "accepted": "f6551ed151b7e0a28f6bedfcdfe04f758ea4382a06d2d22cc15e692f1eaec42c",
+    "reason": "New direction 3 hotspot rules (2026-11-29): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Maricopa IND columns were mapped from PDF text positions.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "il-chicago-pd553-dc-use",
+    "previous": null,
+    "accepted": "bcc8ec753ee4400790ab93ae5fb44f007bb4ecc09ccdf575d3c659d0e820936d",
+    "reason": "New direction 3 hotspot rules (2026-11-29): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Maricopa IND columns were mapped from PDF text positions.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "il-chicago-pd675-dc-use",
+    "previous": null,
+    "accepted": "2553e367db52c6325d2b15206f7c449eae6876f466a1a7d6b595fb99791a9319",
+    "reason": "New direction 3 hotspot rules (2026-11-29): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Maricopa IND columns were mapped from PDF text positions.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "il-dekalb-dc-permitted-industrial",
+    "previous": null,
+    "accepted": "60442f9cc9afe839005d96d6b024de07dcb97ca6ae1d41d9e81590447abd2d46",
+    "reason": "New direction 3 hotspot rules (2026-11-29): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Maricopa IND columns were mapped from PDF text positions.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "oh-dublin-tf-dc-use",
+    "previous": null,
+    "accepted": "36d61ebaa043bb1204b8feef1399f0a90e8223dcc80319a88d7ebdf3d7a76a02",
+    "reason": "New direction 3 hotspot rules (2026-11-29): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Maricopa IND columns were mapped from PDF text positions.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "oh-hilliard-grener-pud-dc-use",
+    "previous": null,
+    "accepted": "61b4cb299bf26cead41d89a26c109129b421ab55fddc3368bcee49ba0fca2868",
+    "reason": "New direction 3 hotspot rules (2026-11-29): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Maricopa IND columns were mapped from PDF text positions.",
+    "date": "2026-11-30"
+  },
+  {
+    "rule_id": "tx-redoak-pd191-dc",
+    "previous": null,
+    "accepted": "4c215d4fd24877ee6da1e24226acadd9a1a6904458c80091b6c09c4351606558",
+    "reason": "New direction 3 hotspot rules (2026-11-29): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Maricopa IND columns were mapped from PDF text positions.",
+    "date": "2026-11-30"
+  }
+]

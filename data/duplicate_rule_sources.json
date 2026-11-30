@@ -18,13 +18,27 @@
     "id": "ga-douglas-phasing",
     "retained_file": "national/douglas_ga_rules",
     "retained_id": "ga-douglas-application-materials",
-    "reason": "Same published \u00a7352(b) application provision; retain the current county code exhibit and page check."
+    "reason": "Same published §352(b) application provision; retain the current county code exhibit and page check."
   },
   {
     "file": "national_rules_terra",
     "id": "ga-douglas-buffer",
     "retained_file": "national/douglas_ga_rules",
     "retained_id": "ga-douglas-residential-buffer",
-    "reason": "Same published \u00a7352(c) buffer. The adjacent-parcel prohibition is a separate rule in this edition."
+    "reason": "Same published §352(c) buffer. The adjacent-parcel prohibition is a separate rule in this edition."
+  },
+  {
+    "file": "virginia",
+    "id": "va-pwc-outside",
+    "retained_file": "ordinance_depth_rules",
+    "retained_id": "va-pwc-dc-sup-outside-overlay",
+    "reason": "Same Ord. 26-67 provision; the county page now returns the text to a plain GET, while the earlier URL row could not be retrieved."
+  },
+  {
+    "file": "virginia",
+    "id": "va-pwc-overlay",
+    "retained_file": "ordinance_depth_rules",
+    "retained_id": "va-pwc-dc-overlay-retained-byright",
+    "reason": "Same Ord. 26-67 provision; the county page now returns the text to a plain GET, while the earlier URL row could not be retrieved."
   }
 ]

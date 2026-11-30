@@ -1,0 +1,772 @@
+{
+ "as_of": "2026-11-29",
+ "measures": [
+  {
+   "measure_id": "tn-nashville-dc-moratorium",
+   "state": "TN",
+   "jurisdiction": "Metropolitan Nashville and Davidson County",
+   "rule_ids": [
+    "tn-nashville-pause"
+   ],
+   "covered_use": "any development including a physical room, building, or facility primarily used for housing and operating computer systems and associated equipment",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Council passed BL2026-1448 on third reading as amended 2026-07-21; Mayor approved 2026-07-24. Companion zoning bills BL2026-1391 and BL2026-1392 show Legistar 'effective' actions on 2026-07-31. Because the amended text ends the pause at the earlier of December 1, 2026 or the effective date of BL2026-1391 and BL2026-1392, a literal reading could mean it ended 2026-07-31; Metro nonetheless applied it to DC Blox permits into October (news lead, not cited), so status is recorded as in effect through 2026-12-01 pending Metro Codes confirmation. Server rooms under 500 sq ft and workstation clusters excluded from the definition. No extension found as of 2026-11-29 (news lead only: none reported). Legistar API record 20755 has no 'effective' history row for BL2026-1448.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-07-21",
+     "effective": "unknown",
+     "ends": "2026-12-01",
+     "pauses": "Metro Codes and Water Services acceptance, processing, approval and issuance of zoning, building or grading permits (and, as amended, administrative appeals) for data center development countywide",
+     "exemptions": "server rooms under 500 sq ft supporting a principal use; workstation collections solely for a principal use; operating facilities not addressed (pause is on permits)",
+     "instrument": "Ordinance BL2026-1448 (substitute, as amended by Amendment No. 1)",
+     "url": "https://webapi.legistar.com/v1/nashville/matters/20755/histories",
+     "locator": "Legistar API MatterId 20755 history; Mayor approved 2026-07-24",
+     "evidence": "\"MatterHistoryActionDate\":\"2026-07-21T23:00:00\",\"MatterHistoryActionId\":388,\"MatterHistoryActionName\":\"passed on third reading as amended\""
+    },
+    {
+     "action": "amend",
+     "date": "2026-07-21",
+     "effective": "unknown",
+     "ends": "2026-12-01",
+     "pauses": "Adds administrative appeals to the pause; moves the outside end date from November 1 to December 1, 2026",
+     "exemptions": "unchanged",
+     "instrument": "Amendment No. 1 to BL2026-1448",
+     "url": "https://nashville.legistar1.com/nashville/attachments/a9dfb9a4-3a67-4d82-9946-5992d381d805.pdf",
+     "locator": "Amendment No. 1, Section 1, p. 1",
+     "evidence": "permits or administrative appeals by the Metropolitan Department of Codes Administration and the Metropolitan Water Services Department"
+    }
+   ]
+  },
+  {
+   "measure_id": "wa-seattle-dc-moratorium",
+   "state": "WA",
+   "jurisdiction": "Seattle",
+   "rule_ids": [
+    "wa-seattle-moratorium",
+    "wa-seattle-expansion"
+   ],
+   "covered_use": "used primarily for the housing, operation, or co-location of computer and networking equipment and the handling, storing, managing, processing, and backing up of digital data",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Ordinance 127447 (CB 121214): passed 2026-06-09, signed 2026-06-11, immediate effective date declared (emergency, 3/4 vote). 365 days from effective date, renewable in six-month periods under RCW 36.70A.390 (Sec. 9). 'Data center' newly defined in SMC 23.84A.008 as >20 MVA. Work plan approved under Attachment A. Public hearing within 60 days required (Council Inf 2922 on Legistar); no extension or repeal found as of 2026-11-29. Ends date computed as 365 days from 2026-06-11 assuming effectiveness on signature.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-06-09",
+     "effective": "2026-06-11",
+     "ends": "2027-06-11",
+     "pauses": "filing, acceptance, processing or approval of applications to establish or expand data centers (principal or accessory) or change of use to data centers, citywide",
+     "exemptions": "expansion of an operating facility by no more than 20 MVA if it is a data center or fails the definition only because existing capacity is 20 MVA or less",
+     "instrument": "Ordinance 127447 (CB 121214)",
+     "url": "https://legistar2.granicus.com/seattle/attachments/0b99019e-318e-4756-a162-342862448e26.pdf",
+     "locator": "Ord 127447 Sec. 4, PDF p. 5; passed 2026-06-09 and signed 2026-06-11 per Legistar API https://webapi.legistar.com/v1/seattle/matters/17150/histories",
+     "evidence": "The moratorium set forth in this ordinance shall be in effect for a period of 365 days from the effective date of this ordinance"
+    }
+   ]
+  },
+  {
+   "measure_id": "ky-louisville-jefferson-dc-moratorium",
+   "state": "KY",
+   "jurisdiction": "Louisville/Jefferson County Metro",
+   "rule_ids": [
+    "ky-louisville-pause",
+    "ky-louisville-reuse"
+   ],
+   "covered_use": "applications for rezoning, conditional use permits, and Plan Certain, Category 2B and 3 development plans that propose telecommunications hotels and/or data centers",
+   "dc_specific": "broader",
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Ordinance No. 151-2026 (O-135-26 as amended): Metro Council read and passed 2026-08-13, Mayor approval dated 2026-08-14 (signature page of recorded PDF, read visually: legistar attachment is an image-only PDF with no text layer, so the term, section text and covered-use quote below were read from page images and could not be text-verified; the covered_use string is that visual transcription). Sec. III: effective on passage and approval, remains in effect 180 calendar days after effective date (computed end 2027-02-10) unless repealed, extended, or Council takes final action on the Land Development Code data center changes (O-251-26 / 25-LDC-0014 pending, held in committee per Legistar). Sec. I exempts applications already scheduled for public hearing at the effective date. Sec. II (added by amendment) pauses staff acceptance of building permit applications to repurpose an existing structure for telecom hotels and/or data centers. Recital: an earlier contemporaneous proposed moratorium was never passed and expired 2026-03-11. Covers telecommunications hotels as well as data centers (broader).",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-08-13",
+     "effective": "2026-08-14",
+     "ends": "2027-02-10",
+     "pauses": "Planning & Design Services, Planning Commission and Board of Zoning Adjustment acceptance and further processing of rezoning, conditional use permit, and Plan Certain Category 2B/3 development plan applications proposing telecom hotels and/or data centers; Sec. II also building-permit applications for repurposing existing structures",
+     "exemptions": "applications scheduled for a public hearing as of the effective date may continue",
+     "instrument": "Ordinance No. 151-2026 (O-135-26)",
+     "url": "https://webapi.legistar.com/v1/louisville/matters/64969",
+     "locator": "Legistar API MatterId 64969 (passage/enactment date, ordinance number); term text from image-only PDF https://louisville.legistar1.com/louisville/attachments/65594097-2f6f-425b-a94b-113f69b0ac37.pdf p. 2 Sec. III (not text-verifiable)",
+     "evidence": "\"MatterEnactmentDate\":\"2026-08-13T00:00:00\",\"MatterEnactmentNumber\":\"Ordinance No. 151-2026\""
+    }
+   ]
+  },
+  {
+   "measure_id": "ny-state-eo62-dc-moratorium",
+   "state": "NY",
+   "jurisdiction": "New York (State)",
+   "rule_ids": [
+    "ny-state-eo62"
+   ],
+   "covered_use": "used to house computer servers, associated components, or computing or telecommunications equipment for the storage, processing, distribution, and / or management of data",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Executive Order 62 signed 2026-07-14 (Gov. Hochul). Covers facilities that consume or can consume 50 MW or more; excludes facilities primarily used for manufacturing, research, education or medical care. Operates only on DEC discretionary permits and approvals; the order states it does not apply to permits from local governments. Open-ended: runs until DPS submits its report of the final Generic Environmental Impact Statement and findings statement (Case 26-E-0045). No end, amendment or rescission found as of 2026-11-29.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-07-14",
+     "effective": "2026-07-14",
+     "ends": "open as of 2026-11-29",
+     "pauses": "DEC must hold in abeyance all discretionary permit/approval applications for construction or expansion of a covered data center pending before DEC and not determined complete before the order date, until DPS submits the final GEIS and findings statement",
+     "exemptions": "applications DEC had determined complete before the order date; local government permits; manufacturing, research, education or medical facilities; facilities under 50 MW",
+     "instrument": "Executive Order No. 62 (2026)",
+     "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
+     "locator": "Directive on Data Center Permitting Moratorium and GEIS; definition section; signature clause",
+     "evidence": "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement"
+    }
+   ]
+  },
+  {
+   "measure_id": "ny-oneonta-dc-moratorium",
+   "state": "NY",
+   "jurisdiction": "Oneonta (Town, Otsego County)",
+   "rule_ids": [
+    "ny-oneonta-pause",
+    "ny-oneonta-existing"
+   ],
+   "covered_use": "A facility that is primarily used for the storage, management, processing, and transmission of digital data",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Local law adopted by Town Board Resolution 2026-0083 at the 2026-05-13 regular meeting (minutes, 08:47 motion, unanimous 5 ayes). Takes effect on filing with the NY Department of State (Sec. 10); the filing date is not in the minutes, so effective and end dates are unknown. One-year term from effective date, so cannot have expired before roughly mid-May 2027. Also covers commercial cryptocurrency mining. Existing lawful operations are grandfathered but may not expand; ZBA hardship use variance under Sec. 7. Exempt data centers operating solely for municipal-certificate-of-need health services, municipal educational services, or government functions. The data-center definition names data centers directly (dc_specific). Lead: DOS local law filing record not checked.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-05-13",
+     "effective": "unknown",
+     "ends": "unknown",
+     "pauses": "acceptance, processing, approval and issuance of any permit, special permit, variance (except hardship), building permit, site plan or subdivision approval or other Town-level approval for data centers and commercial cryptocurrency mining on all town real property; use prohibited",
+     "exemptions": "lawfully approved pre-existing operations (no expansion); health, municipal education and government-function data centers; hardship use variance via ZBA",
+     "instrument": "Local Law (Resolution 2026-0083), Town Board meeting of May 13, 2026",
+     "url": "https://www.townofoneonta.org/application/files/9317/8075/3729/2605.13_OTBMins.pdf",
+     "locator": "Minutes PDF pp. 16-19, Local Law Secs. 3, 4(C), 6, 7, 10; adoption at 08:47 motion in May 13, 2026 minutes",
+     "evidence": "shall expire on the earlier of (i) that date which is one (1) year after said effective date"
+    }
+   ]
+  },
+  {
+   "measure_id": "in-wabash-county-dc-moratorium",
+   "state": "IN",
+   "jurisdiction": "Wabash County",
+   "rule_ids": [
+    "in-wabash-pause"
+   ],
+   "covered_use": "a structureused primarilyfor the storage,management, processing,and transmissionof digitaldata and thathouses computer or network equipment,systems,servers,appliances",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Ordinance 2026-85-08 adopted 2026-08-31 per the county's ordinance index (in.gov/counties/wabash/ordinances: 'Adopted August 31, 2026'); signed PDF text layer has collapsed word spacing, so quotes are copied as laid out. Ends at the earlier of zoning ordinance amendment or 18 months from adoption (computed outer limit 2028-02-29). Effective in unincorporated county on adoption; effective in LaFontaine, Lagro and Roann only upon their own adoption (not checked). No zoning amendment or repeal found as of 2026-11-29. Definition names data centers and lists data storage facilities, server farms, AI, cloud, email, 'and other similar uses' (named use, listed examples).",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-08-31",
+     "effective": "2026-08-31",
+     "ends": "2028-02-29",
+     "pauses": "acceptance, processing and approval of all applications and permits, including improvement location permits, for any structure related to a data center project (construction or operation and appurtenant facilities) in all zoning districts of unincorporated Wabash County",
+     "exemptions": "none stated",
+     "instrument": "Ordinance No. 2026-85-08",
+     "url": "https://www.in.gov/dA/feeede39d3/2026-85-08-Ordinance-Imposing-a-Temporary-Moratorium-on-Data-Centers.pdf?language_id=1",
+     "locator": "Secs. 1-4, PDF pp. 1-2; adoption date from ordinance index https://www.in.gov/counties/wabash/ordinances/",
+     "evidence": "orfora periodofeighteen (18)months from thedateof adoption,whicheveroccurssooner"
+    }
+   ]
+  },
+  {
+   "measure_id": "in-boone-county-dc-moratorium",
+   "state": "IN",
+   "jurisdiction": "Boone County",
+   "rule_ids": [
+    "in-boone-pause"
+   ],
+   "covered_use": "a physical facility that houses computing infrastructure, including servers, storage, networking equipment, and power systems, to store, process, and manage digital data",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Ordinance 2026-08 (Board of Commissioners). The recorded PDF is an image-only scan with no text layer: all quotes here were transcribed from page images and cannot be text-layer verified. Handwritten adoption line reads 'ADOPTED this 15th day of June, 2026'; Sec. 2 commences the moratorium June 16, 2026; Sec. 3 'one (1) year, until June 15, 2027'; Sec. 6 takes effect in accordance with state law. APC recommended 6-0 on May 6 and after a June 3, 2026 public hearing. Definition (recital) excludes data centers located within a business campus for which they provide internal IT needs. No extension, amendment or replacement found as of 2026-11-29.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-06-15",
+     "effective": "2026-06-16",
+     "ends": "2027-06-15",
+     "pauses": "filing, processing, review and/or acceptance of all applications related to data center facilities in unincorporated Boone County (recital: acceptance, processing and approval of all applications, permits and approvals for development, construction or operation)",
+     "exemptions": "data centers located within the business campus for which they provide internal IT needs (definition)",
+     "instrument": "Ordinance No. 2026-08",
+     "url": "https://boonecounty.in.gov/wp-content/uploads/2026/07/Ordinance-2026-08.Moratorium-on-data-centers.pdf",
+     "locator": "Secs. 2-3, PDF p. 2; adoption line p. 3 (image-only PDF, visual read)",
+     "evidence": "Said strategic moratorium shall remain in place for one (1) year, until June 15, 2027."
+    }
+   ]
+  },
+  {
+   "measure_id": "or-hillsboro-dc-bess-moratorium",
+   "state": "OR",
+   "jurisdiction": "Hillsboro",
+   "rule_ids": [
+    "or-hillsboro-west-interim"
+   ],
+   "covered_use": "new applications for data center and Battery Energy Storage System (BESS) development",
+   "dc_specific": "broader",
+   "status": "unknown",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Only the city's engagement page was retrievable (hillsboro-oregon.gov news pages and ordinance pages return HTTP 403 to plain GET; no ordinance number, text or minutes obtained). The engagement page says Council voted to enact a 120-day land use moratorium on July 27 (2026) on new applications for data center and BESS development and could extend it six months. 120 days from 2026-07-27 is 2026-11-24 (computed). Lead only (news, not cited): KPTV 2026-11-18 reports Council voted on a Tuesday (2026-11-17) to extend the data center moratorium by six months; coverage of BESS in the extension and the extension ordinance text were not verified, so no extend action is recorded and status stays unknown. Exact effective date and exemptions unknown. Covers BESS as well as data centers (broader).",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-07-27",
+     "effective": "unknown",
+     "ends": "unknown",
+     "pauses": "new land use applications for data center and Battery Energy Storage System development",
+     "exemptions": "unknown",
+     "instrument": "unknown (Council action of 2026-07-27; ordinance number not retrieved)",
+     "url": "https://engage.hillsboro-oregon.gov/data-centers",
+     "locator": "Project page, 'Data & Energy Storage Code Amendment' intro paragraph",
+     "evidence": "Hillsboro City Council voted to enact on new applications for data center and Battery Energy Storage System (BESS) development on July 27."
+    }
+   ]
+  },
+  {
+   "measure_id": "nc-charlotte-telecom-data-storage-moratorium",
+   "state": "NC",
+   "jurisdiction": "Charlotte",
+   "rule_ids": [
+    "nc-charlotte-pause",
+    "nc-charlotte-internal"
+   ],
+   "covered_use": "a facility, accessed only by employees, that houses computers systems and associated components, related to the transmittal and receiving of information",
+   "dc_specific": "broader",
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Covers the UDO use 'telecommunications and data storage facilities' (the ordinance calls them 'data centers'), a broader class that includes telecommunications and telephone switching systems, cloud storage and server farms; applies in the city and its ETJ. Original 150-day moratorium passed 2026-06-08 (recital of the extension ordinance; the original ordinance text and number were not retrieved, so its effective date, instrument number and exemptions are taken as unknown/recited). 150 days from 2026-06-08 is 2026-11-05, consistent with the extension starting 2026-11-06. Extension adopted 2026-10-26 after an October 12 legislative hearing; effective on adoption, commencing 2026-11-06, ending no later than 2027-10-18 or on Council approval of new regulations. State-law exempt projects (N.C.G.S. 160D-107(c)) excluded.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-06-08",
+     "effective": "unknown",
+     "ends": "2026-11-05",
+     "pauses": "acceptance, processing and approval of applications for new telecommunications and data storage facilities in the city and ETJ (150-day moratorium)",
+     "exemptions": "unknown for original; see extension",
+     "instrument": "Ordinance of 2026-06-08 (number not retrieved)",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/2e870f5c-3d79-40ac-8e73-4cc9e7e25900.pdf",
+     "locator": "Extension ordinance recitals, PDF p. 1 (recites the June 8, 2026 150-day moratorium)",
+     "evidence": "business meeting passed a 150-day moratorium in accordance with N.C.G.S. \u00a7 160D-107"
+    },
+    {
+     "action": "extend",
+     "date": "2026-10-26",
+     "effective": "2026-10-26",
+     "ends": "2027-10-18",
+     "pauses": "same scope; extension commences 2026-11-06 and expires no later than 2027-10-18 or upon Council approval of new data center regulations or policies, whichever first",
+     "exemptions": "facilities whose primary purpose is supporting internal operations of an institution, government entity, healthcare provider, telecommunications provider or other permitted principal use, if processing is not a primary service to off-site users; projects exempt under N.C.G.S. 160D-107(c)",
+     "instrument": "Ordinance extending the temporary moratorium (adopted October 26, 2026; number not shown in text)",
+     "url": "https://charlottenc.legistar1.com/charlottenc/attachments/2e870f5c-3d79-40ac-8e73-4cc9e7e25900.pdf",
+     "locator": "Secs. 1 and 6, PDF pp. 2 and 4",
+     "evidence": "The June 8, 2026, temporary moratorium is hereby extended commencing on November 6, 2026, and expiring no later than October 18, 2027"
+    }
+   ]
+  },
+  {
+   "measure_id": "mn-eagan-dc-interim-ordinance",
+   "state": "MN",
+   "jurisdiction": "Eagan",
+   "rule_ids": [
+    "mn-eagan-pause",
+    "mn-eagan-building"
+   ],
+   "covered_use": "A facility or a complex of buildings and facilities used primarily for the storage, management, processing, and transmission of digital data",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Interim use ordinance (proposed City Code Sec. 12.09 'Interim Use: Data Center Regulations Study') adopted unanimously at the 2026-02-17 Council meeting per the city's own news page. The Granicus text the atlas cites is the unsigned draft ordinance (blank number, hearing and adoption dates), so the section text below (20 MW / 500-foot trigger, 9 MW exception for existing or approved projects, building permit, rezoning, CUP, variance, replat pause) is the draft as presented, not a certified adopted copy. Effective date: draft says upon adoption and publication; publication date unknown. Draft ends 'February 17, 2027, or such sooner time as the City Council may determine'. Lead (not cited): news reports a June 15, 2026 lawsuit by Eagan Capital challenging the ordinance; outcome not checked. No extension or repeal found as of 2026-11-29.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-02-17",
+     "effective": "unknown",
+     "ends": "2027-02-17",
+     "pauses": "within the whole city, for data centers over 20 MW or within 500 feet of residentially zoned or guided property: building permits (with listed exceptions), rezoning/comp plan amendments, conditional use permits and variances, replatting, and acceptance/processing/approval of establishment or expansion applications (draft text)",
+     "exemptions": "building permits for necessary repairs, tenant improvements and commercial/industrial/business park expansion; equipment or structures for an existing or approved data center not allowing more than 9 MW; existing data centers approved before the moratorium (city page)",
+     "instrument": "Interim use ordinance adding City Code Sec. 12.09 (number not shown in draft)",
+     "url": "https://cityofeagan.com/eagan-establishes-data-center-moratorium",
+     "locator": "City of Eagan news article, paragraphs 1-2; draft ordinance at https://eagan.granicus.com/MetaViewer.php?clip_id=2657&meta_id=155114&view_id=8 Sec. 12.09 F",
+     "evidence": "through Feb. 17, 2027, unless the Council lifts the moratorium earlier"
+    }
+   ]
+  },
+  {
+   "measure_id": "mi-rochester-hills-dc-moratorium",
+   "state": "MI",
+   "jurisdiction": "Rochester Hills",
+   "rule_ids": [
+    "mi-rochester-pause"
+   ],
+   "covered_use": "the development, improvement, or alteration of any land parcel, lot, or premises for Data Centers within the City",
+   "dc_specific": true,
+   "status": "unknown",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "The only retrievable primary document is the Legistar attachment for the proposed amendment to Code Sec. 138-5.301, an UNSIGNED draft (ordinance number, adoption and effective dates blank). It recites an existing moratorium 'currently scheduled to expire on September 5, 2026' (180 days earlier is 2026-03-09, computed) and extends it an additional 180 days (computed to 2027-03-04 if counted from September 5). Original adoption date, ordinance number and the adoption and effective dates of the extension could not be confirmed from adopted text (roch.legistar.com API requires a token; no minutes retrieved), so dates are unknown. Lead (news, not cited): Rochester Post reported around 2026-03-10 that the city passed the moratorium. The atlas row states the extension was added; this register records it as an extend action with unknown date and flags that only the draft was read. 'Data Center' definition not captured in the draft.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "unknown",
+     "effective": "unknown",
+     "ends": "2026-09-05",
+     "pauses": "processing and acceptance of any applications, plans or permits for the development, improvement or alteration of land for data centers within the city",
+     "exemptions": "data center developments or buildings that received, or submitted complete plans for, site plan approval on or before February 23, 2026",
+     "instrument": "Code Sec. 138-5.301 (original ordinance number not retrieved)",
+     "url": "https://roch.legistar.com/View.ashx?M=F&ID=15739548&GUID=873D08AA-CA67-4E57-BC29-E41CDCF6C26D",
+     "locator": "Draft amending ordinance Sec. 1(b), PDF pp. 1-2",
+     "evidence": "currently scheduled to expire on September 5, 2026"
+    },
+    {
+     "action": "extend",
+     "date": "unknown",
+     "effective": "unknown",
+     "ends": "unknown",
+     "pauses": "same scope; additional 180 days from the scheduled September 5, 2026 expiry (draft)",
+     "exemptions": "same; site plan approved or complete plans submitted on or before February 23, 2026",
+     "instrument": "Proposed amendment to Sec. 138-5.301 (unsigned draft; number blank)",
+     "url": "https://roch.legistar.com/View.ashx?M=F&ID=15739548&GUID=873D08AA-CA67-4E57-BC29-E41CDCF6C26D",
+     "locator": "Sec. 1(b), PDF p. 2",
+     "evidence": "Ci ty Council is extending the existing temporary moratorium for an additional 180-days"
+    }
+   ]
+  },
+  {
+   "measure_id": "wi-madison-dc-telecom-center-moratorium",
+   "state": "WI",
+   "jurisdiction": "Madison",
+   "rule_ids": [
+    "wi-madison-moratorium"
+   ],
+   "covered_use": "A facility whose primary and principal use is for the storage, management, processing, and transmission of digital data",
+   "dc_specific": "broader",
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "MGO Sec. 28.140 created by Ordinance ORD-26-00002 (Legistar file 91135): Common Council adopted unanimously 2026-01-13; Legistar enactment date 2026-01-24 (API MatterId 99767). Covers data centers AND telecommunications centers over 10,000 sq ft principal use (broader than data centers). Duration: 12 months from effective date or until a data-center amendment to Chapter 28 takes effect, whichever earlier; the city page states expiry on January 24, 2027. Replacement not yet adopted: the city page says proposed data center restrictions were to be introduced to the Common Council on November 24, 2026 (Legistar file 95701, 'Items Referred'); no adoption found as of 2026-11-29. Existing telecom centers over 10,000 sq ft are treated as nonconforming uses during the moratorium (Sec. 28.140(8)).",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-01-13",
+     "effective": "2026-01-24",
+     "ends": "2027-01-24",
+     "pauses": "issuance of zoning certificates for data centers and telecommunications centers, as a principal and primary use, with floor area greater than 10,000 sq ft in a single building or collection of buildings",
+     "exemptions": "data centers or telecommunications centers that serve another principal use allowed on the zoning lot (Sec. 28.140(9)(a)); smaller facilities",
+     "instrument": "Ordinance ORD-26-00002, creating MGO Sec. 28.140",
+     "url": "https://www.cityofmadison.com/dpced/about/temporary-data-center-moratorium",
+     "locator": "City page 'Temporary Data Center Moratorium Background'; ordinance text https://legistar.granicus.com/madison/attachments/5df31272-3fb8-4a38-bef2-837120d5d9b3.pdf Sec. 28.140(4),(9)",
+     "evidence": "is set to expire on January 24, 2027"
+    }
+   ]
+  },
+  {
+   "measure_id": "ok-tulsa-dc-moratorium",
+   "state": "OK",
+   "jurisdiction": "Tulsa",
+   "rule_ids": [
+    "ok-tulsa-pause",
+    "ok-tulsa-classification"
+   ],
+   "covered_use": "a moratorium on new building permits for data centers in Tulsa",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Source is the Tulsa Planning Office staff report in the 2026-11-04 Planning Commission workshop agenda (city government PDF), not the council instrument; the council measure's ordinance/resolution number and text were not retrieved, so effective date, exact covered-use definition and exemption wording beyond the staff description are unknown. Staff report: Council declared the moratorium 2026-03-25 on new building permits for data centers through 2026-12-31, with an exception for Project Anthem Phases I and II; planning office reports to Council about every 60 days; Council initiated a zoning review 2026-02-11. Proposed zoning code amendment ZCA-41 (new data center use category) is a proposal, not adopted. Expires within a month of the as-of date unless extended; no extension found.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-03-25",
+     "effective": "unknown",
+     "ends": "2026-12-31",
+     "pauses": "new building permits for data centers in Tulsa",
+     "exemptions": "Project Anthem Phases I and II (proposed Meta data center, east Tulsa)",
+     "instrument": "unknown (Council declaration of March 25, 2026)",
+     "url": "https://tulsaplanning.org/pc/agendas/2026-11-04-ws.pdf",
+     "locator": "Planning Office staff report, background section of workshop agenda PDF",
+     "evidence": "On March 25, 2026, Tulsa City Council declared a moratorium on new building permits for data centers in Tulsa through December 31, 2026."
+    }
+   ]
+  },
+  {
+   "measure_id": "tx-tceq-dc-permit-pause",
+   "state": "TX",
+   "jurisdiction": "Texas (State, TCEQ)",
+   "rule_ids": [
+    "tx-tceq-pause"
+   ],
+   "covered_use": "halt all permits sought by data centers until the Electric Reliability Council of Texas (ERCOT) completes its audit",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Gubernatorial directive (press release 2026-09-21; the linked letter to TCEQ Executive Director was not retrieved) that TCEQ issue no permits sought by data center projects until the ERCOT audit is complete; no firm end date and no MW threshold stated in the press release. This is an executive/agency permit pause on state environmental permits, not a local zoning measure. TCEQ's 2026-10-19 reply reports it paused all permits related to construction or development of infrastructure directly supporting data centers, screens pending applications, and is suspending claimed authorizations where possible (agency implementation, recorded as an amend action). Lead (news, not cited): reports that some stormwater permits tied to data centers were approved after the directive and later suspended. Instrument is a directive/letter, not a rule or statute; present implementation should be confirmed with TCEQ.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-09-21",
+     "effective": "2026-09-21",
+     "ends": "open as of 2026-11-29",
+     "pauses": "TCEQ issuance of permits sought by data center projects; no state agency to move forward with regulatory approvals related to data center development until the ERCOT audit is acquired",
+     "exemptions": "none stated in the press release",
+     "instrument": "Governor Abbott directive to TCEQ (letter and press release of September 21, 2026)",
+     "url": "https://gov.texas.gov/news/post/governor-abbott-directs-tceq-to-halt-data-center-permits",
+     "locator": "Press release body, second paragraph",
+     "evidence": "Until they do, TCEQ will issue no permits sought by data center projects."
+    },
+    {
+     "action": "amend",
+     "date": "2026-10-19",
+     "effective": "2026-10-19",
+     "ends": "open as of 2026-11-29",
+     "pauses": "TCEQ reports pausing all permits related to construction or development of infrastructure directly supporting data centers, pending applications within scope, and suspending claimed authorizations where possible",
+     "exemptions": "unknown",
+     "instrument": "TCEQ response letter of October 19, 2026 to the Governor",
+     "url": "https://www.tceq.texas.gov/downloads/response/tceq-response-gov-abbott-dc-directive.pdf",
+     "locator": "Letter p. 1",
+     "evidence": "TCEQ has paused the issuance of all p e rmits related to the co nstruction or development of infrastructur e directly supporting data centers."
+    }
+   ]
+  },
+  {
+   "measure_id": "mt-missoula-county-dc-interim-zoning",
+   "state": "MT",
+   "jurisdiction": "Missoula County",
+   "rule_ids": [
+    "mt-missoula-county-pause"
+   ],
+   "covered_use": "new or expanded data centers outside Missoula city limits",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "County commissioners adopted interim zoning (MCA 76-2-206) at the 2026-07-09 public hearing per the county news page (posted 2026-10-21). The resolution text was not retrieved from missoulacounty.gov, so instrument number, effective date and exemptions are unknown. County's 2026-06-29 notice states interim zoning regulations are enforceable up to one year and may be extended once for up to one additional year; study required within 30 working days. Leads (news and a study draft hosted on a TV station site, not cited): expiry July 8, 2027; draft impacts study dated 2026-10-21 recommends stronger zoning. Excludes the City of Missoula.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-07-09",
+     "effective": "unknown",
+     "ends": "unknown",
+     "pauses": "new or expanded data centers countywide outside Missoula city limits (interim zoning)",
+     "exemptions": "unknown",
+     "instrument": "unknown (Board of County Commissioners interim zoning, July 9, 2026)",
+     "url": "https://www.missoulacounty.gov/news/new-podcast-episode-what-can-missoula-county-do-about-data-centers",
+     "locator": "County news item first paragraph",
+     "evidence": "On July 9, the Missoula County commissioners adopted a countywide one-year moratorium on new or expanded data centers outside Missoula city limits."
+    }
+   ]
+  },
+  {
+   "measure_id": "va-chesapeake-dc-application-pause",
+   "state": "VA",
+   "jurisdiction": "Chesapeake",
+   "rule_ids": [
+    "va-ches-cup"
+   ],
+   "covered_use": "pauses data center application hearings for eight months",
+   "dc_specific": true,
+   "status": "unknown",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "City Council resolution of 2026-07-21 deferred the Data Center Policy and paused hearings on data center applications for eight months (nominal end about 2027-03-21, computed). The resolution number and text were not retrieved (city page only). On 2026-08-18 Council adopted a modified ordinance making data centers a conditional use only in M-1 and M-2 (with by-right development in the Coastal Virginia Commerce Park, per the atlas row); whether that action ended, narrowed or left the hearing pause in place is not stated on the city page, so status is unknown. Procedural pause on hearings/consideration, not a ban. The covered_use string is a short verbatim phrase from the city timeline; no definition was found.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-07-21",
+     "effective": "unknown",
+     "ends": "unknown",
+     "pauses": "City Council consideration of / hearings on data center applications for eight months, and deferral of the Data Center Policy",
+     "exemptions": "unknown",
+     "instrument": "City Council resolution of July 21, 2026 (number not retrieved)",
+     "url": "https://www.cityofchesapeake.net/3783/Data-Center-Ordinance-and-Policy",
+     "locator": "City page timeline entry 'July 21, 2026 - City Council Defers Policy and Pauses Application Hearings'",
+     "evidence": "City Council adopts a resolution temporarily deferring consideration of the Data Center Policy and pauses data center application hearings for eight months"
+    }
+   ]
+  },
+  {
+   "measure_id": "oh-ohio-township-clermont-dc-moratorium",
+   "state": "OH",
+   "jurisdiction": "Ohio Township (Clermont County)",
+   "rule_ids": [
+    "oh-clermont-ohio-twp-pause"
+   ],
+   "covered_use": "The Board of Trustees hereby imposes a moratorium on the establishment of data center uses within Ohio Township.",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Resolution 2026-58 passed 3-0 by the Board of Trustees in regular session on 2026-07-13 (the recorded PDF is an image-only, upside-down scan: its text was read visually and is not text-layer verifiable; the township zoning page, which is text-verifiable, supplies the quote used as evidence). Resolution: no zoning permits, certificates, site plan approvals or other development approvals for data center uses shall be accepted, processed or issued; moratorium runs twelve (12) months (no start date other than adoption is stated, so the 2027-07-13 end is computed); matter referred to the Zoning Commission and staff for study; time periods for acting on applications are tolled and no application is approved by default. Township Zoning Resolution does not currently define data centers. No exemptions stated. The covered_use string is a visual transcription of Sec. 1. No extension or repeal found as of 2026-11-29.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-07-13",
+     "effective": "unknown",
+     "ends": "2027-07-13",
+     "pauses": "acceptance, processing or issuance of zoning permits, zoning certificates, site plan approvals or other development approvals for data center uses in Ohio Township; time periods for acting on applications tolled",
+     "exemptions": "none stated",
+     "instrument": "Resolution 2026-58",
+     "url": "https://www.ohiotownshipclermontcounty.org/zoning.html",
+     "locator": "Township zoning page banner; resolution PDF https://www.ohiotownshipclermontcounty.org/pdf/zoning/2026/2026-58DataCenterMoratorium.pdf Secs. 1-3 (image-only)",
+     "evidence": "passed a Zoning Moratorium on Data Centers in Ohio Township - lasting for 12 months"
+    }
+   ]
+  },
+  {
+   "measure_id": "id-bannock-county-dc-moratorium",
+   "state": "ID",
+   "jurisdiction": "Bannock County",
+   "rule_ids": [
+    "id-bannock-pause",
+    "id-bannock-existing"
+   ],
+   "covered_use": "a physical facility or network of buildings whose primary purpose is devoted to the processing, storage, and transmission of digital information through electronic equipment",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Emergency Moratorium Ordinance No. 2026-02 (Instrument # 22609310), dated 2026-07-30, adopted under Idaho Code 67-6523 on a finding of imminent peril (drought emergency declared 2026-04-13 cited). In full force immediately on passage. 180 days following adoption (computed end 2027-01-26); county must produce a plan within 180 days. No extension, amendment or repeal found as of 2026-11-29; the ordinance can be terminated by the Board earlier.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-07-30",
+     "effective": "2026-07-30",
+     "ends": "2027-01-26",
+     "pauses": "receipt, processing and approval of applications for data centers (permits) in Bannock County",
+     "exemptions": "any permit already issued, and any permit for which a related application has been requested from, filed with, or issued by the Board",
+     "instrument": "Emergency Moratorium Ordinance No. 2026-02",
+     "url": "https://www.bannockcounty.gov/wp-content/uploads/2026/07/Data-Center-Moratorium_Final.pdf",
+     "locator": "Sec. 2, 3, 5, PDF pp. 2-3; dated 30th day of July 2026 (p. 3)",
+     "evidence": "This moratorium shall be in place for a period of one hundred and eighty (180) days following adoption of this moratorium."
+    }
+   ]
+  },
+  {
+   "measure_id": "ks-sedgwick-county-dc-interim-control",
+   "state": "KS",
+   "jurisdiction": "Sedgwick County",
+   "rule_ids": [
+    "ks-sedgwick-extension"
+   ],
+   "covered_use": "temporarily suspending consideration of Data Center land use applications and building permits within the unincorporated area of Sedgwick County",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Interim Development Control for Data Centers: Resolution No. 014-2026 adopted 2026-01-14 (90 days to 2026-04-17); extended three times by BoCC. Extension dates are taken from the county's 'This Week in Sedgwick County' updates (posted on the Wednesday BoCC meeting days 2026-03-04, 2026-05-06, 2026-09-02) and are consistent with the Resolution 95-2026 recital; the extension resolutions for March and September were not retrieved. Discrepancy: the March update says through June 11, 2026 while the Resolution 95-2026 recital says June 12, 2026. Resolution 95-2026 (second extension) ends at the earlier of September 11, 2026 or the effective date of Wichita-Sedgwick County Unified Zoning Code data center provisions, and takes effect after publication. The 2026-09-02 update says the third extension runs to December 24, 2026; whether permanent zoning provisions have taken effect earlier was not found. Applies to the unincorporated county only; Wichita city is separate. Do not confuse with Resolution 120-2026 (July 2026), which is a solar (SECS) interim control. Expires within a month of the as-of date; no later action found.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-01-14",
+     "effective": "2026-01-14",
+     "ends": "2026-04-17",
+     "pauses": "consideration of data center land use applications and building permits within the unincorporated area; directs review of Unified Zoning Code data center provisions",
+     "exemptions": "unknown (resolution 014-2026 text not retrieved)",
+     "instrument": "Resolution No. 014-2026",
+     "url": "https://www.sedgwickcounty.org/media/73261/0514-26-resolution-95-2026_ada_aod.pdf",
+     "locator": "Resolution 95-2026 first recital, PDF p. 1; also county update https://www.sedgwickcounty.org/communications/news-releases/this-week-in-sedgwick-county-jan-14-2026/",
+     "evidence": "Resolution No. 014-2026 on January 14, 2026, which established an Interim Development Control for Data Centers, with such resolution in effect until April 17, 2026"
+    },
+    {
+     "action": "extend",
+     "date": "2026-03-04",
+     "effective": "unknown",
+     "ends": "2026-06-11",
+     "pauses": "same scope; first extension",
+     "exemptions": "unchanged",
+     "instrument": "resolution number not retrieved (BoCC action of March 4, 2026)",
+     "url": "https://www.sedgwickcounty.org/communications/news-releases/this-week-in-sedgwick-county-march-4-2026/",
+     "locator": "County weekly update, BoCC items",
+     "evidence": "BoCC approved an extension of the data center interim development control through June 11, 2026."
+    },
+    {
+     "action": "extend",
+     "date": "2026-05-06",
+     "effective": "unknown",
+     "ends": "2026-09-11",
+     "pauses": "same scope; second extension to the earlier of Sept 11, 2026 or the effective date of Zoning Code data center provisions",
+     "exemptions": "unchanged",
+     "instrument": "Resolution No. 95-2026",
+     "url": "https://www.sedgwickcounty.org/media/73261/0514-26-resolution-95-2026_ada_aod.pdf",
+     "locator": "Resolution 95-2026 Secs. 1-4; vote date per county update https://www.sedgwickcounty.org/communications/news-releases/this-week-in-sedgwick-county-may-6-2026/",
+     "evidence": "hereby amended and extended until the earlier occurrence of: (a) September 11, 2026; or (b) until the Effective Date of Zoning Code provisions"
+    },
+    {
+     "action": "extend",
+     "date": "2026-09-02",
+     "effective": "unknown",
+     "ends": "2026-12-24",
+     "pauses": "same scope; third extension",
+     "exemptions": "unchanged",
+     "instrument": "resolution number not retrieved (BoCC action reported in the September 2, 2026 update)",
+     "url": "https://www.sedgwickcounty.org/communications/news-releases/this-week-in-sedgwick-county-sept-2-2026/",
+     "locator": "County weekly update, BoCC items",
+     "evidence": "BoCC approved an extension of the Data Centers Interim Development Control to Dec. 24, 2026."
+    }
+   ]
+  },
+  {
+   "measure_id": "ny-orangetown-bess-data-storage-moratorium",
+   "state": "NY",
+   "jurisdiction": "Orangetown (Town, Rockland County)",
+   "rule_ids": [
+    "ny-orangetown-pause"
+   ],
+   "covered_use": "battery energy storage systems and data storage facilities (Data Centers)",
+   "dc_specific": "broader",
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Town Code Article XX added 8-25-2026 by Local Law No. 5-2026: temporary town-wide moratorium on battery energy storage systems AND data storage facilities (data centers). Term: 180 days from the effective date (Sec. 20.9), subject to review and renewal by Town Board resolution for one additional 180-day extension. Effective on adoption and filing with the NY Secretary of State (Sec. 20.10); filing date unknown, so effective and end dates are unknown (about 2027-02-21 if effective on adoption, computed). Applications for data storage facilities submitted before July 1, 2026 may proceed (so the pending DataBank expansion is not paused; news lead only). Hardship waiver from the Town Board (Sec. 20.4). No extension found as of 2026-11-29. ACCESS NOTE: this host returns HTTP 403 to plain curl/WebFetch (verified); the text was read in the browser pane, so the quotes below are verbatim from the rendered page but could not be re-checked by a plain GET.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-08-25",
+     "effective": "unknown",
+     "ends": "unknown",
+     "pauses": "Town Board, Planning Board, ZBA and OBZPAE shall not accept, process, decide, approve or issue permits or certificates of occupancy for battery energy storage systems and data storage facilities",
+     "exemptions": "data storage facility applications submitted before July 1, 2026 may proceed through building permit and certificate of occupancy; hardship waiver by Town Board",
+     "instrument": "Local Law No. 5 of 2026, Town Code Art. XX",
+     "url": "https://ecode360.com/51762948",
+     "locator": "Art. XX history note '[Added 8-25-2026 by L.L. No. 5-2026]'; Secs. 20.1-20.4, 20.9, 20.10",
+     "evidence": "This article shall remain in force for a period of 180 days from its effective date."
+    }
+   ]
+  },
+  {
+   "measure_id": "ia-dubuque-hyperscale-dc-moratorium",
+   "state": "IA",
+   "jurisdiction": "Dubuque",
+   "rule_ids": [
+    "ia-dubuque-hyperscale"
+   ],
+   "covered_use": "any facility, development, operation, or campus meeting one or more of the following criteria",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Ordinance 37-26 adds Code Title 4 Chapter 10 'Temporary Regulation of Hyperscale Data Centers'; passed, approved and adopted 2026-09-21; takes effect upon publication (publication date not shown, so effective and end dates unknown; six months from effective date implies about late March 2027). Hyperscale = any one of: over 100,000 sq ft gross floor area; planned or actual demand over 75 MW; 5,000 or more servers; 50 gpm or more of water for cooling or operations. Pending qualifying applications are suspended. Exempt: routine maintenance or minor modifications to existing non-hyperscale facilities; emergency safety work; City-owned IT infrastructure. Council may extend beyond six months at its discretion; staff must present a permanent ordinance before expiry. No extension found as of 2026-11-29. Ordinance 36-26 and 27-26 on the same code site are not reviewed. Dubuque County has a separate county measure (not part of this register). ACCESS NOTE: this host returns HTTP 403 to plain curl/WebFetch (verified); the text was read in the browser pane, so the quotes below are verbatim from the rendered page but could not be re-checked by a plain GET.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-09-21",
+     "effective": "unknown",
+     "ends": "unknown",
+     "pauses": "acceptance, processing, review, approval or issuance of any application, permit, site plan, zoning request, utility extension request or building permit for establishing, constructing, siting or expanding a hyperscale data center; pending applications suspended",
+     "exemptions": "routine maintenance, repair or minor modifications to existing non-hyperscale facilities; emergency work for public safety; City-owned IT or data infrastructure",
+     "instrument": "Ordinance No. 37-26 (Code Title 4, Chapter 10, Sec. 4-10-1)",
+     "url": "https://codelibrary.amlegal.com/codes/dubuqueia/latest/dubuque_ia/0-0-0-59603",
+     "locator": "Sec. 4-10-1(B)-(D); Section 2; adoption line",
+     "evidence": "This moratorium shall remain in effect for six (6) months from the effective date of adoption unless extended, amended, or repealed by the City Council."
+    }
+   ]
+  },
+  {
+   "measure_id": "nm-santa-fe-county-dc-moratorium",
+   "state": "NM",
+   "jurisdiction": "Santa Fe County",
+   "rule_ids": [
+    "nm-santa-fe-moratorium",
+    "nm-santafe-moratorium",
+    "nm-santafe-scope",
+    "nm-santafe-exempt"
+   ],
+   "covered_use": "a facility, or a proposed expansion of an existing facility, that is designed or used primarily for housing, managing, operating, or transmitting data by means of computer systems",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Ordinance No. 2026-06 (Data Center Moratorium Ordinance): passed, approved and adopted 2026-06-30 (Sec. 10 signature line); recorded 2026-07-09 as Instrument # 2087239; effective immediately upon recordation under the Sec. 3 emergency declaration (court may find otherwise). Repealed 18 months from its effective date (computed 2028-01-09), Board may extend for additional reasonable periods (Sec. 10(B)). Data center = facility or proposed expansion with proposed aggregate IT load capacity of 1 MW or greater; includes hyperscale, AI computing, cloud, colocation and cryptocurrency mining operations; excludes ordinary computer rooms, server closets, telecom rooms and incidental IT equipment. Sec. 4 exemptions: facilities below the thresholds, county-owned/operated facilities used solely for governmental data processing, and facilities with a complete application accepted before the effective date; Sec. 6 exempts vested rights. Sec. 5: no new applications accepted, none further processed, none issued. Board may amend scope during the moratorium. ACCESS NOTE: the PDF at both atlas URLs is an image-only scan with no text layer, so the quotes were read from rendered page images and cannot be verified by text extraction. The atlas has two rows pointing at two URLs of the same ordinance (uploads/documents and documents/ordinances). No extension or repeal found as of 2026-11-29.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-06-30",
+     "effective": "2026-07-09",
+     "ends": "2028-01-09",
+     "pauses": "County acceptance of new applications for Development Approval or Development Permit for a Data Center; further processing or action on pending applications; issuance of any Development Approval or Permit for a Data Center",
+     "exemptions": "below-threshold data centers; county-owned or operated facilities used solely for governmental data processing; facilities with a complete application accepted before the effective date; vested rights",
+     "instrument": "Ordinance No. 2026-06 (Instrument # 2087239)",
+     "url": "https://www.santafecountynm.gov/documents/ordinances/Ordinance_2026-06.pdf",
+     "locator": "Sec. 5 (p. 4), Sec. 10(A)-(B) and adoption line (p. 6), recording certificate (p. 7); image-only PDF",
+     "evidence": "This Data Center Moratorium Ordinance is repealed eighteen (18) months from its effective date"
+    }
+   ]
+  },
+  {
+   "measure_id": "nh-nottingham-dc-moratorium",
+   "state": "NH",
+   "jurisdiction": "Nottingham",
+   "rule_ids": [
+    "nh-nottingham-west-moratorium"
+   ],
+   "covered_use": "permits or approvals for the establishment, construction, expansion, or operation of data centers within the Town",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "Adopted by town vote at the Special Town Election of 2026-09-08 (RSA 674:23 Temporary Moratorium on Data Centers Ordinance; Planning Board approved 5-0-0): Yes 1,335, No 143 (handwritten on the town's sample ballot). Source is an image-only PDF (no text layer), so the ballot text and tallies were read from the page image and cannot be text-verified; the atlas row cites the same PDF. The ordinance text, effective date, definition of data center and exemptions were not retrieved; the ballot says a period of twelve (12) months, so the end date is about 2027-09-08 if effective on the vote (computed, not stated). No extension, amendment or repeal found as of 2026-11-29.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-09-08",
+     "effective": "unknown",
+     "ends": "unknown",
+     "pauses": "acceptance, processing, approval, or issuance of permits or approvals for the establishment, construction, expansion, or operation of data centers within the Town, for twelve (12) months",
+     "exemptions": "unknown",
+     "instrument": "Temporary Moratorium on Data Centers Ordinance pursuant to RSA 674:23 (voter-approved Sept. 8, 2026)",
+     "url": "https://www.nottingham-nh.gov/sites/g/files/vyhlif3611/f/pages/2026_nottingham_special_town_election_results.pdf",
+     "locator": "Sample ballot with handwritten results, single page (image-only PDF)",
+     "evidence": "prohibit the acceptance, processing, approval, or issuance of permits or approvals for the establishment, construction, expansion, or operation of data centers within the Town"
+    }
+   ]
+  },
+  {
+   "measure_id": "nv-reno-dc-moratorium",
+   "state": "NV",
+   "jurisdiction": "Reno",
+   "rule_ids": [
+    "nv-reno-pause",
+    "nv-reno-cup"
+   ],
+   "covered_use": "applications for conditional use permit requests for data centers",
+   "dc_specific": true,
+   "status": "in effect",
+   "status_as_of": "2026-11-29",
+   "replaced_by": "",
+   "notes": "City page: Council approved a final moratorium resolution on 2026-06-01, in effect through 2027-08-31 or until adequate regulations are adopted; Council initiated a Title 18 data center text amendment on 2026-04-22; TMRPA is leading engagement. The resolution text, number and exemption language were not retrieved (reno.legistar API errored; only the city initiatives page was read), so effective date, instrument and exemptions are unknown. Lead (news, not cited): a 30-day interim pause on data center permits was approved around 2026-05-18/19 before the June 1 'final' resolution (KUNR 2026-05-19); its instrument and dates are unverified and no separate action is recorded. Lead: news reports the existing six data centers are not affected and the vote was 6-1; unverified. No amendment or repeal found as of 2026-11-29.",
+   "actions": [
+    {
+     "action": "adopt",
+     "date": "2026-06-01",
+     "effective": "unknown",
+     "ends": "2027-08-31",
+     "pauses": "City accepting applications for conditional use permits for data centers (all new data centers in Reno require a CUP) until August 31, 2027 or adoption of adequate regulations",
+     "exemptions": "unknown",
+     "instrument": "Final moratorium resolution of June 1, 2026 (number not retrieved)",
+     "url": "https://reno.gov/business-development/development-services/initiatives-and-updates.php",
+     "locator": "Initiatives and Updates page, 'Data Center Text Amendment and Moratorium'",
+     "evidence": "City Council approved of a final moratorium resolution related to data center development. The moratorium is in effect through August 31, 2027"
+    }
+   ]
+  }
+ ]
+}
