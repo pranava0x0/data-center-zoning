@@ -73,6 +73,17 @@ PATTERNS = {f['key']: re.compile('|'.join(f['patterns'])) for f in FEATURES if f
 RATE = re.compile(r'\s*(?:per\b|/|each\b|for each\b|an?\s+(?:day|week|month|year|foot|linear|square)\b)', re.I)
 EXAMPLE = re.compile(r'\b(?:example|e\.g\.|for instance|such as|illustrat\w*)', re.I)
 
+# A clause that reports what the source does not say ("no fee, bond or telecom rule is stated") is not a requirement.
+# Prohibitions and conditions ("may not require", "without a permit", "no later than") are requirements and stay.
+ABSENCE = re.compile(r"\b(?:no|not|none)\b[^.;:]*\b(?:stated|described|found|specified|listed|identified|mentioned|given|shown)\b"
+                     r"|\b(?:states?|supplies|describes?|has|have|gives?|lists?|names?)\s+no\b"
+                     r"|\b(?:does|do|did)\s+not\s+(?:establish|state|describe|name|specify|mention|list|set)\b", re.I)
+
+
+def stated(text):
+    """The text with absence clauses removed, so missing information is never classified as a requirement."""
+    return ' '.join(c for c in re.split(r'(?<=[.;:])\s+', text) if not ABSENCE.search(c))
+
 
 def first(text):
     """First specific dictionary feature whose terms appear; the generic permit_required is the caller's default."""
@@ -92,7 +103,8 @@ def feature_for(p):
         key = 'authority_framework'
     else:
         # The requirement's own words decide; a combined category ("Bonds and insurance") is only a fallback.
-        own, text = (p['title'] + ' ' + p['summary']).lower(), (p['title'] + ' ' + p['category'] + ' ' + p['summary']).lower()
+        own = stated(p['title'] + '. ' + p['summary']).lower()
+        text = own + ' ' + p['category'].lower()
         # A one-time application or permit fee is not the recurring right-of-way use fee.
         one_time = re.search(r'application fee|permit fee|non-?refundable|inspection fee', text + ' ' + p['evidence'].lower()) and not re.search(r'access line|per node|annual', p['evidence'], re.I)
         key = 'permit_fee' if one_time else first(own) or first(p['category'].lower()) or 'permit_required'

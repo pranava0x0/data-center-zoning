@@ -58,6 +58,18 @@ class FeatureRules(unittest.TestCase):
         line = tr.feature_for(row(title='Right-of-way use fee', evidence='Right of Way Use Fee $1.05 per access line'))
         self.assertEqual((line['feature_value'], line['feature_units']), (1.05, 'USD per access line'))
 
+    def test_absence_statement_is_not_a_requirement(self):
+        p = row(title='Engineering administers right-of-way usage permits', category='ROW occupancy',
+                summary='The Engineering Department administers ROW usage permits; no fee, bond or telecom rule is stated.')
+        self.assertEqual(tr.feature_for(p)['feature'], 'permit_required')
+        self.assertEqual(tr.feature_for(row(summary='The page states no bond or insurance rule.'))['feature'], 'permit_required')
+        self.assertEqual(tr.feature_for(row(summary='The page does not establish a separate lane-closure permit.'))['feature'], 'permit_required')
+
+    def test_prohibition_and_condition_still_classify(self):
+        self.assertEqual(tr.feature_for(row(summary='A municipality may not require a bond from certificated providers.'))['feature'], 'bond')
+        self.assertEqual(tr.feature_for(row(summary='No work without a franchise.'))['feature'], 'franchise')
+        self.assertEqual(tr.feature_for(row(summary='Pavement must be restored no later than 14 days after the repair.'))['feature'], 'restoration')
+
     def test_reviewed_metric_is_kept(self):
         p = row(title='Longitudinal service connection length limit', summary='no more than 500 feet; cover applies', evidence='not to exceed 500 feet in length',
                 feature='Districtwide longitudinal service connection length', value=500, units='ft', comparator='<=')
