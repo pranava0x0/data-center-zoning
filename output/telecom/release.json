@@ -2372,12 +2372,13 @@
       "scope_class": "general",
       "scope_basis": "General rule for the providers and work it names; it is not written specifically for large loads or data centers.",
       "status_reported": "In effect as published at retrieval",
-      "jurisdiction_type": "township",
+      "jurisdiction_type": "state",
+      "applies_to": "Township highways, by action of a board of township trustees",
       "document_status": "adopted",
       "publication_status": "published",
       "scope_check": "general: quote names no data center or large-load term",
-      "framework_role": "local_rule",
-      "feature": "permit_fee",
+      "framework_role": "state_framework",
+      "feature": "authority_framework",
       "feature_value": null,
       "feature_units": null,
       "feature_comparator": null,
@@ -2389,21 +2390,7 @@
       "source_sha256": "8abf4b418d618ad25210292a713994ea2bfa6cfbf106113fd6e839a9976c38d3",
       "retrieved_at": "2026-11-30T03:56:50Z",
       "source_capture_method": "HTTP response",
-      "state_framework_ids": [
-        "oh-telecom-consent",
-        "oh-telecom-60-days",
-        "oh-telecom-wireline-excluded",
-        "oh-telecom-small-cell-no-need-showing",
-        "oh-4939-05-no-nonmonetary",
-        "oh-4939-05-cost-basis",
-        "oh-4939-02-local-management",
-        "oh-5515-01-odot-permit",
-        "oh-5515-01-no-money",
-        "oh-5515-01-telecom-lease-proof",
-        "oh-5515-01-restoration",
-        "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
-      ]
+      "state_framework_ids": []
     },
     {
       "id": "oh-5571-16-pole-exception",
@@ -2423,12 +2410,13 @@
       "scope_class": "general",
       "scope_basis": "Applies to electric and telecommunications pole work generally; not specific to data centers.",
       "status_reported": "In effect as published at retrieval",
-      "jurisdiction_type": "township",
+      "jurisdiction_type": "state",
+      "applies_to": "Township highways, by action of a board of township trustees",
       "document_status": "adopted",
       "publication_status": "published",
       "scope_check": "general: quote names no data center or large-load term",
-      "framework_role": "local_rule",
-      "feature": "restoration",
+      "framework_role": "state_framework",
+      "feature": "authority_framework",
       "feature_value": null,
       "feature_units": null,
       "feature_comparator": null,
@@ -2440,21 +2428,7 @@
       "source_sha256": "8abf4b418d618ad25210292a713994ea2bfa6cfbf106113fd6e839a9976c38d3",
       "retrieved_at": "2026-11-30T03:56:50Z",
       "source_capture_method": "HTTP response",
-      "state_framework_ids": [
-        "oh-telecom-consent",
-        "oh-telecom-60-days",
-        "oh-telecom-wireline-excluded",
-        "oh-telecom-small-cell-no-need-showing",
-        "oh-4939-05-no-nonmonetary",
-        "oh-4939-05-cost-basis",
-        "oh-4939-02-local-management",
-        "oh-5515-01-odot-permit",
-        "oh-5515-01-no-money",
-        "oh-5515-01-telecom-lease-proof",
-        "oh-5515-01-restoration",
-        "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
-      ]
+      "state_framework_ids": []
     },
     {
       "id": "oh-columbus-903-consent",
@@ -2505,7 +2479,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2557,7 +2533,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2609,7 +2587,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2661,7 +2641,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2713,7 +2695,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2765,7 +2749,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2817,7 +2803,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2869,7 +2857,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2921,7 +2911,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -2973,7 +2965,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -3025,7 +3019,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -3077,7 +3073,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -3129,7 +3127,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -3181,7 +3181,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -3233,7 +3235,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -3285,7 +3289,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -3337,7 +3343,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {
@@ -3389,7 +3397,9 @@
         "oh-5515-01-telecom-lease-proof",
         "oh-5515-01-restoration",
         "oh-5547-04-county-approval",
-        "oh-5547-03-consent-no-franchise"
+        "oh-5547-03-consent-no-franchise",
+        "oh-5571-16-township-permit",
+        "oh-5571-16-pole-exception"
       ]
     },
     {

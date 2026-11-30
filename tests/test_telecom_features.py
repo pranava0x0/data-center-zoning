@@ -97,5 +97,15 @@ class FeatureRules(unittest.TestCase):
                          ('Districtwide longitudinal service connection length', 500, 'ft', '<=', 'reviewed metric'))
 
 
+class Jurisdictions(unittest.TestCase):
+    def test_statewide_records_are_state_issued(self):
+        import json
+        rows = json.loads((ROOT / 'data/telecom/provisions.json').read_text())
+        self.assertEqual([r['id'] for r in rows if len(str(r.get('geoid') or '')) == 2 and r['jurisdiction_type'] != 'state'], [])
+        township = {r['id']: r for r in rows if r['id'].startswith('oh-5571-16')}
+        self.assertEqual(len(township), 2)
+        self.assertTrue(all('ownship' in r['applies_to'] for r in township.values()))
+
+
 if __name__ == '__main__':
     unittest.main()

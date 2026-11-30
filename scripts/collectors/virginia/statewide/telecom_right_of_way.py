@@ -208,6 +208,10 @@ def build():
         s = sources[p['source_id']]
         if s['status'] != 'retrieved' or p.get('publication_status') not in ('published', 'held'):
             raise ValueError('Unreviewed source or publication status: ' + p['id'])
+        # A state statute that empowers or limits counties or townships is issued by the state: its applicability goes
+        # in applies_to, or the row is published as a local rule and dropped from the state's framework links.
+        if len(str(p.get('geoid') or '')) == 2 and p['jurisdiction_type'] != 'state':
+            raise ValueError('Statewide GEOID with a non-state jurisdiction type: ' + p['id'])
         if p['record_type']=='rezoning_proffer' and p['publication_status']!='held':
             raise ValueError('Proffer adoption requires separate reviewed evidence: ' + p['id'])
         if p['evidence'] not in source_text(s, p.get('page')):

@@ -1374,7 +1374,8 @@
     "scope_class": "general",
     "scope_basis": "General rule for the providers and work it names; it is not written specifically for large loads or data centers.",
     "status_reported": "In effect as published at retrieval",
-    "jurisdiction_type": "township",
+    "jurisdiction_type": "state",
+    "applies_to": "Township highways, by action of a board of township trustees",
     "document_status": "adopted",
     "publication_status": "published"
   },
@@ -1396,7 +1397,8 @@
     "scope_class": "general",
     "scope_basis": "Applies to electric and telecommunications pole work generally; not specific to data centers.",
     "status_reported": "In effect as published at retrieval",
-    "jurisdiction_type": "township",
+    "jurisdiction_type": "state",
+    "applies_to": "Township highways, by action of a board of township trustees",
     "document_status": "adopted",
     "publication_status": "published"
   },
