@@ -633,9 +633,102 @@
           "qualifier": "Interim urgency moratorium on data center development, establishment, intensification and expansion; ordinance number and duration not in sources read (Gov. Code 65858 interim ordinances start at 45 days, extendable)"
         }
       ]
+    },
+    "nd-dickey-county-dc-cup": {
+      "source_url": "https://dickeynd.com/ufile/quicklinks/ql_6a60d1e50d53f_2026_zoning_ordinance.pdf",
+      "source_sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+      "locator": "Zoning Ordinance 5.1.1(c)(16), 4.2.4, 5.1.2(d), 5.1.3(e), 5.1.4(d), PDF pp.47-52",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "Agricultural District",
+          "qualifier": "Listed conditional use; application, Planning and Zoning Commission hearing and Board of County Commissioners approval; must also meet Sec. 7.20 standards.",
+          "trigger": "Any data center"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "Commercial/Industrial, Rural Residential and Recreational Districts",
+          "qualifier": "Data center is not named in these districts' use lists; Sec. 4.2.4 prohibits any use not listed as permitted or conditional."
+        }
+      ]
+    },
+    "or-morrow-mg-data-center": {
+      "source_url": "https://www.morrowcountyor.gov/sites/default/files/fileattachments/planning/page/8881/3.070_mg_rev5.pdf",
+      "source_sha256": "188d69b4ba8877776c6f5284660c2baa238a31b5b6fb86976803c602e0b5b6db",
+      "locator": "MCZO Art. 3 Sec. 3.070(B)(1), (C)(1) (version 01.08.25)",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "MG General Industrial",
+          "qualifier": "if use will occupy over 70% of the land area designated or perceptibly emit odor, fumes, glare or noise at a residence within 500 feet",
+          "trigger": "exceeds 3.070(C)(1) standards"
+        },
+        {
+          "path": "permitted use",
+          "district_or_area": "MG General Industrial",
+          "qualifier": "administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",
+          "trigger": "Planning Director finds criteria met"
+        }
+      ]
+    },
+    "or-morrow-pi-data-center": {
+      "source_url": "https://www.morrowcountyor.gov/sites/default/files/fileattachments/planning/page/8881/3.073_pi_rev4.pdf",
+      "source_sha256": "c139a37db36ce47d3dea90eef004834e6a67931105ec7dc417907b725cd59e93",
+      "locator": "MCZO Art. 3 Sec. 3.073(B)(5) (version 01.08.25)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "PI Port Industrial",
+          "qualifier": "administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",
+          "trigger": "Planning Director finds criteria met"
+        }
+      ]
+    },
+    "or-morrow-ali-data-center": {
+      "source_url": "https://www.morrowcountyor.gov/sites/default/files/fileattachments/planning/page/8881/3.076_ali_rev4.pdf",
+      "source_sha256": "b92d4a9cd82c0ebd75025db61e07dece11da39fe80062f7859e8fb6ae42df761",
+      "locator": "MCZO Art. 3 Sec. 3.076(D)(1) (version 01.08.25)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "ALI Airport Light Industrial",
+          "qualifier": "administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",
+          "trigger": "Planning Director finds criteria met"
+        }
+      ]
+    },
+    "or-umatilla-co-di-data-center": {
+      "source_url": "https://www.co.umatilla.or.us/fileadmin/user_upload/Community_Development/Planning/Umatilla_County_Development_Code_October_21__2026.pdf",
+      "source_sha256": "34bc38893a4583f9d369bc5bb46bc1e7bcfe16444ed6e4798f9542de204b07e8",
+      "locator": "Umatilla County Development Code (rev. Oct. 21, 2026) Sec. 152.237(B)(7)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "DI Depot Industrial, Subareas 2 and 3",
+          "qualifier": "zoning permit under Sec. 152.025, subject to Sec. 152.239-152.241 limits and master plan/design review"
+        }
+      ]
+    },
+    "ia-dallas-co-i1-data-center": {
+      "source_url": "https://www.dallascountyiowa.gov/DocumentCenter/View/305/Chapter-45-Zoning-Ordinance-for-the-Unincorporated-Areas-of-Dallas-County-PDF",
+      "source_sha256": "021b4c5ce24224bd2dddfdd47085a2c4c3a20334026e51b4aaea714d2f684da4",
+      "locator": "Dallas County Code Ch. 45 (Zoning Ordinance), Sec. 45.19A.1.E; 45.19B.1.A",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "I-1 Light Industrial",
+          "qualifier": "listed as example of Infrastructure and Communications Uses; bulk and adjacency limits in 45.19A apply"
+        },
+        {
+          "path": "permitted use",
+          "district_or_area": "I-2 Heavy Industrial",
+          "qualifier": "I-2 permits any use permitted in I-1"
+        }
+      ]
     }
   },
   "held_rule_ids": [
+    "mo-kansas-city-dc-use-tables",
     "va-brunswick-b1",
     "va-fred-campus",
     "va-lees-pec-spex",
@@ -644,5 +737,5 @@
     "va-pwc-dc-overlay-retained-byright",
     "va-pwc-dc-sup-outside-overlay"
   ],
-  "held_entries": 8
+  "held_entries": 13
 }

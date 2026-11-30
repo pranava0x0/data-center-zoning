@@ -31,7 +31,7 @@ def feature_rows(rules, telecom):
         if r['publication_status'] != 'published' or r['document_status'] != 'adopted':
             continue
         for n, t in enumerate(r.get('thresholds') or [r]):
-            rows.append(dict(feature_id=r['id'] + '-f' + str(n + 1), rule_id=r['id'], technology='fiber_telecom', state=r['state'], jurisdiction=r['jurisdiction'], jurisdiction_type=r['jurisdiction_type'], geoid=r['geoid'], feature=t.get('feature') or r.get('feature') or r['title'], value=t.get('value'), units=t.get('units'), comparator=t.get('comparator'), condition=t.get('condition') or r['summary'], summary=r['summary'], section=r['locator'], effective=r.get('effective'), source_url=r['url'], source_sha256=r['source_sha256'], scope_class=r['scope_class'], scope_basis=r['scope_basis'], framework_role=r.get('framework_role')))
+            rows.append(dict(feature_id=r['id'] + '-f' + str(n + 1), rule_id=r['id'], technology='fiber_telecom', state=r['state'], jurisdiction=r['jurisdiction'], jurisdiction_type=r['jurisdiction_type'], geoid=r['geoid'], feature=t.get('feature') or r.get('feature') or r['title'], value=t.get('value', r.get('feature_value')), units=t.get('units', r.get('feature_units')), comparator=t.get('comparator', r.get('feature_comparator')), condition=t.get('condition') or r['summary'], summary=r['summary'], section=r['locator'], effective=r.get('effective'), source_url=r['url'], source_sha256=r['source_sha256'], scope_class=r['scope_class'], scope_basis=r['scope_basis'], framework_role=r.get('framework_role')))
     return rows
 
 
@@ -41,6 +41,15 @@ def ordinance_targets():
     return dict(numerator=n, denominator=d, percent=round(100 * n / d, 1), national_completeness=None, cutoff=t['cutoff'],
                 measure='Target jurisdictions (80 percent of mapped facility markers per layer, plus the local follow-up queue) with a reviewed data-center zoning pathway table. Not ordinance completeness.',
                 completed_or_explained=t['completed_or_explained'], status_counts=t['status_counts'])
+
+
+def review_section():
+    """Source changes awaiting review: both fetch dates and the passage diff around the quote."""
+    queue = json.loads((R / 'output/ordinance/review_queue.json').read_text())
+    if not queue:
+        return '<h2>Source changes awaiting review</h2><p>None in this build. When a cited source changes, its rule is held and the passage diff appears here with both retrieval dates.</p>'
+    items = ''.join('<li><a href="records.html#' + html.escape(q['rule_id'], quote=True) + '">' + html.escape(q['rule_id']) + '</a>: pinned copy retrieved ' + html.escape(str(q.get('pinned_fetched_at') or 'unknown')) + ', current copy ' + html.escape(str(q.get('fetched_at') or 'unknown')) + '; quote ' + ('still present' if q.get('quote_in_current') else 'no longer found') + '<pre>' + html.escape('\n'.join(q.get('diff') or [q.get('note', '')])) + '</pre></li>' for q in queue)
+    return '<h2>Source changes awaiting review</h2><ul>' + items + '</ul>'
 
 
 def moratorium_page(rules):
@@ -60,12 +69,13 @@ def moratorium_page(rules):
         else:
             bar = '<span class="mnote">start or end not verified</span>'
         scope = {True: 'data centers', 'broader': 'broader class', False: 'not data-center specific'}[m['dc_specific']]
-        rows.append('<tr><td>' + html.escape(m['jurisdiction'] + ', ' + m['state']) + '</td><td>' + html.escape(m['start']) + '</td><td>' + html.escape(m['end']) + '</td><td>' + str(m['extensions']) + '</td><td>' + scope + '</td><td>' + html.escape(m['status']) + '</td><td class="mtrack">' + bar + '</td></tr>')
+        rows.append('<tr><td>' + html.escape(m['jurisdiction'] + ', ' + m['state']) + '</td><td>' + html.escape(m['start']) + '</td><td>' + html.escape(m['end']) + '</td><td>' + str(m['extensions']) + '</td><td>' + scope + '</td><td>' + html.escape(m['status']) + '</td><td class="mtrack">' + bar + '</td><td>' + (' '.join('<a href="' + html.escape(u, quote=True) + '">record</a>' for u in m.get('tracker_links', [])) or 'none') + ('' if m.get('tracker_date_check', '').startswith(('agrees', 'no ')) else '<br><span class="mnote">' + html.escape(m['tracker_date_check']) + '</span>') + '</td></tr>')
     recent = sorted((r for r in rules if r['check'] in ('snapshot_match', 'visual_source_check') and (r.get('adopted') or r.get('effective'))), key=lambda r: max(r.get('adopted') or '', r.get('effective') or ''), reverse=True)[:40]
     changes = ''.join('<li>' + html.escape(max(r.get('adopted') or '', r.get('effective') or '')) + ' · ' + html.escape(r['jurisdiction'] + ', ' + r['state']) + ': <a href="records.html#' + html.escape(r['id'], quote=True) + '">' + html.escape(r.get('card_title') or r['topic']) + '</a></li>' for r in recent)
     style = '<style>.mtrack{min-width:12rem}.mbar{display:block;height:.6rem;background:currentColor;opacity:.55;border-radius:2px}.mnote{font-size:.8rem}</style>'
-    return (style + f'<p>As of {reg["as_of"]}. Start is the verified adoption date; end is the latest verified stated end, or "open as of" the register date. An action whose quote does not match its archived source is held and does not set a date. Timeline runs {lo} to {hi}.</p>'
-            '<table><thead><tr><th>Jurisdiction</th><th>Start</th><th>End</th><th>Extensions</th><th>Covers</th><th>Status</th><th>Timeline</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table>'
+    return (style + f'<p>As of {reg["as_of"]}. Start is the verified adoption date; end is the latest verified stated end, or "open as of" the register date. An action whose quote does not match its archived source is held and does not set a date. Timeline runs {lo} to {hi}. The <a href="https://pranava0x0.github.io/datacenterpolicytracker/#moratoriums">Data Center Policy Tracker</a> column links the companion tracker’s record for quick reference; it is a cross-check, not the cited source, and a date difference is shown for review rather than resolved. Tracker moratoria not yet in this register are in ordinance-tracker-moratorium-leads.csv.</p>'
+            '<table><thead><tr><th>Jurisdiction</th><th>Start</th><th>End</th><th>Extensions</th><th>Covers</th><th>Status</th><th>Timeline</th><th>Policy tracker</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table>'
+            + review_section() +
             '<h2>Most recently adopted or effective rules</h2><p>Published rules with a recorded adoption or effective date; most rules have neither (see ordinance-editions.csv).</p><ul>' + changes + '</ul>')
 
 
@@ -89,6 +99,7 @@ def build():
     copied.update({'telecom-' + n + '.csv': 'output/telecom/' + n + '.csv' for n in ('provisions', 'published', 'held', 'instruments', 'events', 'locations', 'coverage', 'authority_coverage', 'row_control')})
     copied.update({'ordinance-' + n.replace('_', '-'): 'output/ordinance/' + n for n in ('editions.csv', 'target_coverage.csv', 'moratoria.csv', 'moratorium_actions.csv')})
     copied['ordinance-scope-audit.json'] = 'output/scope_audit.json'
+    copied['ordinance-tracker-moratorium-leads.csv'] = 'output/ordinance/tracker_moratorium_leads.csv'
     for name, source in copied.items():
         shutil.copyfile(R / source, downloads / name)
     with (R / 'output/priority_localities.csv').open() as f:
@@ -132,6 +143,8 @@ def build():
     index = index.replace('</head>', metadata + '<script type="application/ld+json">' + json.dumps(structured) + '</script></head>')
     # Local development links into ../docs are replaced with actual public destinations.
     index = re.sub(r'href="\.\./docs/[^"]+"', 'href="about.html"', index)
+    # The moratorium timeline is a generated static page, so the link is added to the published index only.
+    index = index.replace('<a href="coverage.html">Jurisdiction directory</a>', '<a href="coverage.html">Jurisdiction directory</a><a href="moratoria.html">Moratoria</a>', 1)
     index = index.replace('<noscript>', '<noscript><p>Browse the <a href="records.html">ordinance index</a> or <a href="downloads.html">download the datasets</a> without JavaScript.</p>')
     (SITE / 'index.html').write_text(index)
     dc, tc, va = coverage['data_center'], coverage['fiber_telecom'], coverage['fiber_telecom_virginia']
@@ -153,7 +166,7 @@ def build():
         return '<article id="'+html.escape(r['id'],quote=True)+'"><h2>'+html.escape(r['title'])+'</h2><p>'+html.escape(label)+'</p><p>'+html.escape(r['summary'])+'</p><p>'+html.escape(r['scope_basis'])+'</p><p>'+html.escape(r['locator'])+' · <a href="'+html.escape(r['url'],quote=True)+'">Official source</a></p></article>'
     current=[r for r in telecom['provisions'] if r['publication_status']=='published']
     held=[r for r in telecom['provisions'] if r['publication_status']=='held']
-    telecom_articles='<h2>Published requirements ('+str(len(current))+')</h2>'+''.join(map(telecom_article,current))+'<h2>Held research ('+str(len(held))+')</h2><p>These records are not established as current adopted requirements. Filed proffers need adoption evidence; historical enrolled laws need amendment review. They are excluded from the current interactive view and adopted-feature export.</p>'+''.join(map(telecom_article,held))
+    telecom_articles='<h2>Published requirements ('+str(len(current))+')</h2>'+''.join(map(telecom_article,current))+'<h2>Held research ('+str(len(held))+')</h2><p>These records are not established as current adopted requirements. Filed proffers need adoption evidence. They are excluded from the current interactive view and adopted-feature export.</p>'+''.join(map(telecom_article,held))
     (SITE/'telecom.html').write_text(page('Fiber and telecom ROW requirements','Cited Virginia ROW requirements with separate Ohio and Texas research, published guidance and clearly held proposals or historical law.',coverage_body+telecom_articles,'telecom.html'))
     (SITE / 'llms.txt').write_text(f'''# Data center zoning and telecom ROW atlas
 

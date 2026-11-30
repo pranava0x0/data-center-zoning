@@ -103,13 +103,13 @@
   },
   {
     "history_review": "not applicable",
-    "source_id": "tx-sb1004",
+    "source_id": "tx-lg-284-current",
     "id": "texas-statute",
     "state": "TX",
     "jurisdiction": "Texas",
     "authority": "Texas Legislature",
     "source_review": "verified",
-    "limitation": "Network node rules recorded from the enrolled text of S.B. 1004 (85th Legislature) because statutes.capitol.texas.gov is script-rendered and cannot be archived. Later amendments to Local Government Code chapter 284 are not checked. Utilities Code chapter 283 and Tax Code 151.359 and 151.3595 (data center exemptions) could not be archived from an official text, so no Texas data center incentive record was created."
+    "limitation": "Network node rules (Local Gov't Code 284.053, .101, .152, .154) checked against the current code text, rendered in a browser on 2026-11-30 because statutes.capitol.texas.gov is script-rendered; none amended since S.B. 1004 (2017). Other chapter 284 sections and Tax Code 151.359 and 151.3595 (data center exemptions) were not archived from an official text, so no Texas data center incentive record was created."
   },
   {
     "history_review": "not applicable",
@@ -1450,5 +1450,335 @@
     "history_review": "not searched",
     "source_id": null,
     "limitation": "Not reviewed: the shared web-search budget was exhausted before this town was searched, and no town site or code publisher was fetched. No finding either way."
+  },
+  {
+    "id": "chesapeake-rest-row",
+    "state": "VA",
+    "jurisdiction": "Chesapeake",
+    "authority": "City of Chesapeake",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "chesapeake-civil-permits",
+    "limitation": "City Civil Permits page and Public Works Permits, Bonds and Right of Way page read (both on cityofchesapeake.net). City Code (Municode) and the Franchise agreements themselves not read; no ROW use fee under Va. Code 56-468.1, small cell or restoration standards found on the pages read; bond amounts not read. Searched the city site for fiber/ROW rules naming data centers: none found; a 2026-08-18 Council ordinance on data center permitting is announced on the city news page (archived as chesapeake-dc-permitting-news) and concerns locating data centers (zoning/permitting), not ROW or fiber, and its text was not read."
+  },
+  {
+    "id": "martinsville-rest-row",
+    "state": "VA",
+    "jurisdiction": "Martinsville",
+    "authority": "City of Martinsville",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "martinsville-general-permit",
+    "limitation": "Only the City Community Development general permit application, Permits page, Engineering page and Street Maintenance page on martinsville-va.gov were read; none describes a utility, fiber or telecom ROW excavation permit, franchise, fee or small cell rule. The City Code is hosted on eCode360, which returned HTTP 403 (Cloudflare challenge) to plain GET, so the street excavation ordinance was not read. Searched the city site for fiber/ROW rules naming data centers: none found in the pages read."
+  },
+  {
+    "id": "norton-rest-row",
+    "state": "VA",
+    "jurisdiction": "Norton",
+    "authority": "City of Norton",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Searched nortonva.gov (Public Works, Streets, Utilities, Forms and Permits pages): no street excavation, utility, franchise or telecom ROW permit page found; the Forms and Permits page lists building and trade permits only. A January 2026 Council packet mentions a Revocable Use Permit for city right-of-way, but in an unrelated driveway/alley case, and was not cited. The City Code was not located on a readable host (the cityofnorton.com City Code PDF found by search is for Norton, Kansas and was discarded). No fiber/ROW rule naming data centers found."
+  },
+  {
+    "id": "emporia-rest-row",
+    "state": "VA",
+    "jurisdiction": "Emporia",
+    "authority": "City of Emporia",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "emporia-public-utilities",
+    "limitation": "Only the City Public Utilities page and site search results (building permit, planning and zoning pages) were read; no street excavation or ROW permit, franchise, ROW use fee, small cell or restoration rule found on ci.emporia.va.us. The City Code is on Municode (library.municode.com), which returned a Cloudflare challenge (HTTP 403) to plain GET, so code text was not read. No fiber/ROW rule naming data centers found in the pages read."
+  },
+  {
+    "id": "covington-rest-row",
+    "state": "VA",
+    "jurisdiction": "Covington",
+    "authority": "City of Covington",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read covington.va.us Public Works and Development Services pages: Development Services lists building, rezoning, land disturbance/stormwater, sign, open burning and floodplain permits only; no street excavation, utility, franchise or telecom ROW permit page found. The City Code is on Municode (library.municode.com), which returns a Cloudflare challenge to plain GET, so code text was not read. No fiber/ROW rule naming data centers found."
+  },
+  {
+    "id": "buena-vista-rest-row",
+    "state": "VA",
+    "jurisdiction": "Buena Vista",
+    "authority": "City of Buena Vista",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read buenavistava.gov Community Development Permits page (lists building, zoning, ROW abandonment, erosion and stormwater permits), Public Works page and site search results: no street excavation, utility, franchise or telecom ROW permit found. The Municipal Code is on Municode (library.municode.com), which is blocked by a Cloudflare challenge, so code text was not read. No fiber/ROW rule naming data centers found."
+  },
+  {
+    "id": "galax-rest-row",
+    "state": "VA",
+    "jurisdiction": "Galax",
+    "authority": "City of Galax",
+    "source_review": "blocked",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The City website galaxva.com returned HTTP 403 to plain GET with the Mozilla, curl and Wget user agents; the City Code is on eCode360, which returned a Cloudflare challenge (HTTP 403). Search results showed only an Engineering Department page and an unrelated RFP, so nothing citable was read. No search for fiber/ROW rules naming data centers could be completed."
+  },
+  {
+    "id": "franklin-rest-row",
+    "state": "VA",
+    "jurisdiction": "Franklin",
+    "authority": "City of Franklin",
+    "source_review": "blocked",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "franklinva.com fails TLS verification for plain curl (certificate name mismatch, curl error 60), www.franklinva.com does not connect, and plain HTTP returns 404; the City Code is on eCode360 (Cloudflare 403). Search snippets show a Public Works Streets Division and an Environmental Services land disturbance permit (over 5,000 sq ft) but no ROW excavation or telecom page was readable, and none is cited. No search for fiber/ROW rules naming data centers could be completed."
+  },
+  {
+    "id": "south-hill-rest-row",
+    "state": "VA",
+    "jurisdiction": "South Hill",
+    "authority": "Town of South Hill",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "sh-public-works",
+    "limitation": "Public Works page, the Town ROW permit application form and the January 2026 ROW permit checklist read from southhillva.org / southhillva.gov. Town Code Ch. 70 (Municode) was not read, so the ordinance text, any franchise requirement, Va. Code 56-468.1 ROW use fee and small cell rules are unverified. No fiber/ROW rule naming data centers found in the pages read."
+  },
+  {
+    "id": "wytheville-rest-row",
+    "state": "VA",
+    "jurisdiction": "Wytheville",
+    "authority": "Town of Wytheville",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "wy-engineering",
+    "limitation": "Only the Engineering page and Permits and Applications page on wytheville.org were read. The Right of Way Usage application, fees, bond, restoration rules and the Town Code were not read (permit forms sit behind the OpenGov/Viewpoint portal, and the Town Code is on a code host not read). No franchise, Va. Code 56-468.1 fee or small cell text found. No fiber/ROW rule naming data centers found in the pages read."
+  },
+  {
+    "id": "colonial-beach-rest-row",
+    "state": "VA",
+    "jurisdiction": "Colonial Beach",
+    "authority": "Town of Colonial Beach",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "cb-land-use-entrance",
+    "limitation": "Only the Public Works Streets Division Land Use/Private Entrance packet (15 pages; text layer read pages 1-3, rest are installation guidelines and forms) was read. Town Code, franchise terms, Va. Code 56-468.1 ROW use fee, small cell and restoration standards not read. No fiber/ROW rule naming data centers found in the page read."
+  },
+  {
+    "id": "grottoes-rest-row",
+    "state": "VA",
+    "jurisdiction": "Grottoes",
+    "authority": "Town of Grottoes",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "gr-ch139-streets",
+    "limitation": "Town Code Chapter 139 (Streets and Sidewalks), Chapter 150 (Telephones, which has no ROW provisions) and Chapter A172 (a legacy cable television franchise agreement) read from the Town's own PDFs. No telecom or fiber franchise ordinance, ROW use fee under Va. Code 56-468.1, small cell rule or bond amounts found in the chapters read; other chapters (Land Development, Taxation) not searched. No fiber/ROW rule naming data centers found."
+  },
+  {
+    "id": "bluefield-rest-row",
+    "state": "VA",
+    "jurisdiction": "Bluefield",
+    "authority": "Town of Bluefield",
+    "source_review": "partial",
+    "history_review": "not searched",
+    "source_id": "bf-point-franchise-draft",
+    "limitation": "Only the Town's public hearing notice (archived as bf-telecom-franchise-hearing) and the proposed Point Broadband franchise ordinance (revised 10.22.26) were read; both are pending proposals, hearing 2026-11-10 and Council vote tentatively 2026-12-08, so nothing here is adopted law. Town Code (Municode, blocked by Cloudflare 403), the existing excavation permit rules, and any adopted telecom or small cell ordinance were not read. No fiber/ROW rule naming data centers found in the documents read."
+  },
+  {
+    "id": "clifton-forge-rest-row",
+    "state": "VA",
+    "jurisdiction": "Clifton Forge",
+    "authority": "Town of Clifton Forge",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read cliftonforgeva.gov home, Forms and Permits and related pages: building permit, animal tags and utility information only; no street excavation, ROW or telecom permit page found (search snippets mention utility cut repairs under Public Works, but no permit process; that page URL returned 404). Town Code is on Municode (HTTP 403 Cloudflare). No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "altavista-rest-row",
+    "state": "VA",
+    "jurisdiction": "Altavista",
+    "authority": "Town of Altavista",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read altavistava.gov home, Public Works and permits pages: Public Works lists street and right-of-way maintenance but no permit rule; permit page covers zoning/building. Town Code is on Municode (HTTP 403 Cloudflare). A search snippet cited Utility Standard Details telling excavators to call 811; not read as a rule. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "berryville-rest-row",
+    "state": "VA",
+    "jurisdiction": "Berryville",
+    "authority": "Town of Berryville",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read berryvilleva.gov sitemap, Town Code, Public Works, forms and ordinances pages. The Town Code is on Municode (HTTP 403); the December 2025 Construction Standards manual PDF is image-only (no text layer, discarded). A July 2025 town notice on GloFiber construction is a news item, not a rule. No ROW permit page found. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "rocky-mount-rest-row",
+    "state": "VA",
+    "jurisdiction": "Rocky Mount",
+    "authority": "Town of Rocky Mount",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read rockymountva.org sitemap, Public Works, Forms and Applications pages (Public Works only lists public right-of-way maintenance; the zoning application PDF at DocumentCenter/View/128 is a zoning form). The Town Code page returned HTTP 403. No ROW or excavation permit found. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "elkton-rest-row",
+    "state": "VA",
+    "jurisdiction": "Elkton",
+    "authority": "Town of Elkton",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read elktonva.gov home, Public Works and Permits pages: no ROW or excavation permit page found. Town Code is on eCode360 (Cloudflare 403). No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "narrows-rest-row",
+    "state": "VA",
+    "jurisdiction": "Narrows",
+    "authority": "Town of Narrows",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read townofnarrows.org home and Public Works page: no ROW, excavation or telecom permit page found. No Town Code host located. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "pearisburg-rest-row",
+    "state": "VA",
+    "jurisdiction": "Pearisburg",
+    "authority": "Town of Pearisburg",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read the Town's CivicPlus site (va-pearisburg2.civicplus.com) sitemap, Public Works and Forms and Information pages: building, plumbing and utility service forms only; no ROW or excavation permit found. Town Code host not located. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "south-boston-rest-row",
+    "state": "VA",
+    "jurisdiction": "South Boston",
+    "authority": "Town of South Boston",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's official website was not confirmed (southbostonva.org returned a near-empty page to plain GET); only search results were seen, which showed a street paving bid and an EPA assessment, not ROW rules. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "chase-city-rest-row",
+    "state": "VA",
+    "jurisdiction": "Chase City",
+    "authority": "Town of Chase City",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's official website was not confirmed (guessed domains did not resolve or were not the Town's); search found only the Town charter on law.lis.virginia.gov. No ROW source read. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "blackstone-rest-row",
+    "state": "VA",
+    "jurisdiction": "Blackstone",
+    "authority": "Town of Blackstone",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's official website was not confirmed: townofblackstone.org is the Town of Blackstone, Massachusetts and a Road Opening Permit PDF found there was discarded as the wrong jurisdiction. No Virginia Blackstone ROW source read. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "dublin-rest-row",
+    "state": "VA",
+    "jurisdiction": "Dublin",
+    "authority": "Town of Dublin",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's official website was not confirmed; search found only the Town charter on law.lis.virginia.gov and other jurisdictions' pages. No ROW source read. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "pulaski-rest-row",
+    "state": "VA",
+    "jurisdiction": "Pulaski",
+    "authority": "Town of Pulaski",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's civiclive site (townpulaski.hosted.civiclive.com) appeared in search with only a homepage and department listing; no ROW or permit page was read. Town Code host not located. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "lebanon-rest-row",
+    "state": "VA",
+    "jurisdiction": "Lebanon",
+    "authority": "Town of Lebanon",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's official website was not confirmed (lebanonva.com returned a near-empty page to plain GET). No ROW source read. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "marion-rest-row",
+    "state": "VA",
+    "jurisdiction": "Marion",
+    "authority": "Town of Marion",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read marionva.org sitemap and Public Works page: no excavation or ROW permit page found (the Public Utility Distribution page concerns zoning). The Town Code page returned HTTP 403. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "saltville-rest-row",
+    "state": "VA",
+    "jurisdiction": "Saltville",
+    "authority": "Town of Saltville",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's official website was not confirmed (saltvilleva.com returned a near-empty page to plain GET). No ROW source read. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "richlands-rest-row",
+    "state": "VA",
+    "jurisdiction": "Richlands",
+    "authority": "Town of Richlands",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's official website was not confirmed (richlandsva.com returned a near-empty page to plain GET); search found only the charter and a VDOT intersection project. No ROW source read. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "tazewell-rest-row",
+    "state": "VA",
+    "jurisdiction": "Tazewell",
+    "authority": "Town of Tazewell",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read townoftazewell.org zoning and building page (zoning/building permit only; links to Virginia 811 for digging, not cited). Town Code is on Municode (HTTP 403 Cloudflare). No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "big-stone-gap-rest-row",
+    "state": "VA",
+    "jurisdiction": "Big Stone Gap",
+    "authority": "Town of Big Stone Gap",
+    "source_review": "blocked",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "bigstonegap.org and bigstonegap.com return HTTP 403 to plain GET; no Town Code or permit source was readable. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "wise-rest-row",
+    "state": "VA",
+    "jurisdiction": "Wise",
+    "authority": "Town of Wise",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "Read townofwise.net sitemap, Public Works and Forms pages: no ROW or excavation permit found; the zoning permit form (search result) only says contractors must meet town officials to identify existing utilities and was not cited. Municipal Code page lists no code text. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "bridgewater-rest-row",
+    "state": "VA",
+    "jurisdiction": "Bridgewater",
+    "authority": "Town of Bridgewater",
+    "source_review": "not reviewed",
+    "history_review": "not searched",
+    "source_id": null,
+    "limitation": "The Town's official website was not confirmed (bridgewater-va.gov and bridgewaterva.gov did not connect; search returned only Massachusetts Bridgewater and unrelated eCode360 pages). No ROW source read. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
   }
 ]

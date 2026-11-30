@@ -8,7 +8,7 @@ State order follows operating, under-construction and planned listings in the [d
 |---|---:|---|---|---:|---:|---:|
 | [Virginia](../viewer/index.html#view=permits&state=VA) | 591 | Loudoun County (228) | Manassas city (4) | 45 | 3544 | 632 |
 | [Texas](../viewer/index.html#view=permits&state=TX) | 561 | Bexar County (58) | San Antonio city (46) | 15 | 962 | 214 |
-| [California](../viewer/index.html#view=permits&state=CA) | 343 | Santa Clara County (74) | Santa Clara city (53) | 10 | 547 | 113 |
+| [California](../viewer/index.html#view=permits&state=CA) | 343 | Santa Clara County (74) | Santa Clara city (53) | 11 | 547 | 113 |
 | [Ohio](../viewer/index.html#view=permits&state=OH) | 238 | Franklin County (32) | New Albany city (38) | 15 | 273 | 122 |
 | [Georgia](../viewer/index.html#view=permits&state=GA) | 232 | Douglas County (22) | Alpharetta city (9) | 15 | 364 | 228 |
 | [Arizona](../viewer/index.html#view=permits&state=AZ) | 176 | Maricopa County (69) | Mesa city (17) | 13 | 509 | 90 |
@@ -19,7 +19,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [Washington](../viewer/index.html#view=permits&state=WA) | 117 | Grant County (33) | Quincy city (33) | 4 | 91 | 14 |
 | [Indiana](../viewer/index.html#view=permits&state=IN) | 106 | St. Joseph County (10) | Columbus city (2), West Lafayette city (2) | 12 | 480 | 14 |
 | [New Jersey](../viewer/index.html#view=permits&state=NJ) | 103 | Hudson County (14) | Secaucus town (11) | 2 | 47 | 10 |
-| [Oregon](../viewer/index.html#view=permits&state=OR) | 101 | Morrow County (38) | Hillsboro city (33) | 2 | 260 | 48 |
+| [Oregon](../viewer/index.html#view=permits&state=OR) | 101 | Morrow County (38) | Hillsboro city (33) | 6 | 260 | 48 |
 | [North Carolina](../viewer/index.html#view=permits&state=NC) | 99 | Durham County (5), Mecklenburg County (5) | Charlotte city (5), Durham city (5) | 12 | 148 | 19 |
 | [Minnesota](../viewer/index.html#view=permits&state=MN) | 89 | Hennepin County (6) | Chaska city (4), Minneapolis city (4) | 5 | 51 | 13 |
 | [Missouri](../viewer/index.html#view=permits&state=MO) | 88 | Clay County (7) | Kansas City city (15) | 1 | 21 | 15 |
@@ -28,7 +28,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [Tennessee](../viewer/index.html#view=permits&state=TN) | 74 | Williamson County (6) | Brentwood city (3), Franklin city (3), Gallatin city (3) | 5 | 57 | 7 |
 | [Nevada](../viewer/index.html#view=permits&state=NV) | 73 | Clark County (23) | Henderson city (2), Las Vegas city (2), North Las Vegas city (2) | 4 | 108 | 59 |
 | [Utah](../viewer/index.html#view=permits&state=UT) | 69 | Salt Lake County (13) | Bluffdale city (5), Eagle Mountain city (5) | 4 | 108 | 46 |
-| [Iowa](../viewer/index.html#view=permits&state=IA) | 67 | Polk County (24) | West Des Moines city (25) | 3 | 4701 | 62 |
+| [Iowa](../viewer/index.html#view=permits&state=IA) | 67 | Polk County (24) | West Des Moines city (25) | 4 | 4701 | 62 |
 | [Maryland](../viewer/index.html#view=permits&state=MD) | 62 | Baltimore city (6) | Baltimore city (6) | 2 | 65 | 14 |
 | [Oklahoma](../viewer/index.html#view=permits&state=OK) | 60 | Tulsa County (8) | Tulsa city (7) | 7 | 54 | 16 |
 | [Massachusetts](../viewer/index.html#view=permits&state=MA) | 56 | Middlesex County (2) | Lowell city (1), Somerville city (1) | 1 | 160 | 2 |
@@ -36,7 +36,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [Nebraska](../viewer/index.html#view=permits&state=NE) | 50 | Sarpy County (12) | Papillion city (9) | 3 | 151 | 16 |
 | [Kentucky](../viewer/index.html#view=permits&state=KY) | 45 | Jefferson County (2) | Florence city (1), Madisonville city (1), Paducah city (1) | 4 | 15 | 5 |
 | [Wyoming](../viewer/index.html#view=permits&state=WY) | 39 | Laramie County (24) | Cheyenne city (7) | 2 | 30 | 10 |
-| [North Dakota](../viewer/index.html#view=permits&state=ND) | 37 | Dickey County (10) | Fargo city (1), Harwood city (1) | 9 | 18 | 7 |
+| [North Dakota](../viewer/index.html#view=permits&state=ND) | 37 | Dickey County (10) | Fargo city (1), Harwood city (1) | 13 | 18 | 7 |
 | [Kansas](../viewer/index.html#view=permits&state=KS) | 36 | Johnson County (5) | Lenexa city (3) | 4 | 12 | 2 |
 | [Mississippi](../viewer/index.html#view=permits&state=MS) | 36 | Madison County (9) | Ridgeland city (4) | 5 | 32 | 2 |
 | [South Carolina](../viewer/index.html#view=permits&state=SC) | 32 | Berkeley County (9) | Columbia city (1), Greenville city (1), Myrtle Beach city (1), North Charleston city (1) | 2 | 38 | 16 |

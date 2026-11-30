@@ -274,5 +274,36 @@
   "reported_date": "2026",
   "stage": "draft",
   "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "nj-franklin-somerset-dc-bi-ban",
+  "state": "NJ",
+  "jurisdiction": "Franklin Township (Somerset County)",
+  "geoid": "3403524900",
+  "title": "Ordinance 4507-26 removes data centers as a permitted principal use in the Business and Industry (B-I) zone and states warehouse uses do not include data center",
+  "url": "https://franklintwpnj.granicus.com/MinutesViewer.php?view_id=1&clip_id=3740&doc_id=c1f3b0d1-6fd8-11f1-9494-005056a89546",
+  "locator": "Township Council minutes June 9, 2026, Ord. 4507-26 (amending Code ch. 112, Sched. 1, B-I); council draft text Apr 2026",
+  "stage": "agenda item",
+  "reported_date": "2026-06-09",
+  "note": "Adoption reported, but the archived text is not the adopted instrument.",
+  "evidence": "She praised the proactive measure of not permitting data centers."
+ },
+ {
+  "id": "ca-county-06037-pending-1",
+  "target_id": "ca-county-06037",
+  "title": "Motion: Safeguarding Public and Environmental Health from Data Centers (Title 22 amendment to define data centers and prohibit large-scale ones in all zones; moratorium readiness)",
+  "url": "https://file.lacounty.gov/SDSInter/bos/supdocs/221824.pdf",
+  "reported_date": "2026-10-06",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ok-county-40143-pending-1",
+  "target_id": "ok-county-40143",
+  "title": "PUD-871 Project Clydesdale (AG to IL with PUD overlay; defines Data Center, permits data centers)",
+  "url": "https://tulsaplanning.org/tmapc/agendas/exhibits/PUD-871.pdf",
+  "reported_date": "2025-06-04",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
  }
 ]

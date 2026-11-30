@@ -1695,5 +1695,192 @@
     "content_type": "application/pdf",
     "retrieved_at": "2026-11-30T04:17:37Z",
     "status": "retrieved"
+  },
+  "tx-lg-284-current": {
+    "url": "https://statutes.capitol.texas.gov/Docs/LG/htm/LG.284.htm",
+    "title": "Texas Local Government Code Chapter 284 (sections 284.053, 284.101, 284.152, 284.154), current through the 89th Legislature, 2nd Called Session, 2025",
+    "capture_method": "browser-rendered text excerpt (site renders only with JavaScript); four sections and the currency notice",
+    "path": "data/telecom/evidence/tx-lg-284-current.txt",
+    "sha256": "cf2db4a599add8ef3cabd12df2f947f1fe48d953972cab797b4ec856f061bb0e",
+    "bytes": 5497,
+    "content_type": "text/plain",
+    "retrieved_at": "2026-11-30T06:31:30+00:00",
+    "status": "retrieved"
+  },
+  "chesapeake-civil-permits": {
+    "url": "https://www.cityofchesapeake.net/448/Civil-Permits",
+    "title": "City of Chesapeake, Civil Permits (Development and Permits)",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/chesapeake-civil-permits.html",
+    "sha256": "e0b32b6908a57674e73bce621b4fb0b006012c2ad25bb6bac4f138718abf991a",
+    "bytes": 100058,
+    "content_type": "text/html",
+    "retrieved_at": "2026-11-30T06:52:09Z",
+    "status": "retrieved"
+  },
+  "chesapeake-permits-bonds-row": {
+    "url": "https://www.cityofchesapeake.net/1008/Permits-Bonds-Right-of-Way",
+    "title": "City of Chesapeake Public Works, Permits, Bonds and Right of Way",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/chesapeake-permits-bonds-row.html",
+    "sha256": "bf77689ece9a0a17c50dcaf497fc9226d665603ef08b4f044dcff79b636eb4b7",
+    "bytes": 93507,
+    "content_type": "text/html",
+    "retrieved_at": "2026-11-30T06:52:10Z",
+    "status": "retrieved"
+  },
+  "chesapeake-dc-permitting-news": {
+    "url": "https://www.cityofchesapeake.net/CivicAlerts.aspx?AID=769",
+    "title": "City of Chesapeake news, City Council Approves Ordinance Related to Data Center Permitting",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/chesapeake-dc-permitting-news.html",
+    "sha256": "63d79d83d6df02142119f25c7c4c69d48d94a8bdcd984abdb26516d9088cb78a",
+    "bytes": 475210,
+    "content_type": "text/html",
+    "retrieved_at": "2026-11-30T06:52:11Z",
+    "status": "retrieved"
+  },
+  "martinsville-general-permit": {
+    "url": "https://martinsville-va.gov/DocumentCenter/View/1928",
+    "title": "City of Martinsville Community Development, General Permit Application (rev. March 2020)",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/martinsville-general-permit.pdf",
+    "sha256": "085e6bc6c283b772406bd4678e529eb5e16a3244da7712ca0048419bcd086659",
+    "bytes": 692087,
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-11-30T06:53:34Z",
+    "status": "retrieved"
+  },
+  "martinsville-engineering": {
+    "url": "https://www.martinsville-va.gov/166/Engineering",
+    "title": "City of Martinsville, Engineering",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/martinsville-engineering.html",
+    "sha256": "81136ca1df8ccbd00900f1208654ede709928c34bafde654ddaedda33950276d",
+    "bytes": 158638,
+    "content_type": "text/html",
+    "retrieved_at": "2026-11-30T06:53:34Z",
+    "status": "retrieved"
+  },
+  "emporia-public-utilities": {
+    "url": "https://ci.emporia.va.us/271/Public-Utilities",
+    "title": "City of Emporia, Public Utilities",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/emporia-public-utilities.html",
+    "sha256": "a61150bd6ecb6e5beb94d8b9e45b0c72c0e209102cf6ab4fecfbae11c07aa52a",
+    "bytes": 97421,
+    "content_type": "text/html",
+    "retrieved_at": "2026-11-30T06:56:05Z",
+    "status": "retrieved"
+  },
+  "sh-public-works": {
+    "url": "https://southhillva.org/municipal_services/index.php",
+    "title": "Town of South Hill, Public Works",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/sh-public-works.html",
+    "sha256": "7bb508f18e7aa2029561ddf7d90e4590fa95037553270d3b8e545ceaa5dc0d63",
+    "bytes": 67989,
+    "content_type": "text/html",
+    "retrieved_at": "2026-11-30T06:56:22Z",
+    "status": "retrieved"
+  },
+  "wy-engineering": {
+    "url": "https://wytheville.org/engineering",
+    "title": "Town of Wytheville, Engineering",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/wy-engineering.html",
+    "sha256": "8a16152c4c9296a4500a4de2bc24b0c886a6d907b669d16e52ab0c9403126439",
+    "bytes": 43007,
+    "content_type": "text/html",
+    "retrieved_at": "2026-11-30T06:56:24Z",
+    "status": "retrieved"
+  },
+  "sh-row-app": {
+    "url": "https://www.southhillva.gov/TOSH%20Right%20of%20Way%20Application%20Form_Fillable.pdf?t=202602201617240",
+    "title": "Town of South Hill, Right-of-Way Permit Application",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/sh-row-app.pdf",
+    "sha256": "44d1b54d70769f64f5c02d20d5636fb311da2ea7f185e89471dd393f7b9ba70c",
+    "bytes": 159710,
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-11-30T06:56:51Z",
+    "status": "retrieved"
+  },
+  "sh-row-fees": {
+    "url": "https://www.southhillva.gov/Permit%20Fee%20Checklist.pdf?t=202604221056510",
+    "title": "Town of South Hill, Right-of-Way Permit Fee Checklist",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/sh-row-fees.pdf",
+    "sha256": "b3fa135df45307a446b45f04f06e55e71201f0117663eec774263aac5a8898b2",
+    "bytes": 212276,
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-11-30T06:56:52Z",
+    "status": "retrieved"
+  },
+  "cb-land-use-entrance": {
+    "url": "https://www.colonialbeachva.gov/DocumentCenter/View/2504/Land-UsePrivate-Entrance-Permit",
+    "title": "Town of Colonial Beach, Land Use/Private Entrance Permit packet",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/cb-land-use-entrance.pdf",
+    "sha256": "63bd0c58bd89804f72870dc4451f5604191ce564ce54dd9a516ff0cb61e3c4af",
+    "bytes": 6353821,
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-11-30T06:57:41Z",
+    "status": "retrieved"
+  },
+  "bf-telecom-franchise-hearing": {
+    "url": "https://www.bluefieldva.org/news_detail_T18_R782.php",
+    "title": "Town of Bluefield, Public Hearing: Proposed Telecommunications Franchise",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/bf-telecom-franchise-hearing.html",
+    "sha256": "4a8eca0e418b3bd83b51e1ef0a842fc22ac52b4eaed2c87017bd0dc341685ce6",
+    "bytes": 44428,
+    "content_type": "text/html",
+    "retrieved_at": "2026-11-30T06:59:21Z",
+    "status": "retrieved"
+  },
+  "gr-ch139-streets": {
+    "url": "https://townofgrottoes.com/wp-content/uploads/2025/06/Chapter-139-Streets-and-Sidewalks.pdf",
+    "title": "Town of Grottoes Code Ch. 139 Streets and Sidewalks",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/gr-ch139-streets.pdf",
+    "sha256": "aa4e6b89e04e3777ad7984adaa2cfbef77a68705b7d031bb444cf129d6604bab",
+    "bytes": 52036,
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-11-30T06:59:30Z",
+    "status": "retrieved"
+  },
+  "gr-ch150-telephone": {
+    "url": "https://townofgrottoes.com/wp-content/uploads/2025/06/Chapter-150-Telephone.pdf",
+    "title": "Town of Grottoes Code Ch. 150 Telephones",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/gr-ch150-telephone.pdf",
+    "sha256": "6994bfa47576ad50318d1d1f0325a71545024340b33673ceb99c40e60b72e4b4",
+    "bytes": 22651,
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-11-30T06:59:31Z",
+    "status": "retrieved"
+  },
+  "gr-ch172-cable": {
+    "url": "https://townofgrottoes.com/wp-content/uploads/2025/06/Chapter-172-Cable-Television-Franchise.pdf",
+    "title": "Town of Grottoes Code Ch. 172 Cable Television Franchise",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/gr-ch172-cable.pdf",
+    "sha256": "4c3f3b2db282d2da0ed7a82ed3bd7cc37ad97ae57d63f004dbb6dde623787c84",
+    "bytes": 33113,
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-11-30T06:59:32Z",
+    "status": "retrieved"
+  },
+  "bf-point-franchise-draft": {
+    "url": "https://www.bluefieldva.org/PSA/Public%20Hearing%20Notices/Bluefield%20-%20Point%20Broadband%20Fiber%20Holding%20LLC%20Franchise%20Agreement%20Revised%2010.22.26.pdf?t=202610271628240",
+    "title": "Town of Bluefield, proposed Point Broadband telecommunications franchise agreement (revised 10.22.26)",
+    "capture_method": "HTTP response",
+    "path": "data/telecom/evidence/bf-point-franchise-draft.pdf",
+    "sha256": "4f2537f45319bcd836a8c17da34bb3378c246cccad462cb82247501aa37cd704",
+    "bytes": 619667,
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-11-30T07:00:30Z",
+    "status": "retrieved"
   }
 }

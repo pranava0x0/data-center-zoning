@@ -40,6 +40,8 @@ Topic
 
 Zoning pathway
 
+Adopted or effective since
+
 Include statewide rules
 
 Include unverified records
@@ -984,6 +986,12 @@ San Diego City Council
 
 The City Council unanimously ratified a temporary citywide moratorium on data center development in October 2026.
 
+Planning Director determination: large data centers not allowed
+
+Los Angeles County Department of Regional Planning
+
+The Planning Director determined in September 2026 that large-scale data centers are not an allowed use in unincorporated areas.
+
 Special use permit: data center in Industrial Park (IP) district
 
 San Jose Planning Director, appealable to City Council
@@ -1476,11 +1484,35 @@ City of Hillsboro
 
 Hillsboro adopted a 120-day moratorium on new data center and battery storage applications on July 27, 2026.
 
+Site plan review: data center in Airport Light Industrial
+
+Morrow County Planning Department
+
+Data centers are allowed in the Airport Light Industrial zone with administrative site plan review.
+
+Site plan review: data center in General Industrial
+
+Morrow County Planning Department
+
+Data centers are allowed in General Industrial with site plan review, or a conditional use permit above the zone's limits.
+
+Site plan review: data center in Port Industrial
+
+Morrow County Planning Department
+
+Data centers are allowed in the Port Industrial zone with administrative site plan review.
+
 Construction stormwater general permit 1200-C
 
 Oregon Department of Environmental Quality
 
 Construction disturbing an acre or more needs 1200-C coverage and an approved erosion control plan before starting.
+
+Zoning permit: data center in Depot Industrial subareas 2 and 3
+
+Umatilla County Planning Department
+
+Data centers are permitted with a zoning permit in Depot Industrial subareas 2 and 3.
 
 Moratorium on telecommunications and data storage facility applications: Charlotte, to Oct. 18, 2027
 
@@ -1584,6 +1616,24 @@ Sherburne County Board of Commissioners, after Planning Advisory Commission revi
 
 A data center needs a conditional use permit in the Industrial and Heavy Industrial districts and is barred in six others.
 
+Definition: data center in the zoning code
+
+Kansas City City Council
+
+Ordinance 251031 defines a data center as a building dedicated to storing, managing, processing or transmitting digital data.
+
+Floor area cap: data centers in business and downtown districts
+
+Kansas City City Council
+
+In business and downtown districts, data centers may occupy no more than half of the ground floor area.
+
+Special use permit or by-right use: data centers by district
+
+Kansas City City Council
+
+Data centers need a special use permit in B4, DC and DX and are permitted in M1 through M4.
+
 Construction stormwater general permit
 
 Missouri Department of Natural Resources
@@ -1661,6 +1711,12 @@ Land-use authority notice to water agencies: new large data center application
 Utah Legislature
 
 Before approving a new large data center, a city or county must notify the state water divisions and the water provider.
+
+Permitted use: data center in Light and Heavy Industrial
+
+Dallas County Board of Supervisors
+
+Data centers are a permitted use in the I-1 district, and I-2 allows any I-1 use.
 
 Moratorium
 
@@ -1865,6 +1921,30 @@ Utility capacity verification: power and water for data centers
 City of Bismarck
 
 Applicants need written verification of power from the electric provider and water, including fire suppression, from the city.
+
+Conditional use permit: data center in the Agricultural District
+
+Dickey County Board of Commissioners
+
+Data centers need a conditional use permit in the Agricultural District; the county code prohibits unlisted uses elsewhere.
+
+Noise limit: data center sound at nearby structures
+
+Dickey County
+
+The county caps data center sound measured at receiving structures and requires a noise plan.
+
+Setback: data center half a mile from churches, schools and homes
+
+Dickey County
+
+A data center must sit at least half a mile from any church, school or occupied residence.
+
+Utility verification: grid-connected data center
+
+Dickey County
+
+A grid-connected data center needs utility verification of capacity before it can receive a conditional use permit.
 
 Construction stormwater general permit: North Dakota
 

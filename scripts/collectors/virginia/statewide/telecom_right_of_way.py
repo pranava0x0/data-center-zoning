@@ -16,7 +16,7 @@ from datetime import datetime
 from functools import lru_cache
 from lib.discovery import HTML, dump
 from lib.telecom_coverage import assess, authority_frame
-from lib.telecom_row_control import assess as road_maintenance, URBAN_SOURCE as ROAD_URBAN, COUNTY_SOURCE as ROAD_COUNTY, pdf_lines
+from lib.telecom_row_control import assess as road_maintenance, URBAN_SOURCE as ROAD_URBAN, COUNTY_SOURCE as ROAD_COUNTY, pdf_lines, geoids as road_geoids
 from collections import Counter
 
 R = Path(__file__).resolve().parents[4]
@@ -57,6 +57,35 @@ STATES = {'VA': 'Virginia', 'OH': 'Ohio', 'TX': 'Texas', 'OR': 'Oregon'}
 NO_DC_LINK = 'The archived sources do not establish that this work serves a data center.'
 SCOPES = ('data_center_specific', 'large_load_specific', 'general')
 LARGE_LOAD = re.compile(r'large[\s-]*loads?|high[\s-]*(?:energy|load)|megawatt|\bMW\b', re.I)
+
+
+FEATURES = json.loads((D / 'feature_dictionary.json').read_text())['features']
+NUMBERS = [(re.compile(r'\$\s?([\d,]+(?:\.\d+)?)'), 'USD'), (re.compile(r'(\d+(?:\.\d+)?)\s?(?:percent|%)'), 'percent'),
+           (re.compile(r'(\d+)(?:st|nd|rd|th)? (?:calendar |business |working )?days?\b', re.I), 'days'),
+           (re.compile(r'(\d+(?:\.\d+)?)\s?(?:inches|inch|in\.)', re.I), 'in'), (re.compile(r'(\d+(?:\.\d+)?)\s?(?:feet|foot|ft\.?)\b', re.I), 'ft')]
+
+
+def feature_for(p):
+    """Dictionary feature by keyword rule; value only when the quote states a number in that feature's units."""
+    if p['scope_class'] != 'general':
+        key = 'data_center_condition'
+    elif p.get('framework_role') == 'state_framework' and not re.search(r'small cell|network node|wireless', p['title'] + p['summary'], re.I):
+        key = 'authority_framework'
+    else:
+        text = (p['title'] + ' ' + p['category'] + ' ' + p['summary']).lower()
+        # A one-time application or permit fee is not the recurring right-of-way use fee.
+        one_time = re.search(r'application fee|permit fee|non-?refundable|inspection fee', text + ' ' + p['evidence'].lower()) and not re.search(r'access line|per node|annual', p['evidence'], re.I)
+        key = 'permit_fee' if one_time else next((f['key'] for f in FEATURES if any(t in text for t in f['terms'])), 'permit_required')
+    units = next((f.get('units', []) for f in FEATURES if f['key'] == key), [])
+    for pattern, unit in NUMBERS:
+        m = pattern.search(p['evidence'])
+        if m and any(u.startswith(unit) for u in units):
+            if unit == 'USD' and re.search(r'per access line', p['evidence'], re.I):
+                unit = 'USD per access line'
+            q = p['evidence'].lower()
+            comparator = '>=' if re.search(r'minimum|at least|not less than', q) else '<=' if re.search(r'maximum|not exceed|no more than|not later than|within', q) else '='
+            return dict(feature=key, feature_value=float(m[1].replace(',', '')), feature_units=unit, feature_comparator=comparator, feature_value_type='stated in quote', feature_basis='keyword rule on title and summary; number read from the quote')
+    return dict(feature=key, feature_value=None, feature_units=None, feature_comparator=None, feature_value_type='qualitative', feature_basis='keyword rule on title and summary')
 
 
 def framework_role(p):
@@ -147,6 +176,7 @@ def build():
             raise ValueError('Quote too long or scope missing: ' + p['id'])
         p['scope_check'] = scope_check(p, s)
         p['framework_role'] = framework_role(p)
+        p.update(feature_for(p))
         p.update(technology='fiber_telecom', url=s['url'], source_title=s['title'], source_sha256=s['sha256'], retrieved_at=s['retrieved_at'], source_capture_method=s.get('capture_method','HTTP response'))
     frameworks = {}
     for p in provisions:
@@ -196,8 +226,10 @@ def build():
     coverage = json.loads((D / 'coverage.json').read_text())
     coverage_summary, authorities = assess(coverage, sources)
     road = road_maintenance(authority_frame(), pdf_lines(R / sources[ROAD_URBAN]['path']), pdf_lines(R / sources[ROAD_COUNTY]['path']), sources)
+    with (R / 'data/national/jurisdictions.csv').open(newline='') as f:
+        census = road_geoids(authority_frame(), csv.DictReader(f))
     for a in authorities:
-        a.update(road[a['authority_id']])
+        a.update(road[a['authority_id']], geoid=census[a['authority_id']])
         a['row_control'] = a['road_maintenance_summary']
     coverage_summary['other_states'] = {st: dict(sorted(Counter(c['source_review'] for c in coverage if c['state'] == st).items()))
                                         for st in sorted({c['state'] for c in coverage} - {'VA'})}
@@ -214,7 +246,7 @@ def build():
     result = dict(schema_version='1.1.0', as_of='2026-11-21', provisions=provisions, instruments=sorted(instruments, key=lambda x: x['id']), events=sorted(events, key=lambda x: x['id']), locations=locations, coverage=coverage, coverage_summary=coverage_summary, authority_coverage=authorities)
     O.mkdir(parents=True, exist_ok=True)
     dump(O / 'release.json', result)
-    csv_write(O / 'row_control.csv', [dict(authority=a['authority'], jurisdiction_type=a['jurisdiction_type'], **road[a['authority_id']]) for a in authorities])
+    csv_write(O / 'row_control.csv', [dict(authority=a['authority'], jurisdiction_type=a['jurisdiction_type'], geoid=a['geoid'], **road[a['authority_id']]) for a in authorities])
     for name in ['provisions', 'instruments', 'events', 'locations', 'coverage', 'authority_coverage']:
         csv_write(O / (name + '.csv'), result[name])
     fields = list(dict.fromkeys(k for p in provisions for k in p))
@@ -228,6 +260,8 @@ def build():
     viewer_result['coverage_summary'] = {name:{key:coverage_summary[name][key] for key in ('numerator','denominator','percent')} for name in ('pilot','virginia')}
     viewer_result['coverage_summary']['roster_vintage'] = coverage_summary['roster_vintage']
     viewer_result['coverage_summary']['road_maintenance'] = coverage_summary['road_maintenance']['counts']
+    # Who maintains the streets, by Census GEOID, for the selected-locality note. VDOT itself is statewide.
+    viewer_result['road_maintenance'] = {a['geoid']: [a['road_maintenance'], a['authority'], a['source_review']] for a in authorities if a['jurisdiction_type'] != 'state agency'}
     viewer_result['coverage_summary']['street_authorities'] = {k: coverage_summary['street_authorities'][k] for k in ('numerator', 'denominator', 'percent')}
     (R / 'viewer/telecom.js').write_text('window.TELECOM=' + json.dumps(viewer_result, ensure_ascii=False, separators=(',', ':')) + ';\n')
     print(f"Telecom: {len(provisions)} requirements, {len(instruments)} instruments/applications, {len(events)} events")

@@ -1339,5 +1339,45 @@
   "ca-sandiego-dc-moratorium": {
     "sha256": "0a98c0e7f8deb884e1c2d319c3174f02cfb5612ebb6a0815abb7701fb12d7711",
     "record_sha256": "2ff38600f770608e0fb8b7a06f93892cbacbab07197201c8a8c7cbadc85a2804"
+  },
+  "nd-dickey-county-dc-cup": {
+    "sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+    "record_sha256": "c31b15ffdfe2e5a70a8cb71cb403ce7366df2387080c8b27e9e8c231bbb617d8"
+  },
+  "nd-dickey-county-dc-setbacks": {
+    "sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+    "record_sha256": "6b0d2c0d1ce6dd2eea4e1c78f5fcadd357765752f15c5a594d18eeba9f4a38fb"
+  },
+  "nd-dickey-county-dc-noise": {
+    "sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+    "record_sha256": "1621cf2d793015ef3f0ed40c3f09c024aeb15c9f410d3620694c9d4f87812f1e"
+  },
+  "nd-dickey-county-dc-utility": {
+    "sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+    "record_sha256": "26906541d72b775c04cbb82376790b30a910d60acf67143a4a1d38c9a8bf6e0e"
+  },
+  "ca-la-county-dc-director-prohibition": {
+    "sha256": "48b090372e94c46496fb4e5d7c8c1f0f3e838bed62d54cdf16ae7d0587932636",
+    "record_sha256": "f5082bbe9363497c3765c3a51849e128b4688e7a3fad5bc15fb7c36ac106128e"
+  },
+  "or-morrow-mg-data-center": {
+    "sha256": "188d69b4ba8877776c6f5284660c2baa238a31b5b6fb86976803c602e0b5b6db",
+    "record_sha256": "0d79fc7387eb68cabd97ebc4297c21204cd1ec9d33353cbe61a798ec81e166e3"
+  },
+  "or-morrow-pi-data-center": {
+    "sha256": "c139a37db36ce47d3dea90eef004834e6a67931105ec7dc417907b725cd59e93",
+    "record_sha256": "487b12b189686a4f08eb04919dcfabbfb6580bec181dffbc973238b334d4d9cb"
+  },
+  "or-morrow-ali-data-center": {
+    "sha256": "b92d4a9cd82c0ebd75025db61e07dece11da39fe80062f7859e8fb6ae42df761",
+    "record_sha256": "95ec2721a80a87e4879971b2d31cc3220196d32ad52092a832412a427efd98d2"
+  },
+  "or-umatilla-co-di-data-center": {
+    "sha256": "34bc38893a4583f9d369bc5bb46bc1e7bcfe16444ed6e4798f9542de204b07e8",
+    "record_sha256": "970515233d51383bbfb223f02c2e2adb5f7046dcca23e75df381051e0fe38ff9"
+  },
+  "ia-dallas-co-i1-data-center": {
+    "sha256": "021b4c5ce24224bd2dddfdd47085a2c4c3a20334026e51b4aaea714d2f684da4",
+    "record_sha256": "58e350baa1f60f1ab462f57ce338f7ed9d6f125324bf75bbe1be3649aa6323b5"
   }
 }

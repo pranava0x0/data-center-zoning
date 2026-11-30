@@ -1,0 +1,128 @@
+{
+ "method": "Agent-reported totals for each research batch (Claude Opus 5.5 subagents). Units are targets, authorities or moratorium measures given a disposition. Integrating review by the main session is not included. Use for planning, not as a measure of accuracy.",
+ "batches": [
+  {
+   "date": "2026-11-29",
+   "batch": "ordinance pathways: VA, TX, AZ, NV",
+   "subagent_tokens": 279062,
+   "tool_calls": 144,
+   "minutes": 18.4,
+   "targets": 26,
+   "rules_proposed": 11,
+   "note": "Tempe excluded (third-party host); Goodyear to pending; Prince William held (robots)",
+   "minutes_per_unit": 0.7,
+   "tokens_per_unit": 10733
+  },
+  {
+   "date": "2026-11-29",
+   "batch": "ordinance pathways: OH, IL, GA, CA",
+   "subagent_tokens": 320646,
+   "tool_calls": 150,
+   "minutes": 21.4,
+   "targets": 28,
+   "rules_proposed": 11,
+   "note": "Dublin removal and Itasca to pending",
+   "minutes_per_unit": 0.8,
+   "tokens_per_unit": 11452
+  },
+  {
+   "date": "2026-11-29",
+   "batch": "moratorium register",
+   "subagent_tokens": 280122,
+   "tool_calls": 147,
+   "minutes": 11.9,
+   "measures": 24,
+   "actions": 31,
+   "actions_verified": 20,
+   "minutes_per_unit": 0.5,
+   "tokens_per_unit": 11672
+  },
+  {
+   "date": "2026-11-29",
+   "batch": "telecom: Ohio and Texas",
+   "subagent_tokens": 314825,
+   "tool_calls": 105,
+   "minutes": 14.5,
+   "authorities_checked": 39,
+   "provisions": 55,
+   "minutes_per_unit": 0.4,
+   "tokens_per_unit": 8072
+  },
+  {
+   "date": "2026-11-29",
+   "batch": "telecom: Virginia cities",
+   "subagent_tokens": 229614,
+   "tool_calls": 109,
+   "minutes": 15.9,
+   "authorities_checked": 35,
+   "authorities_reviewed": 27,
+   "provisions": 49,
+   "minutes_per_unit": 0.5,
+   "tokens_per_unit": 6560
+  },
+  {
+   "date": "2026-11-29",
+   "batch": "telecom: Virginia towns",
+   "subagent_tokens": 261660,
+   "tool_calls": 119,
+   "minutes": 13.1,
+   "authorities_checked": 47,
+   "authorities_reviewed": 15,
+   "provisions": 27,
+   "note": "web search budget ran out after 14 towns",
+   "minutes_per_unit": 0.3,
+   "tokens_per_unit": 5567
+  },
+  {
+   "date": "2026-11-30",
+   "batch": "ordinance pathways round 2: OR, WA, PA, IA, MO, NE",
+   "subagent_tokens": 270671,
+   "tool_calls": 164,
+   "minutes": 21.5,
+   "targets": 22,
+   "rules_proposed": 8,
+   "note": "Kansas City's 3 rules held (robots)",
+   "minutes_per_unit": 1.0,
+   "tokens_per_unit": 12303
+  },
+  {
+   "date": "2026-11-30",
+   "batch": "ordinance pathways round 2: NJ, NY, UT, CO, ND, CA, others",
+   "subagent_tokens": 241413,
+   "tool_calls": 126,
+   "minutes": 18.9,
+   "targets": 23,
+   "rules_proposed": 6,
+   "note": "Franklin Township to pending",
+   "minutes_per_unit": 0.8,
+   "tokens_per_unit": 10496
+  },
+  {
+   "date": "2026-11-30",
+   "batch": "telecom: remaining Virginia cities and towns",
+   "subagent_tokens": 257568,
+   "tool_calls": 122,
+   "minutes": 12.9,
+   "authorities_checked": 33,
+   "authorities_reviewed": 8,
+   "provisions": 24,
+   "minutes_per_unit": 0.4,
+   "tokens_per_unit": 7805
+  },
+  {
+   "date": "2026-11-30",
+   "batch": "telecom: stratified accuracy audit (30 Virginia authorities)",
+   "subagent_tokens": 162240,
+   "tool_calls": 24,
+   "minutes": 6.6,
+   "authorities_checked": 30,
+   "minutes_per_unit": 0.2,
+   "tokens_per_unit": 5408
+  }
+ ],
+ "totals": {
+  "subagent_tokens": 2617821,
+  "tool_calls": 1210,
+  "agent_minutes": 155.1
+ }
+}

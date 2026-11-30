@@ -256,7 +256,7 @@ CA,counties,06029,Kern County,Census government unit,https://www.co.kern.ca.us,W
 CA,counties,06031,Kings County,Census government unit,https://www.countyofkings.com/,Website unavailable,0,0,0
 CA,counties,06033,Lake County,Census government unit,https://www.w.co.lake.ca.us,Website unavailable,0,0,0
 CA,counties,06035,Lassen County,Census government unit,https://www.co.lassen.ca.us,Website unavailable,0,0,0
-CA,counties,06037,Los Angeles County,Census government unit,https://www.lacounty.gov,No mention on pages read,1,0,0
+CA,counties,06037,Los Angeles County,Census government unit,https://www.lacounty.gov,Cited ordinance or permit rule,1,0,1
 CA,counties,06039,Madera County,Census government unit,https://www.maderacounty.com,Website unavailable,0,0,0
 CA,counties,06041,Marin County,Census government unit,https://www.co.marin.ca.us,Website unavailable,0,0,0
 CA,counties,06043,Mariposa County,Census government unit,https://www.mariposacounty.org,No mention on pages read,2,0,0
@@ -866,7 +866,7 @@ IA,counties,19041,Clay County,Census government unit,https://www.co.clay.ia.us,N
 IA,counties,19043,Clayton County,Census government unit,https://www.claytoncountyia.gov,Website unavailable,0,0,0
 IA,counties,19045,Clinton County,Census government unit,https://www.clintoncountyiowa.com/Default.asp,Website unavailable,0,0,0
 IA,counties,19047,Crawford County,Census government unit,https://www.crawfordcounty.org,Website unavailable,0,0,0
-IA,counties,19049,Dallas County,Census government unit,https://www.co.dallas.ia.us,Website unavailable,0,0,0
+IA,counties,19049,Dallas County,Census government unit,https://www.co.dallas.ia.us,Cited ordinance or permit rule,0,0,1
 IA,counties,19051,Davis County,,,No municipal source joined,0,0,0
 IA,counties,19053,Decatur County,"CISA .gov registry, exact organization",https://decaturcountyiowa.gov/,Website unavailable,0,0,0
 IA,counties,19055,Delaware County,,,No municipal source joined,0,0,0
@@ -2053,7 +2053,7 @@ ND,counties,38013,Burke County,Census government unit,https://www.burkecountynd.
 ND,counties,38015,Burleigh County,Census government unit,https://www.burleighco.com,No mention on pages read,1,0,0
 ND,counties,38017,Cass County,Census government unit,https://www.casscountynd.gov,Website unavailable,0,0,0
 ND,counties,38019,Cavalier County,,,No municipal source joined,0,0,0
-ND,counties,38021,Dickey County,Census government unit,https://www.dickeynd.gov,Website unavailable,0,0,0
+ND,counties,38021,Dickey County,Census government unit,https://www.dickeynd.gov,Cited ordinance or permit rule,0,0,4
 ND,counties,38023,Divide County,,,No municipal source joined,0,0,0
 ND,counties,38025,Dunn County,Census government unit,https://www.dunncountynd.org,No mention on pages read,1,0,0
 ND,counties,38027,Eddy County,,,No municipal source joined,0,0,0
@@ -2285,12 +2285,12 @@ OR,counties,41041,Lincoln County,Census government unit,https://www.co.lincoln.o
 OR,counties,41043,Linn County,Census government unit,https://www.co.linn.or.us/,Website unavailable,0,0,0
 OR,counties,41045,Malheur County,Census government unit,https://www.malheurco.org/,No mention on pages read,1,0,0
 OR,counties,41047,Marion County,Census government unit,https://co.marion.or.us/,No mention on pages read,2,0,0
-OR,counties,41049,Morrow County,Census government unit,https://www.morrowcountyoregon.com/,Website unavailable,0,0,0
+OR,counties,41049,Morrow County,Census government unit,https://www.morrowcountyoregon.com/,Cited ordinance or permit rule,0,0,3
 OR,counties,41051,Multnomah County,Census government unit,https://www.multco.us,No mention on pages read,1,0,0
 OR,counties,41053,Polk County,Census government unit,https://www.co.polk.or.us/,No mention on pages read,1,0,0
 OR,counties,41055,Sherman County,Census government unit,https://www.sherman-county.com/,Website unavailable,0,0,0
 OR,counties,41057,Tillamook County,Census government unit,https://www.co.tillamook.or.us/,Website unavailable,0,0,0
-OR,counties,41059,Umatilla County,Census government unit,https://www.umatillacounty.net,No mention on pages read,3,0,0
+OR,counties,41059,Umatilla County,Census government unit,https://www.umatillacounty.net,Cited ordinance or permit rule,3,0,1
 OR,counties,41061,Union County,Census government unit,https://www.unioncounty.org,No mention on pages read,1,0,0
 OR,counties,41063,Wallowa County,Census government unit,https://www.wallowa.co.or.us,Website unavailable,0,0,0
 OR,counties,41065,Wasco County,Census government unit,https://www.co.wasco.or.us/,No mention on pages read,3,0,0

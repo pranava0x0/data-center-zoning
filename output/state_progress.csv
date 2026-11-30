@@ -1,7 +1,7 @@
 rank,state,name,listed,operating,under_construction,planned,leading_counties,leading_cities_or_towns,leading_townships,leading_statistical_places,verified_provisions,local_provisions,statewide_provisions,history_rows,federal_rows,active_permit_keys,historical_permit_keys,status_unconfirmed_keys
 1,VA,Virginia,591,298,81,212,Loudoun County (228),Manassas city (4),,Ashburn CDP (123),45,34,9,3544,632,22,141,1611
 2,TX,Texas,561,314,73,174,Bexar County (58),San Antonio city (46),,The Woodlands CDP (2),15,13,2,962,214,32,495,129
-3,CA,California,343,289,6,48,Santa Clara County (74),Santa Clara city (53),,Stanford CDP (1),10,9,1,547,113,33,206,34
+3,CA,California,343,289,6,48,Santa Clara County (74),Santa Clara city (53),,Stanford CDP (1),11,10,1,547,113,33,206,34
 4,OH,Ohio,238,154,27,57,Franklin County (32),New Albany city (38),Jersey township (30),,15,12,3,273,122,23,59,17
 5,GA,Georgia,232,112,22,98,Douglas County (22),Alpharetta city (9),,Lithia Springs CDP (6),15,14,1,364,228,6,7,83
 6,AZ,Arizona,176,107,16,53,Maricopa County (69),Mesa city (17),,,13,10,1,509,90,20,199,117
@@ -12,7 +12,7 @@ rank,state,name,listed,operating,under_construction,planned,leading_counties,lea
 11,WA,Washington,117,94,7,16,Grant County (33),Quincy city (33),,Picnic Point CDP (1),4,3,1,91,14,3,32,12
 12,IN,Indiana,106,55,12,39,St. Joseph County (10),"Columbus city (2), West Lafayette city (2)",Olive township (8),Granger CDP (2),12,10,2,480,14,5,3,4
 13,NJ,New Jersey,103,90,3,10,Hudson County (14),Secaucus town (11),Piscataway township (10),Franklin Center CDP (8),2,1,1,47,10,6,1,8
-14,OR,Oregon,101,73,4,24,Morrow County (38),Hillsboro city (33),,,2,1,1,260,48,1,114,53
+14,OR,Oregon,101,73,4,24,Morrow County (38),Hillsboro city (33),,,6,5,1,260,48,1,114,53
 15,NC,North Carolina,99,72,8,19,"Durham County (5), Mecklenburg County (5)","Charlotte city (5), Durham city (5)",,,12,11,1,148,19,13,101,7
 16,MN,Minnesota,89,49,6,34,Hennepin County (6),"Chaska city (4), Minneapolis city (4)",Pine Island township (1),,5,4,1,51,13,0,10,2
 17,MO,Missouri,88,51,9,28,Clay County (7),Kansas City city (15),Hamilton township (1),,1,0,1,21,15,3,3,0
@@ -21,7 +21,7 @@ rank,state,name,listed,operating,under_construction,planned,leading_counties,lea
 20,TN,Tennessee,74,63,4,7,Williamson County (6),"Brentwood city (3), Franklin city (3), Gallatin city (3)",,Nashville-Davidson metropolitan government (balance) (4),5,3,2,57,7,3,28,3
 21,NV,Nevada,73,46,10,17,Clark County (23),"Henderson city (2), Las Vegas city (2), North Las Vegas city (2)",,Enterprise CDP (11),4,2,2,108,59,0,21,10
 22,UT,Utah,69,45,7,17,Salt Lake County (13),"Bluffdale city (5), Eagle Mountain city (5)",,,4,1,3,108,46,1,5,24
-23,IA,Iowa,67,40,6,21,Polk County (24),West Des Moines city (25),,,3,0,3,4701,62,0,114,900
+23,IA,Iowa,67,40,6,21,Polk County (24),West Des Moines city (25),,,4,1,3,4701,62,0,114,900
 24,MD,Maryland,62,37,7,18,Baltimore city (6),Baltimore city (6),,"Ballenger Creek CDP (1), Calverton CDP (1), Glen Burnie CDP (1), Konterra CDP (1), North Laurel CDP (1)",2,1,1,65,14,0,11,13
 25,OK,Oklahoma,60,34,6,20,Tulsa County (8),Tulsa city (7),,,7,4,1,54,16,0,1,24
 26,MA,Massachusetts,56,56,0,0,Middlesex County (2),"Lowell city (1), Somerville city (1)",Andover town (1),,1,1,0,160,2,6,48,85
@@ -29,7 +29,7 @@ rank,state,name,listed,operating,under_construction,planned,leading_counties,lea
 28,NE,Nebraska,50,40,2,8,Sarpy County (12),Papillion city (9),,,3,2,1,151,16,0,11,18
 29,KY,Kentucky,45,30,2,13,Jefferson County (2),"Florence city (1), Madisonville city (1), Paducah city (1)",,"Louisville city (1), Louisville/Jefferson County metro government (balance) (1)",4,2,1,15,5,0,2,0
 30,WY,Wyoming,39,26,7,6,Laramie County (24),Cheyenne city (7),,,2,1,1,30,10,0,4,6
-31,ND,North Dakota,37,15,6,16,Dickey County (10),"Fargo city (1), Harwood city (1)",Ellendale township (10),,9,8,1,18,7,0,0,3
+31,ND,North Dakota,37,15,6,16,Dickey County (10),"Fargo city (1), Harwood city (1)",Ellendale township (10),,13,12,1,18,7,0,0,3
 32,KS,Kansas,36,21,3,12,Johnson County (5),Lenexa city (3),Medicine Lodge township (1),,4,3,1,12,2,0,1,0
 32,MS,Mississippi,36,17,3,16,Madison County (9),Ridgeland city (4),,,5,2,3,32,2,11,1,3
 34,SC,South Carolina,32,19,7,6,Berkeley County (9),"Columbia city (1), Greenville city (1), Myrtle Beach city (1), North Charleston city (1)",,,2,1,1,38,16,2,3,6

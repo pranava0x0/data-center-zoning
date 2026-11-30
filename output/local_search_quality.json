@@ -1,8 +1,8 @@
 {
-  "known_positive_localities": 110,
+  "known_positive_localities": 115,
   "outcomes": {
-    "no candidate from source screen": 46,
-    "no readable linked pages": 40,
+    "no candidate from source screen": 48,
+    "no readable linked pages": 43,
     "mention discovered": 24
   },
   "states": [
@@ -12,6 +12,7 @@
     "CO",
     "FL",
     "GA",
+    "IA",
     "ID",
     "IL",
     "IN",

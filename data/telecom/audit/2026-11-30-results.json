@@ -1,0 +1,782 @@
+[
+ {
+  "provision_id": "va-telecom-other-owners",
+  "authority": "Virginia / Virginia Department of Transportation",
+  "stratum": "state",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "24VAC30-151-20 contains the quote."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches source text."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general; no data-center text."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Virginia Administrative Code section; adopted."
+  },
+  "notes": "Effective 2025-11-19 matches the Nov. 19, 2025 amendment note."
+ },
+ {
+  "provision_id": "va-sales-tax-dc-network-equipment",
+  "authority": "Virginia / Virginia General Assembly (Code of Virginia); administered by Virginia Department of Taxation",
+  "stratum": "state",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Quote appears in 58.1-609.3 subdivision 18.a (also in subdivision 17)."
+  },
+  "claim": {
+   "result": "fail",
+   "reason": "Summary says the exemption covers \"peripheral devices\"; the word \"peripheral\" does not appear anywhere in the archived section. Statute names computer equipment or enabling software, \"servers, routers, connections, and other enabling hardware\", plus chillers and backup generators."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "data_center_specific correct; text is limited to data centers."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Code of Virginia; adopted."
+  },
+  "notes": "No \"fiber\" in the text, consistent with summary. Locator (18)(a) correct but quote also appears verbatim in subdivision 17 (expired 2011 version)."
+ },
+ {
+  "provision_id": "va-telecom-wireless-no-moratorium",
+  "authority": "Virginia / Virginia General Assembly (Code of Virginia)",
+  "stratum": "state",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "(C) contains the quote."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Supported. In-kind-services limit is subsection (B), not (C), so locator covers only the first half of the summary. \"VDOT\" is the statute's \"the Department\", defined in 56-484.26, not in the archived file."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Code of Virginia; adopted."
+  },
+  "notes": "Locator could be widened to (B)-(C)."
+ },
+ {
+  "provision_id": "va-henrico-row-bond-routing",
+  "authority": "Henrico County",
+  "stratum": "county",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Final-submission note on the guide page."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "County web application guide; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-fairfax-traffic",
+  "authority": "Fairfax County",
+  "stratum": "county",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Requirements list on the page."
+  },
+  "claim": {
+   "result": "fail",
+   "reason": "Brief says work in the roadway \"requires\" a traffic control plan. Source: \"Depending on the scope of your project, one or more of the following may be required\", then lists the plan. Summary wording (\"lists\") is accurate; brief is not."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "County web page; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-arlington-telecom-excavation",
+  "authority": "Arlington County",
+  "stratum": "county",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Overview list and Emergency Permits section both on the page."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches. Emergency work may start before applying (24-48 hour conditions, VA 811 ticket)."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "County web page; agency_guidance."
+  },
+  "notes": "Archived file is a text extraction after HTTP 403 on raw HTML, not a plain GET; quote verified against that extract only."
+ },
+ {
+  "provision_id": "va-loudoun-cable-franchise",
+  "authority": "Loudoun County",
+  "stratum": "county",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Sec. 805.03(b)."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches, including the \"not an authorization to provide other services\" sentence."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "County Code; adopted."
+  },
+  "notes": "Archived file is a text extraction after HTTP 403 on raw HTML."
+ },
+ {
+  "provision_id": "va-lynchburg-row-insurance",
+  "authority": "Lynchburg",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Parenthetical note under the process list."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City web page; agency_guidance."
+  },
+  "notes": "Same page also lists a certificate of insurance as a standard step without the exception; record reports the exception note accurately."
+ },
+ {
+  "provision_id": "va-telecom-alexandria-small-cell-franchise",
+  "authority": "Alexandria",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Section 1, PDF p. 1."
+  },
+  "claim": {
+   "result": "fail",
+   "reason": "Brief says small cell facilities \"go through\" a non-exclusive franchise, presenting a standing rule. Ordinance 5298 (final passage Oct. 17, 2020) only initiates a bid process: bids due Oct. 30, 2020, opened Nov. 10, 2020, with franchise agreements to be negotiated and approved later. Section 1 says the City \"proposes to grant\". effective is null but the ordinance states it is effective on final passage."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Ordinance with final passage; adopted."
+  },
+  "notes": "Summary (\"starts the process\") is accurate."
+ },
+ {
+  "provision_id": "va-telecom-falls-church-row-bond",
+  "authority": "Falls Church",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "General Conditions item 5, PDF p. 1."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "DPW permit conditions sheet; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-colonial-heights-franchise",
+  "authority": "Colonial Heights",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Sections 2-4 on PDF pp. 4-5."
+  },
+  "claim": {
+   "result": "fail",
+   "reason": "Source is an unsigned draft Verizon Virginia LLC agreement from a council agenda packet: signature, date and notary blocks are blank (notary line reads 2022). Brief states the franchise terms as an existing rule and omits that it is Verizon-specific; adoption is unverified, as status_reported admits."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "fail",
+   "reason": "Agenda-packet draft is neither agency guidance nor adopted law; repo has a filed_proposal value used for held records."
+  },
+  "notes": "Quote uses a curly apostrophe that matches the source."
+ },
+ {
+  "provision_id": "va-telecom-harrisonburg-public-access-permit",
+  "authority": "Harrisonburg",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Public Access Permits page."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches; emergency permits are retroactive."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City web page; agency_guidance."
+  },
+  "notes": "Quote joins five bullet items without punctuation, as rendered in the page text."
+ },
+ {
+  "provision_id": "va-telecom-manassas-franchise",
+  "authority": "Manassas",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Fiber and Utility Franchises page."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City web page; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-richmond-telecom-plans",
+  "authority": "Richmond",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Major and Minor Utility Construction and Street Cuts; City Projects sections."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches, including government-forces exemption."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City web page; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-virginia-beach-seasonal-row",
+  "authority": "Virginia Beach",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Seasonal Restriction Policy paragraph."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches May 1-Sept. 30, sidewalk/lane closure bar, Director variance."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City web page; agency_guidance."
+  },
+  "notes": "Quote is a 6-word date-range fragment; it does not itself contain the prohibition (the next sentence does)."
+ },
+ {
+  "provision_id": "va-telecom-danville-excavation-permit",
+  "authority": "Danville",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Excavation Permit entry on the Engineering permits page."
+  },
+  "claim": {
+   "result": "fail",
+   "reason": "Summary says \"callers must contact Miss Utility first\" and brief says a bond is required. Page only lists \"Miss Utility\" and \"Excavation Permit Bond Form\" as link labels; it states no requirement to call first and none to post a bond."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City web page; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-bristol-row-permit",
+  "authority": "Bristol",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Work in Right of Way Permit paragraph."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches ($150 fee, bond or insurance)."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City web page; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-winchester-franchise",
+  "authority": "Winchester",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Requirements for Work item 12, PDF p. 5."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Permit application form; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-hopewell-wrow-permit",
+  "authority": "Hopewell",
+  "stratum": "city",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Numbered item 1 on PDF p. 1 (the list carries no heading)."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches; text also covers City forces."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Permit form (rev. 2022); agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-norfolk-restoration",
+  "authority": "Norfolk",
+  "stratum": "city(fill)",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "fail",
+   "reason": "Quote is in the unnumbered POLICY statement on PDF p. 3, before the table of contents. Section 1.1 (Excavation in the Public Right-of-Way) starts on manual p. 4 and is not where this sentence appears."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Summary matches. Brief says Norfolk \"strictly enforces\"; source says restoration \"will be strictly enforced\" (a policy statement, not evidence of enforcement)."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City manual (amended Sept. 16, 2020); agency_guidance acceptable, adoption mechanism not stated."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-williamsburg-row-permit",
+  "authority": "Williamsburg",
+  "stratum": "city(fill)",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Within note 17, PDF p. 3."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches. Document is standard E&S plan notes (rev. Jan. 1, 2025); it does not name the issuing department, so \"Department of Public Works\" is not verifiable from it."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Standard plan notes; agency_guidance."
+  },
+  "notes": "Issuer field unverified against source."
+ },
+ {
+  "provision_id": "va-telecom-newport-news-row-permit",
+  "authority": "Newport News",
+  "stratum": "city(fill)",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Requirements list on the page."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches ($5,000 minimum, increases with repair estimate, insurance, traffic control plan)."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "City web page; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-ashland-row-permit-bond-cost-estimate",
+  "authority": "Ashland",
+  "stratum": "town",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Public Streets note 3, PDF p. 7."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Checklist; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-bedford-ord-23-7-row-use-fee",
+  "authority": "Bedford",
+  "stratum": "town",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Sec. 50-171(a), minutes PDF p. 43; ordinance begins p. 41."
+  },
+  "claim": {
+   "result": "fail",
+   "reason": "Brief says per-line fee to \"telecom and cable providers\". Sec. 50-171(d) charges cable operators per subscriber, not per access line. Staff memo says \"$1.26 per connection per month\"; summary says \"per line\"."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Ordinance carried 7-0 in council minutes; adopted."
+  },
+  "notes": "Ordinance text cites \"58.1-468.1\" in 50-171(a) while the record says 56-468.1 (source typo, record uses correct code)."
+ },
+ {
+  "provision_id": "va-telecom-chincoteague-street-break-warning-lights",
+  "authority": "Chincoteague",
+  "stratum": "town",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Sec. 50-26, PDF p. 255."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches. Chapter 50 text (PDF pp. 254-265) searched; no excavation permit section found."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Town Code; adopted."
+  },
+  "notes": "Quote is 25 words (limit). Code PDF is the 2017 edition; \"in effect as published\" refers to that edition."
+ },
+ {
+  "provision_id": "va-telecom-front-royal-row-excavation-permit",
+  "authority": "Front Royal",
+  "stratum": "town",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "130-2.A, PDF p. 1."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches; emergency next-business-day permit included."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Town Code Ch. 130; adopted (Ord. 12-05, 6-27-05)."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-farmville-underground-utility-requirements",
+  "authority": "Farmville",
+  "stratum": "town",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Web page; plan submission paragraph."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches all listed items (24 in. separation, beneath Town utilities, Schedule 80 PVC sleeves, tape, preconstruction inspection, restoration)."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Town \"policy\" web page; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-vinton-row-use-fee-access-line",
+  "authority": "Vinton",
+  "stratum": "town",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Utility Taxes page, Public Right of Way Use Fee."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches; record states rate and ordinance are not on the page."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Town web page; agency_guidance."
+  },
+  "notes": ""
+ },
+ {
+  "provision_id": "va-telecom-broadway-opening-permit-required",
+  "authority": "Broadway",
+  "stratum": "town",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Secs. 73.02 and 73.03, PDF p. 278."
+  },
+  "claim": {
+   "result": "pass",
+   "reason": "Matches."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Town Code; adopted."
+  },
+  "notes": "Same page also has Sec. 73.07 permit for disturbance of rights of way (not in record)."
+ },
+ {
+  "provision_id": "va-telecom-warrenton-subdivision-utilities-in-row-approval",
+  "authority": "Warrenton",
+  "stratum": "town",
+  "quote": {
+   "result": "pass",
+   "reason": "Evidence appears verbatim (strict whitespace-collapsed match, no character folding) in archived source."
+  },
+  "locator": {
+   "result": "pass",
+   "reason": "Subdivision Ordinance 4.6, PDF p. 25."
+  },
+  "claim": {
+   "result": "fail",
+   "reason": "Brief says \"Placing public utilities in town streets takes Council approval\" without limit. Source is the Subdivision Ordinance, which by 1.9.3 applies to subdivisions proposed after Feb. 2006; the record's own scope_basis says reach beyond subdivision work is not established. Summary is accurate."
+  },
+  "scope": {
+   "result": "pass",
+   "reason": "general."
+  },
+  "document_status": {
+   "result": "pass",
+   "reason": "Subdivision Ordinance adopted Feb. 14, 2006, amended Aug. 11, 2020; adopted."
+  },
+  "notes": ""
+ }
+]

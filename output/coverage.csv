@@ -7342,12 +7342,14 @@ WV,54,state,West Virginia,38.647285,-80.618327,,matched source,5,,0,0
 WI,55,state,Wisconsin,44.630907,-89.709392,,matched source,1,,0,0
 WY,56,state,Wyoming,42.989659,-107.544392,,matched source,1,,0,0
 PR,72,state,Puerto Rico,18.217648,-66.410799,,matched source,1,,0,0
+CA,06037,counties,Los Angeles County,34.196398,-118.261862,,matched source,1,,0,0
 CO,08013,counties,Boulder County,40.094971,-105.39771,,matched source,1,,0,0
 FL,12127,counties,Volusia County,29.057769,-81.161792,,matched source,1,,0,0
 FL,12131,counties,Walton County,30.571247,-86.162798,,matched source,1,,0,0
 GA,13097,counties,Douglas County,33.701242,-84.767314,,matched source,4,,0,0
 GA,13137,counties,Habersham County,34.634392,-83.525875,,matched source,4,,0,0
 ID,16005,counties,Bannock County,42.692921,-112.228982,,matched source,3,,0,0
+IA,19049,counties,Dallas County,41.68532,-94.040706,,matched source,1,,0,0
 KS,20173,counties,Sedgwick County,37.681045,-97.461054,,matched source,1,,0,0
 KY,21111,counties,Jefferson County,38.189532,-85.657624,,matched source,2,,0,0
 MD,24021,counties,Frederick County,39.470176,-77.397636,,matched source,1,,0,0
@@ -7356,6 +7358,9 @@ MT,30063,counties,Missoula County,47.027263,-113.892691,,matched source,1,,0,0
 NE,31153,counties,Sarpy County,41.115064,-96.109125,,matched source,2,,0,0
 NC,37147,counties,Pitt County,35.59249,-77.372739,,matched source,2,,0,0
 NC,37151,counties,Randolph County,35.709915,-79.806215,,matched source,4,,0,0
+ND,38021,counties,Dickey County,46.107756,-98.496518,,matched source,4,,0,0
+OR,41049,counties,Morrow County,45.425496,-119.602311,,matched source,3,,0,0
+OR,41059,counties,Umatilla County,45.5912,-118.73388,,matched source,1,,0,0
 SD,46013,counties,Brown County,45.589254,-98.352175,,matched source,3,,0,0
 SD,46089,counties,McPherson County,45.784249,-99.211421,,matched source,4,,0,0
 WA,53017,counties,Douglas County,47.741763,-119.694622,,evidence held,2,,0,0
@@ -7380,6 +7385,7 @@ MI,2638380,place,Hillman village,45.06683,-83.893657,,matched source,2,,0,0
 MI,2650620,place,Mancelona village,44.902406,-85.061282,,matched source,2,,0,0
 MI,2669035,place,Rochester Hills city,42.663484,-83.159196,,matched source,1,,0,0
 MN,2717288,place,Eagan city,44.815217,-93.162816,,matched source,2,,0,0
+MO,2938000,place,Kansas City city,39.125155,-94.550313,,evidence held,3,,0,0
 NH,3362900,place,Portsmouth city,43.060594,-70.780349,,matched source,2,,0,0
 NC,3712000,place,Charlotte city,35.209045,-80.83099,,matched source,2,,0,0
 NC,3758920,place,Saluda city,35.237523,-82.346908,,matched source,3,,0,0

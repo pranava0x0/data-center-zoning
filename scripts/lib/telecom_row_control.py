@@ -66,6 +66,32 @@ def resolve(lines, known):
     return out
 
 
+def geoids(frame, jurisdictions):
+    """Census GEOID for each roster authority: county or independent-city county equivalent, or the town's place."""
+    key = lambda n: re.sub(r'[^a-z ]', '', n.lower())
+    idx = {}
+    for j in jurisdictions:
+        if j['state'] != 'VA':
+            continue
+        n = key(j['name'])
+        if j['layer'] == 'counties':
+            idx[('county' if n.endswith(' county') else 'city', re.sub(r' (?:county|city)$', '', n))] = j['geoid']
+        elif j['layer'] == 'place' and n.endswith(' town'):
+            idx[('town', n[:-5])] = j['geoid']
+    out = {}
+    for r in frame:
+        if r['jurisdiction_type'] == 'state agency':
+            out[r['authority_id']] = '51'
+            continue
+        g = idx.get((r['jurisdiction_type'], key(base(r['authority']))))
+        if not g:
+            raise ValueError('No Census GEOID for roster authority: ' + r['authority'])
+        out[r['authority_id']] = g
+    if len(set(out.values())) != len(out):
+        raise ValueError('Two roster authorities share a GEOID')
+    return out
+
+
 def assess(frame, urban_text, county_text, sources):
     """Return {authority_id: finding row} for every roster authority."""
     if URBAN_ANCHOR not in ' '.join(urban_text.split()) or COUNTY_ANCHOR not in ' '.join(county_text.split()):

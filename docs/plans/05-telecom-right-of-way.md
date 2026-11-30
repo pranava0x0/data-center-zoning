@@ -65,17 +65,21 @@ yet cover Virginia.
 
 Direction 2 for the dictionary. Direction 1 for the audit method.
 
-## Status, 2026-11-29
+## Status, 2026-11-30: every item checked
 
-Built in part; see [telecom-row-control.md](../telecom-row-control.md).
+Method in [telecom-row-control.md](../telecom-row-control.md).
 
-- Road control: done for all 323 Virginia roster entries from the FY 2026 CTB maintenance resolutions; 235
-  entries rest on absence from those lists and are labeled as inferred.
-- Source review: Virginia 44 authorities verified or partial (was 10), 41 of the 88 street-maintaining
-  authorities. Ohio 14 and Texas 15 authorities verified or partial, above the ten-authority target, but with no
-  roster denominator yet.
-- State framework rows are tagged `framework_role` and linked from local rules.
-- Scope: 174 published requirements are general and 6 are data-center specific (Mesquite, Hanover proffers held,
-  Virginia's sales tax exemption, Oregon's state-land pause). No large-load-specific ROW rule was found.
-- Not done: the six held rows, feature values for qualitative rows, the stratified telecom audit, and the map
-  colored by road controller. Most city codes need manual capture because code publishers refuse retrieval.
+| Plan item | Status |
+|---|---|
+| Who controls the road | Done for all 323 Virginia entries (85 cities and towns and 2 counties named; 235 presumed VDOT, labeled inferred) |
+| Complete Virginia source review | Partial: 52 authorities verified or partial (was 10); 49 of the 88 street-maintaining authorities; 17 blocked by publishers |
+| Feature dictionary on every row | Done: 16 features; values only where the quote states a number, the rest marked qualitative |
+| State framework rows | Done for Virginia, Ohio and Texas, tagged `framework_role` and linked from local rules |
+| Ohio and Texas transfer | Done: 14 and 15 authorities reviewed (target was 10); no roster denominator yet |
+| Data-center relationship explicit | Done: scope check against the text; 6 data-center specific, 0 large-load specific, 198 general |
+| Cost and recall measurement | Cost done ([research ledger](../../data/research_ledger.json)); recall not measured (needs a known-positive list) |
+| Resolve the held rows | Done: 4 Texas rows published after a current-code check; Hanover proffers stay held with reasons; 5 new drafts held |
+| Stratified audit of 30 Virginia authorities | Done: quotes 100%, scope 100%, locators and status 96.7%, claims 76.7%; all failures corrected |
+| Map colored by road controller | Done: heavy outline for street-maintaining localities, plus tooltip and selected-locality note |
+| Map colored by source-review status | Done: dashed outline for unreviewed Virginia localities; status in each tooltip |
+

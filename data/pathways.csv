@@ -61,3 +61,17 @@ il-dekalb-dc-permitted-industrial,permitted use,Industrial zoning districts of t
 il-chicago-pd553-dc-use,planned development,PD 553 Subareas A and B (2800 S. Ashland Ave.),Permitted use within the planned development statements,
 il-chicago-pd675-dc-use,planned development,PD 675 Subareas 1 and 2,Permitted use within the planned development statements,
 ca-sandiego-dc-moratorium,temporary pause,Citywide,"Interim urgency moratorium on data center development, establishment, intensification and expansion; ordinance number and duration not in sources read (Gov. Code 65858 interim ordinances start at 45 days, extendable)",
+nd-dickey-county-dc-cup,conditional use permit,Agricultural District,"Listed conditional use; application, Planning and Zoning Commission hearing and Board of County Commissioners approval; must also meet Sec. 7.20 standards.",Any data center
+nd-dickey-county-dc-cup,prohibited,"Commercial/Industrial, Rural Residential and Recreational Districts",Data center is not named in these districts' use lists; Sec. 4.2.4 prohibits any use not listed as permitted or conditional.,
+or-morrow-mg-data-center,permitted use,MG General Industrial,"administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",Planning Director finds criteria met
+or-morrow-mg-data-center,conditional use permit,MG General Industrial,"if use will occupy over 70% of the land area designated or perceptibly emit odor, fumes, glare or noise at a residence within 500 feet",exceeds 3.070(C)(1) standards
+or-morrow-pi-data-center,permitted use,PI Port Industrial,"administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",Planning Director finds criteria met
+or-morrow-ali-data-center,permitted use,ALI Airport Light Industrial,"administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",Planning Director finds criteria met
+or-umatilla-co-di-data-center,permitted use,"DI Depot Industrial, Subareas 2 and 3","zoning permit under Sec. 152.025, subject to Sec. 152.239-152.241 limits and master plan/design review",
+mo-kansas-city-dc-use-tables,special use permit,B4,data center use; standards 88-339 and 88-353; will-serve letter required,
+mo-kansas-city-dc-use-tables,special use permit,DC Downtown Core,data center use; standards 88-339 and 88-353; will-serve letter required,
+mo-kansas-city-dc-use-tables,special use permit,DX Downtown Mixed,data center use; standards 88-339 and 88-353; will-serve letter required,
+mo-kansas-city-dc-use-tables,prohibited,"O, B1, B2, B3, DR",use table shows no permission for data center in these districts,
+mo-kansas-city-dc-use-tables,permitted use,"M1, M2, M3, M4","data center is P in Table 140-1; will-serve letter and 88-339/88-353 standards apply; over 500,000 sq ft is large format use",
+ia-dallas-co-i1-data-center,permitted use,I-1 Light Industrial,listed as example of Infrastructure and Communications Uses; bulk and adjacency limits in 45.19A apply,
+ia-dallas-co-i1-data-center,permitted use,I-2 Heavy Industrial,I-2 permits any use permitted in I-1,

@@ -66,14 +66,23 @@ point-in-time snapshot into a dated record of amendments and moratoria.
 
 Direction 1 for the review-time estimate and the accuracy scores. Feeds directions 2, 4 and 9.
 
-## Status, 2026-11-29
+## Status, 2026-11-30: every item checked
 
-Built; see [ordinance-depth.md](../ordinance-depth.md).
+Built; method in [ordinance-depth.md](../ordinance-depth.md).
 
-- Target list frozen: 272 jurisdictions. 16 of 272 have a reviewed data-center pathway table; 33 of 272 have a table or a recorded reason none applies. Status counts: blocked 22, no_dc_provision_found 7, no_zoning_authority 10, not_reviewed 195, partial 15, pathway_table 16, pending_only 7.
-- Specificity audit: every published row labeled data-center specific has the defining term in or near its quote, on its cited page, or (2 rows) elsewhere in the instrument; none fails.
-- Pathways: `trigger` column and `silent` value added; changes accepted through a logged review.
-- Editions: adopted, effective, expires, ordinance number and supersedes exported for every rule, `unknown` when not established.
-- Moratorium register: 24 measures, 31 actions (20 matched to archived text from signed or issuer-reported instruments; 2 drafts held), 10 with a verified start and end. 5 cover a class broader than data centers.
-- Source-change review items with passage diffs, a pending-change queue (28 items) and a manual-capture tool.
-- Not done: the viewer "amended since" filter and moratorium timeline; most Texas, California and Georgia city codes are blocked by their publishers and need manual capture.
+| Plan item | Status |
+|---|---|
+| Hotspot target list | Done: 272 targets frozen with cutoff 2026-11-29 |
+| Pathway table per target | In progress: 20 of 272 have a table; 51 of 272 have a table or a recorded reason none applies; 48 blocked by code publishers; 150 not yet reviewed |
+| `silent` value and `trigger` column | Done, with logged review of every pathway change |
+| Dated editions with explicit `unknown` | Done for every rule; supersedes links remain rare (0) |
+| Moratorium register | Done: 24 measures, 31 actions, 20 matched to archived text, 10 with verified start and end |
+| Policy tracker cross-reference | Done: 19 measures linked, 3 date differences flagged, 298 enacted tracker moratoria listed as leads (13 in targets) |
+| Amendment redlines | Done as review items with passage diffs and both retrieval dates, shown on the static moratorium page |
+| Pending-change queue | Done: 31 items, never published as law |
+| Manual capture | Done (tool); no captures made yet. Prince William, Kansas City and most Texas, California and Georgia codes need one |
+| "Amended since" filter | Done in the ordinance view ("Adopted or effective since") |
+| Moratorium timeline | Done as a static page linked from the published atlas, not inside the interactive map |
+| Data-center specificity | Done: build-time audit; no specific label without the defining term |
+| Review-time estimate | Done: [research ledger](../../data/research_ledger.json), about 0.5 to 1 agent-minute per target |
+

@@ -20,7 +20,7 @@ reviewed_local_register_rows,reviewed_local_permit_keys,all_permit_keys_at_locat
 0,0,2,1,0,1,,,NJ,Reported county,Hudson County,34017,14,0,20,7,,https://dspace.njstatelib.org/server/api/core/bitstreams/be5629b1-3bef-4d71-80b4-2a6b559dddc7/content#page=10,,,,,0,Identify issuing office and obtain an official register link
 0,0,1,0,0,1,,,NJ,place,Secaucus town,3466570,11,0,12,0,,https://dspace.njstatelib.org/server/api/core/bitstreams/be5629b1-3bef-4d71-80b4-2a6b559dddc7/content#page=10,,,,,0,Identify issuing office and obtain an official register link
 0,0,0,0,0,0,,,NJ,cousubs,Piscataway township,3402359010,10,0,0,0,,,https://www.piscatawaynj.org,https://www.ecode360.com/PI0646,General Code,0536eb905d48f6656e7cc477954228fc5f7a2ded30b51587e44d8fe6e9ad4801,2,Check local permit and hearing register
-0,0,8,0,0,8,,,OR,Reported county,Morrow County,41049,38,0,20,1,,https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77ANM2026List.gzip,,,,,0,Identify issuing office and obtain an official register link
+0,0,8,0,0,8,,,OR,Reported county,Morrow County,41049,38,3,20,1,https://www.morrowcountyor.gov/sites/default/files/fileattachments/planning/page/8881/3.076_ali_rev4.pdf,https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77ANM2026List.gzip,,,,,0,Identify issuing office and obtain an official register link
 0,0,0,0,0,0,,,OR,place,Hillsboro city,4134100,33,1,11,1,https://engage.hillsboro-oregon.gov/data-centers,https://usace.contentdm.oclc.org/digital/api/collection/p16021coll15/id/8406/download,,,,,0,Identify issuing office and obtain an official register link
 0,0,0,0,0,0,,,NC,place,Durham city,3719000,5,0,0,0,,,,,,,0,Identify issuing office and obtain an official register link
 0,0,11,0,10,1,,,MN,Reported county,Hennepin County,27053,6,0,20,9,,https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/CCS_Permits/FeatureServer/0/query?where=permitNumber%3D%27BLDG1181293%27&outFields=permitNumber%2CpermitType%2CworkType%2Cstatus%2Cmilestone%2Ccomments%2CissueDate%2CcompleteDate&returnGeometry=false&f=pjson,,,,,0,Identify issuing office and obtain an official register link
@@ -52,7 +52,7 @@ reviewed_local_register_rows,reviewed_local_permit_keys,all_permit_keys_at_locat
 0,0,0,0,0,0,,,KY,place,Florence city,2127982,1,0,0,0,,,,,,,0,Identify issuing office and obtain an official register link
 0,0,0,0,0,0,,,KY,place,Madisonville city,2149368,1,0,0,0,,,,,,,0,Identify issuing office and obtain an official register link
 0,0,0,0,0,0,,,KY,place,Paducah city,2158836,1,0,0,0,,,,,,,0,Identify issuing office and obtain an official register link
-0,0,1,0,0,1,,,ND,Reported county,Dickey County,38021,10,0,8,1,,https://deq.nd.gov/aq/Notices/AppliedDigital/DRAFT_ACP18338v1_0AQEA.pdf#page=2,,,,,0,Identify issuing office and obtain an official register link
+0,0,1,0,0,1,,,ND,Reported county,Dickey County,38021,10,4,8,1,https://dickeynd.com/ufile/quicklinks/ql_6a60d1e50d53f_2026_zoning_ordinance.pdf,https://deq.nd.gov/aq/Notices/AppliedDigital/DRAFT_ACP18338v1_0AQEA.pdf#page=2,,,,,0,Identify issuing office and obtain an official register link
 0,0,0,0,0,0,,,ND,place,Harwood city,3835940,1,0,0,0,,,,,,,0,Identify issuing office and obtain an official register link
 0,0,0,0,0,0,,,ND,cousubs,Ellendale township,3802123260,10,0,0,0,,,,,,,0,Identify issuing office and obtain an official register link
 0,0,0,0,0,0,,,KS,place,Lenexa city,2039350,3,0,0,0,,,,,,,0,Identify issuing office and obtain an official register link

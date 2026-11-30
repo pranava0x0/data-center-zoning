@@ -33,12 +33,12 @@ Every telecom requirement carries `scope_class` and a `scope_check` that the col
   (with the term also in `scope_basis`), or within 1,500 characters of the quote. Otherwise the build fails.
 - `general` fails if its quote names data centers or large loads.
 
-As of this release, 180 requirements (174 published, 6 held):
+As of this release, 204 requirements (197 published, 7 held):
 
 | Scope | Count | Records |
 |---|---|---|
-| General | 174 | State ROW statutes and agency rules (Virginia, Ohio R.C. 4939, 5515, 5547 and 5571, Texas Local Gov't Code ch. 283 and 284), small cell law, local ROW codes, permit pages and forms in 44 Virginia cities and towns, and in OH and TX |
-| Data-center specific | 6 | Mesquite Ord. 5259 (two telecom capacity provisions in its data center CUP section), Hanover's two filed data center proffers (held: not adopted), Virginia's data center sales tax exemption naming routers and connections, Oregon's pause on data-center ROW and easement requests on state land |
+| General | 198 | State ROW statutes and agency rules (Virginia, Ohio R.C. 4939, 5515, 5547 and 5571, Texas Local Gov't Code ch. 283 and 284), small cell law, local ROW codes, permit pages and forms in 52 Virginia authorities, and in OH and TX. Five are held: Colonial Heights' unsigned Verizon franchise draft and Bluefield's pending Point Broadband franchise (four terms) |
+| Data-center specific | 6 | Mesquite Ord. 5259 (two telecom capacity provisions in its data center CUP section), Hanover's two filed data center proffers (held: Mountain Road was reported denied in May 2026; Iron Horse has only a Planning Commission recommendation), Virginia's data center sales tax exemption naming routers and connections, Oregon's pause on data-center ROW and easement requests on state land |
 | Large-load specific | 0 | None found |
 
 The finding: right-of-way and fiber rules are general. They regulate the provider and the work, not the
@@ -62,17 +62,51 @@ fiber-optic right-of-way applications; no ODOT record is archived, so no permit 
 
 ## Not done
 
-- Virginia source review: 10 verified, 34 partial, 14 blocked and 265 not reviewed of 323 roster entries. Of the
-  88 authorities that maintain their own streets (85 cities and towns, Arlington, Henrico, VDOT), 41 have a
-  verified or partial review (`street_authorities` in the coverage summary). Partial means a permit page or form
-  was read, not the full code: Municode, American Legal and eCode360 refused automated retrieval for every city
-  and town. Roanoke, Hampton, Fredericksburg, Lexington, Staunton, Waynesboro, Leesburg, Herndon, Dumfries and
-  others are blocked; 8 cities and 25 towns were not reached. Road maintenance is a separate, complete finding.
+- Virginia source review: 10 verified, 42 partial, 17 blocked and 254 not reviewed of 323 roster entries. Of the
+  88 authorities that maintain their own streets, 49 have a verified or partial review (`street_authorities`).
+  Partial means a permit page or form was read, not the full code: Municode, American Legal and eCode360 refused
+  automated retrieval for every city and town. Road maintenance is a separate, complete finding.
 - Ohio and Texas have 14 and 15 authorities with a verified or partial source review (state statutes, ODOT or
   TxDOT guidance, county and township road law, and the larger data center cities), but no government roster
   denominator yet, so no coverage percentage is stated. American Legal, ecode360 and several city sites refused
   retrieval (Canton, Cleveland's code, Johnstown, Garland and the Dallas, Fort Worth and Houston codes).
-- Texas ch. 283 and 284 are recorded from the enrolled bills because the statutes site renders only with
-  JavaScript; later amendments are not reconciled. TxDOT rests on district guidance, since 43 TAC ch. 21 could not
+- Texas ch. 284's four network node rows were checked against the current code text, rendered in a browser
+  because the statutes site needs JavaScript; none of the four sections has been amended since 2017, so they are
+  now published. Other ch. 283 and 284 rows still rest on the enrolled bills. TxDOT rests on district guidance, since 43 TAC ch. 21 could not
   be archived.
 - No telecom audit scores (direction 1 method).
+
+## Feature dictionary
+
+[`data/telecom/feature_dictionary.json`](../data/telecom/feature_dictionary.json) defines 16 features (permit
+required, permit fee, right-of-way use fee, bond, insurance, restoration, depth of cover, traffic control, decision
+time, dig once, pole attachment, franchise, notice, small cell limits, state authority framework, and data center
+condition). Every requirement gets one feature by a keyword rule on its title and summary. A value, unit and
+comparator are set only when the quote itself states the number (for example Purcellville's $1.05 per access line
+or an 18-inch minimum cover); every other row is `qualitative`. One-time application fees are kept apart from
+recurring right-of-way use fees.
+
+## Map
+
+In the telecom view of Virginia, localities that maintain their own streets (cities, and Arlington and Henrico)
+have a heavy outline and localities with no source review a dashed one; each locality's tooltip and selected-locality note say who maintains its streets and the review status.
+
+## Accuracy audit
+
+[`data/telecom/audit/`](../data/telecom/audit/) holds a stratified audit of 30 Virginia authorities (seed 20261130;
+3 state issuers, 4 counties, 15 cities, 8 towns), one published requirement each, re-checked against the archived
+source by a separate agent that did not write the records:
+
+| Check | Pass |
+|---|---|
+| Quote appears verbatim | 30 of 30 |
+| Locator points to the passage | 29 of 30 |
+| Summary and brief claim no more than the source | 23 of 30 |
+| General vs data-center scope | 30 of 30 |
+| Document status | 29 of 30 |
+
+22 of 30 passed every check. The failures were overstated summaries (a "may be required" read as required, a
+bid solicitation read as a standing rule, a draft franchise read as guidance), one wrong locator and one wrong
+document status. All eight were corrected in this release, and the draft franchise is now held. The weak point is
+the prose written around a correct quote, not the quote or the scope label. The sample was drawn before the
+last Virginia batch, so those rows are not in it.

@@ -66,11 +66,13 @@ function telecomCard(r){
  if(r.row_kind==='instrument'){const events=T.events.filter(e=>e.instrument_id===r.id);if(events.length){const list=el('ol');for(const e of events.sort((a,b)=>a.date.localeCompare(b.date))){const li=el('li');li.append(e.date+' · '+e.action+' ',extLink('Source',e.url));list.append(li)}const dd=el('dd');dd.append(list);dl.append(el('dt','Dated actions'),dd)}}
  p.append(d);return p;
 }
+const ROAD_NOTES={locality_maintained:'maintains its own streets; its street permit applies, plus VDOT on any state route',county_maintained:'maintains its own roads; the county permit applies, plus VDOT on interstate and primary routes',vdot_presumed:'is not on the state payment lists for locally maintained streets, so VDOT presumably maintains its public roads (inferred)'};
+function telecomRoadNote(j){const r=(T.road_maintenance||{})[j];return r?' Streets: '+r[1]+' '+ROAD_NOTES[r[0]]+' (FY 2026 CTB maintenance payments). Maintenance is not ownership, easement or franchise. Source review: '+r[2]+'.':''}
 function telecomUpdate(st,j,q){
  const kind=$('telecomKind').value;visible=telecomScope(telecomRows(kind),st,j).filter(r=>q.every(w=>JSON.stringify(r).toLowerCase().includes(w)));
  const dc=visible.filter(r=>r.scope_class==='data_center_specific').length,held=T.provisions.filter(p=>p.publication_status==='held').length;
  $('overview').replaceChildren(el('p',visible.length+' '+(kind?nice(kind)+' records':'requirements, instruments and dated actions')+' ('+dc+' data-center-specific, '+(visible.length-dc)+' general fiber & telecom). Applications and easement votes do not count as issued permits.'));
- $('context').hidden=false;$('context').replaceChildren(el('p','Data center connectivity records name data centers; some concern network equipment without naming fiber. General records cover the providers and work stated in each source. '+held+' research holds, including unadopted proffers and unverified historical text, are separate in Downloads.'));
+ $('context').hidden=false;$('context').replaceChildren(el('p','Data center connectivity records name data centers; some concern network equipment without naming fiber. General records cover the providers and work stated in each source. '+held+' research holds, including unadopted proffers and unverified historical text, are separate in Downloads.'+telecomRoadNote(j)));
  render();
 }
 function telecomCoverage(){

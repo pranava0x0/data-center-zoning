@@ -119,6 +119,44 @@ def load_register(rules):
     return data.get('as_of'), measures, actions
 
 
+def place_key(state, name, kind=None):
+    """(state, kind, base name). Kind keeps a county, township or state record from matching a city of the same name."""
+    head = name.split('(')[0].lower()
+    if not kind:
+        kind = 'state' if '(state' in name.lower() else 'county' if 'county' in head or 'parish' in head else 'township' if 'township' in head else 'municipal'
+    kind = {'city': 'municipal', 'town': 'municipal', 'village': 'municipal', 'borough': 'municipal', 'parish': 'county'}.get(kind, kind)
+    n = re.sub(r'\b(?:city|town|township|village|county|parish|borough|of|metropolitan|government|and|the|state)\b', ' ', head)
+    return state, kind, ' '.join(re.sub(r'[^a-z ]', ' ', n).split())
+
+
+def tracker_crosswalk(measures, targets):
+    """Match register measures to the companion policy tracker by state and jurisdiction name.
+
+    The tracker is a reference and a lead list, never evidence: a date disagreement is flagged for review, and
+    tracker moratoria with no register entry are listed as research leads."""
+    t = c.read(D / 'tracker_moratoria.json', {'records': []})
+    link = t.get('deep_link', '')
+    by_place = defaultdict(list)
+    for r in t['records']:
+        by_place[place_key(r.get('state_code', 'US'), r['jurisdiction'], r.get('jurisdiction_type'))].append(r)
+    matched = set()
+    for m in measures:
+        hits = by_place.get(place_key(m['state'], m['jurisdiction']), [])
+        matched |= {h['id'] for h in hits}
+        m['tracker_ids'] = [h['id'] for h in hits]
+        m['tracker_links'] = [link.format(id=h['id']) for h in hits]
+        dates = {h.get('enacted_date') for h in hits if h.get('enacted_date')}
+        m['tracker_date_check'] = ('no tracker record' if not hits else 'no tracker date' if not dates or m['start'] == UNKNOWN
+                                   else 'agrees' if m['start'] in dates else 'differs: register ' + m['start'] + ', tracker ' + ', '.join(sorted(dates)))
+    target_keys = {place_key(x['state'], x['name'], {'place': 'municipal'}.get(x['layer'], x['layer'])) for x in targets}
+    leads = [dict(tracker_id=r['id'], state=r.get('state_code', 'US'), jurisdiction=r['jurisdiction'], status=r['status'], enacted_date=r.get('enacted_date'),
+                  in_target_list=place_key(r.get('state_code', 'US'), r['jurisdiction'], r.get('jurisdiction_type')) in target_keys, tracker_link=link.format(id=r['id']), tracker_source_url=r.get('source_url'))
+             for r in t['records'] if r['id'] not in matched and r['status'] == 'enacted']
+    leads.sort(key=lambda x: (not x['in_target_list'], x['state'], x['jurisdiction']))
+    return dict(source=t.get('source'), generated_at=t.get('generated_at'), source_sha256=t.get('source_sha256'), records=len(t['records']),
+                matched_measures=sum(bool(m['tracker_ids']) for m in measures), leads=leads)
+
+
 def target_coverage(rules, dispositions):
     targets = read_csv(D / 'targets.csv')
     by_geoid = defaultdict(list)
@@ -149,6 +187,13 @@ def target_coverage(rules, dispositions):
 def review_queue(rules):
     """Published or formerly published rules whose source bytes differ from the pinned bytes, with a passage diff."""
     pins = c.read(R / 'data/review_pins.json', {})
+    seen = {}
+    history = c.OUT / 'fetch_history.jsonl'
+    if history.exists():
+        for line in history.read_text().splitlines():
+            h = json.loads(line)
+            if h.get('sha256'):
+                seen.setdefault(h['sha256'], h.get('fetched_at'))
     items = []
     for r in rules:
         pin = pins.get(r['id'])
@@ -157,7 +202,7 @@ def review_queue(rules):
         if r['check'] not in ('changed_since_review', 'passage_not_matched') or not pin or not r.get('sha256') or pin['sha256'] == r['sha256']:
             continue
         old, new = c.CACHE / (pin['sha256'] + '.txt'), c.CACHE / (r['sha256'] + '.txt')
-        item = dict(rule_id=r['id'], url=r['url'], pinned_sha256=pin['sha256'], current_sha256=r['sha256'], fetched_at=r.get('fetched_at'))
+        item = dict(rule_id=r['id'], url=r['url'], pinned_sha256=pin['sha256'], current_sha256=r['sha256'], pinned_fetched_at=seen.get(pin['sha256']), fetched_at=r.get('fetched_at'))
         if old.exists() and new.exists():
             a, b = c.norm(old.read_text()), c.norm(new.read_text())
             q = c.norm(r['evidence'])
@@ -183,6 +228,7 @@ def main():
     ed = editions(rules, measures, links)
     dispositions = {d['target_id']: d for d in c.read(D / 'target_reviews.json', [])}
     cov = target_coverage(rules, dispositions)
+    tracker = tracker_crosswalk(measures, read_csv(D / 'targets.csv'))
     pending = c.read(D / 'pending.json', [])
     for p in pending:
         if p.get('status') == 'adopted' or not p.get('url') or p.get('stage') not in ('draft', 'hearing scheduled', 'agenda item', 'introduced', 'planning commission recommendation', 'tabled'):
@@ -194,6 +240,7 @@ def main():
     write_csv(O / 'moratorium_actions.csv', actions)
     if pending:
         write_csv(O / 'pending_changes.csv', pending)
+    write_csv(O / 'tracker_moratorium_leads.csv', tracker['leads'])
     dated = lambda k: sum(e[k] != UNKNOWN for e in ed if e['published'])
     status = Counter(t['status'] for t in cov)
     done = sum(t['status'] in ('pathway_table', 'no_dc_provision_found', 'no_zoning_authority') for t in cov)
@@ -205,10 +252,13 @@ def main():
         editions=dict(published=sum(e['published'] for e in ed), adopted=dated('adopted'), effective=dated('effective'), expires=dated('expires'), ordinance_no=dated('ordinance_no'), supersedes=dated('supersedes')),
         moratoria=dict(as_of=as_of, measures=len(measures), complete=sum(m['complete'] for m in measures), actions=len(actions),
                        verified_actions=sum(a['check'] == 'source_match' for a in actions), dc_specific=dict(Counter(str(m['dc_specific']) for m in measures))),
-        pending=len(pending), review_queue=len(queue))
+        pending=len(pending), review_queue=len(queue),
+        tracker=dict(records=tracker['records'], matched_measures=tracker['matched_measures'], enacted_leads=len(tracker['leads']),
+                     leads_in_targets=sum(l['in_target_list'] for l in tracker['leads']),
+                     date_checks=dict(Counter(m['tracker_date_check'].split(':')[0] for m in measures))))
     c.dump(O / 'summary.json', summary)
     c.dump(O / 'review_queue.json', queue)
-    c.dump(O / 'moratoria.json', dict(as_of=as_of, measures=measures, actions=actions))
+    c.dump(O / 'moratoria.json', dict(as_of=as_of, measures=measures, actions=actions, tracker=dict((k, v) for k, v in tracker.items() if k != 'leads')))
     print(summary['targets']['statement'])
     print('editions (published rows with a value):', summary['editions'])
     print('moratoria:', summary['moratoria'], '| pending', len(pending), '| review queue', len(queue))
