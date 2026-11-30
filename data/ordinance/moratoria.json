@@ -5,6 +5,7 @@
       "measure_id": "tn-nashville-dc-moratorium",
       "state": "TN",
       "jurisdiction": "Metropolitan Nashville and Davidson County",
+      "tracker_ids": [],
       "rule_ids": [
         "tn-nashville-pause"
       ],
@@ -47,6 +48,9 @@
       "measure_id": "wa-seattle-dc-moratorium",
       "state": "WA",
       "jurisdiction": "Seattle",
+      "tracker_ids": [
+        "seattle-city-2026-06"
+      ],
       "rule_ids": [
         "wa-seattle-moratorium",
         "wa-seattle-expansion"
@@ -77,6 +81,7 @@
       "measure_id": "ky-louisville-jefferson-dc-moratorium",
       "state": "KY",
       "jurisdiction": "Louisville/Jefferson County Metro",
+      "tracker_ids": [],
       "rule_ids": [
         "ky-louisville-pause",
         "ky-louisville-reuse"
@@ -107,6 +112,10 @@
       "measure_id": "ny-state-eo62-dc-moratorium",
       "state": "NY",
       "jurisdiction": "New York (State)",
+      "tracker_ids": [
+        "ny-state-2026-06",
+        "ny-state-eo62-2026-07"
+      ],
       "rule_ids": [
         "ny-state-eo62"
       ],
@@ -136,6 +145,9 @@
       "measure_id": "ny-oneonta-dc-moratorium",
       "state": "NY",
       "jurisdiction": "Oneonta (Town, Otsego County)",
+      "tracker_ids": [
+        "oneonta-ny-2026-05"
+      ],
       "rule_ids": [
         "ny-oneonta-pause",
         "ny-oneonta-existing"
@@ -166,6 +178,9 @@
       "measure_id": "in-wabash-county-dc-moratorium",
       "state": "IN",
       "jurisdiction": "Wabash County",
+      "tracker_ids": [
+        "wabash-county-in-2026-08"
+      ],
       "rule_ids": [
         "in-wabash-pause"
       ],
@@ -195,6 +210,9 @@
       "measure_id": "in-boone-county-dc-moratorium",
       "state": "IN",
       "jurisdiction": "Boone County",
+      "tracker_ids": [
+        "boone-county-in-2026-06"
+      ],
       "rule_ids": [
         "in-boone-pause"
       ],
@@ -224,6 +242,9 @@
       "measure_id": "or-hillsboro-dc-bess-moratorium",
       "state": "OR",
       "jurisdiction": "Hillsboro",
+      "tracker_ids": [
+        "hillsboro-or-2026-07"
+      ],
       "rule_ids": [
         "or-hillsboro-west-interim"
       ],
@@ -253,6 +274,9 @@
       "measure_id": "nc-charlotte-telecom-data-storage-moratorium",
       "state": "NC",
       "jurisdiction": "Charlotte",
+      "tracker_ids": [
+        "charlotte-city-2026-06"
+      ],
       "rule_ids": [
         "nc-charlotte-pause",
         "nc-charlotte-internal"
@@ -296,6 +320,9 @@
       "measure_id": "mn-eagan-dc-interim-ordinance",
       "state": "MN",
       "jurisdiction": "Eagan",
+      "tracker_ids": [
+        "eagan-city-2026-02"
+      ],
       "rule_ids": [
         "mn-eagan-pause",
         "mn-eagan-building"
@@ -326,6 +353,9 @@
       "measure_id": "mi-rochester-hills-dc-moratorium",
       "state": "MI",
       "jurisdiction": "Rochester Hills",
+      "tracker_ids": [
+        "rochester-hills-mi-2026-08"
+      ],
       "rule_ids": [
         "mi-rochester-pause"
       ],
@@ -368,6 +398,9 @@
       "measure_id": "wi-madison-dc-telecom-center-moratorium",
       "state": "WI",
       "jurisdiction": "Madison",
+      "tracker_ids": [
+        "madison-city-2026-01"
+      ],
       "rule_ids": [
         "wi-madison-moratorium"
       ],
@@ -397,6 +430,9 @@
       "measure_id": "ok-tulsa-dc-moratorium",
       "state": "OK",
       "jurisdiction": "Tulsa",
+      "tracker_ids": [
+        "tulsa-city-2026-03"
+      ],
       "rule_ids": [
         "ok-tulsa-pause",
         "ok-tulsa-classification"
@@ -427,6 +463,9 @@
       "measure_id": "tx-tceq-dc-permit-pause",
       "state": "TX",
       "jurisdiction": "Texas (State, TCEQ)",
+      "tracker_ids": [
+        "texas-state-2026-08"
+      ],
       "rule_ids": [
         "tx-tceq-pause"
       ],
@@ -469,6 +508,9 @@
       "measure_id": "mt-missoula-county-dc-interim-zoning",
       "state": "MT",
       "jurisdiction": "Missoula County",
+      "tracker_ids": [
+        "missoula-county-mt-2026-07"
+      ],
       "rule_ids": [
         "mt-missoula-county-pause"
       ],
@@ -498,6 +540,7 @@
       "measure_id": "va-chesapeake-dc-application-pause",
       "state": "VA",
       "jurisdiction": "Chesapeake",
+      "tracker_ids": [],
       "rule_ids": [
         "va-ches-cup"
       ],
@@ -527,6 +570,7 @@
       "measure_id": "oh-ohio-township-clermont-dc-moratorium",
       "state": "OH",
       "jurisdiction": "Ohio Township (Clermont County)",
+      "tracker_ids": [],
       "rule_ids": [
         "oh-clermont-ohio-twp-pause"
       ],
@@ -556,6 +600,9 @@
       "measure_id": "id-bannock-county-dc-moratorium",
       "state": "ID",
       "jurisdiction": "Bannock County",
+      "tracker_ids": [
+        "bannock-county-id-2026-07"
+      ],
       "rule_ids": [
         "id-bannock-pause",
         "id-bannock-existing"
@@ -586,6 +633,9 @@
       "measure_id": "ks-sedgwick-county-dc-interim-control",
       "state": "KS",
       "jurisdiction": "Sedgwick County",
+      "tracker_ids": [
+        "sedgwick-county-ks-2026-09"
+      ],
       "rule_ids": [
         "ks-sedgwick-extension"
       ],
@@ -654,6 +704,9 @@
       "measure_id": "ny-orangetown-bess-data-storage-moratorium",
       "state": "NY",
       "jurisdiction": "Orangetown (Town, Rockland County)",
+      "tracker_ids": [
+        "orangetown-ny-2026-08"
+      ],
       "rule_ids": [
         "ny-orangetown-pause"
       ],
@@ -683,6 +736,7 @@
       "measure_id": "ia-dubuque-hyperscale-dc-moratorium",
       "state": "IA",
       "jurisdiction": "Dubuque",
+      "tracker_ids": [],
       "rule_ids": [
         "ia-dubuque-hyperscale"
       ],
@@ -712,6 +766,9 @@
       "measure_id": "nm-santa-fe-county-dc-moratorium",
       "state": "NM",
       "jurisdiction": "Santa Fe County",
+      "tracker_ids": [
+        "santa-fe-county-nm-2026-07"
+      ],
       "rule_ids": [
         "nm-santa-fe-moratorium",
         "nm-santafe-moratorium",
@@ -744,6 +801,9 @@
       "measure_id": "nh-nottingham-dc-moratorium",
       "state": "NH",
       "jurisdiction": "Nottingham",
+      "tracker_ids": [
+        "nottingham-nh-2026-09"
+      ],
       "rule_ids": [
         "nh-nottingham-west-moratorium"
       ],
@@ -773,6 +833,9 @@
       "measure_id": "nv-reno-dc-moratorium",
       "state": "NV",
       "jurisdiction": "Reno",
+      "tracker_ids": [
+        "reno-city-2026-05"
+      ],
       "rule_ids": [
         "nv-reno-pause",
         "nv-reno-cup"

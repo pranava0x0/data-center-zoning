@@ -69,11 +69,11 @@ def moratorium_page(rules):
         else:
             bar = '<span class="mnote">start or end not verified</span>'
         scope = {True: 'data centers', 'broader': 'broader class', False: 'not data-center specific'}[m['dc_specific']]
-        rows.append('<tr><td>' + html.escape(m['jurisdiction'] + ', ' + m['state']) + '</td><td>' + html.escape(m['start']) + '</td><td>' + html.escape(m['end']) + '</td><td>' + str(m['extensions']) + '</td><td>' + scope + '</td><td>' + html.escape(m['status']) + '</td><td class="mtrack">' + bar + '</td><td>' + (' '.join('<a href="' + html.escape(u, quote=True) + '">record</a>' for u in m.get('tracker_links', [])) or 'none') + ('' if m.get('tracker_date_check', '').startswith(('agrees', 'no ')) else '<br><span class="mnote">' + html.escape(m['tracker_date_check']) + '</span>') + '</td></tr>')
+        rows.append('<tr><td>' + html.escape(m['jurisdiction'] + ', ' + m['state']) + '</td><td>' + html.escape(m['start']) + '</td><td>' + html.escape(m['end']) + '</td><td>' + str(m['extensions']) + '</td><td>' + scope + '</td><td>' + html.escape(m['status']) + '</td><td class="mtrack">' + bar + '</td><td>' + (' '.join('<a href="' + html.escape(u, quote=True) + '">record</a>' for u in m.get('tracker_links', [])) or 'none') + '</td></tr>')
     recent = sorted((r for r in rules if r['check'] in ('snapshot_match', 'visual_source_check') and (r.get('adopted') or r.get('effective'))), key=lambda r: max(r.get('adopted') or '', r.get('effective') or ''), reverse=True)[:40]
     changes = ''.join('<li>' + html.escape(max(r.get('adopted') or '', r.get('effective') or '')) + ' · ' + html.escape(r['jurisdiction'] + ', ' + r['state']) + ': <a href="records.html#' + html.escape(r['id'], quote=True) + '">' + html.escape(r.get('card_title') or r['topic']) + '</a></li>' for r in recent)
     style = '<style>.mtrack{min-width:12rem}.mbar{display:block;height:.6rem;background:currentColor;opacity:.55;border-radius:2px}.mnote{font-size:.8rem}</style>'
-    return (style + f'<p>As of {reg["as_of"]}. Start is the verified adoption date; end is the latest verified stated end, or "open as of" the register date. An action whose quote does not match its archived source is held and does not set a date. Timeline runs {lo} to {hi}. The <a href="https://pranava0x0.github.io/datacenterpolicytracker/#moratoriums">Data Center Policy Tracker</a> column links the companion tracker’s record for quick reference; it is a cross-check, not the cited source, and a date difference is shown for review rather than resolved. Tracker moratoria not yet in this register are in ordinance-tracker-moratorium-leads.csv.</p>'
+    return (style + f'<p>As of {reg["as_of"]}. Start is the verified adoption date; end is the latest verified stated end, or "open as of" the register date. An action whose quote does not match its archived source is held and does not set a date. Timeline runs {lo} to {hi}. The <a href="https://pranava0x0.github.io/datacenterpolicytracker/#moratoriums">Data Center Policy Tracker</a> column links the companion tracker’s record for quick reference; it is a cross-reference, not the cited source.</p>'
             '<table><thead><tr><th>Jurisdiction</th><th>Start</th><th>End</th><th>Extensions</th><th>Covers</th><th>Status</th><th>Timeline</th><th>Policy tracker</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table>'
             + review_section() +
             '<h2>Most recently adopted or effective rules</h2><p>Published rules with a recorded adoption or effective date; most rules have neither (see ordinance-editions.csv).</p><ul>' + changes + '</ul>')
@@ -99,7 +99,6 @@ def build():
     copied.update({'telecom-' + n + '.csv': 'output/telecom/' + n + '.csv' for n in ('provisions', 'published', 'held', 'instruments', 'events', 'locations', 'coverage', 'authority_coverage', 'row_control')})
     copied.update({'ordinance-' + n.replace('_', '-'): 'output/ordinance/' + n for n in ('editions.csv', 'target_coverage.csv', 'moratoria.csv', 'moratorium_actions.csv')})
     copied['ordinance-scope-audit.json'] = 'output/scope_audit.json'
-    copied['ordinance-tracker-moratorium-leads.csv'] = 'output/ordinance/tracker_moratorium_leads.csv'
     for name, source in copied.items():
         shutil.copyfile(R / source, downloads / name)
     with (R / 'output/priority_localities.csv').open() as f:

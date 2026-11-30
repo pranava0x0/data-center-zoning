@@ -92,20 +92,11 @@ Reviewing that diff and re-pinning is a separate, logged decision.
 
 ## Cross-reference: Data Center Policy Tracker
 
-[`data/ordinance/tracker_moratoria.json`](../data/ordinance/tracker_moratoria.json) is a pinned snapshot (with its
-SHA-256 and generation time) of the moratorium records in the companion
-[Data Center Policy Tracker](https://pranava0x0.github.io/datacenterpolicytracker/#moratoriums). It is a quick
-reference and lead list, not evidence:
-
-- Each register measure is matched by state, jurisdiction kind (state, county, township, municipality) and name.
-  Matched measures and their ordinance rules carry deep links such as
-  `https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/<id>`, shown on rule cards and the moratorium
-  page.
-- `tracker_date_check` compares the register's verified start with the tracker's enacted date. A difference is
-  shown for review and never overwrites the register.
-- Enacted tracker moratoria with no register entry are exported as
-  [`tracker_moratorium_leads.csv`](../output/ordinance/tracker_moratorium_leads.csv), with a flag for those in the
-  target list. They are the next research queue.
+Each register measure may list `tracker_ids`: record ids in the companion
+[Data Center Policy Tracker](https://pranava0x0.github.io/datacenterpolicytracker/#moratoriums). The build turns
+them into deep links such as `https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/<id>`, shown on rule
+cards and the moratorium page. The tracker is a quick reference, not evidence: no copy of it is kept in this repo,
+and the register's dates come only from the archived government sources.
 
 ## Viewing changes
 

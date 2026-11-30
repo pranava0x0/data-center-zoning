@@ -77,7 +77,7 @@ Built; method in [ordinance-depth.md](../ordinance-depth.md).
 | `silent` value and `trigger` column | Done, with logged review of every pathway change |
 | Dated editions with explicit `unknown` | Done for every rule; supersedes links remain rare (0) |
 | Moratorium register | Done: 24 measures, 31 actions, 20 matched to archived text, 10 with verified start and end |
-| Policy tracker cross-reference | Done: 19 measures linked, 3 date differences flagged, 298 enacted tracker moratoria listed as leads (13 in targets) |
+| Policy tracker cross-reference | Done: 19 of 24 measures link to their tracker record by stored id; no copy of the tracker is kept |
 | Amendment redlines | Done as review items with passage diffs and both retrieval dates, shown on the static moratorium page |
 | Pending-change queue | Done: 31 items, never published as law |
 | Manual capture | Done (tool); no captures made yet. Prince William, Kansas City and most Texas, California and Georgia codes need one |

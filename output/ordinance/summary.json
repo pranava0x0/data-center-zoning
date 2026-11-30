@@ -37,16 +37,5 @@
   },
   "pending": 31,
   "review_queue": 0,
-  "tracker": {
-    "records": 363,
-    "matched_measures": 19,
-    "enacted_leads": 298,
-    "leads_in_targets": 13,
-    "date_checks": {
-      "no tracker record": 5,
-      "no tracker date": 6,
-      "agrees": 10,
-      "differs": 3
-    }
-  }
+  "tracker_linked_measures": 19
 }

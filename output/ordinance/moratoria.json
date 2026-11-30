@@ -8,6 +8,7 @@
       "rule_ids": [
         "tn-nashville-pause"
       ],
+      "tracker_ids": [],
       "covered_use": "any development including a physical room, building, or facility primarily used for housing and operating computer systems and associated equipment",
       "dc_specific": true,
       "start": "unknown",
@@ -19,9 +20,7 @@
       "verified_actions": 0,
       "held_actions": 2,
       "complete": false,
-      "tracker_ids": [],
-      "tracker_links": [],
-      "tracker_date_check": "no tracker record"
+      "tracker_links": []
     },
     {
       "measure_id": "wa-seattle-dc-moratorium",
@@ -30,6 +29,9 @@
       "rule_ids": [
         "wa-seattle-moratorium",
         "wa-seattle-expansion"
+      ],
+      "tracker_ids": [
+        "seattle-city-2026-06"
       ],
       "covered_use": "used primarily for the housing, operation, or co-location of computer and networking equipment and the handling, storing, managing, processing, and backing up of digital data",
       "dc_specific": true,
@@ -42,13 +44,9 @@
       "verified_actions": 0,
       "held_actions": 1,
       "complete": false,
-      "tracker_ids": [
-        "seattle-city-2026-06"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/seattle-city-2026-06"
-      ],
-      "tracker_date_check": "no tracker date"
+      ]
     },
     {
       "measure_id": "ky-louisville-jefferson-dc-moratorium",
@@ -58,6 +56,7 @@
         "ky-louisville-pause",
         "ky-louisville-reuse"
       ],
+      "tracker_ids": [],
       "covered_use": "applications for rezoning, conditional use permits, and Plan Certain, Category 2B and 3 development plans that propose telecommunications hotels and/or data centers",
       "dc_specific": "broader",
       "start": "unknown",
@@ -69,9 +68,7 @@
       "verified_actions": 0,
       "held_actions": 1,
       "complete": false,
-      "tracker_ids": [],
-      "tracker_links": [],
-      "tracker_date_check": "no tracker record"
+      "tracker_links": []
     },
     {
       "measure_id": "ny-state-eo62-dc-moratorium",
@@ -79,6 +76,10 @@
       "jurisdiction": "New York (State)",
       "rule_ids": [
         "ny-state-eo62"
+      ],
+      "tracker_ids": [
+        "ny-state-2026-06",
+        "ny-state-eo62-2026-07"
       ],
       "covered_use": "used to house computer servers, associated components, or computing or telecommunications equipment for the storage, processing, distribution, and / or management of data",
       "dc_specific": true,
@@ -91,15 +92,10 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "ny-state-2026-06",
-        "ny-state-eo62-2026-07"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/ny-state-2026-06",
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/ny-state-eo62-2026-07"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "ny-oneonta-dc-moratorium",
@@ -108,6 +104,9 @@
       "rule_ids": [
         "ny-oneonta-pause",
         "ny-oneonta-existing"
+      ],
+      "tracker_ids": [
+        "oneonta-ny-2026-05"
       ],
       "covered_use": "A facility that is primarily used for the storage, management, processing, and transmission of digital data",
       "dc_specific": true,
@@ -120,13 +119,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": false,
-      "tracker_ids": [
-        "oneonta-ny-2026-05"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/oneonta-ny-2026-05"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "in-wabash-county-dc-moratorium",
@@ -134,6 +129,9 @@
       "jurisdiction": "Wabash County",
       "rule_ids": [
         "in-wabash-pause"
+      ],
+      "tracker_ids": [
+        "wabash-county-in-2026-08"
       ],
       "covered_use": "a structureused primarilyfor the storage,management, processing,and transmissionof digitaldata and thathouses computer or network equipment,systems,servers,appliances",
       "dc_specific": true,
@@ -146,13 +144,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "wabash-county-in-2026-08"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/wabash-county-in-2026-08"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "in-boone-county-dc-moratorium",
@@ -160,6 +154,9 @@
       "jurisdiction": "Boone County",
       "rule_ids": [
         "in-boone-pause"
+      ],
+      "tracker_ids": [
+        "boone-county-in-2026-06"
       ],
       "covered_use": "a physical facility that houses computing infrastructure, including servers, storage, networking equipment, and power systems, to store, process, and manage digital data",
       "dc_specific": true,
@@ -172,13 +169,9 @@
       "verified_actions": 0,
       "held_actions": 1,
       "complete": false,
-      "tracker_ids": [
-        "boone-county-in-2026-06"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/boone-county-in-2026-06"
-      ],
-      "tracker_date_check": "no tracker date"
+      ]
     },
     {
       "measure_id": "or-hillsboro-dc-bess-moratorium",
@@ -186,6 +179,9 @@
       "jurisdiction": "Hillsboro",
       "rule_ids": [
         "or-hillsboro-west-interim"
+      ],
+      "tracker_ids": [
+        "hillsboro-or-2026-07"
       ],
       "covered_use": "new applications for data center and Battery Energy Storage System (BESS) development",
       "dc_specific": "broader",
@@ -198,13 +194,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": false,
-      "tracker_ids": [
-        "hillsboro-or-2026-07"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/hillsboro-or-2026-07"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "nc-charlotte-telecom-data-storage-moratorium",
@@ -213,6 +205,9 @@
       "rule_ids": [
         "nc-charlotte-pause",
         "nc-charlotte-internal"
+      ],
+      "tracker_ids": [
+        "charlotte-city-2026-06"
       ],
       "covered_use": "a facility, accessed only by employees, that houses computers systems and associated components, related to the transmittal and receiving of information",
       "dc_specific": "broader",
@@ -225,13 +220,9 @@
       "verified_actions": 2,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "charlotte-city-2026-06"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/charlotte-city-2026-06"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "mn-eagan-dc-interim-ordinance",
@@ -240,6 +231,9 @@
       "rule_ids": [
         "mn-eagan-pause",
         "mn-eagan-building"
+      ],
+      "tracker_ids": [
+        "eagan-city-2026-02"
       ],
       "covered_use": "A facility or a complex of buildings and facilities used primarily for the storage, management, processing, and transmission of digital data",
       "dc_specific": true,
@@ -252,13 +246,9 @@
       "verified_actions": 0,
       "held_actions": 1,
       "complete": false,
-      "tracker_ids": [
-        "eagan-city-2026-02"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/eagan-city-2026-02"
-      ],
-      "tracker_date_check": "no tracker date"
+      ]
     },
     {
       "measure_id": "mi-rochester-hills-dc-moratorium",
@@ -266,6 +256,9 @@
       "jurisdiction": "Rochester Hills",
       "rule_ids": [
         "mi-rochester-pause"
+      ],
+      "tracker_ids": [
+        "rochester-hills-mi-2026-08"
       ],
       "covered_use": "the development, improvement, or alteration of any land parcel, lot, or premises for Data Centers within the City",
       "dc_specific": true,
@@ -278,13 +271,9 @@
       "verified_actions": 0,
       "held_actions": 2,
       "complete": false,
-      "tracker_ids": [
-        "rochester-hills-mi-2026-08"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/rochester-hills-mi-2026-08"
-      ],
-      "tracker_date_check": "no tracker date"
+      ]
     },
     {
       "measure_id": "wi-madison-dc-telecom-center-moratorium",
@@ -292,6 +281,9 @@
       "jurisdiction": "Madison",
       "rule_ids": [
         "wi-madison-moratorium"
+      ],
+      "tracker_ids": [
+        "madison-city-2026-01"
       ],
       "covered_use": "A facility whose primary and principal use is for the storage, management, processing, and transmission of digital data",
       "dc_specific": "broader",
@@ -304,13 +296,9 @@
       "verified_actions": 0,
       "held_actions": 1,
       "complete": false,
-      "tracker_ids": [
-        "madison-city-2026-01"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/madison-city-2026-01"
-      ],
-      "tracker_date_check": "no tracker date"
+      ]
     },
     {
       "measure_id": "ok-tulsa-dc-moratorium",
@@ -319,6 +307,9 @@
       "rule_ids": [
         "ok-tulsa-pause",
         "ok-tulsa-classification"
+      ],
+      "tracker_ids": [
+        "tulsa-city-2026-03"
       ],
       "covered_use": "a moratorium on new building permits for data centers in Tulsa",
       "dc_specific": true,
@@ -331,13 +322,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "tulsa-city-2026-03"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/tulsa-city-2026-03"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "tx-tceq-dc-permit-pause",
@@ -345,6 +332,9 @@
       "jurisdiction": "Texas (State, TCEQ)",
       "rule_ids": [
         "tx-tceq-pause"
+      ],
+      "tracker_ids": [
+        "texas-state-2026-08"
       ],
       "covered_use": "halt all permits sought by data centers until the Electric Reliability Council of Texas (ERCOT) completes its audit",
       "dc_specific": true,
@@ -357,13 +347,9 @@
       "verified_actions": 2,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "texas-state-2026-08"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/texas-state-2026-08"
-      ],
-      "tracker_date_check": "differs: register 2026-09-21, tracker 2026-08-03"
+      ]
     },
     {
       "measure_id": "mt-missoula-county-dc-interim-zoning",
@@ -371,6 +357,9 @@
       "jurisdiction": "Missoula County",
       "rule_ids": [
         "mt-missoula-county-pause"
+      ],
+      "tracker_ids": [
+        "missoula-county-mt-2026-07"
       ],
       "covered_use": "new or expanded data centers outside Missoula city limits",
       "dc_specific": true,
@@ -383,13 +372,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": false,
-      "tracker_ids": [
-        "missoula-county-mt-2026-07"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/missoula-county-mt-2026-07"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "va-chesapeake-dc-application-pause",
@@ -398,6 +383,7 @@
       "rule_ids": [
         "va-ches-cup"
       ],
+      "tracker_ids": [],
       "covered_use": "pauses data center application hearings for eight months",
       "dc_specific": true,
       "start": "2026-07-21",
@@ -409,9 +395,7 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": false,
-      "tracker_ids": [],
-      "tracker_links": [],
-      "tracker_date_check": "no tracker record"
+      "tracker_links": []
     },
     {
       "measure_id": "oh-ohio-township-clermont-dc-moratorium",
@@ -420,6 +404,7 @@
       "rule_ids": [
         "oh-clermont-ohio-twp-pause"
       ],
+      "tracker_ids": [],
       "covered_use": "The Board of Trustees hereby imposes a moratorium on the establishment of data center uses within Ohio Township.",
       "dc_specific": true,
       "start": "2026-07-13",
@@ -431,9 +416,7 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [],
-      "tracker_links": [],
-      "tracker_date_check": "no tracker record"
+      "tracker_links": []
     },
     {
       "measure_id": "id-bannock-county-dc-moratorium",
@@ -442,6 +425,9 @@
       "rule_ids": [
         "id-bannock-pause",
         "id-bannock-existing"
+      ],
+      "tracker_ids": [
+        "bannock-county-id-2026-07"
       ],
       "covered_use": "a physical facility or network of buildings whose primary purpose is devoted to the processing, storage, and transmission of digital information through electronic equipment",
       "dc_specific": true,
@@ -454,13 +440,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "bannock-county-id-2026-07"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/bannock-county-id-2026-07"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "ks-sedgwick-county-dc-interim-control",
@@ -468,6 +450,9 @@
       "jurisdiction": "Sedgwick County",
       "rule_ids": [
         "ks-sedgwick-extension"
+      ],
+      "tracker_ids": [
+        "sedgwick-county-ks-2026-09"
       ],
       "covered_use": "temporarily suspending consideration of Data Center land use applications and building permits within the unincorporated area of Sedgwick County",
       "dc_specific": true,
@@ -480,13 +465,9 @@
       "verified_actions": 4,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "sedgwick-county-ks-2026-09"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/sedgwick-county-ks-2026-09"
-      ],
-      "tracker_date_check": "differs: register 2026-01-14, tracker 2026-09-02"
+      ]
     },
     {
       "measure_id": "ny-orangetown-bess-data-storage-moratorium",
@@ -494,6 +475,9 @@
       "jurisdiction": "Orangetown (Town, Rockland County)",
       "rule_ids": [
         "ny-orangetown-pause"
+      ],
+      "tracker_ids": [
+        "orangetown-ny-2026-08"
       ],
       "covered_use": "battery energy storage systems and data storage facilities (Data Centers)",
       "dc_specific": "broader",
@@ -506,13 +490,9 @@
       "verified_actions": 0,
       "held_actions": 1,
       "complete": false,
-      "tracker_ids": [
-        "orangetown-ny-2026-08"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/orangetown-ny-2026-08"
-      ],
-      "tracker_date_check": "no tracker date"
+      ]
     },
     {
       "measure_id": "ia-dubuque-hyperscale-dc-moratorium",
@@ -521,6 +501,7 @@
       "rule_ids": [
         "ia-dubuque-hyperscale"
       ],
+      "tracker_ids": [],
       "covered_use": "any facility, development, operation, or campus meeting one or more of the following criteria",
       "dc_specific": true,
       "start": "unknown",
@@ -532,9 +513,7 @@
       "verified_actions": 0,
       "held_actions": 1,
       "complete": false,
-      "tracker_ids": [],
-      "tracker_links": [],
-      "tracker_date_check": "no tracker record"
+      "tracker_links": []
     },
     {
       "measure_id": "nm-santa-fe-county-dc-moratorium",
@@ -545,6 +524,9 @@
         "nm-santafe-moratorium",
         "nm-santafe-scope",
         "nm-santafe-exempt"
+      ],
+      "tracker_ids": [
+        "santa-fe-county-nm-2026-07"
       ],
       "covered_use": "a facility, or a proposed expansion of an existing facility, that is designed or used primarily for housing, managing, operating, or transmitting data by means of computer systems",
       "dc_specific": true,
@@ -557,13 +539,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "santa-fe-county-nm-2026-07"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/santa-fe-county-nm-2026-07"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "nh-nottingham-dc-moratorium",
@@ -571,6 +549,9 @@
       "jurisdiction": "Nottingham",
       "rule_ids": [
         "nh-nottingham-west-moratorium"
+      ],
+      "tracker_ids": [
+        "nottingham-nh-2026-09"
       ],
       "covered_use": "permits or approvals for the establishment, construction, expansion, or operation of data centers within the Town",
       "dc_specific": true,
@@ -583,13 +564,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": false,
-      "tracker_ids": [
-        "nottingham-nh-2026-09"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/nottingham-nh-2026-09"
-      ],
-      "tracker_date_check": "agrees"
+      ]
     },
     {
       "measure_id": "nv-reno-dc-moratorium",
@@ -598,6 +575,9 @@
       "rule_ids": [
         "nv-reno-pause",
         "nv-reno-cup"
+      ],
+      "tracker_ids": [
+        "reno-city-2026-05"
       ],
       "covered_use": "applications for conditional use permit requests for data centers",
       "dc_specific": true,
@@ -610,13 +590,9 @@
       "verified_actions": 1,
       "held_actions": 0,
       "complete": true,
-      "tracker_ids": [
-        "reno-city-2026-05"
-      ],
       "tracker_links": [
         "https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/reno-city-2026-05"
-      ],
-      "tracker_date_check": "differs: register 2026-06-01, tracker 2026-05-14"
+      ]
     }
   ],
   "actions": [
@@ -1209,12 +1185,5 @@
       "source_sha256": "2461db87876520484a55b6922242e028a0d2abf9a7e9761ea8d2dff04dfe14af",
       "check": "source_match"
     }
-  ],
-  "tracker": {
-    "source": "https://pranava0x0.github.io/datacenterpolicytracker/data/moratoriums.json",
-    "generated_at": "2026-11-29",
-    "source_sha256": "37dc0bab6e50c7b93d58d7f820f91470306f3b83056f54007fdd12a36f485987",
-    "records": 363,
-    "matched_measures": 19
-  }
+  ]
 }

@@ -90,10 +90,8 @@ def main():
     for r in out:
         if r['id'] in copy:r['reader_brief']=copy[r['id']]['brief'] or ''
     # Companion-tracker deep links for rules in the moratorium register (a cross-reference, not evidence).
-    from pipeline.ordinance_depth import place_key
-    tracker=c.read(R/'data/ordinance/tracker_moratoria.json',{'records':[]});places=defaultdict(list)
-    for t in tracker['records']:places[place_key(t.get('state_code','US'),t['jurisdiction'],t.get('jurisdiction_type'))].append(t['id'])
-    links={rid:[tracker['deep_link'].format(id=i) for i in places.get(place_key(m['state'],m['jurisdiction']),[])] for m in c.read(R/'data/ordinance/moratoria.json',{'measures':[]})['measures'] for rid in m['rule_ids']}
+    from pipeline.ordinance_depth import TRACKER_LINK
+    links={rid:[TRACKER_LINK.format(id=i) for i in m.get('tracker_ids',[])] for m in c.read(R/'data/ordinance/moratoria.json',{'measures':[]})['measures'] for rid in m['rule_ids']}
     for r in out:
         if links.get(r['id']):r['tracker_links']=links[r['id']]
     from pipeline.card_identity import apply_rules

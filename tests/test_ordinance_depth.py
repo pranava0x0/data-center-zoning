@@ -126,6 +126,14 @@ class Register(unittest.TestCase):
         finally:
             od.c.read = original
 
+    def test_tracker_ids_become_deep_links(self):
+        ms = [dict(measure_id='m', tracker_ids=['reno-city-2026-05']), dict(measure_id='n')]
+        self.assertEqual(od.tracker_links(ms), 1)
+        self.assertEqual(ms[0]['tracker_links'], ['https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/reno-city-2026-05'])
+        self.assertEqual(ms[1]['tracker_links'], [])
+        with self.assertRaises(ValueError):
+            od.tracker_links([dict(measure_id='x', tracker_ids='reno')])
+
     def test_dc_specific_vocabulary(self):
         with self.assertRaises(ValueError):
             self.run_register([self.measure(dc_specific='yes')])
