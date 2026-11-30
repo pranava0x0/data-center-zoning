@@ -192,7 +192,11 @@ def target_coverage(rules, dispositions):
 
 
 def review_queue(rules):
-    """Published or formerly published rules whose source bytes differ from the pinned bytes, with a passage diff."""
+    """Every pinned rule whose source bytes differ from the pinned bytes, with a passage diff where text allows one.
+
+    The build's check does not decide membership. A refreshed source can be held as passage_not_matched, as
+    scan_needs_review (an image-only PDF) or as an integrity failure before its pin is ever compared, and each of
+    those still means a reviewed rule now rests on different bytes."""
     pins = c.read(R / 'data/review_pins.json', {})
     seen = {}
     history = c.OUT / 'fetch_history.jsonl'
@@ -204,13 +208,14 @@ def review_queue(rules):
     items = []
     for r in rules:
         pin = pins.get(r['id'])
-        # A refresh that removes the cited passage is held as passage_not_matched before the pin is compared;
-        # it needs a review item most of all.
-        if r['check'] not in ('changed_since_review', 'passage_not_matched') or not pin or not r.get('sha256') or pin['sha256'] == r['sha256']:
+        if not pin or not r.get('sha256') or pin['sha256'] == r['sha256']:
             continue
         old, new = c.CACHE / (pin['sha256'] + '.txt'), c.CACHE / (r['sha256'] + '.txt')
-        item = dict(rule_id=r['id'], url=r['url'], pinned_sha256=pin['sha256'], current_sha256=r['sha256'], pinned_fetched_at=seen.get(pin['sha256']), fetched_at=r.get('fetched_at'))
-        if old.exists() and new.exists():
+        item = dict(rule_id=r['id'], url=r['url'], check=r['check'], pinned_sha256=pin['sha256'], current_sha256=r['sha256'], pinned_fetched_at=seen.get(pin['sha256']), fetched_at=r.get('fetched_at'))
+        if r['check'] == 'scan_needs_review':
+            item['diff'] = None
+            item['note'] = 'The current copy is a scan with no text layer, so no passage diff can be made; compare the page images with the pinned edition.'
+        elif old.exists() and new.exists():
             a, b = c.norm(old.read_text()), c.norm(new.read_text())
             q = c.norm(r['evidence'])
             item['quote_in_current'] = q in b

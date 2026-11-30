@@ -111,6 +111,21 @@ class Register(unittest.TestCase):
             od.c.read = original
         self.assertEqual([i['rule_id'] for i in items], ['x'])
 
+    def test_any_changed_pinned_source_enters_review_queue(self):
+        original = od.c.read
+        pins = {'x': {'sha256': 'old', 'record_sha256': 'r'}}
+        od.c.read = lambda p, d: pins if str(p).endswith('review_pins.json') else original(p, d)
+        try:
+            run = lambda **k: od.review_queue([rule(url='https://example.gov/x', **k)])
+            scan = run(check='scan_needs_review', sha256='new')
+            self.assertEqual([(i['rule_id'], i['check'], i['diff']) for i in scan], [('x', 'scan_needs_review', None)])
+            self.assertIn('no text layer', scan[0]['note'])
+            self.assertEqual([i['check'] for i in run(check='snapshot_integrity_failure', sha256='new')], ['snapshot_integrity_failure'])
+            self.assertEqual(run(check='scan_needs_review', sha256='old'), [])
+            self.assertEqual(run(check='retrieval_unavailable', sha256=None), [])
+        finally:
+            od.c.read = original
+
     def test_dc_specific_vocabulary(self):
         with self.assertRaises(ValueError):
             self.run_register([self.measure(dc_specific='yes')])
