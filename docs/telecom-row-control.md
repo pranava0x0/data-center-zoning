@@ -81,8 +81,9 @@ fiber-optic right-of-way applications; no ODOT record is archived, so no permit 
 [`data/telecom/feature_dictionary.json`](../data/telecom/feature_dictionary.json) defines 16 features (permit
 required, permit fee, right-of-way use fee, bond, insurance, restoration, depth of cover, traffic control, decision
 time, dig once, pole attachment, franchise, notice, small cell limits, state authority framework, and data center
-condition). Every requirement gets one feature by a keyword rule on its title and summary. A value, unit and
-comparator are set only when the quote itself states the number (for example Purcellville's $1.05 per access line
+condition). Every requirement gets one feature by a whole-word keyword rule on its title and summary ("fee" does not match
+"feet"). A feature name and value reviewed with the record (nine rows, such as the 500-foot connection length)
+are kept as written. Otherwise a value, unit and comparator are set only when the quote itself states the number (for example Purcellville's $1.05 per access line
 or an 18-inch minimum cover); every other row is `qualitative`. One-time application fees are kept apart from
 recurring right-of-way use fees.
 
