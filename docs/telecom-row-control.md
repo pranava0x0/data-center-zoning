@@ -111,3 +111,17 @@ bid solicitation read as a standing rule, a draft franchise read as guidance), o
 document status. All eight were corrected in this release, and the draft franchise is now held. The weak point is
 the prose written around a correct quote, not the quote or the scope label. The sample was drawn before the
 last Virginia batch, so those rows are not in it.
+
+## Source text, not publisher pages
+
+The repository commits what the collector reads, not the publisher's files. Each retrieved source has
+`data/telecom/text/<id>.json`: the page text for HTML, the text of each page for a PDF, plus the parsed fields and
+step timeline for a VDOT application page. [`sources.json`](../data/telecom/sources.json) keeps the SHA-256 and size
+of the original bytes (`sha256`, `bytes`) as the provenance receipt, and `text_sha256` for the committed text, which
+the collector checks on every replay. The original files stay in the local cache (`cache/telecom/`, not committed);
+[`telecom_fetch.py`](../scripts/collectors/virginia/statewide/telecom_fetch.py) writes both.
+
+Committing whole pages had carried the publishers' page code into the public repo, including browser Google Maps
+keys from 22 city pages, which raised GitHub secret-scanning alerts. The keys belong to those cities and are served
+by their live sites, so the alerts were dismissed rather than history rewritten. A test fails if an HTML or PDF file
+or a Google API key is committed under `data/telecom`. Replaying from text gives byte-identical telecom outputs.

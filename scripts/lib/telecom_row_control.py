@@ -4,7 +4,7 @@ Street maintenance decides whose permit governs work in a street: VDOT's land us
 the street is in a state system, the locality's own street or excavation permit where the locality maintains it.
 Maintenance is not fee ownership, an easement or a franchise; those stay separate record types.
 
-Sources (archived in data/telecom/evidence, hash-checked by the collector):
+Sources (text committed in data/telecom/text, hash-checked by the collector):
 - CTB resolution of June 24, 2025, Attachment C: every city and town receiving FY 2026 street maintenance
   payments under Va. Code 33.2-319 (cities regardless of population; towns over 3,500 and named towns).
 - CTB resolution of June 24, 2025 on Arlington and Henrico: the two counties that withdrew from the secondary
@@ -27,12 +27,6 @@ FINDINGS = {
     'vdot_presumed': 'VDOT presumed to maintain public roads (state secondary and primary systems); VDOT land use permit applies',
     'vdot_agency': 'State highway permit authority',
 }
-
-
-def pdf_lines(path):
-    """Text with line breaks kept; the attachment tables are parsed line by line."""
-    from pypdf import PdfReader
-    return '\n'.join(page.extract_text() or '' for page in PdfReader(str(path)).pages)
 
 
 def base(name):

@@ -16,7 +16,7 @@ class TelecomCoverageTests(unittest.TestCase):
             ('loudoun','County Of Loudoun'), ('leesburg','Town Of Leesburg'),
             ('fairfax-city','City Of Fairfax'), ('henrico','County Of Henrico')]]
         self.meta = dict(measure='Fixture source checks', roster_vintage=2022, roster_sha256='f'*64, government_types={}, limitations=[])
-        self.sources = {'s':dict(status='retrieved', sha256='a'*64, path='primary.html')}
+        self.sources = {'s':dict(status='retrieved', sha256='a'*64, text_path='data/telecom/text/s.json')}
 
     def check(self, identity, authority, state='VA', status='verified'):
         return dict(id=identity, state=state, authority=authority, source_review=status, source_id='s', history_review='bounded sample')

@@ -12,7 +12,7 @@ from urllib.parse import urlsplit, unquote
 R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'scripts'))
 from pipeline.publish_site import feature_rows, build, BASE
-from collectors.virginia.statewide.telecom_right_of_way import parse_vdot
+from lib.telecom_evidence import parse_vdot
 
 
 class Publication(unittest.TestCase):

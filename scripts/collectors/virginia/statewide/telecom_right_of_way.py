@@ -1,6 +1,7 @@
 """Replay reviewed telecom evidence (Virginia permits and rules, Ohio and Texas rules, data center fiber records). Network retrieval never publishes new claims.
 
-Snapshots and their SHA-256 receipts live in data/telecom so a fresh checkout works offline.
+Extracted source text (data/telecom/text) and SHA-256 receipts for both the original bytes and that text live in data/telecom,
+so a fresh checkout works offline.
 This collector writes only output/telecom/ and viewer/telecom.js.
 """
 import sys
@@ -13,10 +14,10 @@ import json
 import re
 import io
 from datetime import datetime
-from functools import lru_cache
-from lib.discovery import HTML, dump
+from lib.discovery import dump
 from lib.telecom_coverage import assess, authority_frame
-from lib.telecom_row_control import assess as road_maintenance, URBAN_SOURCE as ROAD_URBAN, COUNTY_SOURCE as ROAD_COUNTY, pdf_lines, geoids as road_geoids
+from lib.telecom_evidence import load as load_text, page_text, lines as pdf_text_lines
+from lib.telecom_row_control import assess as road_maintenance, URBAN_SOURCE as ROAD_URBAN, COUNTY_SOURCE as ROAD_COUNTY, geoids as road_geoids
 from collections import Counter
 
 R = Path(__file__).resolve().parents[4]
@@ -24,31 +25,8 @@ D = R / 'data/telecom'
 O = R / 'output/telecom'
 
 
-def text(raw):
-    parser = HTML()
-    parser.feed(raw)
-    return ' '.join(' '.join(parser.parts).split())
-
-
 def iso(value):
     return datetime.strptime(value, '%m/%d/%Y').date().isoformat() if value else None
-
-
-def parse_vdot(raw):
-    fields = {text(k): text(v) for k, v in re.findall(r'<h6[^>]*>(.*?)</h6>\s*<p[^>]*>(.*?)</p>', raw, re.S)}
-    applicant = re.search(r'Applicant Name</(?:h\d|label)>\s*<p[^>]*>(.*?)</p>', raw, re.S)
-    if not applicant:
-        # The header uses a div rather than p in some portal editions.
-        lines = text(raw).split('Applicant Name', 1)[1].split('On this page', 1)[0].strip()
-        fields['Applicant Name'] = lines
-    else:
-        fields['Applicant Name'] = text(applicant[1])
-    rows = []
-    for block in re.findall(r'<tr[^>]*>(.*?)</tr>', raw, re.S):
-        cells = [text(v) for v in re.findall(r'<td[^>]*>(.*?)</td>', block, re.S)]
-        if len(cells) == 11:
-            rows.append(dict(zip(['step', 'substep', 'description', 'target_start', 'target_end', 'actual_start', 'actual_end', 'assignee', 'target_duration', 'actual_duration', 'status'], cells)))
-    return fields, rows
 
 
 DC_WORDS = re.compile(r'data[\s_-]*cent(?:er|re)|datacent|hyperscale|colocation', re.I)
@@ -159,17 +137,7 @@ def scope_check(p, source):
 
 
 def source_text(source, page=None):
-    return _source_text(source['path'], page)
-
-
-@lru_cache(maxsize=None)
-def _source_text(rel, page):
-    path = R / rel
-    if path.suffix == '.pdf':
-        from pypdf import PdfReader
-        pages = PdfReader(str(path)).pages
-        return ' '.join(' '.join(p.extract_text().split()) for p in ([pages[page - 1]] if page else pages))
-    return text(path.read_text())
+    return page_text(source, page)
 
 
 def say_date(value):
@@ -196,12 +164,10 @@ def build():
     for key, s in sources.items():
         if s['status'] != 'retrieved':
             continue
-        if hashlib.sha256((R / s['path']).read_bytes()).hexdigest() != s['sha256']:
-            raise ValueError('Source bytes changed: ' + key)
+        load_text(s)  # raises if the committed text no longer matches its receipt
     # Validate the two-stage easement fixture against whole primary PDF pages, not a search snippet.
-    from pypdf import PdfReader
     for key,page,anchor in [('fairfax-april',30,'Authorized the advertisement'),('fairfax-may',36,'prepare and execute')]:
-        body=' '.join(PdfReader(R/sources[key]['path']).pages[page-1].extract_text().split())
+        body=source_text(sources[key],page)
         if anchor not in body or '6900' not in body or 'MetroDuct' not in body:raise ValueError('Easement source changed: '+key)
     provisions = json.loads((D / 'provisions.json').read_text())
     for p in provisions:
@@ -232,13 +198,14 @@ def build():
     for key, source in sources.items():
         if not re.fullmatch(r'vdot-\d+', key) or source['status'] != 'retrieved':
             continue
-        fields, timeline = parse_vdot((R / source['path']).read_text())
+        rec = load_text(source)
+        fields, timeline = rec['fields'], rec['timeline']
         if fields.get('Application Type') != 'Utility - Fiber Optic' or fields.get('Agency Name') != 'VDOT':
             raise ValueError('Not a VDOT wireline record: ' + key)
         locality = fields['Locality']
         if locality not in LOCALITIES:
             raise ValueError('Unreviewed locality: ' + locality)
-        if DC_WORDS.search(text((R / source['path']).read_text())):
+        if DC_WORDS.search(rec['text']):
             raise ValueError('Record mentions a data center; classify by hand: ' + key)
         received = next((t['actual_end'] for t in timeline if t['step'] == 'Application Received' and t['actual_end']), None)
         iid = 'va-' + key
@@ -269,7 +236,7 @@ def build():
         e['state'] = state_by_instrument[e['instrument_id']]
     coverage = json.loads((D / 'coverage.json').read_text())
     coverage_summary, authorities = assess(coverage, sources)
-    road = road_maintenance(authority_frame(), pdf_lines(R / sources[ROAD_URBAN]['path']), pdf_lines(R / sources[ROAD_COUNTY]['path']), sources)
+    road = road_maintenance(authority_frame(), pdf_text_lines(sources[ROAD_URBAN]), pdf_text_lines(sources[ROAD_COUNTY]), sources)
     with (R / 'data/national/jurisdictions.csv').open(newline='') as f:
         census = road_geoids(authority_frame(), csv.DictReader(f))
     for a in authorities:
