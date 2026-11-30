@@ -28,6 +28,16 @@ class FeatureRules(unittest.TestCase):
         self.assertEqual(tr.feature_for(row(summary='The permittee must indemnify the city.'))['feature'], 'insurance')
         self.assertEqual(tr.feature_for(row(summary='Coverage area of the service.'))['feature'], 'permit_required')
 
+    def test_requirement_text_beats_a_combined_category(self):
+        p = row(title='ROW permit insurance of $2,000,000', category='Bonds and insurance', summary='A certificate of insurance naming the Town.',
+                evidence='coverage in the amount of $2,000,000')
+        f = tr.feature_for(p)
+        self.assertEqual((f['feature'], f['feature_value']), ('insurance', None))
+
+    def test_category_beats_only_the_generic_permit_default(self):
+        self.assertEqual(tr.feature_for(row(title='Fiber permits require a tracer wire', category='Pole and conduit access'))['feature'], 'dig_once')
+        self.assertEqual(tr.feature_for(row(title='Work in the street', category='Other'))['feature'], 'permit_required')
+
     def test_reviewed_metric_is_kept(self):
         p = row(title='Longitudinal service connection length limit', summary='no more than 500 feet; cover applies', evidence='not to exceed 500 feet in length',
                 feature='Districtwide longitudinal service connection length', value=500, units='ft', comparator='<=')

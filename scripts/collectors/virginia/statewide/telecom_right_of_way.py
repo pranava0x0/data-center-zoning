@@ -67,6 +67,11 @@ NUMBERS = [(re.compile(r'\$\s?([\d,]+(?:\.\d+)?)'), 'USD'), (re.compile(r'(\d+(?
            (re.compile(r'(\d+(?:\.\d+)?)\s?(?:inches|inch|in\.)', re.I), 'in'), (re.compile(r'(\d+(?:\.\d+)?)\s?(?:feet|foot|ft\.?)\b', re.I), 'ft')]
 
 
+def first(text):
+    """First specific dictionary feature whose terms appear; the generic permit_required is the caller's default."""
+    return next((k for k, pattern in TERMS.items() if k != 'permit_required' and pattern.search(text)), None)
+
+
 def feature_for(p):
     """Dictionary feature by keyword rule; value only when the quote states a number in that feature's units.
 
@@ -79,10 +84,11 @@ def feature_for(p):
     elif p.get('framework_role') == 'state_framework' and not re.search(r'small cell|network node|wireless', p['title'] + p['summary'], re.I):
         key = 'authority_framework'
     else:
-        text = (p['title'] + ' ' + p['category'] + ' ' + p['summary']).lower()
+        # The requirement's own words decide; a combined category ("Bonds and insurance") is only a fallback.
+        own, text = (p['title'] + ' ' + p['summary']).lower(), (p['title'] + ' ' + p['category'] + ' ' + p['summary']).lower()
         # A one-time application or permit fee is not the recurring right-of-way use fee.
         one_time = re.search(r'application fee|permit fee|non-?refundable|inspection fee', text + ' ' + p['evidence'].lower()) and not re.search(r'access line|per node|annual', p['evidence'], re.I)
-        key = 'permit_fee' if one_time else next((k for k, pattern in TERMS.items() if pattern.search(text)), 'permit_required')
+        key = 'permit_fee' if one_time else first(own) or first(p['category'].lower()) or 'permit_required'
     units = next((f.get('units', []) for f in FEATURES if f['key'] == key), [])
     for pattern, unit in NUMBERS:
         m = pattern.search(p['evidence'])
@@ -91,8 +97,8 @@ def feature_for(p):
                 unit = 'USD per access line'
             q = p['evidence'].lower()
             comparator = '>=' if re.search(r'minimum|at least|not less than', q) else '<=' if re.search(r'maximum|not exceed|no more than|not later than|within', q) else '='
-            return dict(feature=key, feature_value=float(m[1].replace(',', '')), feature_units=unit, feature_comparator=comparator, feature_value_type='stated in quote', feature_basis='keyword rule on title and summary; number read from the quote')
-    return dict(feature=key, feature_value=None, feature_units=None, feature_comparator=None, feature_value_type='qualitative', feature_basis='keyword rule on title and summary')
+            return dict(feature=key, feature_value=float(m[1].replace(',', '')), feature_units=unit, feature_comparator=comparator, feature_value_type='stated in quote', feature_basis='keyword rule on title and summary, then category; number read from the quote')
+    return dict(feature=key, feature_value=None, feature_units=None, feature_comparator=None, feature_value_type='qualitative', feature_basis='keyword rule on title and summary, then category')
 
 
 def framework_role(p):
