@@ -70,6 +70,16 @@ class FeatureRules(unittest.TestCase):
         self.assertEqual(tr.feature_for(row(summary='No work without a franchise.'))['feature'], 'franchise')
         self.assertEqual(tr.feature_for(row(summary='Pavement must be restored no later than 14 days after the repair.'))['feature'], 'restoration')
 
+    def test_underground_work_is_not_a_cover_rule(self):
+        self.assertEqual(tr.feature_for(row(title='Right-of-way permit for all excavations', category='Excavation',
+                                            summary='A permit is required except utility pole replacements and for underground utility connections.'))['feature'], 'permit_required')
+        self.assertEqual(tr.feature_for(row(summary='Fiber may be required to be in conduit and may not be direct buried.'))['feature'], 'dig_once')
+        self.assertEqual(tr.feature_for(row(summary='The definition covers telecommunications providers.'))['feature'], 'permit_required')
+
+    def test_depth_or_cover_wording_is_a_cover_rule(self):
+        self.assertEqual(tr.feature_for(row(summary='Lines must have 36 inches of cover over the conduit.'))['feature'], 'depth_of_cover')
+        self.assertEqual(tr.feature_for(row(summary='Cable is installed underground at approved depths and locations.'))['feature'], 'depth_of_cover')
+
     def test_reviewed_metric_is_kept(self):
         p = row(title='Longitudinal service connection length limit', summary='no more than 500 feet; cover applies', evidence='not to exceed 500 feet in length',
                 feature='Districtwide longitudinal service connection length', value=500, units='ft', comparator='<=')
