@@ -67,9 +67,13 @@ NUMBERS = [(re.compile(r'\$\s?([\d,]+(?:\.\d+)?)'), 'USD'), (re.compile(r'(\d+(?
            (re.compile(r'(\d+(?:\.\d+)?)\s?(?:inches|inch|in\.)', re.I), 'in'), (re.compile(r'(\d+(?:\.\d+)?)\s?(?:feet|foot|ft\.?)\b', re.I), 'ft')]
 
 
+# Features that need more than a keyword (a decision deadline needs a period of time next to a review action).
+PATTERNS = {f['key']: re.compile('|'.join(f['patterns'])) for f in FEATURES if f.get('patterns')}
+
+
 def first(text):
     """First specific dictionary feature whose terms appear; the generic permit_required is the caller's default."""
-    return next((k for k, pattern in TERMS.items() if k != 'permit_required' and pattern.search(text)), None)
+    return next((f['key'] for f in FEATURES if f['key'] != 'permit_required' and (f['key'] in TERMS and TERMS[f['key']].search(text) or f['key'] in PATTERNS and PATTERNS[f['key']].search(text))), None)
 
 
 def feature_for(p):

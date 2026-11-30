@@ -38,6 +38,16 @@ class FeatureRules(unittest.TestCase):
         self.assertEqual(tr.feature_for(row(title='Fiber permits require a tracer wire', category='Pole and conduit access'))['feature'], 'dig_once')
         self.assertEqual(tr.feature_for(row(title='Work in the street', category='Other'))['feature'], 'permit_required')
 
+    def test_within_a_place_is_not_a_decision_deadline(self):
+        self.assertEqual(tr.feature_for(row(title='Council approval to place public utilities in public streets',
+                                            summary='Utilities placed within public streets need Council approval.'))['feature'], 'permit_required')
+        self.assertEqual(tr.feature_for(row(summary='A provider must relocate facilities within fifteen days after written city notice.'))['feature'], 'notice')
+        self.assertEqual(tr.feature_for(row(summary='Notice at least 72 hours before excavation; Class B with Town approval.'))['feature'], 'notice')
+
+    def test_review_period_is_a_decision_deadline(self):
+        self.assertEqual(tr.feature_for(row(summary='Complete applications are reviewed within five business days.'))['feature'], 'decision_time')
+        self.assertEqual(tr.feature_for(row(summary='Within 30 days the city must approve or deny the application.', evidence='within 30 days'))['feature_value'], 30.0)
+
     def test_reviewed_metric_is_kept(self):
         p = row(title='Longitudinal service connection length limit', summary='no more than 500 feet; cover applies', evidence='not to exceed 500 feet in length',
                 feature='Districtwide longitudinal service connection length', value=500, units='ft', comparator='<=')

@@ -49,6 +49,11 @@ def source_text(url):
     return (rec.get('sha256'), c.norm(t.read_text())) if rec.get('sha256') and t.exists() else (None, '')
 
 
+def is_pause(r):
+    """The rule is the temporary measure itself: a moratorium or pause topic, or a reviewed temporary-pause pathway."""
+    return bool(re.search(r'morator|pause', r.get('topic', ''), re.I)) or any(p.get('path') == 'temporary pause' for p in r.get('pathways', []))
+
+
 def editions(rules, register, links):
     """One edition row per rule. Values come from the reviewed research row, then the moratorium register, then
     the locator (ordinance number only). Anything else is ``unknown``."""
@@ -63,7 +68,9 @@ def editions(rules, register, links):
         for k in ('adopted', 'effective', 'expires'):
             v = r.get(k)
             row[k], row[k + '_basis'] = (v, 'research row') if v else (UNKNOWN, '')
-        if row['expires'] == UNKNOWN and r['id'] in ends and DATE.fullmatch(ends[r['id']][0] or ''):
+        # A measure can also link the standing requirement it suspends (Reno's conditional use permit). Only the pause
+        # provision itself takes the measure's end date; the standing requirement does not expire with it.
+        if row['expires'] == UNKNOWN and r['id'] in ends and is_pause(r) and DATE.fullmatch(ends[r['id']][0] or ''):
             row['expires'], row['expires_basis'] = ends[r['id']][0], 'moratorium register ' + ends[r['id']][1]
         number = link.get('ordinance_no') or r.get('ordinance_no')
         found = ORD.search(r['locator']) if not number else None

@@ -36,9 +36,17 @@ class Editions(unittest.TestCase):
 
     def test_moratorium_end_fills_expiry_only_when_dated(self):
         reg = [dict(measure_id='m', rule_ids=['x'], end='2027-06-15'), dict(measure_id='n', rule_ids=['y'], end='open as of 2026-11-29')]
-        rows = od.editions([rule(), rule(id='y')], reg, {})
+        rows = od.editions([rule(topic='moratorium'), rule(id='y', topic='moratorium')], reg, {})
         self.assertEqual(rows[0]['expires'], '2027-06-15')
         self.assertEqual(rows[1]['expires'], 'unknown')
+
+
+    def test_moratorium_end_is_not_inherited_by_a_standing_requirement(self):
+        reg = [dict(measure_id='m', rule_ids=['x', 'cup', 'p'], end='2027-08-31')]
+        rows = od.editions([rule(topic='moratorium'), rule(id='cup', topic='conditional_use', pathways=[{'path': 'conditional use permit'}]),
+                            rule(id='p', topic='use permission', pathways=[{'path': 'temporary pause'}])], reg, {})
+        self.assertEqual([r['expires'] for r in rows], ['2027-08-31', 'unknown', '2027-08-31'])
+        self.assertEqual(rows[1]['expires_basis'], '')
 
 
 class Register(unittest.TestCase):
