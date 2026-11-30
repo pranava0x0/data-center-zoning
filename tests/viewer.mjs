@@ -123,7 +123,7 @@ try{
   await navigate(base+'index.html#state=VA&view=telecom&q=949%3A61269');
   assert(await ev("mode==='telecom' && visible.some(r=>r.id==='va-vdot-98688') && !visible.some(r=>r.technology==='data_center')"),'dedicated telecom deep link '+width);
   assert(await ev("document.querySelector('.telecom-card').textContent.includes('ROW authority in the source') && document.querySelector('.telecom-card').textContent.includes('Authority basis') && document.querySelector('.telecom-card').textContent.includes('Agency completion date')"),'telecom authority and dates retain source roles '+width);
-  assert(await ev("T.coverage_summary.virginia.numerator===9 && T.coverage_summary.virginia.denominator===323 && T.coverage_summary.virginia.percent===2.8 && $('coverageNote').textContent.includes('9/323') && $('coverageNote').textContent.includes('3/4 (75%)') && document.querySelector('.telecom-card').textContent.includes('Virginia Department of Transportation')"),'telecom scope and coverage '+width);
+  assert(await ev("T.coverage_summary.virginia.numerator===10 && T.coverage_summary.virginia.denominator===323 && T.coverage_summary.virginia.percent===3.1 && $('coverageNote').textContent.includes('10/323') && $('coverageNote').textContent.includes('3/4 (75%)') && document.querySelector('.telecom-card').textContent.includes('Virginia Department of Transportation')"),'telecom scope and coverage '+width);
   await ev("$('query').value='';$('telecomKind').value='instrument';update()");
   assert(await ev("visible.length===T.instruments.length && countsFor('VA').tc_instruments===visible.length"),'instrument map and cards reconcile '+width);
   await ev("choose('VA','51059')");
@@ -166,7 +166,7 @@ try{
  assert(classColumn>=0 && historyRows.length-1===await ev('visible.length') && exportedClasses.size===2 && exportedClasses.has('land_use') && exportedClasses.has('other'),'filtered history CSV uses the same workflow labels as the bulk dataset');
  await ev("setMode('telecom')");
  await ev("$('telecomScope').value='';$('telecomKind').value='requirement';choose('');update()");
- assert(await ev("visible.length===98 && visible.every(r=>r.publication_status==='published') && !visible.some(r=>r.id.startsWith('tx-telecom-network-node')||r.record_type==='rezoning_proffer')"),'published telecom requirements exclude six research holds');
+ assert(await ev("visible.length===174 && visible.every(r=>r.publication_status==='published') && !visible.some(r=>r.id.startsWith('tx-telecom-network-node')||r.record_type==='rezoning_proffer')"),'published telecom requirements exclude six research holds');
  await ev("choose('VA','51107')");
  assert(await ev("visible.length===7 && visible.every(r=>r.jurisdiction_type==='county' && r.applies_to.toLowerCase().includes('cable'))"),'Loudoun cable requirements retain county authority and limited provider class');
  await ev("choose('VA','5144984')");

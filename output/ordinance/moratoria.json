@@ -206,13 +206,13 @@
       "covered_use": "the development, improvement, or alteration of any land parcel, lot, or premises for Data Centers within the City",
       "dc_specific": true,
       "start": "unknown",
-      "end": "2026-09-05",
-      "extensions": 1,
+      "end": "unknown",
+      "extensions": 0,
       "status_as_of": "2026-11-29",
       "status": "unknown",
       "replaced_by": "",
-      "verified_actions": 2,
-      "held_actions": 0,
+      "verified_actions": 0,
+      "held_actions": 2,
       "complete": false
     },
     {
@@ -485,6 +485,7 @@
       "url": "https://webapi.legistar.com/v1/nashville/matters/20755/histories",
       "locator": "Legistar API MatterId 20755 history; Mayor approved 2026-07-24",
       "evidence": "\"MatterHistoryActionDate\":\"2026-07-21T23:00:00\",\"MatterHistoryActionId\":388,\"MatterHistoryActionName\":\"passed on third reading as amended\"",
+      "instrument_status": "signed or recorded",
       "source_sha256": "b16acdc64421472be7731e0951d29f611df9fc319431b6eddf33eb48331df17c",
       "check": "held: quote not matched in archived source"
     },
@@ -503,6 +504,7 @@
       "url": "https://nashville.legistar1.com/nashville/attachments/a9dfb9a4-3a67-4d82-9946-5992d381d805.pdf",
       "locator": "Amendment No. 1, Section 1, p. 1",
       "evidence": "permits or administrative appeals by the Metropolitan Department of Codes Administration and the Metropolitan Water Services Department",
+      "instrument_status": "signed or recorded",
       "source_sha256": null,
       "check": "held: source not archived"
     },
@@ -521,6 +523,7 @@
       "url": "https://legistar2.granicus.com/seattle/attachments/0b99019e-318e-4756-a162-342862448e26.pdf",
       "locator": "Ord 127447 Sec. 4, PDF p. 5; passed 2026-06-09 and signed 2026-06-11 per Legistar API https://webapi.legistar.com/v1/seattle/matters/17150/histories",
       "evidence": "The moratorium set forth in this ordinance shall be in effect for a period of 365 days from the effective date of this ordinance",
+      "instrument_status": "signed or recorded",
       "source_sha256": null,
       "check": "held: source not archived"
     },
@@ -539,6 +542,7 @@
       "url": "https://webapi.legistar.com/v1/louisville/matters/64969",
       "locator": "Legistar API MatterId 64969 (passage/enactment date, ordinance number); term text from image-only PDF https://louisville.legistar1.com/louisville/attachments/65594097-2f6f-425b-a94b-113f69b0ac37.pdf p. 2 Sec. III (not text-verifiable)",
       "evidence": "\"MatterEnactmentDate\":\"2026-08-13T00:00:00\",\"MatterEnactmentNumber\":\"Ordinance No. 151-2026\"",
+      "instrument_status": "signed or recorded",
       "source_sha256": "cebaddf4eb820dcdbb0158903db1bf283da229a8fe012fceb241af46713a2987",
       "check": "held: quote not matched in archived source"
     },
@@ -557,6 +561,7 @@
       "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
       "locator": "Directive on Data Center Permitting Moratorium and GEIS; definition section; signature clause",
       "evidence": "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement",
+      "instrument_status": "signed or recorded",
       "source_sha256": "e31e6c3eba1385b3b46227aa3d0d28b5c8c16d7653343191715849f7eb622c67",
       "check": "source_match"
     },
@@ -575,6 +580,7 @@
       "url": "https://www.townofoneonta.org/application/files/9317/8075/3729/2605.13_OTBMins.pdf",
       "locator": "Minutes PDF pp. 16-19, Local Law Secs. 3, 4(C), 6, 7, 10; adoption at 08:47 motion in May 13, 2026 minutes",
       "evidence": "shall expire on the earlier of (i) that date which is one (1) year after said effective date",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "2ecb5e3d9f66b2645ee2427791c3c2eb32831d17f1c9053cd415d1386011ced2",
       "check": "source_match"
     },
@@ -593,6 +599,7 @@
       "url": "https://www.in.gov/dA/feeede39d3/2026-85-08-Ordinance-Imposing-a-Temporary-Moratorium-on-Data-Centers.pdf?language_id=1",
       "locator": "Secs. 1-4, PDF pp. 1-2; adoption date from ordinance index https://www.in.gov/counties/wabash/ordinances/",
       "evidence": "orfora periodofeighteen (18)months from thedateof adoption,whicheveroccurssooner",
+      "instrument_status": "signed or recorded",
       "source_sha256": "8eb6bf3da9742dac870f4cd8271515d91b69bd3b3f60bca36de82ce556975203",
       "check": "source_match"
     },
@@ -611,6 +618,7 @@
       "url": "https://boonecounty.in.gov/wp-content/uploads/2026/07/Ordinance-2026-08.Moratorium-on-data-centers.pdf",
       "locator": "Secs. 2-3, PDF p. 2; adoption line p. 3 (image-only PDF, visual read)",
       "evidence": "Said strategic moratorium shall remain in place for one (1) year, until June 15, 2027.",
+      "instrument_status": "signed or recorded",
       "source_sha256": "598da0033e60be806d7ca6e1ebf0dfbf6e6b9e429478bc885c9a94d635ec062e",
       "check": "held: quote not matched in archived source"
     },
@@ -629,6 +637,7 @@
       "url": "https://engage.hillsboro-oregon.gov/data-centers",
       "locator": "Project page, 'Data & Energy Storage Code Amendment' intro paragraph",
       "evidence": "Hillsboro City Council voted to enact on new applications for data center and Battery Energy Storage System (BESS) development on July 27.",
+      "instrument_status": "signed or recorded",
       "source_sha256": "3227253439e8d29d5db7a13b1d35ab4a1afccc0a5a189cefb6955dbfb57efa35",
       "check": "source_match"
     },
@@ -647,6 +656,7 @@
       "url": "https://charlottenc.legistar1.com/charlottenc/attachments/2e870f5c-3d79-40ac-8e73-4cc9e7e25900.pdf",
       "locator": "Extension ordinance recitals, PDF p. 1 (recites the June 8, 2026 150-day moratorium)",
       "evidence": "business meeting passed a 150-day moratorium in accordance with N.C.G.S. § 160D-107",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "5ff898a45403dda0be25cba72ebb13db102cbc66339c9ea12ec9d892483e40d2",
       "check": "source_match"
     },
@@ -665,6 +675,7 @@
       "url": "https://charlottenc.legistar1.com/charlottenc/attachments/2e870f5c-3d79-40ac-8e73-4cc9e7e25900.pdf",
       "locator": "Secs. 1 and 6, PDF pp. 2 and 4",
       "evidence": "The June 8, 2026, temporary moratorium is hereby extended commencing on November 6, 2026, and expiring no later than October 18, 2027",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "5ff898a45403dda0be25cba72ebb13db102cbc66339c9ea12ec9d892483e40d2",
       "check": "source_match"
     },
@@ -683,6 +694,7 @@
       "url": "https://cityofeagan.com/eagan-establishes-data-center-moratorium",
       "locator": "City of Eagan news article, paragraphs 1-2; draft ordinance at https://eagan.granicus.com/MetaViewer.php?clip_id=2657&meta_id=155114&view_id=8 Sec. 12.09 F",
       "evidence": "through Feb. 17, 2027, unless the Council lifts the moratorium earlier",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": null,
       "check": "held: source not archived"
     },
@@ -701,8 +713,9 @@
       "url": "https://roch.legistar.com/View.ashx?M=F&ID=15739548&GUID=873D08AA-CA67-4E57-BC29-E41CDCF6C26D",
       "locator": "Draft amending ordinance Sec. 1(b), PDF pp. 1-2",
       "evidence": "currently scheduled to expire on September 5, 2026",
+      "instrument_status": "proposed or unsigned",
       "source_sha256": "1f68ad03d61ada76a0e123ce639bbf0dbab970fd7186eecb5266ad267b11340c",
-      "check": "source_match"
+      "check": "held: proposed or unsigned instrument"
     },
     {
       "measure_id": "mi-rochester-hills-dc-moratorium",
@@ -719,8 +732,9 @@
       "url": "https://roch.legistar.com/View.ashx?M=F&ID=15739548&GUID=873D08AA-CA67-4E57-BC29-E41CDCF6C26D",
       "locator": "Sec. 1(b), PDF p. 2",
       "evidence": "Ci ty Council is extending the existing temporary moratorium for an additional 180-days",
+      "instrument_status": "proposed or unsigned",
       "source_sha256": "1f68ad03d61ada76a0e123ce639bbf0dbab970fd7186eecb5266ad267b11340c",
-      "check": "source_match"
+      "check": "held: proposed or unsigned instrument"
     },
     {
       "measure_id": "wi-madison-dc-telecom-center-moratorium",
@@ -737,6 +751,7 @@
       "url": "https://www.cityofmadison.com/dpced/about/temporary-data-center-moratorium",
       "locator": "City page 'Temporary Data Center Moratorium Background'; ordinance text https://legistar.granicus.com/madison/attachments/5df31272-3fb8-4a38-bef2-837120d5d9b3.pdf Sec. 28.140(4),(9)",
       "evidence": "is set to expire on January 24, 2027",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "ed518326243bc96f9d8d3878c648b3b0aba3f602f6383000c24b7efdda21813e",
       "check": "held: quote not matched in archived source"
     },
@@ -755,6 +770,7 @@
       "url": "https://tulsaplanning.org/pc/agendas/2026-11-04-ws.pdf",
       "locator": "Planning Office staff report, background section of workshop agenda PDF",
       "evidence": "On March 25, 2026, Tulsa City Council declared a moratorium on new building permits for data centers in Tulsa through December 31, 2026.",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "6f9499cb31a3b3b05dbb01e087e718aa177672232fdd20e680964e7fd1228ee8",
       "check": "source_match"
     },
@@ -773,6 +789,7 @@
       "url": "https://gov.texas.gov/news/post/governor-abbott-directs-tceq-to-halt-data-center-permits",
       "locator": "Press release body, second paragraph",
       "evidence": "Until they do, TCEQ will issue no permits sought by data center projects.",
+      "instrument_status": "signed or recorded",
       "source_sha256": "b752122ecdba1e2df832064e7505dcbb143d7b088425d73976bfa402176965e4",
       "check": "source_match"
     },
@@ -791,6 +808,7 @@
       "url": "https://www.tceq.texas.gov/downloads/response/tceq-response-gov-abbott-dc-directive.pdf",
       "locator": "Letter p. 1",
       "evidence": "TCEQ has paused the issuance of all p e rmits related to the co nstruction or development of infrastructur e directly supporting data centers.",
+      "instrument_status": "signed or recorded",
       "source_sha256": "04de1d1da92e8d249a4779cc28a1a26ca10f8687807531438ad56a9a51979d77",
       "check": "source_match"
     },
@@ -809,6 +827,7 @@
       "url": "https://www.missoulacounty.gov/news/new-podcast-episode-what-can-missoula-county-do-about-data-centers",
       "locator": "County news item first paragraph",
       "evidence": "On July 9, the Missoula County commissioners adopted a countywide one-year moratorium on new or expanded data centers outside Missoula city limits.",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "1307a94339ec6ab43bb37eb8f0112ac20b525cada50dcb54a7b9c103597fb788",
       "check": "source_match"
     },
@@ -827,6 +846,7 @@
       "url": "https://www.cityofchesapeake.net/3783/Data-Center-Ordinance-and-Policy",
       "locator": "City page timeline entry 'July 21, 2026 - City Council Defers Policy and Pauses Application Hearings'",
       "evidence": "City Council adopts a resolution temporarily deferring consideration of the Data Center Policy and pauses data center application hearings for eight months",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "536f00d3b64cba5d4dec58d5d0aa7a896dfd848b698d1f63c2d5fa25109a8799",
       "check": "source_match"
     },
@@ -845,6 +865,7 @@
       "url": "https://www.ohiotownshipclermontcounty.org/zoning.html",
       "locator": "Township zoning page banner; resolution PDF https://www.ohiotownshipclermontcounty.org/pdf/zoning/2026/2026-58DataCenterMoratorium.pdf Secs. 1-3 (image-only)",
       "evidence": "passed a Zoning Moratorium on Data Centers in Ohio Township - lasting for 12 months",
+      "instrument_status": "signed or recorded",
       "source_sha256": "5f2cf8e9989bb3b33a1e38f30bc715234c0b46e7d8841772c8f09630ee63adcb",
       "check": "source_match"
     },
@@ -863,6 +884,7 @@
       "url": "https://www.bannockcounty.gov/wp-content/uploads/2026/07/Data-Center-Moratorium_Final.pdf",
       "locator": "Sec. 2, 3, 5, PDF pp. 2-3; dated 30th day of July 2026 (p. 3)",
       "evidence": "This moratorium shall be in place for a period of one hundred and eighty (180) days following adoption of this moratorium.",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "c1c722c39702218754423bb006fff390d86c47641105d0751f47030d94f9eb3f",
       "check": "source_match"
     },
@@ -881,6 +903,7 @@
       "url": "https://www.sedgwickcounty.org/media/73261/0514-26-resolution-95-2026_ada_aod.pdf",
       "locator": "Resolution 95-2026 first recital, PDF p. 1; also county update https://www.sedgwickcounty.org/communications/news-releases/this-week-in-sedgwick-county-jan-14-2026/",
       "evidence": "Resolution No. 014-2026 on January 14, 2026, which established an Interim Development Control for Data Centers, with such resolution in effect until April 17, 2026",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "3f51612fd627853e53d0d7dbb9cfdf10118260d469da1e642e061f80834fe418",
       "check": "source_match"
     },
@@ -899,6 +922,7 @@
       "url": "https://www.sedgwickcounty.org/communications/news-releases/this-week-in-sedgwick-county-march-4-2026/",
       "locator": "County weekly update, BoCC items",
       "evidence": "BoCC approved an extension of the data center interim development control through June 11, 2026.",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "64220ef9e7be187a4e68b3b42ff0167ed04b1f991479cb3964ee34d59255069e",
       "check": "source_match"
     },
@@ -917,6 +941,7 @@
       "url": "https://www.sedgwickcounty.org/media/73261/0514-26-resolution-95-2026_ada_aod.pdf",
       "locator": "Resolution 95-2026 Secs. 1-4; vote date per county update https://www.sedgwickcounty.org/communications/news-releases/this-week-in-sedgwick-county-may-6-2026/",
       "evidence": "hereby amended and extended until the earlier occurrence of: (a) September 11, 2026; or (b) until the Effective Date of Zoning Code provisions",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "3f51612fd627853e53d0d7dbb9cfdf10118260d469da1e642e061f80834fe418",
       "check": "source_match"
     },
@@ -935,6 +960,7 @@
       "url": "https://www.sedgwickcounty.org/communications/news-releases/this-week-in-sedgwick-county-sept-2-2026/",
       "locator": "County weekly update, BoCC items",
       "evidence": "BoCC approved an extension of the Data Centers Interim Development Control to Dec. 24, 2026.",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "7b7a52d05d1bc235c6a9944195b61a10f42556be4f9b3779eed966195723b304",
       "check": "source_match"
     },
@@ -953,6 +979,7 @@
       "url": "https://ecode360.com/51762948",
       "locator": "Art. XX history note '[Added 8-25-2026 by L.L. No. 5-2026]'; Secs. 20.1-20.4, 20.9, 20.10",
       "evidence": "This article shall remain in force for a period of 180 days from its effective date.",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": null,
       "check": "held: source not archived"
     },
@@ -971,6 +998,7 @@
       "url": "https://codelibrary.amlegal.com/codes/dubuqueia/latest/dubuque_ia/0-0-0-59603",
       "locator": "Sec. 4-10-1(B)-(D); Section 2; adoption line",
       "evidence": "This moratorium shall remain in effect for six (6) months from the effective date of adoption unless extended, amended, or repealed by the City Council.",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": null,
       "check": "held: source not archived"
     },
@@ -989,6 +1017,7 @@
       "url": "https://www.santafecountynm.gov/documents/ordinances/Ordinance_2026-06.pdf",
       "locator": "Sec. 5 (p. 4), Sec. 10(A)-(B) and adoption line (p. 6), recording certificate (p. 7); image-only PDF",
       "evidence": "This Data Center Moratorium Ordinance is repealed eighteen (18) months from its effective date",
+      "instrument_status": "signed or recorded",
       "source_sha256": "783236966a9a6c25e16f5d7fd5969da633b342e2968d4b8012530bd34a71cafe",
       "check": "source_match"
     },
@@ -1007,6 +1036,7 @@
       "url": "https://www.nottingham-nh.gov/sites/g/files/vyhlif3611/f/pages/2026_nottingham_special_town_election_results.pdf",
       "locator": "Sample ballot with handwritten results, single page (image-only PDF)",
       "evidence": "prohibit the acceptance, processing, approval, or issuance of permits or approvals for the establishment, construction, expansion, or operation of data centers within the Town",
+      "instrument_status": "adoption reported by issuer",
       "source_sha256": "f1c1bed1630997e84ed738982ea71364a32d72c205815e1d0605cc87f948209c",
       "check": "source_match"
     },
@@ -1025,6 +1055,7 @@
       "url": "https://reno.gov/business-development/development-services/initiatives-and-updates.php",
       "locator": "Initiatives and Updates page, 'Data Center Text Amendment and Moratorium'",
       "evidence": "City Council approved of a final moratorium resolution related to data center development. The moratorium is in effect through August 31, 2027",
+      "instrument_status": "signed or recorded",
       "source_sha256": "2461db87876520484a55b6922242e028a0d2abf9a7e9761ea8d2dff04dfe14af",
       "check": "source_match"
     }

@@ -68,14 +68,16 @@ edition register [`data/ordinance/editions.json`](../data/ordinance/editions.jso
 [`data/ordinance/moratoria.json`](../data/ordinance/moratoria.json) holds one measure per moratorium and one
 action per adoption, extension, amendment, expiry, repeal or replacement. Each action carries a 25-word-or-less
 quote that must match the archived text of its source; an action whose quote does not match is kept and marked
-held. A measure's start is its verified adoption date, its end the latest verified stated end, or
+held. Each action also states `instrument_status`: `signed or recorded`, `adoption reported by issuer` (a
+government news page or staff report), or `proposed or unsigned`. A matched quote from a draft is held too: it
+shows what was proposed, not what was adopted. A measure's start is its verified adoption date, its end the latest verified stated end, or
 `open as of <date>`. `dc_specific` records whether the instrument names data centers, or covers them within a
 broader class (`broader`), for example a pause on all telecommunications and data storage facilities.
 
 ## Source changes
 
-When a published rule's archived source bytes differ from the pinned bytes, the build already holds the row as
-`changed_since_review`. [`output/ordinance/review_queue.json`](../output/ordinance/review_queue.json) now adds a
+When a rule's archived source bytes differ from the pinned bytes, the build holds the row as
+`changed_since_review`, or as `passage_not_matched` when the refresh removed the quoted passage. [`output/ordinance/review_queue.json`](../output/ordinance/review_queue.json) now adds a
 review item with both hashes, whether the quote survives, and a sentence-level diff of the passage around it.
 Reviewing that diff and re-pinning is a separate, logged decision.
 

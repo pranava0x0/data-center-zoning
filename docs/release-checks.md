@@ -10,7 +10,7 @@
 | Distinct permit keys | 5,654 (245 active, 1,895 historical, 3,514 current status unconfirmed) |
 | Federal records already included in history | 2,034 |
 | Distinct federal permit keys already included above | 45 |
-| Published fiber/telecom requirements (separate collection) | 98 |
+| Published fiber/telecom requirements (separate collection) | 174 |
 | Held fiber/telecom research | 6 |
 | Telecom instruments / applications | 35 |
 | Telecom dated actions | 60 |
@@ -18,18 +18,18 @@
 
 The [COMPASS cross-check](../output/compass_crosscheck.json) reconciles 34,466 feature rows across five upstream releases. No history, facility or agency-action count should be read as the number of active data centers. [How a row is cited](evidence-receipts.md).
 
-**Telecom coverage.** Virginia source checks are 9/323 (2.8%) against the pinned 2022 government/VDOT baseline. The original pilot is 3/4 (75.0%). These are source-review measures, not ordinance or history completeness. Leesburg charter review is partial; permit-process access remains blocked. Data-center history is through 2026-11-15; telecom snapshots are through 2026-11-21. [Virginia authority follow-up queue](../output/telecom/authority_coverage.csv).
+**Telecom coverage.** Virginia source checks are 10/323 (3.1%) against the pinned 2022 government/VDOT baseline. The original pilot is 3/4 (75.0%). These are source-review measures, not ordinance or history completeness. Leesburg charter review is partial; permit-process access remains blocked. Data-center history is through 2026-11-15; telecom snapshots are through 2026-11-21. [Virginia authority follow-up queue](../output/telecom/authority_coverage.csv).
 
 **Geographic limits.** The first pass reconciled 72,418 geographic entries and 91,811 government units across 50 states, DC and the five inhabited territories. Some are overlapping geographies, statistical places or special districts. 102 leading county, city or township entries have no matched action in our reviewed local registers. [State-by-state counts](national-progress.md) distinguish local provisions, statewide requirements and federal records.
 
-**Browser results.** 5,660 passing assertions. Cold-open measurements are from local Chrome on the test machine, not cellular or production-network benchmarks. The single-file download was 2.76 MB. Tests also opened an isolated copy without its neighboring files.
+**Browser results.** 5,660 passing assertions. Cold-open measurements are from local Chrome on the test machine, not cellular or production-network benchmarks. The single-file download was 2.78 MB. Tests also opened an isolated copy without its neighboring files.
 
 | Viewport | Cold open | Filter change | Local history |
 |---|---:|---:|---:|
-| desktop | 234 ms | 13 ms | 517 ms |
-| tablet | 176 ms | 11 ms | 502 ms |
-| phone | 218 ms | 7 ms | 481 ms |
-| small-phone | 211 ms | 6 ms | 448 ms |
+| desktop | 226 ms | 16 ms | 607 ms |
+| tablet | 219 ms | 83 ms | 500 ms |
+| phone | 341 ms | 44 ms | 651 ms |
+| small-phone | 338 ms | 25 ms | 593 ms |
 
 | Task | Maximum actions / swipes / navigations across measured viewports |
 |---|---:|

@@ -53,7 +53,7 @@ class Register(unittest.TestCase):
     def measure(self, **k):
         m = dict(measure_id='m', state='VA', jurisdiction='Somewhere', rule_ids=['x'], covered_use='data centers', dc_specific=True,
                  status='in effect', status_as_of='2026-11-29',
-                 actions=[dict(action='adopt', date='2026-01-01', ends='2026-12-31', url='https://example.gov/a', locator='§1', evidence='pauses data centers')])
+                 actions=[dict(action='adopt', date='2026-01-01', ends='2026-12-31', url='https://example.gov/a', locator='§1', evidence='pauses data centers', instrument_status='signed or recorded')])
         m.update(k)
         return m
 
@@ -74,6 +74,34 @@ class Register(unittest.TestCase):
         self.assertTrue(actions[0]['check'].startswith('held'))
         self.assertFalse(measures[0]['complete'])
         self.assertEqual(measures[0]['start'], 'unknown')
+
+    def test_proposed_instrument_never_verifies(self):
+        m = self.measure()
+        m['actions'][0]['instrument_status'] = 'proposed or unsigned'
+        original = od.source_text
+        od.source_text = lambda url: ('abc', 'pauses data centers')
+        try:
+            _, measures, actions = self.run_register([m])
+        finally:
+            od.source_text = original
+        self.assertEqual(actions[0]['check'], 'held: proposed or unsigned instrument')
+        self.assertEqual((measures[0]['start'], measures[0]['extensions']), ('unknown', 0))
+
+    def test_missing_instrument_status_rejected(self):
+        m = self.measure()
+        del m['actions'][0]['instrument_status']
+        with self.assertRaises(ValueError):
+            self.run_register([m])
+
+    def test_removed_passage_enters_review_queue(self):
+        original = od.c.read
+        pins = {'x': {'sha256': 'old', 'record_sha256': 'r'}}
+        od.c.read = lambda p, d: pins if str(p).endswith('review_pins.json') else original(p, d)
+        try:
+            items = od.review_queue([rule(check='passage_not_matched', sha256='new', url='https://example.gov/x')])
+        finally:
+            od.c.read = original
+        self.assertEqual([i['rule_id'] for i in items], ['x'])
 
     def test_dc_specific_vocabulary(self):
         with self.assertRaises(ValueError):

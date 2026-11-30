@@ -24,6 +24,7 @@ PUBLISHED = ('snapshot_match', 'visual_source_check')
 DATE = re.compile(r'\d{4}-\d{2}-\d{2}')
 ORD = re.compile(r'\b(?:Ordinance|Ord\.)\s*(?:No\.?\s*)?(\d[\w.\-–]*\w)|\b(\d{2}-O-\d{3,5}|O-\d{2,3}-\d{2})\b')
 ACTIONS = ('adopt', 'extend', 'amend', 'expire', 'repeal', 'replace')
+INSTRUMENT_STATUSES = ('signed or recorded', 'adoption reported by issuer', 'proposed or unsigned')
 TARGET_STATUSES = ('pathway_table', 'partial', 'no_dc_provision_found', 'no_zoning_authority', 'blocked', 'pending_only', 'not_reviewed')
 DC_SPECIFIC = ('data_center_specific', 'high_energy_facility')
 
@@ -96,10 +97,15 @@ def load_register(rules):
                     raise ValueError(f'{k} must be a date, "open as of <date>" or "unknown": ' + m['measure_id'])
             if len(a['evidence'].split()) > 25:
                 raise ValueError('Moratorium quote longer than 25 words: ' + m['measure_id'])
+            if a.get('instrument_status') not in INSTRUMENT_STATUSES:
+                raise ValueError('instrument_status must be one of ' + ', '.join(INSTRUMENT_STATUSES) + ': ' + m['measure_id'])
             sha, text = source_text(a['url'])
             verified = bool(text) and c.norm(a['evidence']) in text
+            # A matched quote from a draft shows what was proposed, not that it was adopted.
+            check = ('held: proposed or unsigned instrument' if a['instrument_status'] == 'proposed or unsigned' else 'source_match') if verified \
+                else 'held: quote not matched in archived source' if sha else 'held: source not archived'
             actions.append(dict(measure_id=m['measure_id'], sequence=i + 1, state=m['state'], jurisdiction=m['jurisdiction'], **a,
-                                source_sha256=sha, check='source_match' if verified else 'held: quote not matched in archived source' if sha else 'held: source not archived'))
+                                source_sha256=sha, check=check))
         mine = [a for a in actions if a['measure_id'] == m['measure_id']]
         ok = [a for a in mine if a['check'] == 'source_match']
         start = next((a['date'] for a in ok if a['action'] == 'adopt' and a['date'] != UNKNOWN), UNKNOWN)
@@ -146,7 +152,9 @@ def review_queue(rules):
     items = []
     for r in rules:
         pin = pins.get(r['id'])
-        if r['check'] != 'changed_since_review' or not pin or not r.get('sha256') or pin['sha256'] == r['sha256']:
+        # A refresh that removes the cited passage is held as passage_not_matched before the pin is compared;
+        # it needs a review item most of all.
+        if r['check'] not in ('changed_since_review', 'passage_not_matched') or not pin or not r.get('sha256') or pin['sha256'] == r['sha256']:
             continue
         old, new = c.CACHE / (pin['sha256'] + '.txt'), c.CACHE / (r['sha256'] + '.txt')
         item = dict(rule_id=r['id'], url=r['url'], pinned_sha256=pin['sha256'], current_sha256=r['sha256'], fetched_at=r.get('fetched_at'))

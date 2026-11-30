@@ -13,6 +13,7 @@ import json
 import re
 import io
 from datetime import datetime
+from functools import lru_cache
 from lib.discovery import HTML, dump
 from lib.telecom_coverage import assess, authority_frame
 from lib.telecom_row_control import assess as road_maintenance, URBAN_SOURCE as ROAD_URBAN, COUNTY_SOURCE as ROAD_COUNTY, pdf_lines
@@ -89,7 +90,12 @@ def scope_check(p, source):
 
 
 def source_text(source, page=None):
-    path = R / source['path']
+    return _source_text(source['path'], page)
+
+
+@lru_cache(maxsize=None)
+def _source_text(rel, page):
+    path = R / rel
     if path.suffix == '.pdf':
         from pypdf import PdfReader
         pages = PdfReader(str(path)).pages
@@ -200,6 +206,11 @@ def build():
         counts=dict(sorted(Counter(r['road_maintenance'] for r in road.values()).items())),
         measure='Who maintains public streets, from the FY 2026 CTB maintenance payment resolutions. Maintenance decides whose street permit applies; it is not ownership, easement or franchise.',
         inferred_from_absence=sum(r['road_maintenance_evidence'] == 'inferred from absence' for r in road.values()))
+    controllers = [a for a in authorities if a['road_maintenance'] != 'vdot_presumed']
+    reviewed = sum(a['source_review'] in ('verified', 'partial') for a in controllers)
+    coverage_summary['street_authorities'] = dict(numerator=reviewed, denominator=len(controllers), percent=round(100 * reviewed / len(controllers), 1),
+        measure='Authorities that maintain their own streets (85 cities and towns, Arlington, Henrico) plus VDOT, with a verified or partial source review. Partial means a permit page or form was read, not the full code.',
+        verified=sum(a['source_review'] == 'verified' for a in controllers), national_completeness=None, history_completeness=None)
     result = dict(schema_version='1.1.0', as_of='2026-11-21', provisions=provisions, instruments=sorted(instruments, key=lambda x: x['id']), events=sorted(events, key=lambda x: x['id']), locations=locations, coverage=coverage, coverage_summary=coverage_summary, authority_coverage=authorities)
     O.mkdir(parents=True, exist_ok=True)
     dump(O / 'release.json', result)
@@ -217,6 +228,7 @@ def build():
     viewer_result['coverage_summary'] = {name:{key:coverage_summary[name][key] for key in ('numerator','denominator','percent')} for name in ('pilot','virginia')}
     viewer_result['coverage_summary']['roster_vintage'] = coverage_summary['roster_vintage']
     viewer_result['coverage_summary']['road_maintenance'] = coverage_summary['road_maintenance']['counts']
+    viewer_result['coverage_summary']['street_authorities'] = {k: coverage_summary['street_authorities'][k] for k in ('numerator', 'denominator', 'percent')}
     (R / 'viewer/telecom.js').write_text('window.TELECOM=' + json.dumps(viewer_result, ensure_ascii=False, separators=(',', ':')) + ';\n')
     print(f"Telecom: {len(provisions)} requirements, {len(instruments)} instruments/applications, {len(events)} events")
     print('requirements by state/scope:', dict(sorted(Counter((p['state'], p['scope_class']) for p in provisions).items())))

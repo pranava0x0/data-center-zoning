@@ -74,6 +74,6 @@ Built; see [ordinance-depth.md](../ordinance-depth.md).
 - Specificity audit: every published row labeled data-center specific has the defining term in or near its quote, on its cited page, or (2 rows) elsewhere in the instrument; none fails.
 - Pathways: `trigger` column and `silent` value added; changes accepted through a logged review.
 - Editions: adopted, effective, expires, ordinance number and supersedes exported for every rule, `unknown` when not established.
-- Moratorium register: 24 measures, 31 actions (22 matched to archived text), 10 with a verified start and end. 5 cover a class broader than data centers.
+- Moratorium register: 24 measures, 31 actions (20 matched to archived text from signed or issuer-reported instruments; 2 drafts held), 10 with a verified start and end. 5 cover a class broader than data centers.
 - Source-change review items with passage diffs, a pending-change queue (28 items) and a manual-capture tool.
 - Not done: the viewer "amended since" filter and moratorium timeline; most Texas, California and Georgia city codes are blocked by their publishers and need manual capture.

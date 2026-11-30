@@ -101,7 +101,7 @@ class Publication(unittest.TestCase):
         held={r['id'] for r in self.csv('telecom-held.csv')}
         self.assertFalse(published & held)
         self.assertEqual(published | held,set(all_rows))
-        self.assertEqual(len(published),98)
+        self.assertEqual(len(published),174)
         self.assertEqual(len(held),6)
         features=json.loads((self.d/'features.json').read_text())
         feature_ids={r['rule_id'] for r in features if r['technology']=='fiber_telecom'}
@@ -138,8 +138,8 @@ class Publication(unittest.TestCase):
         self.assertIn('leesburg',json.loads(leesburg['blocked_check_ids']))
         coverage=json.loads((self.d/'coverage.json').read_text())
         self.assertEqual((coverage['fiber_telecom']['numerator'],coverage['fiber_telecom']['denominator']),(3,4))
-        self.assertEqual((coverage['fiber_telecom_virginia']['numerator'],coverage['fiber_telecom_virginia']['denominator']),(9,323))
-        self.assertEqual(sum(r['source_review']=='verified' for r in rows),9)
+        self.assertEqual((coverage['fiber_telecom_virginia']['numerator'],coverage['fiber_telecom_virginia']['denominator']),(10,323))
+        self.assertEqual(sum(r['source_review']=='verified' for r in rows),10)
         self.assertTrue(any(r['source_review']=='not reviewed' and json.loads(r['history_review'])==['not searched'] for r in rows))
 
     def test_unavailable_sources_are_not_zero_findings(self):

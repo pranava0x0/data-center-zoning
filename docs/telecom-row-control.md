@@ -33,11 +33,11 @@ Every telecom requirement carries `scope_class` and a `scope_check` that the col
   (with the term also in `scope_basis`), or within 1,500 characters of the quote. Otherwise the build fails.
 - `general` fails if its quote names data centers or large loads.
 
-As of this release, 104 requirements (98 published, 6 held):
+As of this release, 180 requirements (174 published, 6 held):
 
 | Scope | Count | Records |
 |---|---|---|
-| General | 98 | State ROW statutes and agency rules (Virginia, Ohio R.C. 4939, 5515, 5547 and 5571, Texas Local Gov't Code ch. 283 and 284), small cell law, local ROW codes and guidance in VA, OH and TX |
+| General | 174 | State ROW statutes and agency rules (Virginia, Ohio R.C. 4939, 5515, 5547 and 5571, Texas Local Gov't Code ch. 283 and 284), small cell law, local ROW codes, permit pages and forms in 44 Virginia cities and towns, and in OH and TX |
 | Data-center specific | 6 | Mesquite Ord. 5259 (two telecom capacity provisions in its data center CUP section), Hanover's two filed data center proffers (held: not adopted), Virginia's data center sales tax exemption naming routers and connections, Oregon's pause on data-center ROW and easement requests on state land |
 | Large-load specific | 0 | None found |
 
@@ -62,8 +62,12 @@ fiber-optic right-of-way applications; no ODOT record is archived, so no permit 
 
 ## Not done
 
-- Virginia source review still covers only the authorities listed in [coverage](../data/telecom/coverage.json);
-  road maintenance is a separate, complete finding.
+- Virginia source review: 10 verified, 34 partial, 14 blocked and 265 not reviewed of 323 roster entries. Of the
+  88 authorities that maintain their own streets (85 cities and towns, Arlington, Henrico, VDOT), 41 have a
+  verified or partial review (`street_authorities` in the coverage summary). Partial means a permit page or form
+  was read, not the full code: Municode, American Legal and eCode360 refused automated retrieval for every city
+  and town. Roanoke, Hampton, Fredericksburg, Lexington, Staunton, Waynesboro, Leesburg, Herndon, Dumfries and
+  others are blocked; 8 cities and 25 towns were not reached. Road maintenance is a separate, complete finding.
 - Ohio and Texas have 14 and 15 authorities with a verified or partial source review (state statutes, ODOT or
   TxDOT guidance, county and township road law, and the larger data center cities), but no government roster
   denominator yet, so no coverage percentage is stated. American Legal, ecode360 and several city sites refused

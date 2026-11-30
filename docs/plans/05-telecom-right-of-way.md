@@ -64,3 +64,18 @@ yet cover Virginia.
 ## Depends on
 
 Direction 2 for the dictionary. Direction 1 for the audit method.
+
+## Status, 2026-11-29
+
+Built in part; see [telecom-row-control.md](../telecom-row-control.md).
+
+- Road control: done for all 323 Virginia roster entries from the FY 2026 CTB maintenance resolutions; 235
+  entries rest on absence from those lists and are labeled as inferred.
+- Source review: Virginia 44 authorities verified or partial (was 10), 41 of the 88 street-maintaining
+  authorities. Ohio 14 and Texas 15 authorities verified or partial, above the ten-authority target, but with no
+  roster denominator yet.
+- State framework rows are tagged `framework_role` and linked from local rules.
+- Scope: 174 published requirements are general and 6 are data-center specific (Mesquite, Hanover proffers held,
+  Virginia's sales tax exemption, Oregon's state-land pause). No large-load-specific ROW rule was found.
+- Not done: the six held rows, feature values for qualitative rows, the stratified telecom audit, and the map
+  colored by road controller. Most city codes need manual capture because code publishers refuse retrieval.

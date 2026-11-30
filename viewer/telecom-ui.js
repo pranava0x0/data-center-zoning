@@ -75,6 +75,6 @@ function telecomUpdate(st,j,q){
 }
 function telecomCoverage(){
  const c=T.coverage_summary,v=c.virginia,p=c.pilot;
- return 'Virginia: '+v.numerator+'/'+v.denominator+' authority source checks ('+v.percent+'%; '+c.roster_vintage+' local-government roster plus VDOT). Original pilot: '+p.numerator+'/'+p.denominator+' ('+p.percent+'%).'+(c.road_maintenance?' Street maintenance: '+(c.road_maintenance.locality_maintained||0)+' cities and towns and '+(c.road_maintenance.county_maintained||0)+' counties maintain their own streets; VDOT for the rest.':'')+' Leesburg permit process remains blocked; charter review is partial. Histories are bounded samples. National completeness unknown.';
+ return 'Virginia: '+v.numerator+'/'+v.denominator+' authority source checks ('+v.percent+'%; '+c.roster_vintage+' local-government roster plus VDOT).'+(c.street_authorities?' Street-maintaining authorities with a verified or partial review: '+c.street_authorities.numerator+'/'+c.street_authorities.denominator+'.':'')+' Original pilot: '+p.numerator+'/'+p.denominator+' ('+p.percent+'%).'+(c.road_maintenance?' Street maintenance: '+(c.road_maintenance.locality_maintained||0)+' cities and towns and '+(c.road_maintenance.county_maintained||0)+' counties maintain their own streets; VDOT for the rest.':'')+' Leesburg permit process remains blocked; charter review is partial. Histories are bounded samples. National completeness unknown.';
 }
 function telecomCoverageShort(){return 'Telecom: '+T.coverage_summary.virginia.percent+'% VA source checks; incomplete.'}
