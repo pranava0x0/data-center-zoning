@@ -16,9 +16,10 @@ build:
 	$(PYTHON) scripts/ordinances/codebooks/ocr.py --verify
 	$(PYTHON) scripts/ordinances/rules/import_sources.py
 	$(PYTHON) scripts/pipeline/build.py
+# Write the source-change review queue before the blocking pathway guard, so a changed source gets a diff.
+	$(PYTHON) scripts/pipeline/ordinance_depth.py
 	$(PYTHON) scripts/pipeline/check_pathway_links.py
 	$(PYTHON) scripts/pipeline/scope_audit.py
-	$(PYTHON) scripts/pipeline/ordinance_depth.py
 	$(PYTHON) scripts/ordinances/discovery/screen_indirect.py
 	$(PYTHON) scripts/ordinances/rules/extract_values.py
 	$(PYTHON) scripts/pipeline/worklist.py
