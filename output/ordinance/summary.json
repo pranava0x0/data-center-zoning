@@ -3,25 +3,25 @@
     "denominator": 272,
     "cutoff": "2026-11-29",
     "status_counts": {
-      "blocked": 62,
-      "no_dc_provision_found": 18,
-      "no_zoning_authority": 26,
-      "not_reviewed": 110,
-      "partial": 17,
-      "pathway_table": 28,
-      "pending_only": 11
+      "blocked": 80,
+      "no_dc_provision_found": 21,
+      "no_zoning_authority": 32,
+      "not_reviewed": 70,
+      "partial": 19,
+      "pathway_table": 37,
+      "pending_only": 13
     },
-    "with_pathway_table": 28,
-    "with_any_dc_rule": 45,
-    "completed_or_explained": 72,
-    "statement": "28 of 272 target jurisdictions have a reviewed data-center pathway table; 72 of 272 have a table or a recorded reason none applies."
+    "with_pathway_table": 37,
+    "with_any_dc_rule": 56,
+    "completed_or_explained": 90,
+    "statement": "37 of 272 target jurisdictions have a reviewed data-center pathway table; 90 of 272 have a table or a recorded reason none applies."
   },
   "editions": {
-    "published": 349,
-    "adopted": 40,
-    "effective": 32,
-    "expires": 13,
-    "ordinance_no": 94,
+    "published": 370,
+    "adopted": 55,
+    "effective": 45,
+    "expires": 15,
+    "ordinance_no": 108,
     "supersedes": 0
   },
   "moratoria": {
@@ -35,7 +35,7 @@
       "broader": 5
     }
   },
-  "pending": 47,
+  "pending": 54,
   "review_queue": 0,
   "tracker_linked_measures": 19
 }

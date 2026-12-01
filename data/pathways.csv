@@ -105,3 +105,42 @@ tx-plano-dc-use-table,prohibited,"Residential districts (Sec. 14.100) and O-1, R
 ut-bluffdale-dc-use-table,permitted use,"HC, RC, I-1, I-2","P in the amended table; column order PO-1, GC-1, HC, RC, NC, I-1, I-2, SG-1, DR, CI read from the header. The ordinance carries no legend and the current code was not read, so later amendments are unchecked.",
 ut-bluffdale-dc-use-table,prohibited,"PO-1, GC-1, NC, SG-1, DR, CI","N in the table, assumed to mean not permitted (legend not in the ordinance).",
 ca-sf-county-layer-dc-moratorium,temporary pause,Citywide,No approvals or authorizations for data centers as defined in the ordinance for 45 days (Gov. Code 65858); extension ordinance BF 261175 proposed.,
+co-denver-dc-moratorium,temporary pause,Citywide,"city will not accept, process or approve applications for new primary-use data centers or expansions of existing data centers; extension possible by Council approval",
+mo-stlouis-dc-use-table,prohibited,A-E Residential Districts (A through E dwelling districts),Micro data center: not allowed (NA) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,prohibited,F Neighborhood Commercial,Micro data center: not allowed (NA) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,prohibited,G Local Commercial and Office,Micro data center: not allowed (NA) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,H Area Commercial,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,I Central Business,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,J Industrial,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,K Unrestricted,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,L Jefferson Memorial,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,prohibited,A-E Residential Districts (A through E dwelling districts),Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,F Neighborhood Commercial,Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,G Local Commercial and Office,Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,H Area Commercial,Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,conditional use permit,I Central Business,Standard data center: conditional use permit (C) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,conditional use permit,J Industrial,Standard data center: conditional use permit (C) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,conditional use permit,K Unrestricted,Standard data center: conditional use permit (C) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,L Jefferson Memorial,Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,A-E Residential Districts (A through E dwelling districts),Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,F Neighborhood Commercial,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,G Local Commercial and Office,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,H Area Commercial,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,I Central Business,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,J Industrial,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,K Unrestricted,Major data center: conditional use permit (C) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,L Jefferson Memorial,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+nj-bridgewater-dc-not-permitted,prohibited,All zone districts,unlisted uses are prohibited under 126-324.A; only a use variance under N.J.S.A. 40:55D-70(d) is an alternative,
+nj-bridgewater-dc-not-permitted,planned development,Greymark Redevelopment Plan area (1200 Route 22),"data center allowed there by the redevelopment plan, not by the zoning districts",
+oh-cleveland-dc-moratorium,temporary pause,Citywide,"no review or issuance of use, building or zoning permits for new standalone principal-use data centers or expansion of existing standalone data centers; ends early if new regulations take effect",
+nc-forestcity-udo-data-centers,permitted use,M-1 Industrial District,P = Permitted Use in the Permitted Uses Table,
+nc-forestcity-udo-data-centers,prohibited,"R-20, R-15, R-8, R-6, R-4, OI, C-1, C-T, C-2, C-3 and PRD districts",blank cell = Not Permitted per table legend; unlisted uses are prohibited,
+tx-temple-dc-use-table,conditional use permit,C (Commercial),Data Center (Large): conditional use permit required; column read from table layout on p.100.,"10,000 sq ft or more"
+tx-temple-dc-use-table,permitted use,LI (Light Industrial) and HI (Heavy Industrial),Data Center (Large) permitted by right in LI and HI.,"10,000 sq ft or more"
+tx-temple-dc-use-table,conditional use permit,GR (General Retail),Data Center (Small): conditional use permit required.,"less than 10,000 sq ft"
+tx-temple-dc-use-table,permitted use,"C, LI and HI","Data Center (Small) permitted by right in C, LI and HI.","less than 10,000 sq ft"
+in-columbus-dc-comm-exchange-cu,conditional use permit,"CO, CC, CR, P, I1, I2, I3 (City of Columbus jurisdiction)",Conditional use; matrix code C(C). Matrix columns read from PDF layout. Table 3.1 lists the use as 'communication service exchange'.,
+tx-midlothian-pd182-data-center,planned development,"PD-182, 173.94 acres off Forbes Road SW of V.V. Jones Road (formerly A and PD-164)",Site-specific planned development on Light Industrial base zoning adding Data Center as an allowed use; detailed site plan required before permits.,
+tn-gallatin-dc-use-table,permitted use,SD-RI and SD-HI,"Permitted with Conditions (PC): Planning Commission approval, findings on nuisance and utility impact, and the 200 ft / 500 ft separations in note 31. Column order read from the table header.",
+tn-gallatin-dc-use-table,prohibited,"CD-1, CD-2A, CD-2, CD-3L, CD-3, CD-4, CD-4A, CD-4C, CD-5, SD-LIV, CD-CV",Marked NP (not permitted) in Table 9.1.1.3-A.,
+pa-salem-luzerne-sdco-ord3,rezoning,SDC-O Special Data Center Overlay District; 118.05 acres (six parcels) formerly C-1 and B3,Map amendment adding parcels to the overlay; the overlay's use regulations are in separate overlay ordinances whose PDFs have no text layer.,

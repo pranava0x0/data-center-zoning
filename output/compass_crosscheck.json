@@ -59,7 +59,7 @@
       "unrecognized_permit_semantics": {}
     },
     "AL": {
-      "published_rules": 1,
+      "published_rules": 3,
       "held_rules": 0,
       "jurisdiction_frame": 1052,
       "government_roster": 1206,
@@ -69,15 +69,18 @@
         "Could not read": 177,
         "Possible mention": 1
       },
-      "pilot_frame": 1,
+      "pilot_frame": 2,
       "coverage_labels": {
-        "matched source": 1
+        "matched source": 2
       },
       "document_types": {
-        "agency_guidance": 1
+        "agency_guidance": 1,
+        "official_adoption_summary": 2
       },
       "published_families": {
-        "Construction & land": 1
+        "Air & power": 1,
+        "Construction & land": 1,
+        "Site standards": 1
       },
       "explicit_district_pathways": 0,
       "embedded_thresholds": 1,
@@ -404,7 +407,7 @@
       "unrecognized_permit_semantics": {}
     },
     "CO": {
-      "published_rules": 2,
+      "published_rules": 3,
       "held_rules": 0,
       "jurisdiction_frame": 756,
       "government_roster": 3670,
@@ -414,19 +417,19 @@
         "Could not read": 218,
         "Possible mention": 5
       },
-      "pilot_frame": 2,
+      "pilot_frame": 3,
       "coverage_labels": {
-        "matched source": 2
+        "matched source": 3
       },
       "document_types": {
         "adopted": 1,
-        "official_adoption_summary": 1
+        "official_adoption_summary": 2
       },
       "published_families": {
         "Construction & land": 1,
-        "Land use & zoning": 1
+        "Land use & zoning": 2
       },
-      "explicit_district_pathways": 1,
+      "explicit_district_pathways": 2,
       "embedded_thresholds": 1,
       "history_rows": 76,
       "unnumbered_cited_events": 0,
@@ -1043,7 +1046,7 @@
       "unrecognized_permit_semantics": {}
     },
     "IN": {
-      "published_rules": 12,
+      "published_rules": 14,
       "held_rules": 0,
       "jurisdiction_frame": 2079,
       "government_roster": 2644,
@@ -1055,24 +1058,24 @@
       },
       "pilot_frame": 1662,
       "coverage_labels": {
-        "matched source": 7,
+        "matched source": 8,
         "no local website identified": 1078,
         "retrieval failed": 173,
         "screened: candidate only": 8,
-        "screened: limited discovery": 396
+        "screened: limited discovery": 395
       },
       "document_types": {
-        "adopted": 10,
+        "adopted": 12,
         "agency_guidance": 2
       },
       "published_families": {
         "Air & power": 1,
         "Construction & land": 1,
-        "Land use & zoning": 5,
+        "Land use & zoning": 7,
         "Site standards": 1,
         "Water & wastewater": 4
       },
-      "explicit_district_pathways": 2,
+      "explicit_district_pathways": 3,
       "embedded_thresholds": 1,
       "history_rows": 480,
       "unnumbered_cited_events": 0,
@@ -1628,7 +1631,7 @@
       "unrecognized_permit_semantics": {}
     },
     "MO": {
-      "published_rules": 1,
+      "published_rules": 5,
       "held_rules": 3,
       "jurisdiction_frame": 2591,
       "government_roster": 3783,
@@ -1638,18 +1641,21 @@
         "Possible mention": 16,
         "Could not read": 244
       },
-      "pilot_frame": 2,
+      "pilot_frame": 3,
       "coverage_labels": {
         "evidence held": 1,
-        "matched source": 1
+        "matched source": 2
       },
       "document_types": {
+        "adopted": 4,
         "agency_guidance": 1
       },
       "published_families": {
-        "Construction & land": 1
+        "Construction & land": 1,
+        "Land use & zoning": 2,
+        "Site standards": 2
       },
-      "explicit_district_pathways": 0,
+      "explicit_district_pathways": 24,
       "embedded_thresholds": 1,
       "history_rows": 21,
       "unnumbered_cited_events": 0,
@@ -1837,8 +1843,8 @@
       "unrecognized_permit_semantics": {}
     },
     "NC": {
-      "published_rules": 13,
-      "held_rules": 0,
+      "published_rules": 14,
+      "held_rules": 1,
       "jurisdiction_frame": 1918,
       "government_roster": 1139,
       "local_search": {
@@ -1847,23 +1853,24 @@
         "No listed website": 235,
         "Possible mention": 19
       },
-      "pilot_frame": 6,
+      "pilot_frame": 8,
       "coverage_labels": {
-        "matched source": 6
+        "evidence held": 1,
+        "matched source": 7
       },
       "document_types": {
-        "adopted": 11,
+        "adopted": 12,
         "agency_guidance": 1,
         "official_adoption_summary": 1
       },
       "published_families": {
         "Air & power": 2,
         "Construction & land": 3,
-        "Land use & zoning": 5,
+        "Land use & zoning": 6,
         "Site standards": 2,
         "Water & wastewater": 1
       },
-      "explicit_district_pathways": 3,
+      "explicit_district_pathways": 5,
       "embedded_thresholds": 1,
       "history_rows": 148,
       "unnumbered_cited_events": 0,
@@ -2097,7 +2104,7 @@
       "unrecognized_permit_semantics": {}
     },
     "NJ": {
-      "published_rules": 2,
+      "published_rules": 7,
       "held_rules": 0,
       "jurisdiction_frame": 1291,
       "government_roster": 1400,
@@ -2107,19 +2114,21 @@
         "No mention on pages read": 329,
         "Possible mention": 5
       },
-      "pilot_frame": 2,
+      "pilot_frame": 3,
       "coverage_labels": {
-        "matched source": 2
+        "matched source": 3
       },
       "document_types": {
-        "adopted": 1,
+        "adopted": 6,
         "agency_guidance": 1
       },
       "published_families": {
+        "Air & power": 1,
         "Construction & land": 1,
-        "Land use & zoning": 1
+        "Land use & zoning": 3,
+        "Site standards": 2
       },
-      "explicit_district_pathways": 0,
+      "explicit_district_pathways": 2,
       "embedded_thresholds": 1,
       "history_rows": 47,
       "unnumbered_cited_events": 0,
@@ -2382,7 +2391,7 @@
       "unrecognized_permit_semantics": {}
     },
     "OH": {
-      "published_rules": 15,
+      "published_rules": 16,
       "held_rules": 0,
       "jurisdiction_frame": 2961,
       "government_roster": 3934,
@@ -2394,26 +2403,27 @@
       },
       "pilot_frame": 2326,
       "coverage_labels": {
-        "matched source": 10,
+        "matched source": 11,
         "no local website identified": 870,
         "retrieval failed": 284,
         "screened: candidate only": 27,
-        "screened: limited discovery": 1135
+        "screened: limited discovery": 1134
       },
       "document_types": {
         "adopted": 11,
         "agency_guidance": 3,
-        "issued_permit": 1
+        "issued_permit": 1,
+        "official_adoption_summary": 1
       },
       "published_families": {
         "Authority & applicability": 1,
         "Building & life safety": 1,
         "Construction & land": 1,
-        "Land use & zoning": 9,
+        "Land use & zoning": 10,
         "Site standards": 1,
         "Water & wastewater": 2
       },
-      "explicit_district_pathways": 4,
+      "explicit_district_pathways": 5,
       "embedded_thresholds": 1,
       "history_rows": 273,
       "unnumbered_cited_events": 0,
@@ -2622,7 +2632,7 @@
       "unrecognized_permit_semantics": {}
     },
     "PA": {
-      "published_rules": 29,
+      "published_rules": 30,
       "held_rules": 0,
       "jurisdiction_frame": 4643,
       "government_roster": 4836,
@@ -2632,12 +2642,12 @@
         "No listed website": 2145,
         "Possible mention": 75
       },
-      "pilot_frame": 10,
+      "pilot_frame": 11,
       "coverage_labels": {
-        "matched source": 10
+        "matched source": 11
       },
       "document_types": {
-        "adopted": 28,
+        "adopted": 29,
         "agency_guidance": 1
       },
       "published_families": {
@@ -2645,11 +2655,11 @@
         "Authority & applicability": 1,
         "Building & life safety": 2,
         "Construction & land": 1,
-        "Land use & zoning": 8,
+        "Land use & zoning": 9,
         "Site standards": 10,
         "Water & wastewater": 4
       },
-      "explicit_district_pathways": 2,
+      "explicit_district_pathways": 3,
       "embedded_thresholds": 3,
       "history_rows": 142,
       "unnumbered_cited_events": 2,
@@ -2921,7 +2931,7 @@
       "unrecognized_permit_semantics": {}
     },
     "TN": {
-      "published_rules": 5,
+      "published_rules": 8,
       "held_rules": 0,
       "jurisdiction_frame": 1455,
       "government_roster": 1028,
@@ -2933,23 +2943,24 @@
       },
       "pilot_frame": 440,
       "coverage_labels": {
-        "matched source": 2,
+        "matched source": 4,
         "no local website identified": 88,
-        "retrieval failed": 93,
+        "retrieval failed": 91,
         "screened: candidate only": 7,
         "screened: limited discovery": 250
       },
       "document_types": {
-        "adopted": 3,
+        "adopted": 6,
         "agency_guidance": 2
       },
       "published_families": {
         "Air & power": 1,
         "Construction & land": 1,
-        "Land use & zoning": 2,
+        "Land use & zoning": 3,
+        "Site standards": 2,
         "Water & wastewater": 1
       },
-      "explicit_district_pathways": 3,
+      "explicit_district_pathways": 5,
       "embedded_thresholds": 1,
       "history_rows": 57,
       "unnumbered_cited_events": 0,
@@ -2993,8 +3004,8 @@
       "unrecognized_permit_semantics": {}
     },
     "TX": {
-      "published_rules": 18,
-      "held_rules": 0,
+      "published_rules": 19,
+      "held_rules": 2,
       "jurisdiction_frame": 2980,
       "government_roster": 5500,
       "local_search": {
@@ -3005,14 +3016,15 @@
       },
       "pilot_frame": 1479,
       "coverage_labels": {
-        "matched source": 11,
+        "evidence held": 1,
+        "matched source": 12,
         "no local website identified": 226,
         "retrieval failed": 314,
-        "screened: candidate only": 19,
-        "screened: limited discovery": 909
+        "screened: candidate only": 18,
+        "screened: limited discovery": 908
       },
       "document_types": {
-        "adopted": 11,
+        "adopted": 12,
         "agency_guidance": 5,
         "official_adoption_summary": 2
       },
@@ -3021,10 +3033,10 @@
         "Authority & applicability": 1,
         "Building & life safety": 1,
         "Construction & land": 1,
-        "Land use & zoning": 12,
+        "Land use & zoning": 13,
         "Site standards": 2
       },
-      "explicit_district_pathways": 15,
+      "explicit_district_pathways": 16,
       "embedded_thresholds": 1,
       "history_rows": 962,
       "unnumbered_cited_events": 0,

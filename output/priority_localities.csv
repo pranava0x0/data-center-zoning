@@ -38,7 +38,7 @@ reviewed_local_register_rows,reviewed_local_permit_keys,all_permit_keys_at_locat
 0,0,21,0,10,11,,,WA,place,Quincy city,5357115,33,1,40,0,https://quincy.civicweb.net/document/202847/2026-04-07%20I-1.pdf,https://ecology.wa.gov/20260406sabeyinternoctsd
 0,0,0,0,0,0,,,WA,statistical place,Picnic Point CDP,5354213,1,0,0,0,,
 0,0,2,0,0,2,,,IN,Reported county,St. Joseph County,18141,10,0,333,3,,https://oas.dhs.in.gov/reports/rwservlet?dfbsepnpdf&report=plan_design_release04292005.rdf&p_release_id=545876
-0,0,0,0,0,0,,,IN,place,Columbus city,1814734,2,0,0,0,,
+0,0,0,0,0,0,,,IN,place,Columbus city,1814734,2,2,0,0,https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2026/07/03_Zoning-Districts.pdf,
 0,0,0,0,0,0,,,IN,place,West Lafayette city,1882862,2,0,0,0,,
 0,0,0,0,0,0,,,IN,cousubs,Olive township,1814156556,8,0,0,0,,
 0,0,0,0,0,0,,,IN,statistical place,Granger CDP,1828800,2,0,0,0,,
@@ -66,8 +66,8 @@ reviewed_local_register_rows,reviewed_local_permit_keys,all_permit_keys_at_locat
 0,0,0,0,0,0,,,MI,cousubs,Delta charter township,2604521520,2,0,0,0,,
 0,0,0,0,0,0,,,TN,Reported county,Williamson County,47187,6,0,1,1,,https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77ASO2019List.gzip
 0,0,0,0,0,0,,,TN,place,Brentwood city,4708280,3,0,0,0,,
-2,0,0,0,0,0,Franklin Municipal Planning Commission site plans,https://franklintn.legistar.com/LegislationDetail.aspx?ID=3824&GUID=A67DD281-837E-447D-8813-9EB1F9075771,TN,place,Franklin city,4727740,3,0,2,0,,https://franklintn.legistar.com/LegislationDetail.aspx?ID=3824&GUID=A67DD281-837E-447D-8813-9EB1F9075771
-0,0,0,0,0,0,,,TN,place,Gallatin city,4728540,3,0,0,0,,
+2,0,0,0,0,0,Franklin Municipal Planning Commission site plans,https://franklintn.legistar.com/LegislationDetail.aspx?ID=3824&GUID=A67DD281-837E-447D-8813-9EB1F9075771,TN,place,Franklin city,4727740,3,1,2,0,https://web.franklintn.gov/flippingbook/FranklinZoningOrdinance2025/90/,https://franklintn.legistar.com/LegislationDetail.aspx?ID=3824&GUID=A67DD281-837E-447D-8813-9EB1F9075771
+0,0,0,0,0,0,,,TN,place,Gallatin city,4728540,3,2,0,0,https://gallatintn.gov/DocumentCenter/View/12058,
 0,0,0,0,0,0,,,TN,statistical place,Nashville-Davidson metropolitan government (balance),4752006,4,0,0,0,,
 2,2,10,0,3,7,Clark County active dust-control snapshot,https://www.clarkcountynv.gov/assets/documents/government/departments/environment_and_sustainability/division_of_air_quality/dcop/dcopsbyarea-june-02-2025.pdf,NV,Reported county,Clark County,32003,23,0,38,19,,https://oeaaa.faa.gov/oeaaa/oe3a-external-api/downloadArchives.do?fname=Part77AWP2026List.gzip
 15,14,14,0,14,0,Henderson open development permits,https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/2/query?where=CASENUMBER%3D%27BCOM2024321342%27&outFields=OBJECTID%2CCASEID%2CCASENUMBER%2CWORKCLASS%2CAPPLICATIONDATE%2CPROJECTNAME%2CCASEWORKCLASS%2CCASETYPE%2CSTATUS%2CDESCRIPTION%2CISSUEDATE%2CEXPIREDATE%2CMAIN_ADDRESS_LINE1&returnGeometry=false&f=pjson,NV,place,Henderson city,3231900,2,0,15,0,,https://maps.cityofhenderson.com/arcgis/rest/services/public/OpenDevPermits/MapServer/2/query?where=CASENUMBER%3D%27BCOM2024321342%27&outFields=OBJECTID%2CCASEID%2CCASENUMBER%2CWORKCLASS%2CAPPLICATIONDATE%2CPROJECTNAME%2CCASEWORKCLASS%2CCASETYPE%2CSTATUS%2CDESCRIPTION%2CISSUEDATE%2CEXPIREDATE%2CMAIN_ADDRESS_LINE1&returnGeometry=false&f=pjson

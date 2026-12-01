@@ -1470,5 +1470,401 @@
    "https://www.miamidade.gov/govaction/legistarfiles/Matters/Y2026/261580.pdf"
   ],
   "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "or-place-4107200",
+  "status": "no_dc_provision_found",
+  "reason": "Read the text layers of Boardman Development Code Ch. 1.2 Definitions, 2.2 Commercial, 2.3 General Industrial and 2.4 Light Industrial (each effective 2025-11-06): none contains a data center, server, or hyperscale use or definition, so a data center would fall to unlisted-use interpretation. Consultant draft recommendations for a Data Center sub-district exist only as meeting-packet drafts, not adopted code.",
+  "sources_checked": [
+   "https://www.cityofboardman.com/1246/Development-Codes",
+   "https://www.cityofboardman.com/DocumentCenter/View/485",
+   "https://www.cityofboardman.com/DocumentCenter/View/490",
+   "https://www.cityofboardman.com/DocumentCenter/View/491",
+   "https://www.cityofboardman.com/DocumentCenter/View/492"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "or-place-4172950",
+  "status": "blocked",
+  "reason": "The Dalles Land Use and Development Ordinance (Title 10) is published only on eCode360 (ecode360.com/TH5023), which returns HTTP 403 (Cloudflare challenge) to a plain GET; the city site thedalles.gov links only to eCode360 and offers no PDF of the code. Adopted use table could not be read, so nothing is cited.",
+  "sources_checked": [
+   "https://ecode360.com/44564249",
+   "https://www.thedalles.gov/department/community_development_planning/index.php"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "tx-place-4835000",
+  "status": "no_zoning_authority",
+  "reason": "The Planning and Development Department Development Regulations page states: The City of Houston does not have zoning, but development is governed by ordinance codes that address how property can be subdivided. The City codes do not address land use. No data center provision exists.",
+  "sources_checked": [
+   "https://www.houstontx.gov/planning/developregs"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "wi-place-5554875",
+  "status": "blocked",
+  "reason": "Chapter 90 Zoning (use table Div. 90-310) is published only on eCode360 (ecode360.com/MO3975), which returns HTTP 403 to a plain GET; mtpleasantwi.gov links only to eCode360 and hosts no PDF of the chapter. The adopted data center definition/use-table row could not be read, so nothing is cited.",
+  "sources_checked": [
+   "https://ecode360.com/33880935",
+   "https://www.mtpleasantwi.gov/"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "wi-county-55101",
+  "status": "blocked",
+  "reason": "racinecounty.gov/racinecounty.com (county zoning Chapter 20 and ordinance PDFs) return HTTP 403 Access Denied, including the robots.txt request itself, so the pipeline cannot fetch it; no alternative primary host found. County zoning also applies only in unincorporated towns, and the Microsoft sites are village-zoned.",
+  "sources_checked": [
+   "https://www.racinecounty.gov/robots.txt",
+   "https://racinecounty.com/home/showpublisheddocument/48312/638569898738230000"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "co-place-0820000",
+  "status": "partial",
+  "reason": "Moratorium rule recorded from the city Data Centers page (CB 26-0431, 2026-05-21 to 2027-05-21). Read the full text layer of the Denver Zoning Code (complete PDF, amended through May 7, 2026; 1,484 pages): no data center use or definition exists in the use tables or Article 11; data processing appears only inside other definitions, so no permanent data-center pathway table. The ordinance text itself was not obtained, so adoption date is unknown.",
+  "sources_checked": [
+   "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Denver-Zoning-Code/Text-Amendments/Data-Centers",
+   "https://denvergov.org/files/assets/public/community-planning-and-development/documents/zoning/denver-zoning-code/complete_denver_zoning_code.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "il-township-1703700386",
+  "status": "no_zoning_authority",
+  "reason": "Afton Township, DeKalb County has no zoning ordinance of its own; DeKalb County Code Chapter 53 (Zoning) regulates land use in unincorporated DeKalb County, with townships only able to file objections to text amendments (53-J-4). The county chapter, dated 2020 PDF text layer, contains no data center term. The ilga.gov statute page was blocked (403) so the statutory basis is not cited. The 560-acre data center site is being handled by annexation into the City of DeKalb.",
+  "sources_checked": [
+   "https://dekalbcounty.org/wp-content/uploads/2020/10/co_code_Chapter_53___ZONING.pdf",
+   "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=005500050K5-12001"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "co-place-0816000",
+  "status": "blocked",
+  "reason": "The adopted Unified Development Code (Chapter 7, Table 7.3.2-A) is published on American Legal (codelibrary.amlegal.com), which returns HTTP 403 (Cloudflare challenge) to a plain GET. The city-hosted links to the UDC PDFs return an HTML page rather than a PDF, and the only city PDF obtained was a UDC-scrub proposal with no data center text. News reports no formal Colorado Springs data center moratorium; council postponed the Project Taurus decision to 2027-04-13 (a vote, not an ordinance).",
+  "sources_checked": [
+   "https://codelibrary.amlegal.com/codes/coloradospringsco/latest/coloradosprings_co/0-0-0-55287",
+   "https://coloradosprings.gov/retoolcos",
+   "https://coloradosprings.gov/sites/default/files/cos_udc_final_draft_clean.pdf",
+   "https://coloradosprings.gov/document/udc-scrub-phase-1-proposed-changesv1.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "fl-place-1219650",
+  "status": "pending_only",
+  "reason": "Eatonville LDC is on Municode (api/library return HTTP 403 Cloudflare), so the adopted code could not be read. A meeting-packet draft of Ordinance 2025-1 (consolidated use regulations, marked LDC Proposed) lists Data center as a permitted use by right in Sec. 64-266 for the I-1 Planned Industrial District, but the packet is unsigned and shows no adoption, so no rule is recorded. No Eatonville data center moratorium ordinance found; a transparency resolution and fine dispute are reported by news only.",
+  "sources_checked": [
+   "https://api.municode.com/Clients/name?clientName=Eatonville&stateAbbr=fl",
+   "https://mccmeetingspublic.blob.core.usgovcloudapi.net/eatnvllefl-meet-13185e419a094d55ba81414b106b6ef5/ITEM-Attachment-001-de5dfcff10e3466db2d861ecd60f4767.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "ks-place-2039350",
+  "status": "blocked",
+  "reason": "Lenexa UDC (Title 4, Ch. 4-1 use tables) is hosted on the city enCodePlus portal (online.encodeplus.com/regs/lenexa-ks), which renders only with JavaScript (plain GET returns a no-JavaScript shell), and lenexa.com robots.txt returns HTTP 403 so city-hosted PDFs cannot be cited. Adopted use table could not be read.",
+  "sources_checked": [
+   "https://online.encodeplus.com/regs/lenexa-ks/",
+   "https://www.lenexa.com/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "mo-place-2965000",
+  "status": "pathway_table",
+  "reason": "Ordinance 72181 (Board Bill 49, signed 2026-09-17) adds Zoning Code ch. 26.77 with a data center definition, Micro/Standard/Major tiers, a district use table (conditional use or not allowed), setbacks and noise limits. Four rules recorded from the signed ordinance PDF on stlouis-mo.gov.",
+  "sources_checked": [
+   "https://www.stlouis-mo.gov/government/city-laws/ordinances/ordinance.cfm?ord=72181",
+   "https://www.stlouis-mo.gov/government/city-laws/upload/legislative/Ordinances/BOAPdf/72181.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "la-place-2205000",
+  "status": "no_dc_provision_found",
+  "reason": "Read the city-parish Unified Development Code Chapter 9 (Use Regulations), Chapter 19 (Definitions) and Appendix I (UDC amendments) text layers on brla.gov: none contains data center, server farm or data processing terms, so data centers have no specific rule. Council asked the Planning Commission in 2026 to study data center amendments, but no adopted ordinance or pending text was found.",
+  "sources_checked": [
+   "https://www.brla.gov/706/Unified-Development-Code",
+   "https://www.brla.gov/DocumentCenter/View/2271",
+   "https://www.brla.gov/DocumentCenter/View/2261",
+   "https://www.brla.gov/DocumentCenter/View/2286"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nc-place-3740660",
+  "status": "partial",
+  "reason": "Town UDO PDF (cover: as amended January 19, 2015) names data centers as an example of the Industrial Service use category (p. 83), recorded as a definition rule. The district use table (p. 93-94 area) has a row for Industrial Service with codes like P[V], P[L], but the extracted text layer does not align codes to district columns reliably and the legend was not confirmed, so no pathway table is recorded. Whether this PDF is the current consolidated UDO is unconfirmed.",
+  "sources_checked": [
+   "https://cms3.revize.com/revize/maidennc/Document%20Center/Government/Code%20Of%20Ordinances/Maiden%20UDO.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nj-township-3403507720",
+  "status": "pathway_table",
+  "reason": "Ordinance 26-15 (adopted 2026-09-03, effective 2026-09-23 per the township clerk notice and ordinance text) adds data center and hyperscale definitions and performance standards and recites that data centers are not a listed use in any zone (prohibited under 126-324.A except via use variance and the Greymark redevelopment plan). Five rules recorded. Note: the township also introduced Ord. 26-21 (Greymark plan amendment) on 2026-10-15; final passage not confirmed.",
+  "sources_checked": [
+   "https://bridgewaternj.gov/government/meeting-documents/2026-township-council-meeting-documents/2026-council-meeting-items/2026-ordinances/1842-26-15-amending-chapter-126-new-requirements-for-data-centers/file",
+   "https://bridgewaternj.gov/all-legal-notices/mayor-council-notices/1752-notice-of-adoption-of-ordinance-26-15-amending-chapter-126-new-requirements-for-data-centers/file"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nj-place-3413690",
+  "status": "blocked",
+  "reason": "Clifton zoning/land use code is published on eCode360, which returns HTTP 403 (Cloudflare challenge) to a plain GET; no city-hosted PDF found and no data center ordinance surfaced in searches (results were for Clifton Township, PA). Nothing cited.",
+  "sources_checked": [
+   "https://ecode360.com/8513905"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nj-township-3402576460",
+  "status": "blocked",
+  "reason": "Wall Township land use code (Ch. 140, Schedule of Permitted and Conditional Uses) is published on eCode360, which returns HTTP 403 (Cloudflare challenge) to a plain GET; no township-hosted copy found and no data center ordinance surfaced in searches. Nothing cited.",
+  "sources_checked": [
+   "https://ecode360.com/9589273"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "oh-place-3916000",
+  "status": "partial",
+  "reason": "Moratorium rule recorded (Ord. 556-2026, July 15 2026 passage, extended by Ord. 1246-2026 to 2027-01-29; city news page and Council highlights page read). Cleveland has no data center use or definition in its zoning code per Council statements, and the codified zoning code (Municode) is blocked to scripts, so no permanent pathway table; permanent regulations are in a working-group/hearing stage.",
+  "sources_checked": [
+   "https://www.clevelandohio.gov/news/cleveland-city-council-approves-temporary-pause-new-standalone-data-centers",
+   "https://www.clevelandcitycouncil.gov/cleveland-city-council-meeting-highlights-october-19-2026",
+   "https://www.clevelandcitycouncil.gov/sites/default/files/2026-10/City%20Record%2010-16-26%20compressed.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "or-place-4159000",
+  "status": "no_dc_provision_found",
+  "reason": "Read Portland Zoning Code (Title 33) ch. 33.910 Definitions (11/1/26, full text layer) and ch. 33.920 Descriptions of Use Categories: no data center use or definition; the only related text is a general office-category example of data processing and hosting, which is not a data center rule. Data centers are classified by use category, not a dedicated provision.",
+  "sources_checked": [
+   "https://www.portland.gov/sites/default/files/code/910-definitions_0.pdf",
+   "https://www.portland.gov/sites/default/files/code/920-categories_0.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "ny-township-3608755211",
+  "status": "blocked",
+  "reason": "Orangetown zoning (Town Code ch. 43) is published only on eCode360, which returns HTTP 403 to a plain GET; the town site orangetown.com hosts meeting PDFs but no code PDF found. The six-month data center moratorium (2026) is already in moratoria.json and was not re-recorded; no permanent data center zoning text adopted was found in any readable primary source (consultant AKRF hired to prepare zoning text amendments). A 2017 RPC-OP district for a data center was found only as a hearing notice, not adopted text.",
+  "sources_checked": [
+   "https://ecode360.com/26867544",
+   "https://www.orangetown.com/wp-content/uploads/03-28-2017-PH-WS.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nc-place-3724080",
+  "status": "pathway_table",
+  "reason": "Town UDO (as amended 2026-10-05, PDF on townofforestcity.com) Permitted Uses Table lists Data centers with P only in the M-1 column (checked by layout-mode column alignment against the Airports row and the header); legend read. The only other mention is a parking ratio. No data center definition or supplemental standards found. Adoption date of the row is not stated in the amendment record.",
+  "sources_checked": [
+   "https://www.townofforestcity.com/sites/default/files/uploads/business/economic-development/forest-city-udo-as-amended-10-5-2026.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "tx-place-4872176",
+  "status": "pathway_table",
+  "reason": "Temple UDC Sec. 5.1 use table has Data Center (Large)/(Small) rows (Ord. 2021-0065); read on Municode's official PDF. Adoption date of Ord. 2021-0065 not stated in the code, recorded unknown.",
+  "sources_checked": [
+   "https://mcclibrary.blob.core.usgovcloudapi.net/codecontent/11625/320724/Unified%20Development%20Code.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "tn-place-4727740",
+  "status": "partial",
+  "reason": "Franklin's zoning ordinance lists Data Centers as an Industrial Use in the Sec. 5.1.3 use table and sets a 500-foot arterial standard (Sec. 5.1.4.D), but the flipbook text layer carries only row labels, not the permitted/conditional marks per district, so no pathway table could be read. Newer edition (Ord. 2025-25, effective 2026-01-13 per search snippet) not located on the official host.",
+  "sources_checked": [
+   "https://web.franklintn.gov/flippingbook/FranklinZoningOrdinance2025/86/",
+   "https://web.franklintn.gov/flippingbook/FranklinZoningOrdinance2025/88/",
+   "https://web.franklintn.gov/flippingbook/FranklinZoningOrdinance2025/90/"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "in-place-1814734",
+  "status": "pathway_table",
+  "reason": "Table 3.1 (2026 edition) lists 'communication service exchange' as C(C) conditional use in Columbus jurisdiction; Sec. 14.2 definition names data centers. Definition read in the 2024 edition; the 2026 definitions file was not found at the same path.",
+  "sources_checked": [
+   "https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2026/07/03_Zoning-Districts.pdf",
+   "https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2024/05/14_Definitions-1.pdf",
+   "https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2026/07/00_Table-of-Contents.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "in-township-1800514752",
+  "status": "no_zoning_authority",
+  "reason": "Columbus Township (Bartholomew County, county FIPS 005) has no zoning power; Indiana townships do not zone. Land is zoned under the joint Columbus & Bartholomew County Zoning Ordinance, where communication service exchange (includes data centers) is permitted (code P(B)) in county jurisdiction in CO, CC, CR, P, I1-I3. Not recorded as a township rule.",
+  "sources_checked": [
+   "https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2026/07/03_Zoning-Districts.pdf",
+   "https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2024/05/14_Definitions-1.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "in-township-1814131558",
+  "status": "no_zoning_authority",
+  "reason": "Harris Township (county FIPS 141, St. Joseph County) is an Indiana township; Indiana townships have no planning or zoning power, which sits with the county and municipalities (Mishawaka/South Bend/St. Joseph County). No township ordinance read; not researched further because there is nothing to find at township level.",
+  "sources_checked": [],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "il-township-1704320604",
+  "status": "no_zoning_authority",
+  "reason": "Downers Grove Township (DuPage County, county FIPS 043) is an Illinois township with road, assessing and general assistance functions; zoning in the area is exercised by the Village of Downers Grove and DuPage County. No township zoning code exists to read.",
+  "sources_checked": [],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "ct-county-09190",
+  "status": "no_zoning_authority",
+  "reason": "Western Connecticut Planning Region is a council of governments (regional planning organization) created in 2022 after Connecticut eliminated counties; neither it nor the former counties zone. Zoning is done by each member town (e.g. Danbury, Ridgefield, Bethel, Brookfield), which would be separate town targets.",
+  "sources_checked": [],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "al-place-0107000",
+  "status": "partial",
+  "reason": "City's own pages state the council approved the data center zoning ordinance on 2026-06-09 with separation, lot-size, power and water standards; the ordinance PDF and the Zoning Ordinance PDF are under birminghamal.gov (robots.txt 'Disallow: *.pdf' for all crawlers) so the district use table/permit path could not be read. Municode/AmLegal not tried (Cloudflare).",
+  "sources_checked": [
+   "https://www.birminghamal.gov/datacenters",
+   "https://www.birminghamal.gov/news/city-birmingham-approves-alabamas-toughest-zoning-ordinance-establishing-20-point-community-protections-data-center-development",
+   "https://www.birminghamal.gov/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "tx-place-4848096",
+  "status": "partial",
+  "reason": "Found one adopted site-specific data center planned development (Ord. 2025-26, PD-182). Midlothian's citywide Zoning Ordinance use table (Section 2.04) is on ecode360 HTML (Cloudflare 403), so whether data centers are a base-district use was not read. Council agenda for 2024 also shows PD-106 amended for a new data center building (agenda only, ordinance not read).",
+  "sources_checked": [
+   "https://ecode360.com/MI6405/laws/LF2414760.pdf",
+   "https://www.midlothian.tx.us/ArchiveCenter/ViewFile/Item/8721",
+   "https://www.midlothian.tx.us/ArchiveCenter/ViewFile/Item/8040",
+   "https://ecode360.com/39984293"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "tn-place-4728540",
+  "status": "pathway_table",
+  "reason": "New Gallatin Zoning Ordinance Art. 9 Table 9.1.1.3-A has a Data Center row (PC in SD-RI, SD-HI; NP elsewhere) with note 31 standards. Moratorium ordinance O26-09-67 is only on council agendas/news so recorded as pending.",
+  "sources_checked": [
+   "https://gallatintn.gov/DocumentCenter/View/12058",
+   "https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_10062026-1001"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "pa-township-4207967456",
+  "status": "partial",
+  "reason": "Salem Township is in Luzerne County (county FIPS 079) and has its own zoning ordinance. Township site salemtwp.org lists overlay ordinances 01-2025, 03-2025 and 10-2026, but only Ord. No. 3 has a text layer; the 01-2025 and 10-2026 PDFs and map are image-only, and the codified Article VII Data Storage Centers on ecode360 returned Cloudflare 403. By-right status comes from township testimony (guidance). Oct 2026 expansion to about 4,466 acres reported by news only.",
+  "sources_checked": [
+   "https://www.salemtwp.org/zoning-code-enforcement",
+   "https://www.salemtwp.org/_files/ugd/9bfdbd_64403f74e20d416193624aa87847006b.pdf",
+   "https://www.rural.pa.gov/Resources/PDFs/news/Evans%20Data%20Center%20Testimony%207.29.26.pdf?t=20260722",
+   "https://ecode360.com/47813188"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "tn-place-4708280",
+  "status": "blocked",
+  "reason": "Brentwood's zoning ordinance is published on brentwoodtn.gov (robots.txt request returns 403 Access Denied, Akamai) and Municode (Cloudflare challenge). No official text could be fetched, so no data center provision was read.",
+  "sources_checked": [
+   "https://www.brentwoodtn.gov/robots.txt",
+   "https://api.municode.com/Clients/name?clientName=Brentwood&stateAbbr=TN"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "ga-place-1374936",
+  "status": "blocked",
+  "reason": "Suwanee zoning ordinance PDF is on suwanee.com (robots.txt returns 403) and the code is also on Municode (Cloudflare). Search snippets showed no data center provision; nothing could be read.",
+  "sources_checked": [
+   "https://www.suwanee.com/robots.txt",
+   "https://www.suwanee.com/home/showpublisheddocument/5078/639033936333970000"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "ga-place-1328968",
+  "status": "blocked",
+  "reason": "Fayetteville GA's site fayetteville-ga.gov returns 403 for robots.txt and its code is on Municode (Cloudflare). A news lead (AJC, Citizen) reports a March 2026 citywide prohibition on new data centers and a pending QTS-area zoning change, but no official text was read, so nothing recorded as a rule.",
+  "sources_checked": [
+   "https://www.fayetteville-ga.gov/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "fl-place-1245000",
+  "status": "blocked",
+  "reason": "Miami's miami.gov returns 403 for robots.txt; Miami 21 code is on Municode (Cloudflare). Searches found no Miami data center-specific ordinance; no official text read.",
+  "sources_checked": [
+   "https://www.miami.gov/robots.txt",
+   "https://www.miami.gov/My-Government/Departments/Planning/Urban-Design-Main-Landing-Page/Urban-Design-Legislation"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "fl-place-1235000",
+  "status": "pending_only",
+  "reason": "Jacksonville has no adopted data center provision that was found; planners say a hyperscale data center would be treated as light industrial (no data center row read). A one-year moratorium bill (Peluso/Holder) was before council in November 2026; adoption unconfirmed on an official host. Municode code not readable (Cloudflare).",
+  "sources_checked": [
+   "https://jaxcityc.legistar.com/MeetingDetail.aspx?G=5C328780-15E9-4A99-A06C-56338DCE410E&GUID=D49CD11C-2DCA-42A1-93E2-CC67F9895B76&ID=1426739&Options=&Search="
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "ca-place-0669000",
+  "status": "blocked",
+  "reason": "Santa Ana's municipal code is on Municode/AmLegal (Cloudflare). City Clerk Laserfiche (cc-publicdocs.santa-ana.org) pages require cookies/JS. A third-party lead says Sec. 41-472.5 (NS-3038) lists data centers as a conditional use in M1, but no official text could be read, so no rule recorded.",
+  "sources_checked": [
+   "https://cc-publicdocs.santa-ana.org/WebLink/1/doc/127174/Page7.aspx"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "ia-place-1963525",
+  "status": "blocked",
+  "reason": "Pleasant Hill's zoning code (Title 18, updated 2026 per aggregator) is on Municode/AmLegal; no city-hosted PDF or data center ordinance was found by search. No official text read.",
+  "sources_checked": [
+   "https://www.cityofpleasanthill.com/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "id-county-16001",
+  "status": "blocked",
+  "reason": "Ada County Development Services pages do not mention data centers, but the zoning code (Title 8) is hosted on American Legal Publishing, which refuses scripted retrieval, so the code itself was not read. Searched Ada County Development Services zoning-rewrite and project pages (adacounty.id.gov ?p=113, 19665, 22207): none mention data centers. Title 8 itself is on AmLegal (Cloudflare) and was not read, so the use table's treatment of data centers is unverified.",
+  "sources_checked": [
+   "https://adacounty.id.gov/developmentservices/?p=113",
+   "https://adacounty.id.gov/developmentservices/?p=19665",
+   "https://adacounty.id.gov/developmentservices/?p=22207"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "id-place-1644290",
+  "status": "blocked",
+  "reason": "Kuna's code is on AmLegal/Municode (Cloudflare); search found only staff reports, none naming a data center ordinance. Meta and Diode Ventures projects went through rezoning/special use; no official code text read.",
+  "sources_checked": [
+   "https://kunacity.id.gov/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
  }
 ]

@@ -530,6 +530,12 @@ City of McAllen
 
 Data centers need at least one parking space per 1,000 square feet under the use table.
 
+Planned development: data center allowed on PD-182
+
+Midlothian City Council
+
+A 174-acre planned development on Forbes Road allows a data center alongside light industrial uses.
+
 Special use permit: data center over 10,000 sq ft in C-2, I-1 or I-2
 
 North Richland Hills City Council
@@ -566,6 +572,18 @@ City of Talty Board of Alderpersons (City Council), after Planning and Zoning Co
 
 A data center needs a conditional use permit; the published caption does not say which districts qualify.
 
+Conditional use
+
+City of Temple City Council (Unified Development Code)
+
+Temple's Unified Development Code lists Large and Small Data Centers as separate uses in the Sec.
+
+Definition
+
+City of Temple City Council (Unified Development Code)
+
+Temple defines Data Center (Large) as a use designed to house 10,000 square feet or more where most space holds computers, servers and telecommunications equipment; Data Center (Small) is the same use under 10,000 square feet.
+
 Construction stormwater general permit TXR150000
 
 Texas Commission on Environmental Quality
@@ -589,6 +607,12 @@ Planned unit development: data centers in the Grener PUD
 Hilliard City Council
 
 The Grener planned unit development permits data centers and sets data-center facade, screening and buffer standards.
+
+Moratorium: pause on standalone data centers
+
+Cleveland City Council
+
+Cleveland stopped issuing permits for new standalone data centers and extended the pause through January 29, 2027.
 
 Conditional use: data center in Industrial district
 
@@ -908,6 +932,24 @@ City of Ridgeland Mayor and Board of Aldermen
 
 Ordinance 2023-09 lists data centers as permitted in the Technical Industrial Park, though site and building review still apply.
 
+Setback: data center 500 feet from arterial streets
+
+Franklin Board of Mayor and Aldermen
+
+A data center building must sit 500 feet from an arterial street unless it cannot be seen from it.
+
+Separation: data center 500 feet from homes
+
+Gallatin City Council
+
+A data center must sit 200 feet from property lines and 500 feet from any residence.
+
+Use table: data centers only in two industrial districts
+
+Gallatin Planning Commission
+
+Data centers are allowed with conditions and Planning Commission approval only in the SD-RI and SD-HI districts.
+
 Moratorium on data center permits: Nashville and Davidson County, until December 1, 2026
 
 Metropolitan Council of Nashville and Davidson County
@@ -943,6 +985,18 @@ Moratorium on new data center applications: Boone County, June 16, 2026 to June 
 Boone County Board of Commissioners
 
 The pause covers land under county zoning outside incorporated towns and cities, from June 16, 2026 through June 15, 2027.
+
+Conditional use: data centers as communication service exchanges
+
+Columbus Board of Zoning Appeals
+
+In the city, data centers need conditional use approval in seven office, commercial, public and industrial districts.
+
+Definition: communication service exchange includes data centers
+
+Columbus Common Council
+
+The zoning ordinance's communication service exchange definition names data centers and server farms.
 
 Parking requirement: data center, one space per employee plus 10 percent
 
@@ -1460,6 +1514,12 @@ Pennsylvania Governor and Department of Environmental Protection
 
 For qualifying data center permits, Pennsylvania DEP requires proof of local plan fit and zoning and subdivision approvals.
 
+Rezoning: 118 acres added to the data center overlay
+
+Salem Township Board of Supervisors
+
+Salem Township moved about 118 acres into its Special Data Center Overlay District.
+
 Backup generator emissions standard: EPA Tier 4 or equivalent
 
 Summit Township
@@ -1532,6 +1592,36 @@ Washington Department of Ecology
 
 Sites disturbing one acre or more that discharge stormwater to surface waters need coverage, and Ecology can designate smaller sites.
 
+Definition: data center and hyperscale data center
+
+Bridgewater Township Council
+
+Any use drawing 2 MW or more per acre counts as a data center; 80 MW or more is hyperscale.
+
+Noise study: sound studies before and after construction
+
+Bridgewater Township Council
+
+A data center proposal must include sound studies before and after construction, including low-frequency noise.
+
+Prohibition: data centers not allowed in any zone
+
+Bridgewater Township Council
+
+Data centers are prohibited in every zone except by use variance or under the Greymark redevelopment plan.
+
+Setback: data center generators 300 feet from property lines
+
+Bridgewater Township Council
+
+Data center generators must sit 300 feet from property lines, and on-site fuel and battery storage are barred.
+
+Utility capacity: approval letter and closed-loop cooling
+
+Bridgewater Township Council
+
+A data center application needs a utility approval letter, on-site renewable power and closed-loop cooling.
+
 Prohibition of data centers in all zoning districts: Franklin Township, Gloucester County
 
 Township of Franklin, Gloucester County
@@ -1597,6 +1687,18 @@ Moratorium: nine-month pause on large data centers
 Durham Board of County Commissioners
 
 The county paused new data centers and expansions beyond 100,000 square feet for nine months.
+
+Use table: data centers only in M-1 Industrial
+
+Town of Forest City Board of Commissioners
+
+Data centers are permitted only in the M-1 Industrial District.
+
+Definition
+
+Town of Maiden Board of Commissioners
+
+The Unified Development Ordinance lists data centers, along with data processing facilities and call centers, as examples of the Industrial Service use category, so a data center is classified and regulated as Industrial Service.
 
 Construction stormwater general permits NCG01 and NCG25
 
@@ -1718,6 +1820,30 @@ Missouri Department of Natural Resources
 
 Construction disturbing one acre or more needs a Missouri land disturbance permit; smaller phases count when the plan reaches one acre.
 
+Conditional use: data centers by size tier and district
+
+City of St. Louis Board of Aldermen
+
+Data centers need a conditional use permit, and larger tiers are allowed in fewer districts.
+
+Definition: data center and its size tiers
+
+City of St. Louis Board of Aldermen
+
+The city defines data centers and sorts them into Micro, Standard and Major tiers by floor area and power.
+
+Noise limit: data center sound above baseline
+
+City of St. Louis Board of Aldermen
+
+Data center noise at the property line may rise no more than 5 dBC above the measured baseline.
+
+Setback: data center distance from homes, schools and parks
+
+City of St. Louis Board of Aldermen
+
+Data center buildings and generators must sit 150 to 600 feet from homes, schools, parks and transit centers.
+
 Permitted use: data center under 50 kW in Light Industrial and General Industrial districts
 
 Boulder County Board of County Commissioners
@@ -1729,6 +1855,12 @@ Discharge permit requirement: C.R.S. § 25-8-501(1)
 Colorado General Assembly, Office of Legislative Legal Services
 
 Discharging a pollutant from a point source to state water needs a division permit; routing it through a ditch is prohibited.
+
+Moratorium: one-year pause on new data centers
+
+Denver City Council
+
+Denver stopped accepting or approving new data centers and expansions from May 21, 2026 to May 21, 2027.
 
 Environmental and community impact analysis: data center application
 
@@ -2113,6 +2245,18 @@ Construction stormwater general permit: Alabama
 Alabama Department of Environmental Management
 
 One disturbed acre, or a common plan totaling one acre, triggers coverage; Lake Martin has a lower trigger.
+
+Separation: hyperscale data centers away from homes and transit
+
+Birmingham City Council
+
+Hyperscale data centers must sit 500 feet from residential districts and 1,000 feet from major transit facilities.
+
+On-site power: gas turbines and 24/7 diesel barred
+
+Birmingham City Council
+
+Data centers may not generate power on site with gas turbines or round-the-clock diesel generators.
 
 Construction stormwater general permit: Connecticut
 

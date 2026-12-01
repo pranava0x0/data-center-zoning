@@ -1443,5 +1443,89 @@
   "ca-sf-dc-ise-definition": {
     "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
     "record_sha256": "4a542f38586b4b06d7eeded6cbd0e16456e7e0cd2cb9d05e4e1c53d60e727cb0"
+  },
+  "mo-stlouis-dc-use-table": {
+    "sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+    "record_sha256": "6e14f00b715820a07cab4a9f5cc774d05be5bceb40d7965e3e5f078a5c71ab90"
+  },
+  "mo-stlouis-dc-setbacks": {
+    "sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+    "record_sha256": "3e14dd3f84df783c9d2a03434db030274f8328b1e171474ff98abf8dd71bab3f"
+  },
+  "mo-stlouis-dc-noise": {
+    "sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+    "record_sha256": "db58cdf37486582f25aa1490059d2ba0ce81c00e519f8590ef2adc86df8f1e1b"
+  },
+  "mo-stlouis-dc-definitions": {
+    "sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+    "record_sha256": "27ac5d64b6c56995c5989e9fcc4e81ee0a50d078d2cc6928dcad03bfbfa262b5"
+  },
+  "nj-bridgewater-dc-definitions": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "2c8769fd9fbf904ec5f6b533e83fa3955fb50667ec078f9302c2549e10f41a4e"
+  },
+  "nj-bridgewater-dc-generator-setback": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "18fb11d73fa32b56a28a943cacaa08616a3a995930751a9f67443c69b07a5969"
+  },
+  "nj-bridgewater-dc-noise": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "daeec9327bab35bf97d29f5e077f959bd646ffc66a59c9bf8c84bcd3710b808a"
+  },
+  "nj-bridgewater-dc-not-permitted": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "29b96b45b341218c754cf5c7eeb0175f5c86183c8aa9f3787fed86586f4d4b67"
+  },
+  "nj-bridgewater-dc-utility-capacity": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "78c9dc853213ec7267b1721a9b4b837d2d83c5da58344ec66712bebcc9a5ed43"
+  },
+  "oh-cleveland-dc-moratorium": {
+    "sha256": "01bdb4aa67b4023a19479638255caf249e613ee885acc7a2ec52bb138aa6b8ac",
+    "record_sha256": "59aa030d6120428b140545468661a766e3b356ab8cfe941574299783fda79d8c"
+  },
+  "nc-forestcity-udo-data-centers": {
+    "sha256": "bdbadab99df75c945d8ba7357c3d00de672e7b48d9f1fc541969e27d2baa6ba6",
+    "record_sha256": "ad086769d712c417b7c040a3b1e0dd3a091a5f025215c683909c193d7411fdc4"
+  },
+  "tn-franklin-dc-arterial-setback": {
+    "sha256": "a17512fc2be8ada7c43505061e1fdb052ae4f49b035e792684056cc97a7fb609",
+    "record_sha256": "c3007c39047881747f36abb1fa61fb1497776cb3e726cacde2e8f40761a4394f"
+  },
+  "in-columbus-dc-comm-exchange-cu": {
+    "sha256": "5ed0254c60a7e349cb8244294aa7a328d440f4f66f1bcf7b96d3371fdc309fa1",
+    "record_sha256": "6c9c3e79bcd73e9bc27d36f5ffa46852ff159ba2d3ddc911d3e32126907f65f3"
+  },
+  "in-columbus-dc-comm-exchange-def": {
+    "sha256": "b18f363988711b8a0ef9cdec2b268e6b22c66aa96a14ba8f4d363cd6897127a6",
+    "record_sha256": "22fcd25bef0504da605e88e0fcdf99b2fbc5c12adc8736d60400d460b60007a1"
+  },
+  "al-birmingham-dc-hyperscale-separation": {
+    "sha256": "be3e0eb5fc48e8d29b26b280a5ffe8ef51ca9c8692d3a85472e891ef3a22acac",
+    "record_sha256": "6bbde4099e66cd0c47d34c83366165d59b1fb699420b3015e90d8c2e190a31eb"
+  },
+  "al-birmingham-dc-onsite-power": {
+    "sha256": "be3e0eb5fc48e8d29b26b280a5ffe8ef51ca9c8692d3a85472e891ef3a22acac",
+    "record_sha256": "3fa94657576fde2cf7e3950f2e9442989eaf3757f018d4d8e7cd97ef415e2fd8"
+  },
+  "tx-midlothian-pd182-data-center": {
+    "sha256": "fbff472664ca74c327b3440e3e7a6bb5d0913b2a0a6f24b1bba70b4ff4ce9623",
+    "record_sha256": "4462515c3de7cbf00403d5a61f36c43d01f3e6bd09d971946f69b912356450b3"
+  },
+  "tn-gallatin-dc-use-table": {
+    "sha256": "dc0fd45096711b5faca75cc4dcee8a192ede5ea58226bddfc718fa34b11ed1e4",
+    "record_sha256": "c7110f31b5702dc959b96f52c0abf262484fffad0aa24d6ec039c2bcf6b8321f"
+  },
+  "tn-gallatin-dc-separation": {
+    "sha256": "dc0fd45096711b5faca75cc4dcee8a192ede5ea58226bddfc718fa34b11ed1e4",
+    "record_sha256": "7766b20f4678e93301b5d6653895f616bc5e6eccacb5633a24ec7149dee60abb"
+  },
+  "pa-salem-luzerne-sdco-ord3": {
+    "sha256": "6a000c6655fca78aeb548252f4c31396e97638bc1104ea2602be6b47ea512746",
+    "record_sha256": "a2b3227fe4d865c52a03874748b6ddfe09b506e7b34eecb3fddd26864a1f482f"
+  },
+  "co-denver-dc-moratorium": {
+    "sha256": "22e2b5bbacbde44c7604851c602315c2120c589c2c13e84a543a63497c73db23",
+    "record_sha256": "dac6795c62a7d5a5b8028d3667206904c1119c581cae73c0f1e7da11838b5451"
   }
 }

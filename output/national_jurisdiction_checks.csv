@@ -3322,7 +3322,7 @@ AL,place,0105812,Berlin town,Census government unit,https://berlinal.gov/,No men
 AL,place,0105932,Berry town,Census government unit,https://www.townofberryalabama.org,No mention on pages read,2,0,0
 AL,place,0105980,Bessemer city,Census government unit,https://www.bessemeral.org,Possible mention on pages read,2,1,0
 AL,place,0106460,Billingsley town,,,No municipal source joined,0,0,0
-AL,place,0107000,Birmingham city,Census government unit,https://www.informationbirmingham.com,No mention on pages read,2,0,0
+AL,place,0107000,Birmingham city,Census government unit,https://www.informationbirmingham.com,Cited ordinance or permit rule,2,0,2
 AL,place,0107120,Black town,,,No municipal source joined,0,0,0
 AL,place,0107456,Blountsville town,UScityURL exact GEOID,https://www.blountsvilleal.com/,No mention on pages read,1,0,0
 AL,statistical place,0107588,Blue Ridge CDP,,,Statistical geography; no government assumed,0,0,0
@@ -7050,7 +7050,7 @@ CO,place,0819355,De Beque town,UScityURL exact GEOID,https://townofdebeque.color
 CO,place,0819630,Deer Trail town,Census government unit,https://www.deertrailcolorado.org,No mention on pages read,1,0,0
 CO,place,0819795,Del Norte town,UScityURL exact GEOID,https://www.delnortecolorado.com/,No mention on pages read,3,0,0
 CO,place,0819850,Delta city,Census government unit,https://www.cityofdelta.net,No mention on pages read,2,0,0
-CO,place,0820000,Denver city,Census government unit,https://www.denvergov.org/,No mention on pages read,2,0,0
+CO,place,0820000,Denver city,Census government unit,https://www.denvergov.org/,Cited ordinance or permit rule,2,0,1
 CO,statistical place,0820275,Derby CDP,,,Statistical geography; no government assumed,0,0,0
 CO,place,0820440,Dillon town,Census government unit,https://www.townofdillon.com,Website unavailable,0,0,0
 CO,place,0820495,Dinosaur town,UScityURL exact GEOID,https://townofdinosaur.colorado.gov/,Website unavailable,0,0,0
@@ -11375,7 +11375,7 @@ IN,statistical place,1814104,Coesse CDP,,,Statistical geography; no government a
 IN,statistical place,1814176,Colburn CDP,,,Statistical geography; no government assumed,0,0,0
 IN,place,1814284,Colfax town,,,No municipal source joined,0,0,0
 IN,place,1814716,Columbia City city,UScityURL exact GEOID,https://www.whitleygov.com/,No mention on pages read,1,0,0
-IN,place,1814734,Columbus city,Census government unit,https://www.columbus.in.gov,No mention on pages read,3,0,0
+IN,place,1814734,Columbus city,Census government unit,https://www.columbus.in.gov,Cited ordinance or permit rule,3,0,2
 IN,statistical place,1814788,Commiskey CDP,,,Statistical geography; no government assumed,0,0,0
 IN,place,1814932,Connersville city,Census government unit,https://www.connersvillecommunity.com,No mention on pages read,1,0,0
 IN,place,1814986,Converse town,Census government unit,https://www.townofconverse.com,Website unavailable,0,0,0
@@ -18892,7 +18892,7 @@ MO,statistical place,2964370,St. George CDP,,,Statistical geography; no governme
 MO,place,2964424,St. James city,UScityURL exact GEOID,https://stjamesmo.org/,No mention on pages read,1,0,0
 MO,place,2964478,St. John city,UScityURL exact GEOID,https://www.cityofstjohn.org/,No mention on pages read,1,0,0
 MO,place,2964550,St. Joseph city,"CISA .gov registry, exact organization",https://stjosephmo.gov/,Possible mention on pages read,2,1,0
-MO,place,2965000,St. Louis city,UScityURL exact GEOID,https://www.stlouis-mo.gov/,No mention on pages read,2,0,0
+MO,place,2965000,St. Louis city,UScityURL exact GEOID,https://www.stlouis-mo.gov/,Cited ordinance or permit rule,2,0,4
 MO,place,2965018,St. Martins city,UScityURL exact GEOID,https://www.stmartinsmo.us/,No mention on pages read,1,0,0
 MO,place,2965034,St. Mary city,UScityURL exact GEOID,https://www.cityofstmarymo.com/,Website unavailable,0,0,0
 MO,place,2965108,St. Paul city,UScityURL exact GEOID,https://cityofstpaulmissouri.com/,Website unavailable,0,0,0
@@ -23189,7 +23189,7 @@ NC,place,3723600,Flat Rock village,Census government unit,https://www.villageoff
 NC,statistical place,3723640,Flat Rock CDP,,,Statistical geography; no government assumed,0,0,0
 NC,place,3723760,Fletcher town,Census government unit,https://www.fletchernc.org,No mention on pages read,2,0,0
 NC,place,3723980,Fontana Dam town,,,No municipal source joined,0,0,0
-NC,place,3724080,Forest City town,UScityURL exact GEOID,https://www.townofforestcity.com/,No mention on pages read,2,0,0
+NC,place,3724080,Forest City town,UScityURL exact GEOID,https://www.townofforestcity.com/,Cited ordinance or permit rule,2,0,1
 NC,place,3724170,Forest Hills village,Census government unit,https://www.villageofforesthills.org,No mention on pages read,3,0,0
 NC,statistical place,3724198,Forest Oaks CDP,,,Statistical geography; no government assumed,0,0,0
 NC,statistical place,3724380,Foscoe CDP,,,Statistical geography; no government assumed,0,0,0
@@ -24348,7 +24348,7 @@ OH,place,3915406,Clarksville village,,,No municipal source joined,0,0,0
 OH,statistical place,3915434,Clarktown CDP,,,Statistical geography; no government assumed,0,0,0
 OH,place,3915588,Clay Center village,,,No municipal source joined,0,0,0
 OH,place,3915644,Clayton city,Census government unit,https://www.clayton.oh.us/,No mention on pages read,2,0,0
-OH,place,3916000,Cleveland city,Census government unit,https://www.city.cleveland.oh.us/,No mention on pages read,3,0,0
+OH,place,3916000,Cleveland city,Census government unit,https://www.city.cleveland.oh.us/,Cited ordinance or permit rule,3,0,1
 OH,place,3916014,Cleveland Heights city,Census government unit,https://www.clevelandheights.com/,No mention on pages read,2,0,0
 OH,place,3916028,Cleves village,Census government unit,https://WWW.CLEVES.ORG,No mention on pages read,1,0,0
 OH,place,3916056,Clifton village,Census government unit,https://www.villageofclifton.com,No mention on pages read,1,0,0
@@ -29826,12 +29826,12 @@ TN,statistical place,4726580,Flintville CDP,,,Statistical geography; no governme
 TN,place,4727020,Forest Hills city,Census government unit,https://www.cityofforesthills.com,No mention on pages read,3,0,0
 TN,statistical place,4727640,Fowlkes CDP,,,Statistical geography; no government assumed,0,0,0
 TN,statistical place,4727700,Frankewing CDP,,,Statistical geography; no government assumed,0,0,0
-TN,place,4727740,Franklin city,Census government unit,https://www.franklintn.gov,Website unavailable,0,0,0
+TN,place,4727740,Franklin city,Census government unit,https://www.franklintn.gov,Cited ordinance or permit rule,0,0,1
 TN,place,4727960,Friendship city,,,No municipal source joined,0,0,0
 TN,place,4728060,Friendsville city,"CISA .gov registry, exact organization",https://friendsvilletn.gov/,No mention on pages read,3,0,0
 TN,place,4728380,Gadsden town,"CISA .gov registry, exact organization",https://gadsden-tn.gov/,Website unavailable,0,0,0
 TN,place,4728420,Gainesboro town,,,No municipal source joined,0,0,0
-TN,place,4728540,Gallatin city,Census government unit,https://www.gallatinonthemove.com,Website unavailable,0,0,0
+TN,place,4728540,Gallatin city,Census government unit,https://www.gallatinonthemove.com,Cited ordinance or permit rule,0,0,2
 TN,place,4728560,Gallaway city,"CISA .gov registry, exact organization",https://gallawaytn.gov/,Website unavailable,0,0,0
 TN,place,4728680,Garland town,,,No municipal source joined,0,0,0
 TN,place,4728740,Gates town,,,No municipal source joined,0,0,0
@@ -31234,7 +31234,7 @@ TX,place,4847916,Mexia city,Census government unit,https://www.cityofmexia.com,N
 TX,place,4847988,Miami city,,,No municipal source joined,0,0,0
 TX,statistical place,4848048,Midfield CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4848072,Midland city,Census government unit,https://www.midlandtexas.gov,No mention on pages read,3,0,0
-TX,place,4848096,Midlothian city,Census government unit,https://www.midlothian.tx.us,No mention on pages read,2,0,0
+TX,place,4848096,Midlothian city,Census government unit,https://www.midlothian.tx.us,Cited ordinance or permit rule,2,0,1
 TX,place,4848180,Midway city,,,No municipal source joined,0,0,0
 TX,statistical place,4848272,Midway North CDP,,,Statistical geography; no government assumed,0,0,0
 TX,statistical place,4848280,Midway South CDP,,,Statistical geography; no government assumed,0,0,0
@@ -55629,7 +55629,7 @@ NJ,cousubs,3403505560,Bernards township,Census government unit,https://www.berna
 NJ,other county subdivision,3403505590,Bernardsville borough,,,Statistical geography; no government assumed,0,0,0
 NJ,other county subdivision,3403506790,Bound Brook borough,,,Statistical geography; no government assumed,0,0,0
 NJ,cousubs,3403507180,Branchburg township,Census government unit,https://www.branchburg.nj.us/,No mention on pages read,3,0,0
-NJ,cousubs,3403507720,Bridgewater township,Census government unit,https://www.bridgewaternj.gov/,No mention on pages read,1,0,0
+NJ,cousubs,3403507720,Bridgewater township,Census government unit,https://www.bridgewaternj.gov/,Cited ordinance or permit rule,1,0,5
 NJ,other county subdivision,3403522890,Far Hills borough,,,Statistical geography; no government assumed,0,0,0
 NJ,cousubs,3403524900,Franklin township,Census government unit,https://www.franklintwpnj.org/,Website unavailable,0,0,0
 NJ,cousubs,3403527510,Green Brook township,Census government unit,https://www.greenbrooktwp.org,No mention on pages read,1,0,0
@@ -63412,7 +63412,7 @@ PA,cousubs,4207961656,Plymouth township,,,No municipal source joined,0,0,0
 PA,other county subdivision,4207962712,Pringle borough,,,Statistical geography; no government assumed,0,0,0
 PA,cousubs,4207964424,Rice township,Census government unit,https://www.ricetwp.com,Possible mention on pages read,3,1,0
 PA,cousubs,4207966272,Ross township,,,No municipal source joined,0,0,0
-PA,cousubs,4207967456,Salem township,,,No municipal source joined,0,0,0
+PA,cousubs,4207967456,Salem township,,,Cited ordinance or permit rule,0,0,1
 PA,other county subdivision,4207970224,Shickshinny borough,,,Statistical geography; no government assumed,0,0,0
 PA,cousubs,4207971216,Slocum township,,,No municipal source joined,0,0,0
 PA,cousubs,4207975064,Sugarloaf township,Census government unit,https://www.sugarloaftwp.org,No mention on pages read,3,0,0

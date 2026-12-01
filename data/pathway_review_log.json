@@ -285,5 +285,68 @@
     "accepted": "0477809ae40121016c3bcef6b0cb753bf34c2029a2cc5b23d640358aabc52699",
     "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
     "date": "2026-12-01"
+  },
+  {
+    "rule_id": "co-denver-dc-moratorium",
+    "previous": null,
+    "accepted": "ccbcccc4dc0e38b217e229ffcee8f0545af7def6f7dd76733e29957795703391",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "in-columbus-dc-comm-exchange-cu",
+    "previous": null,
+    "accepted": "03dd1bb208936f59293ddd81721c878e2237045d34bb5a709da8dc2559e43580",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "mo-stlouis-dc-use-table",
+    "previous": null,
+    "accepted": "120dee56cd9e9145aebc685a764aa92610a9875bf8bd404159e9c239f13410e0",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "nc-forestcity-udo-data-centers",
+    "previous": null,
+    "accepted": "274ad0ede26d19c8e2c91496dd57f9a08f82d0b0e835d8179fdc051237bc0a5c",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "nj-bridgewater-dc-not-permitted",
+    "previous": null,
+    "accepted": "95464305e3cf6f91197ce4cc5ca119d4bcce781b1adb8244b6e9cc39032424de",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "oh-cleveland-dc-moratorium",
+    "previous": null,
+    "accepted": "67c7f1d66bd471eb637c247ce9b38157a1555e6c8a722b71e51bbd582a42efb6",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "pa-salem-luzerne-sdco-ord3",
+    "previous": null,
+    "accepted": "7a876aeb512fe907f22e3fd1dd67c5ad58c4bc2fadaf5aa2b6a851d0bad546c8",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "tn-gallatin-dc-use-table",
+    "previous": null,
+    "accepted": "fd40bf796b361c24ba74715c03bca7712af2540789b2bcb0cb13b47464d7c9bb",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "tx-midlothian-pd182-data-center",
+    "previous": null,
+    "accepted": "c71787ecac275cdb2c95dc00d78080e72dc1405359581228e3de4ca3a961b3be",
+    "reason": "Round 4 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
+    "date": "2026-12-01"
   }
 ]

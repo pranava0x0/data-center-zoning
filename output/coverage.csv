@@ -1073,7 +1073,7 @@ IN,1813852,place,Cloverdale town,39.521221,-86.798689,,screened: limited discove
 IN,1814050,place,Coatesville town,39.688449,-86.669388,,screened: limited discovery,0,https://conectatuviaje.com/,0,1
 IN,1814284,place,Colfax town,40.194182,-86.666942,,no local website identified,0,,0,0
 IN,1814716,place,Columbia City city,41.163051,-85.478751,,screened: limited discovery,0,https://www.whitleycounty.in.gov/,0,1
-IN,1814734,place,Columbus city,39.207041,-85.921671,,screened: limited discovery,0,https://www.columbus.in.gov/community-development/,0,3
+IN,1814734,place,Columbus city,39.207041,-85.921671,,matched source,2,https://www.columbus.in.gov/community-development/,0,3
 IN,1814932,place,Connersville city,39.658023,-85.141747,connersvillein.gov,screened: limited discovery,0,https://connersvillein.gov/,0,1
 IN,1814986,place,Converse town,40.578913,-85.87537,,retrieval failed,0,https://www.townofconverse.com,0,0
 IN,1815220,place,Corunna town,41.435859,-85.14415,,no local website identified,0,,0,0
@@ -2435,7 +2435,7 @@ OH,3915336,place,Clarksburg village,39.5058,-83.154339,,no local website identif
 OH,3915406,place,Clarksville village,39.401781,-83.988901,,no local website identified,0,,0,0
 OH,3915588,place,Clay Center village,41.573088,-83.364124,,no local website identified,0,,0,0
 OH,3915644,place,Clayton city,39.869541,-84.325438,,screened: limited discovery,0,https://www.clayton.oh.us/Calendar.aspx?EID=1645,0,2
-OH,3916000,place,Cleveland city,41.478462,-81.679435,clevelandohio.gov,screened: limited discovery,0,https://www.clevelandohio.gov/city-hall/boards-commissions/planning,0,3
+OH,3916000,place,Cleveland city,41.478462,-81.679435,clevelandohio.gov,matched source,1,https://www.clevelandohio.gov/city-hall/boards-commissions/planning,0,3
 OH,3916014,place,Cleveland Heights city,41.511075,-81.561766,clevelandheights.gov,screened: limited discovery,0,https://clevelandheights.gov/Calendar.aspx?EID=2981,0,2
 OH,3916028,place,Cleves village,39.164583,-84.741377,clevesoh.gov,screened: limited discovery,0,https://www.clevesoh.gov/ordinances,0,3
 OH,3916056,place,Clifton village,39.797226,-83.825423,,screened: limited discovery,0,https://villageofclifton.com/,0,1
@@ -3298,12 +3298,12 @@ TN,4725760,place,Farragut town,35.87618,-84.180016,townoffarragut.gov,screened: 
 TN,4725920,place,Fayetteville city,35.150178,-86.562298,,screened: limited discovery,0,https://www.fayettevilletn.com/,0,1
 TN,4726160,place,Finger city,35.357019,-88.616995,,no local website identified,0,,0,0
 TN,4727020,place,Forest Hills city,36.069968,-86.83623,,screened: limited discovery,0,https://www.cityofforesthills.com/page/planning,0,3
-TN,4727740,place,Franklin city,35.914025,-86.852161,franklin-tn.gov|franklintn.gov,retrieval failed,0,https://www.franklintn.gov,0,0
+TN,4727740,place,Franklin city,35.914025,-86.852161,franklin-tn.gov|franklintn.gov,matched source,1,https://franklin-tn.gov/,0,0
 TN,4727960,place,Friendship city,35.908436,-89.241445,,no local website identified,0,,0,0
 TN,4728060,place,Friendsville city,35.756353,-84.131961,friendsvilletn.gov,screened: limited discovery,0,https://www.friendsvilletn.gov/event/zoning-planning-board,0,3
 TN,4728380,place,Gadsden town,35.776782,-88.986126,,retrieval failed,0,https://gadsden-tn.gov/,0,0
 TN,4728420,place,Gainesboro town,36.363219,-85.64868,,no local website identified,0,,0,0
-TN,4728540,place,Gallatin city,36.381524,-86.467021,gallatin-tn.gov|gallatintn.gov,retrieval failed,0,https://www.gallatinonthemove.com,0,0
+TN,4728540,place,Gallatin city,36.381524,-86.467021,gallatin-tn.gov|gallatintn.gov,matched source,2,https://gallatin-tn.gov/,0,0
 TN,4728560,place,Gallaway city,35.320853,-89.60846,gallawaytn.gov,retrieval failed,0,https://gallawaytn.gov/,0,0
 TN,4728680,place,Garland town,35.587779,-89.753096,,no local website identified,0,,0,0
 TN,4728740,place,Gates town,35.840544,-89.408085,,no local website identified,0,,0,0
@@ -4240,7 +4240,7 @@ TX,4847892,place,Mesquite city,32.75955,-96.584164,,screened: limited discovery,
 TX,4847916,place,Mexia city,31.680693,-96.483203,,screened: limited discovery,0,https://www.cityofmexia.com/,0,1
 TX,4847988,place,Miami city,35.692312,-100.641563,,no local website identified,0,,0,0
 TX,4848072,place,Midland city,32.024642,-102.113467,,screened: limited discovery,0,https://www.midlandtexas.gov/m/newsflash/home/detail/2007,0,3
-TX,4848096,place,Midlothian city,32.468198,-96.990724,midlothiantx.gov,screened: limited discovery,0,https://www.midlothian.tx.us,0,2
+TX,4848096,place,Midlothian city,32.468198,-96.990724,midlothiantx.gov,matched source,1,https://midlothiantx.gov/,0,0
 TX,4848180,place,Midway city,31.02512,-95.7565,,no local website identified,0,,0,0
 TX,4848336,place,Milano city,30.705313,-96.852687,,screened: limited discovery,0,https://www.cityofmilano.org/,0,1
 TX,4848372,place,Mildred town,32.046271,-96.324898,,no local website identified,0,,0,0
@@ -4620,7 +4620,7 @@ TX,4871960,place,Taylor Lake Village city,29.574804,-95.05526,,retrieval failed,
 TX,4871966,place,Taylor Landing city,29.866412,-94.129171,,screened: limited discovery,0,https://taylorlanding.com/city-ordinances,0,2
 TX,4872020,place,Teague city,31.629487,-96.280818,,retrieval failed,0,https://www.cityofteaguetx.com,0,0
 TX,4872080,place,Tehuacana town,31.743177,-96.540199,,screened: limited discovery,0,https://www.tehuacana.com/,0,1
-TX,4872176,place,Temple city,31.104936,-97.388512,,screened: candidate only,0,https://www.templetx.gov/community/data_center_development.php,0,2
+TX,4872176,place,Temple city,31.104936,-97.388512,,evidence held,2,https://www.templetx.gov/community/data_center_development.php,0,2
 TX,4872188,place,Tenaha town,31.943709,-94.245706,,no local website identified,0,,0,0
 TX,4872284,place,Terrell city,32.725827,-96.298003,terrelltx.gov,retrieval failed,0,https://www.cityofterrell.org,0,0
 TX,4872296,place,Terrell Hills city,29.477084,-98.447196,,screened: limited discovery,0,https://www.terrell-hills.com/city-government/code-of-ordinances,0,2
@@ -7370,11 +7370,13 @@ SD,46013,counties,Brown County,45.589254,-98.352175,,matched source,3,,0,0
 SD,46089,counties,McPherson County,45.784249,-99.211421,,matched source,4,,0,0
 WA,53017,counties,Douglas County,47.741763,-119.694622,,evidence held,2,,0,0
 WY,56021,counties,Laramie County,41.29283,-104.660395,,matched source,1,,0,0
+AL,0107000,place,Birmingham city,33.527174,-86.797036,,matched source,2,,0,0
 AR,0515190,place,Conway city,35.074404,-92.467004,,matched source,2,,0,0
 CA,0666000,place,San Diego city,32.830391,-117.120923,,matched source,1,,0,0
 CA,0667000,place,San Francisco city,37.727239,-123.032229,,matched source,3,,0,0
 CA,0668000,place,San Jose city,37.296011,-121.814552,,matched source,1,,0,0
 CA,0669084,place,Santa Clara city,37.364621,-121.967973,,matched source,7,,0,0
+CO,0820000,place,Denver city,39.76185,-104.881105,,matched source,1,,0,0
 GA,1304000,place,Atlanta city,33.762909,-84.422675,,matched source,2,,0,0
 GA,1309544,place,Bowdon city,33.537837,-85.253976,,matched source,1,,0,0
 GA,1334596,place,Grayson city,33.890751,-83.958148,,matched source,1,,0,0
@@ -7394,8 +7396,11 @@ MI,2669035,place,Rochester Hills city,42.663484,-83.159196,,matched source,1,,0,
 MN,2717288,place,Eagan city,44.815217,-93.162816,,matched source,2,,0,0
 MN,2743000,place,Minneapolis city,44.963324,-93.26832,,matched source,1,,0,0
 MO,2938000,place,Kansas City city,39.125155,-94.550313,,evidence held,3,,0,0
+MO,2965000,place,St. Louis city,38.635699,-90.244582,,matched source,4,,0,0
 NH,3362900,place,Portsmouth city,43.060594,-70.780349,,matched source,2,,0,0
 NC,3712000,place,Charlotte city,35.209045,-80.83099,,matched source,2,,0,0
+NC,3724080,place,Forest City town,35.334708,-81.870751,,matched source,1,,0,0
+NC,3740660,place,Maiden town,35.591493,-81.231539,,evidence held,1,,0,0
 NC,3758920,place,Saluda city,35.237523,-82.346908,,matched source,3,,0,0
 ND,3807200,place,Bismarck city,46.814572,-100.768568,,matched source,8,,0,0
 OK,4075000,place,Tulsa city,36.127949,-95.902316,,matched source,4,,0,0
@@ -7411,10 +7416,12 @@ WY,5613900,place,Cheyenne city,41.128275,-104.799155,,evidence held,1,,0,0
 MN,2711503736,cousubs,Barry township,46.03077,-92.875446,,matched source,1,,0,0
 NH,3301557460,cousubs,Nottingham town,43.129847,-71.131859,,matched source,1,,0,0
 NJ,3401524840,cousubs,Franklin township,39.59884,-75.020874,,matched source,1,,0,0
+NJ,3403507720,cousubs,Bridgewater township,40.592358,-74.60401,,matched source,5,,0,0
 NY,3607754892,cousubs,Oneonta town,42.425114,-75.099919,,matched source,2,,0,0
 NY,3608755211,cousubs,Orangetown town,41.053687,-73.94809,,evidence held,1,,0,0
 PA,4203754880,cousubs,North Centre township,41.062413,-76.360403,,matched source,4,,0,0
 PA,4204975208,cousubs,Summit township,42.044497,-80.049325,,matched source,4,,0,0
+PA,4207967456,cousubs,Salem township,41.105979,-76.183579,,matched source,1,,0,0
 PA,4210357728,cousubs,Palmyra township,41.396999,-75.217929,,matched source,1,,0,0
 PA,4212113136,cousubs,Cherrytree township,41.574215,-79.708502,,matched source,1,,0,0
 PA,4212718104,cousubs,Damascus township,41.705569,-75.130577,,matched source,5,,0,0

@@ -15,14 +15,15 @@ power,1,TX,4846848,Martindale city,place,screened: candidate only,review candida
 power,1,TX,48343,Morris County,counties,screened: candidate only,review candidate passage,https://www.co.morris.tx.us,https://www.co.morris.tx.us,1
 power,1,TX,4864172,St. Hedwig town,place,screened: candidate only,review candidate passage,https://sainthedwigcity.com/,https://sainthedwigcity.com/more/documents/ordinances-resolut-agree.php,1
 power,1,TX,4871948,Taylor city,place,screened: candidate only,review candidate passage,https://taylortx.gov/,https://taylortx.gov/ | https://taylortx.gov/m/newsflash/home/detail/2064,1
-power,1,TX,4872176,Temple city,place,screened: candidate only,review candidate passage,https://www.templetx.gov/,https://www.templetx.gov/ | https://www.templetx.gov/community/data_center_development.php,1
 power,1,TX,4876864,Weatherford city,place,screened: candidate only,review candidate passage,https://weatherfordtx.gov/,https://weatherfordtx.gov/ | https://weatherfordtx.gov/m/newsflash/home/detail/657,1
 power,1,TX,4877620,Westlake town,place,screened: candidate only,review candidate passage,https://www.westlake-tx.org/,https://www.westlake-tx.org/ | https://www.westlake-tx.org/m/newsflash/home/detail/822 | https://www.westlake-tx.org/m/newsflash/home/detail/821,1
+power,1,TX,4872176,Temple city,place,evidence held,adjudicate held source,https://www.templetx.gov/,https://www.templetx.gov/ | https://www.templetx.gov/community/data_center_development.php | https://mcclibrary.blob.core.usgovcloudapi.net/codecontent/11625/320724/Unified%20Development%20Code.pdf,2
 power,1,TX,4815976,College Station city,place,matched source,audit remaining topics and monitor changes,https://cstx.gov,https://blog.cstx.gov/2026/10/22/live-from-city-hall-thursdays-city-council-meeting-oct-22/amp/,3
 power,1,TX,4822612,Edgewood town,place,matched source,audit remaining topics and monitor changes,https://edgewoodtexas.org/,https://edgewoodtexas.org/government/ordinances/ | https://edgewoodtexas.org/wp-content/uploads/2026/06/Ordinance-060826-2-Zoning-Regulations-regarding-Data-Centers.pdf,3
 power,1,TX,4829000,Garland city,place,matched source,audit remaining topics and monitor changes,https://garlandtx.gov/,https://ecode360.com/GA6318/laws/LF2440024.pdf,3
 power,1,TX,4842508,Lewisville city,place,matched source,audit remaining topics and monitor changes,https://cityoflewisvilletx.gov,https://cityoflewisville.legistar.com/View.ashx?M=F&ID=15521612&GUID=84DADB7F-9895-4C27-9065-FE4D9F3422DD,3
 power,1,TX,4845384,McAllen city,place,matched source,audit remaining topics and monitor changes,https://www.mcallen.net/,https://www.mcallen.net/docs/default-source/planning-files/udc_adopted-02-09-2026.pdf,3
+power,1,TX,4848096,Midlothian city,place,matched source,audit remaining topics and monitor changes,https://midlothiantx.gov/,https://ecode360.com/MI6405/laws/LF2414760.pdf,3
 power,1,TX,4852356,North Richland Hills city,place,matched source,audit remaining topics and monitor changes,,https://nrhtx.legistar.com/View.ashx?M=F&ID=15705650&GUID=59EE1769-D60A-4F18-BB55-43249655A2B7,3
 power,1,TX,4858016,Plano city,place,matched source,audit remaining topics and monitor changes,https://plano.gov/,https://content.civicplus.com/api/assets/tx-plano/fc707d33-03b6-4993-9a8a-9244962a2c91?cache=1800,3
 power,1,TX,4861196,Red Oak city,place,matched source,audit remaining topics and monitor changes,https://www.redoaktx.org/,https://ecode360.com/RE6455/laws/LF2738431.pdf,3
@@ -755,7 +756,6 @@ power,1,TX,4847892,Mesquite city,place,screened: limited discovery,inspect full 
 power,1,TX,4847916,Mexia city,place,screened: limited discovery,inspect full local code or request records,https://cityofmexia.com/,,4
 power,1,TX,48329,Midland County,counties,screened: limited discovery,inspect full local code or request records,https://www.co.midland.tx.us/,,4
 power,1,TX,4848072,Midland city,place,screened: limited discovery,inspect full local code or request records,https://www.midlandtexas.gov/,,4
-power,1,TX,4848096,Midlothian city,place,screened: limited discovery,locate a readable government source,https://midlothiantx.gov/,,4
 power,1,TX,48331,Milam County,counties,screened: limited discovery,locate a readable government source,https://milamcounty.gov/,,4
 power,1,TX,4848336,Milano city,place,screened: limited discovery,inspect full local code or request records,https://www.cityofmilano.org/,,4
 power,1,TX,4848396,Miles city,place,screened: limited discovery,inspect full local code or request records,https://www.milestexas.com/,,4
@@ -1864,6 +1864,7 @@ power,3,OH,3968686,Rossford city,place,screened: candidate only,review candidate
 power,3,OH,3973068,South Bloomfield village,place,screened: candidate only,review candidate passage,https://www.southbloomfieldoh.com/,https://www.southbloomfieldoh.com/government/ordinances___resolutions.php,1
 power,3,OH,3908969456,St. Albans township,cousubs,screened: candidate only,review candidate passage,https://www.stalbanstwp.org/,https://www.stalbanstwp.org/ | https://www.stalbanstwp.org/pdf/DATA-CENTER-PACKET.pdf,1
 power,3,OH,3904177336,Trenton township,cousubs,screened: candidate only,review candidate passage,https://www.trentontwp.com/,https://www.trentontwp.com/ | https://www.trentontwp.com/pdf/2026-Data-Center-rezone-letter.pdf,1
+power,3,OH,3916000,Cleveland city,place,matched source,audit remaining topics and monitor changes,https://clevelandohio.gov/,https://www.clevelandcitycouncil.gov/cleveland-city-council-meeting-highlights-october-19-2026,3
 power,3,OH,3922694,Dublin city,place,matched source,audit remaining topics and monitor changes,https://dublinohiousa.gov/,https://dublinohiousa.gov/dev/dev/wp-content/uploads/2021/03/C4_153.044-Technology-Flex-District.pdf,3
 power,3,OH,3904532060,Greenfield township,cousubs,matched source,audit remaining topics and monitor changes,https://www.greenfieldtwp.org,https://www.greenfieldtwp.org/pdf/Zoning-Code-Book.pdf,3
 power,3,OH,3935476,Hilliard city,place,matched source,audit remaining topics and monitor changes,https://hilliardohio.gov/,https://hilliardohio.gov/wp-content/uploads/2020/09/Grener-PUD-Text-Final.pdf,3
@@ -2136,7 +2137,6 @@ power,3,OH,3916515700,Clear Creek township,cousubs,screened: limited discovery,i
 power,3,OH,3904515686,Clearcreek township,cousubs,screened: limited discovery,inspect full local code or request records,https://www.clearcreektownshipohio.com/,,4
 power,3,OH,39025,Clermont County,counties,screened: limited discovery,inspect full local code or request records,https://www.clermontcountyohio.gov/,,4
 power,3,OH,3916014,Cleveland Heights city,place,screened: limited discovery,inspect full local code or request records,https://clevelandheights.gov/,,4
-power,3,OH,3916000,Cleveland city,place,screened: limited discovery,inspect full local code or request records,https://clevelandohio.gov/,,4
 power,3,OH,3916028,Cleves village,place,screened: limited discovery,inspect full local code or request records,https://clevesoh.gov/,,4
 power,3,OH,3916056,Clifton village,place,screened: limited discovery,inspect full local code or request records,https://www.villageofclifton.com/,,4
 power,3,OH,39027,Clinton County,counties,screened: limited discovery,inspect full local code or request records,https://co.clinton.oh.us/,,4
@@ -4419,6 +4419,7 @@ power,6,IN,1871000,South Bend city,place,screened: candidate only,review candida
 power,6,IN,1875986,Tipton city,place,screened: candidate only,review candidate passage,https://www.tiptongov.com/,https://www.tiptongov.com/,1
 power,6,IN,18173,Warrick County,counties,screened: candidate only,review candidate passage,https://www.warrickcounty.gov,https://www.warrickcounty.gov,1
 power,6,IN,18011,Boone County,counties,matched source,audit remaining topics and monitor changes,,https://boonecounty.in.gov/wp-content/uploads/2026/07/Ordinance-2026-08.Moratorium-on-data-centers.pdf,3
+power,6,IN,1814734,Columbus city,place,matched source,audit remaining topics and monitor changes,https://www.columbus.in.gov/,https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2026/07/03_Zoning-Districts.pdf | https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2024/05/14_Definitions-1.pdf,3
 power,6,IN,1831000,Hammond city,place,matched source,audit remaining topics and monitor changes,https://www.gohammond.com/,https://www.gohammond.com/wp-content/uploads/2024/10/Zoning-Ordinance-8514.pdf,3
 power,6,IN,18,Indiana,state,matched source,audit remaining topics and monitor changes,,https://www.in.gov/dnr/water/water-availability-use-rights/significant-water-withdrawal-facility-registration/ | https://www.in.gov/idem/stormwater/construction-land-disturbance-permitting/applicability-of-the-csgp/,3
 power,6,IN,18089,Lake County,counties,matched source,audit remaining topics and monitor changes,https://www.lakecountyin.org/,https://lakecountyin.gov/departments/planning-commission/ordinances-c/amendments/ord%202590%20data%20center.pdf,3
@@ -4528,7 +4529,6 @@ power,6,IN,1813852,Cloverdale town,place,screened: limited discovery,inspect ful
 power,6,IN,1810714014,Coal Creek township,cousubs,retrieval failed,locate a readable government source,https://www.clarktdtd.com,,4
 power,6,IN,1814050,Coatesville town,place,screened: limited discovery,inspect full local code or request records,https://coatesvilleindiana.org/,,4
 power,6,IN,1814716,Columbia City city,place,screened: limited discovery,inspect full local code or request records,https://www.whitleygov.com/,,4
-power,6,IN,1814734,Columbus city,place,screened: limited discovery,inspect full local code or request records,https://www.columbus.in.gov/,,4
 power,6,IN,1800514752,Columbus township,cousubs,retrieval failed,locate a readable government source,https://www.bartholomewco.com/,,4
 power,6,IN,1814932,Connersville city,place,screened: limited discovery,inspect full local code or request records,https://connersvillein.gov/,,4
 power,6,IN,1814986,Converse town,place,retrieval failed,locate a readable government source,https://www.townofconverse.com/,,4
@@ -6487,6 +6487,8 @@ power,9,TN,4748000,Memphis city,place,screened: candidate only,review candidate 
 power,9,TN,4750280,Morristown city,place,screened: candidate only,review candidate passage,https://www.mymorristown.com/,https://www.mymorristown.com/news_detail_T2_R953.php,1
 power,9,TN,47177,Warren County,counties,screened: candidate only,review candidate passage,https://warrencountytn.gov/,https://www.warrencountytn.gov/,1
 power,9,TN,47037,Davidson County,counties,matched source,audit remaining topics and monitor changes,,https://nashville.legistar.com/LegislationDetail.aspx?FullText=1&GUID=007B8704-62ED-46D1-9E9A-8B3F778229A8&ID=8040869 | https://nashville.legistar.com/View.ashx?M=F&ID=15702335&GUID=178F127E-72C9-42EA-9836-D935A7FBAAD4,3
+power,9,TN,4727740,Franklin city,place,matched source,audit remaining topics and monitor changes,https://franklin-tn.gov/,https://web.franklintn.gov/flippingbook/FranklinZoningOrdinance2025/90/,3
+power,9,TN,4728540,Gallatin city,place,matched source,audit remaining topics and monitor changes,https://gallatin-tn.gov/,https://gallatintn.gov/DocumentCenter/View/12058,3
 power,9,TN,47,Tennessee,state,matched source,audit remaining topics and monitor changes,,https://www.tn.gov/environment/policy/data-centers.html | https://www.tn.gov/environment/permits/water/npdes-permits1/npdes-stormwater-permitting-program/npdes-stormwater-construction-permit.html,3
 power,9,TN,4700200,Adams city,place,screened: limited discovery,inspect full local code or request records,https://adamstennessee.net/,,4
 power,9,TN,4700240,Adamsville town,place,screened: limited discovery,inspect full local code or request records,https://www.cityofadamsville.com/,,4
@@ -6597,9 +6599,7 @@ power,9,TN,4725920,Fayetteville city,place,screened: limited discovery,inspect f
 power,9,TN,47049,Fentress County,counties,screened: limited discovery,inspect full local code or request records,https://fentresscountytn.gov/,,4
 power,9,TN,4727020,Forest Hills city,place,screened: limited discovery,inspect full local code or request records,https://www.cityofforesthills.com/,,4
 power,9,TN,47051,Franklin County,counties,screened: limited discovery,inspect full local code or request records,https://www.franklincotn.us,,4
-power,9,TN,4727740,Franklin city,place,retrieval failed,locate a readable government source,https://franklin-tn.gov/,,4
 power,9,TN,4728060,Friendsville city,place,screened: limited discovery,inspect full local code or request records,https://friendsvilletn.gov/,,4
-power,9,TN,4728540,Gallatin city,place,retrieval failed,locate a readable government source,https://gallatin-tn.gov/,,4
 power,9,TN,4728560,Gallaway city,place,retrieval failed,locate a readable government source,https://gallawaytn.gov/,,4
 power,9,TN,4728800,Gatlinburg city,place,screened: limited discovery,inspect full local code or request records,https://gatlinburgtn.gov/,,4
 power,9,TN,4728960,Germantown city,place,retrieval failed,locate a readable government source,https://germantown-tn.gov/,,4
