@@ -32,7 +32,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [Maryland](../viewer/index.html#view=permits&state=MD) | 62 | Baltimore city (6) | Baltimore city (6) | 2 | 65 | 14 |
 | [Oklahoma](../viewer/index.html#view=permits&state=OK) | 60 | Tulsa County (8) | Tulsa city (7) | 7 | 54 | 16 |
 | [Massachusetts](../viewer/index.html#view=permits&state=MA) | 56 | Middlesex County (2) | Lowell city (1), Somerville city (1) | 1 | 160 | 2 |
-| [Wisconsin](../viewer/index.html#view=permits&state=WI) | 54 | Racine County (4) | Mount Pleasant village (4) | 3 | 67 | 7 |
+| [Wisconsin](../viewer/index.html#view=permits&state=WI) | 54 | Racine County (4) | Mount Pleasant village (4) | 6 | 67 | 7 |
 | [Nebraska](../viewer/index.html#view=permits&state=NE) | 50 | Sarpy County (12) | Papillion city (9) | 3 | 151 | 16 |
 | [Kentucky](../viewer/index.html#view=permits&state=KY) | 45 | Jefferson County (2) | Florence city (1), Madisonville city (1), Paducah city (1) | 4 | 15 | 5 |
 | [Wyoming](../viewer/index.html#view=permits&state=WY) | 39 | Laramie County (24) | Cheyenne city (7) | 2 | 30 | 10 |

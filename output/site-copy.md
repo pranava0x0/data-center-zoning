@@ -2072,6 +2072,24 @@ City of Lowell Department of Planning and Development
 
 A lawfully pre-existing nonconforming use may continue until a change of use or two years of abandonment.
 
+Conditional use: data centers in the two industrial districts
+
+Columbia County Planning and Zoning Committee
+
+Data centers need a conditional use permit and are allowed only in the I-1 and I-2 industrial districts.
+
+Definition: data center
+
+Columbia County Board of Supervisors
+
+The county zoning ordinance defines a data center as a facility mainly for storing and processing digital data.
+
+Moratorium: 12-month pause on data center permits
+
+Columbia County Board of Supervisors
+
+The county stopped accepting data center applications and granting permits for 12 months in county-zoned areas.
+
 Moratorium on zoning approvals: new data centers over 10,000 sq ft, Madison, one year
 
 City of Madison, Department of Planning and Community and Economic Development

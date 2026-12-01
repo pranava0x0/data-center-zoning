@@ -2248,5 +2248,327 @@
    "https://limestonemaine.org/"
   ],
   "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "mt-place-3006550",
+  "status": "no_dc_provision_found",
+  "reason": "Read Billings Chapter 27 Zoning (full text, copy hosted by Yellowstone County at yellowstonecountymt.gov, including Table 27-1000.1 and Article 27-1800 definitions) and Ordinance 17-5697 and Ordinance 24-5885 on billingsmt.gov: no 'data center' or 'data processing' term anywhere. The 2026 Montana Land Use Planning Act conforming ordinance drafts (Zone Change 1083) are on public.destinyhosted.com, whose robots.txt is 'Disallow: /', so they were not cited or read as sources. Caveat: the county-hosted copy may predate 2018-2026 amendments; Municode copy not read.",
+  "sources_checked": [
+   "https://www.billingsmt.gov/robots.txt",
+   "https://www.yellowstonecountymt.gov/Treasurer/PropertySearch/Ordinance/Billings_Chapter_27___ZONING.htm",
+   "https://www.billingsmt.gov/DocumentCenter/View/34822",
+   "https://www.billingsmt.gov/DocumentCenter/View/51780/ORD-24-5885-Zone-Change-1041-Text-amendments-to-zoning-regulations",
+   "https://public.destinyhosted.com/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nh-place-3362900",
+  "status": "no_dc_provision_found",
+  "reason": "Read Portsmouth Zoning Ordinance (files.portsmouthnh.gov/files/planning/ZoningOrd.pdf, 344 pages, 'Amended Through October 26, 2026', including Section 10.440 Table of Uses and Article 15 definitions): no 'data center', 'data processing' or 'server' term appears.",
+  "sources_checked": [
+   "https://www.portsmouthnh.gov/planportsmouth/land-use-and-zoning-regulations",
+   "https://files.portsmouthnh.gov/files/planning/ZoningOrd.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nh-township-3301719700",
+  "status": "blocked",
+  "reason": "Durham NH zoning ordinance (Article XII.1 Sec. 175-53 Table of Land Uses, Article II definitions) is posted as PDFs on ci.durham.nh.us / durhamnh.gov; every document URL (including pages and files the search index lists, e.g. july_7_2025.pdf, table_of_uses.pdf) returns HTTP 404 to a plain GET (robots.txt itself returns 200), so the use table could not be read. No news or official item of a Durham NH data center moratorium found.",
+  "sources_checked": [
+   "https://www.ci.durham.nh.us/robots.txt",
+   "https://www.ci.durham.nh.us/planning/zoning-ordinance",
+   "https://www.ci.durham.nh.us/sites/default/files/fileattachments/planning/page/21491/table_of_uses.pdf",
+   "https://www.durhamnh.gov/sites/default/files/fileattachments/planning/page/21491/july_7_2025.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nh-township-3301525380",
+  "status": "blocked",
+  "reason": "Exeter NH Zoning Ordinance (Art. 4.2 Schedule I permitted uses; 2026 amended edition) is on exeternh.gov; every document URL (2026_final.pdf, 2020 edition, land-use regulations page) returns HTTP 404 to a plain GET (robots.txt returns 200), so Schedule I and definitions could not be read. No official item of an Exeter data center moratorium found.",
+  "sources_checked": [
+   "https://www.exeternh.gov/robots.txt",
+   "https://www.exeternh.gov/sites/default/files/fileattachments/planning_board/page/14051/2026_final.pdf",
+   "https://exeternh.gov/planning-sustainability/town-exeter-land-use-regulations"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "mt-county-30017",
+  "status": "pending_only",
+  "reason": "Adopted Custer County Zoning Regulations (Resolution 2016-31, custercountymt.gov) contain no data center term (text searched for 'data cent'). The county posted a public-review draft of new Zoning Regulations (August 2026) with Section 4.7 Data Centers and Digital Asset Mining: Hyperscale Data Centers by Conditional Use in I-1, 500 ft setback from residential districts, 55 dB limit at property line. The draft's cover reads 'Adopted by Resolution:' blank, so it is not adopted; no adoption record found.",
+  "sources_checked": [
+   "https://custercountymt.gov/robots.txt",
+   "https://custercountymt.gov/wp-content/uploads/2023/05/Custer-County-Zoning-Regulations.pdf",
+   "https://custercountymt.gov/wp-content/uploads/2026/08/Custer-County-Zoning-Regulations-PUBLIC-REVIEW-DRAFT.pdf",
+   "https://custercountymt.gov/news-announcements/agendas/"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "me-place-2360545",
+  "status": "no_dc_provision_found",
+  "reason": "Read the full text layer of Portland's Chapter 14 Land Use Code (revised 8-24-2026, 383 pp., official PDF on the city's CivicPlus asset host), including Article 6 use tables (Tables 6-A through 6-F with legend) and definitions: no 'data center', 'data processing' or 'server farm' term. A data center would not be named in any use row. No Portland data center moratorium or ordinance found.",
+  "sources_checked": [
+   "https://content.civicplus.com/robots.txt",
+   "https://content.civicplus.com/api/assets/a5dcd1dc-4117-40b3-b3da-74a56919e14b?cache=1800",
+   "https://publicworks.portlandmaine.gov/codes-regulations-ordinances"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "mn-township-2704951154",
+  "status": "no_dc_provision_found",
+  "reason": "Geoid 27049 is Goodhue County. Pine Island township has no zoning ordinance of its own that I could find; unincorporated land is zoned under the Goodhue County Zoning Ordinance (amended through 2024). Read the full text layer (241 pp.): no 'data center', 'data processing', 'hyperscale' or moratorium term. Note: the Project Skyway data center is inside the City of Pine Island (city CUP, court litigation), not the township; no county or township data center ordinance or moratorium found.",
+  "sources_checked": [
+   "https://goodhuecountymn.gov/files/ordinances/zoning_ordinance.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "mo-township-2902530052",
+  "status": "no_zoning_authority",
+  "reason": "Hamilton township is in Caldwell County, Missouri (geoid 29025). Missouri civil townships have no zoning power; land use outside municipalities is regulated by the county where it has adopted zoning (Caldwell County has a Zoning Ordinance and a planning and zoning office). Caldwell County's website (caldwellco.missouri.org) returns HTTP 406 'Not Acceptable' (Mod_Security) to a plain GET, including robots.txt, so the county ordinance could not be read.",
+  "sources_checked": [
+   "https://www.caldwellco.missouri.org/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "nd-place-3835940",
+  "status": "no_dc_provision_found",
+  "reason": "Read Harwood's Revised Ordinances Title IV Planning and Zoning (cityofharwood.com, 'Harwood City Land Use Ordinance', district regulations incl. I-1 Light Industrial and I-2) plus Titles II, XIII-XVII and Ordinances 2026-50 and 2026-51: no 'data center', 'data processing' or 'hyperscale' term. The Applied Digital campus was approved case by case (rezoning of 320 acres to light industrial, Sept 2025) rather than through a data center code provision. Title IV uses per-district lists, not a use table.",
+  "sources_checked": [
+   "https://cityofharwood.com/robots.txt",
+   "https://cityofharwood.com/ordinances",
+   "https://cityofharwood.com/documents/801/Title_IV_-_Hwd.pdf",
+   "https://cityofharwood.com/planning-and-zoning"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "mt-county-30039",
+  "status": "blocked",
+  "reason": "Granite County's Zoning Ordinance PDF on granitecountymt.gov (DocumentCenter/View/224) is an image-only scan (35 pages, no text layer), and the county's other zoning documents list no data center item; nothing could be read from it. No Granite County data center moratorium or draft found in official sources.",
+  "sources_checked": [
+   "https://granitecountymt.gov/robots.txt",
+   "https://granitecountymt.gov/DocumentCenter/View/224/Zoning-Ordinance-PDF",
+   "https://granitecountymt.gov/602/Planning-Department"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "mt-place-3057175",
+  "status": "blocked",
+  "reason": "No official Philipsburg town website or code found: the only live philipsburgmt.com site is the Philipsburg Chamber of Commerce and the town's other candidate hosts do not resolve. Philipsburg is covered in Appendix E of the Granite County growth policy; whether the town has its own zoning is not shown by any official source I could read.",
+  "sources_checked": [
+   "https://www.philipsburgmt.com/",
+   "https://granitecountymt.gov/602/Planning-Department"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "pa-place-4231256",
+  "status": "blocked",
+  "reason": "Green Tree borough's zoning chapter is published only on eCode360 (ecode360.com/14040931), which returns HTTP 403 to plain GET; the borough site (greentreeboro.com) links only to eCode360 and hosts no ordinance PDF. No data center amendment found on borough agendas.",
+  "sources_checked": [
+   "https://ecode360.com/robots.txt",
+   "https://ecode360.com/14040931",
+   "https://greentreeboro.com/departments/community_development/zoning_districts.php"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "pa-place-4260000",
+  "status": "blocked",
+  "reason": "phila.gov documents (e.g. Zoning-2026.02.05.pdf) and the Philadelphia Code on American Legal both return HTTP 403 to plain GET, so the Zoning Code use tables could not be read. Press reports say the Code has no data center use and no Council bill has been introduced (two nonbinding resolutions, and a September 2026 mayoral executive order creating a task force); none of that is cited.",
+  "sources_checked": [
+   "https://www.phila.gov/media/20260206120252/Zoning-2026.02.05.pdf",
+   "https://codelibrary.amlegal.com/codes/philadelphia/latest/overview"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "pa-place-4261000",
+  "status": "blocked",
+  "reason": "Pittsburgh's Zoning Code (Title Nine) is on eCode360 (HTTP 403) and pittsburghpa.gov returns HTTP 403 to plain GET including robots.txt, so the use table could not be read. No official data center bill found.",
+  "sources_checked": [
+   "https://www.pittsburghpa.gov/dcp/zoning",
+   "https://www.pittsburghpa.gov/robots.txt",
+   "https://ecode360.com/45477734"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "pr-county-72061",
+  "status": "blocked",
+  "reason": "The municipio's own Plan Territorial / Plan de Ordenación regulation, which governs zoning in an autonomous municipio, was not read; the statewide Reglamento Conjunto text read has no data center term. Guaynabo is a Municipio Autonomo with its own Plan Territorial; the Junta de Planificacion's Reglamento Conjunto (Reglamento 9473, 16 June 2023; 967-page text layer on docs.pr.gov, Tomo VI zoning districts and Tabla 6.6 Guaynabo district equivalences) contains no 'centro de datos', 'data center' or 'procesamiento de datos' term. Guaynabo's own territorial-plan regulation text was not read separately, and the Junta's 2025-2026 emergency joint regulation revision was not diffed.",
+  "sources_checked": [
+   "https://docs.pr.gov/files/JP-Junta%20de%20Planificacion/Reglamentos%20de%20Planificaci%C3%B3n/Reglamento-Conjunto-de-Emergencia-searchable.pdf",
+   "https://guaynabocity.gov.pr/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "sc-place-4516000",
+  "status": "no_dc_provision_found",
+  "reason": "Read the 2026 Columbia UDO PDF (Chapter 17, full text) and the 2026 Principal Use Table; no 'data center' use, definition, or defined term covering data centers (only 'computer and data processing services' as an office example). Uses classified via Sec. 17-9.3 interpretation. No data center moratorium or text amendment found on the planning site.",
+  "sources_checked": [
+   "https://planninganddevelopment.columbiasc.gov/wp-content/uploads/2026/10/UDO_CityofColumbia_26.pdf",
+   "https://planninganddevelopment.columbiasc.gov/wp-content/uploads/2026/10/Principal_UseTable_with_Conditions_26.pdf",
+   "https://planninganddevelopment.columbiasc.gov/code-of-ordinances/"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "sc-place-4530850",
+  "status": "blocked",
+  "reason": "Greenville's Development Code and Table of Uses are hosted on Municode (library.municode.com returns a Cloudflare 'Just a moment' challenge to plain GET) and on a JavaScript-rendered greenvillesc.gov page that exposes no PDF links to a plain GET; the use table could not be read, so no finding on data centers is made.",
+  "sources_checked": [
+   "https://library.municode.com/sc/greenville/codes/code_of_ordinances",
+   "https://www.greenvillesc.gov/182/Land-Management-Ordinance"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "sc-place-4549075",
+  "status": "blocked",
+  "reason": "Myrtle Beach's zoning code is on Municode (Cloudflare challenge) and its PDF copy on cms6.revize.com returns a Cloudflare challenge (HTTP 403 to plain GET); city agenda pages fetched contained no data center ordinance text. Code not readable, so no finding.",
+  "sources_checked": [
+   "https://library.municode.com/sc/myrtle_beach/codes/code_of_ordinances",
+   "https://cms6.revize.com/revize/myrtlebeachsc/departments/docs/City%20of%20Myrtle%20Beach%20Zoning%20Code.pdf",
+   "https://www.cityofmyrtlebeach.com/departments/planning_and_zoning_department.php"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "sc-place-4550875",
+  "status": "blocked",
+  "reason": "North Charleston's zoning ordinance (Appendix A to the Code of Ordinances) is published only on Municode, which serves a Cloudflare challenge to plain GET; the city site links no PDF copy. Use table not readable, so no finding.",
+  "sources_checked": [
+   "https://library.municode.com/sc/north_charleston/codes/code_of_ordinances?nodeId=COOR_APXAZORE_ARTVDIUSCL",
+   "https://www.northcharleston.org/business/zoning/index.php",
+   "https://www.northcharleston.org/business/zoning/recently_adopted_ordinance_updates.php"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "sd-place-4659020",
+  "status": "blocked",
+  "reason": "Sioux Falls zoning code (Chapter 160) is on American Legal (Cloudflare challenge to plain GET) and the city's own host siouxfalls.gov returns HTTP 403 on robots.txt, so the pipeline will not fetch it; no other primary host found. Official sources not readable; news (not cited) indicates a Jan 2026 site-specific rezoning for one data center project and a Nov 2026 council committee review of possible data center rules, neither verifiable from a primary source here.",
+  "sources_checked": [
+   "https://codelibrary.amlegal.com/codes/siouxfalls/latest/siouxfalls_sd/0-0-0-69499",
+   "https://www.siouxfalls.gov/robots.txt"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "sd-township-4609904860",
+  "status": "no_dc_provision_found",
+  "reason": "Benton township (GEOID 46099 = Minnehaha County, SD). I found no township-adopted zoning ordinance; unincorporated land is under the Minnehaha County 1990 Revised Zoning Ordinance (rev. 5/29/2025). Read its full text: the only 'data center' mention is the EROS Data Center (federal facility) notification clause in the EROS Overlay District; no data center use, definition, or district row. County news of a draft data center ordinance (Aug 2026) has no official URL found, so not recorded as pending. Whether Benton township has its own ordinance was not confirmed from a township source.",
+  "sources_checked": [
+   "https://minnweb.minnehahacounty.gov/wp-content/uploads/2025/06/1990_revised_ordinance.pdf",
+   "https://www.minnehahacounty.gov/residents/countyOrdinances/countyOrdinances.php"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "vt-township-5002557700",
+  "status": "no_dc_provision_found",
+  "reason": "Read the full text of Putney's Zoning Regulations (adopted May 2021; copies on the town's revize host and the state ACCD bylaw archive). No 'data center', server farm or defined term covering data centers; 'computer' appears only in telecommunications-facility submittal rules. Amendments after May 2021 were not checked.",
+  "sources_checked": [
+   "https://outside.vermont.gov/agency/ACCD/bylaws/Bylaws%20and%20Plans%20Approved/Putney_Adopted_ZoningBylaw_May_2021.pdf",
+   "https://cms3.revize.com/revize/putney/Documents/Government/Ordinances%20And%20Regulations/21.05.22%20Zoning%20Regulations%20Adopted.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "vt-county-50025",
+  "status": "no_zoning_authority",
+  "reason": "Vermont counties have no zoning power; land-use regulation is by municipalities under 24 V.S.A. Chapter 117 (and state Act 250 permitting). Windham County's towns (e.g. Putney, checked separately) hold the zoning authority.",
+  "sources_checked": [
+   "https://legislature.vermont.gov/statutes/chapter/24/117"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "wi-township-5502780525",
+  "status": "pending_only",
+  "reason": "Town of Trenton (Dodge County, GEOID 55027) is listed on the county's own zoning-jurisdiction page as a town that adopted Dodge County zoning, so county zoning governs. The county code is published on Municode (Cloudflare challenge to plain GET), so the use table and any data center provision could not be read; no adopted data center rule is shown by an official source. The county's own news post (Aug 3, 2026) gives notice of an Aug 10, 2026 public hearing on a proposed temporary moratorium on new data center development in county-zoned unincorporated areas; final adoption was not confirmed from an official source.",
+  "sources_checked": [
+   "https://www.co.dodge.wi.gov/lrp-permitting/zoning-maps",
+   "https://library.municode.com/wi/dodge_county/codes/code_of_ordinances",
+   "https://www.co.dodge.wi.gov/p/~board/county-news/post/dodge-county-to-hold-public-hearing-for-data-center-moratorium"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "wi-township-5502157025",
+  "status": "no_zoning_authority",
+  "reason": "The Town of Newport has no zoning ordinance of its own; the Columbia County Zoning Ordinance governs it, and its data center rules are recorded under Columbia County (wi-columbia-county rules). Newport has no town zoning ordinance of its own (town ordinance page lists none; its comprehensive plan says county zoning is enforced), so the Columbia County Zoning Ordinance (Ch. 12 Subch. 100) governs. Rules recorded under Columbia County (geoid 55021): data center definition (Sec. 12.155.06(5)), conditional use in I-1/I-2 and blank (prohibited) in C-1 to C-3 (Table 12.115.02(1)), and Sec. 12.125.33 12-month data center moratorium. Only the commercial/industrial table was read for the data center row; other district tables were not checked. Adoption dates left unknown: the code is stamped 'Amended: November 10, 2026' (amendment history ends Ord. 84-2026), and county board minutes show the moratorium drafted in Oct 2026 and postponed in Aug 2026, but no source ties a date to the data center text. Publication date of the moratorium (start of the 12 months) not shown.",
+  "sources_checked": [
+   "https://www.co.columbia.wi.us/columbiacounty/Portals/3/OrdinanceChapter12Sub100/Chapter12Subchapter100.pdf",
+   "https://townofnewport.wi.gov/ordinances/",
+   "https://townofnewport.wi.gov/wp-content/uploads/2023/11/Adopted-Town-of-Newport-Comprehensive-Plan-2030.pdf",
+   "https://www.co.columbia.wi.us/columbiacounty/Portals/6/CountyBoardMinutes/2026/October%20Approved.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "wv-place-5404876",
+  "status": "no_dc_provision_found",
+  "reason": "Read the Town of Bath (Berkeley Springs) municipal code index on townofbathwv.gov (chapters 1-82, including Ch. 54 Planning, Ch. 70 Subdivisions, Ch. 82 Utilities) and the 2017 comprehensive plan: there is no zoning chapter, no use table, and the word 'zoning' does not appear in the comprehensive plan text or Ch. 54, and no data center term. Only the planning chapter was read in full; other chapters were checked by title. State-level: W.Va. Code 5B-2-21B (HB 2014, 2025) preemption of local zoning for certified microgrid districts and certified high-impact data centers is already in output/rules.json (wv-hidc-local-preemption, code.wvlegislature.gov); not duplicated here.",
+  "sources_checked": [
+   "https://townofbathwv.gov/municipal-code/",
+   "https://townofbathwv.gov/wp-content/uploads/2017/11/Chapter-54-%E2%80%93-Planning.pdf",
+   "https://townofbathwv.gov/wp-content/uploads/2025/06/Town-of-Bath-Comprehensive-Plan-March-2017.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "wv-county-54039",
+  "status": "no_dc_provision_found",
+  "reason": "Kanawha County's planning page (kanawha.us/planning) lists ordinances and regulations (floodplain, subdivision, nuisance, adult establishments, etc.) but no zoning ordinance or use table; its 'Zoning Information' section is empty, and the county's adopted 2014 comprehensive plan states that only a few WV counties have adopted zoning for unincorporated areas and that Kanawha uses targeted ordinances instead. No data center provision found. State-level: W.Va. Code 5B-2-21B (HB 2014, 2025) preemption of local zoning for certified microgrid districts and certified high-impact data centers is already in output/rules.json (wv-hidc-local-preemption, code.wvlegislature.gov); not duplicated here.",
+  "sources_checked": [
+   "https://kanawha.us/planning",
+   "https://kanawha.us/wp-content/uploads/2024/11/2014-Comprehensive-Plan-Adopted.pdf",
+   "https://code.wvlegislature.gov/5B-2-21B/"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "wv-county-54065",
+  "status": "no_dc_provision_found",
+  "reason": "Morgan County's county-ordinances page lists only non-zoning ordinances (addressing, ATV, noise, salvage yard, floodplain, etc.) and the Planning Commission page describes subdivision/improvement-location-permit administration; no county zoning ordinance or use table is published, and 2026 planning commission agendas/minutes read (Apr-Jun 2026) contain no data center item. No data center provision found. State-level: W.Va. Code 5B-2-21B (HB 2014, 2025) preemption of local zoning for certified microgrid districts and certified high-impact data centers is already in output/rules.json (wv-hidc-local-preemption, code.wvlegislature.gov); not duplicated here.",
+  "sources_checked": [
+   "https://morgancountywv.gov/county-commission/county-ordinances/",
+   "https://morgancountywv.gov/planning-commission/",
+   "https://morgancountywv.gov/wp-content/uploads/2026/07/2-Agenda-PC-June-23-2026.pdf",
+   "https://morgancountywv.gov/wp-content/uploads/2026/07/3-MCPC-Mtg-Mins-May-26-2026.pdf"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "wv-place-5475292",
+  "status": "blocked",
+  "reason": "South Charleston's Planning and Zoning Code is published only on American Legal (linked from cityofsouthcharleston.com), which returns a Cloudflare challenge to plain GET; the city site hosts only a zoning-letter request page and a zoning map, no code PDF. Use table not readable, so no finding. State-level: W.Va. Code 5B-2-21B (HB 2014, 2025) preemption of local zoning for certified microgrid districts and certified high-impact data centers is already in output/rules.json (wv-hidc-local-preemption, code.wvlegislature.gov); not duplicated here.",
+  "sources_checked": [
+   "https://codelibrary.amlegal.com/codes/southcharleston/latest/scharleston_wv",
+   "https://cityofsouthcharleston.com/zoning-info/"
+  ],
+  "reviewed": "2026-11-30"
+ },
+ {
+  "target_id": "pr-county-72127",
+  "status": "blocked",
+  "reason": "The municipio's own Plan Territorial / Plan de Ordenación regulation, which governs zoning in an autonomous municipio, was not read; the statewide Reglamento Conjunto text read has no data center term. San Juan is an Autonomous Municipio with an approved Plan Territorial (in force 2003) and powers transferred by the Junta de Planificacion, so its calificacion (district) rules sit in its own Plan Territorial Reglamentacion, which I could not locate or read. I did full-text search the Junta's Reglamento Conjunto de Emergencia (2023, the statewide joint permit/use regulation applied by municipios): no 'centro de datos', data center or server-farm term found, but the PDF text layer is OCR with errors, so that negative is weaker. No data center provision confirmed for San Juan.",
+  "sources_checked": [
+   "https://docs.pr.gov/files/JP-Junta%20de%20Planificacion/Reglamentos%20de%20Planificaci%C3%B3n/Reglamento-Conjunto-de-Emergencia-searchable.pdf",
+   "https://jp.pr.gov/",
+   "https://sanjuanciudadpatria.com/"
+  ],
+  "reviewed": "2026-11-30"
  }
 ]

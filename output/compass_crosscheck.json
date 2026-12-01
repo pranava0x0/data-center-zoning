@@ -3433,7 +3433,7 @@
       "unrecognized_permit_semantics": {}
     },
     "WI": {
-      "published_rules": 3,
+      "published_rules": 6,
       "held_rules": 0,
       "jurisdiction_frame": 2806,
       "government_roster": 3040,
@@ -3443,19 +3443,19 @@
         "Possible mention": 12,
         "No listed website": 1092
       },
-      "pilot_frame": 3,
+      "pilot_frame": 4,
       "coverage_labels": {
-        "matched source": 3
+        "matched source": 4
       },
       "document_types": {
-        "adopted": 2,
+        "adopted": 5,
         "agency_guidance": 1
       },
       "published_families": {
         "Construction & land": 1,
-        "Land use & zoning": 2
+        "Land use & zoning": 5
       },
-      "explicit_district_pathways": 0,
+      "explicit_district_pathways": 3,
       "embedded_thresholds": 1,
       "history_rows": 67,
       "unnumbered_cited_events": 0,

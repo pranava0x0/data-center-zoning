@@ -411,5 +411,19 @@
     "accepted": "44b845d24d904ef92a20df09c80748044bbbfdc9fb34b1d29688f9ef98bec85d",
     "reason": "Round 5 target research (2026-12-01): pathways read from the cited use table, ordinance or moratorium; first review",
     "date": "2026-12-01"
+  },
+  {
+    "rule_id": "wi-columbia-county-data-center-moratorium",
+    "previous": null,
+    "accepted": "5f9ed95d78602074ba0d42a4da64c274676d5f2780a6b5c3d250a388a3930e42",
+    "reason": "Round 6 target research (2026-12-01): pathways read from the codified Columbia County use table and moratorium section; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "wi-columbia-county-data-center-use-table",
+    "previous": null,
+    "accepted": "f225d102987e50b6864be8932064b79ffa464cf0ad49500661223d6a4d9ab579",
+    "reason": "Round 6 target research (2026-12-01): pathways read from the codified Columbia County use table and moratorium section; first review",
+    "date": "2026-12-01"
   }
 ]

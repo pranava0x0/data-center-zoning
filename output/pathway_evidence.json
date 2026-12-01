@@ -1271,6 +1271,35 @@
           "trigger": "electrical capacity of 1 megawatt or greater"
         }
       ]
+    },
+    "wi-columbia-county-data-center-use-table": {
+      "source_url": "https://www.co.columbia.wi.us/columbiacounty/Portals/3/OrdinanceChapter12Sub100/Chapter12Subchapter100.pdf",
+      "source_sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+      "locator": "Columbia County Code Table 12.115.02(1), Industrial Use Group, 'Data Center' row; Sec. 12.115.02(1) legend",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "Light Industrial (I-1) and General Industrial (I-2)",
+          "qualifier": "'C' marks a conditional use; the row points to Sec. 12.125.33, the data center moratorium."
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "Light Commercial (C-1), General Commercial (C-2), Highway Interchange (C-3)",
+          "qualifier": "Empty cell in the table; Sec. 12.115.02(1) says an empty cell means the land use is prohibited in that district."
+        }
+      ]
+    },
+    "wi-columbia-county-data-center-moratorium": {
+      "source_url": "https://www.co.columbia.wi.us/columbiacounty/Portals/3/OrdinanceChapter12Sub100/Chapter12Subchapter100.pdf",
+      "source_sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+      "locator": "Columbia County Code Sec. 12.125.33 Data Center Moratorium",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "All county-zoned areas (all zoning districts under the Columbia County Zoning Ordinance)",
+          "qualifier": "12 months from the date the ordinance is published, unless the County Board earlier adopts amendments or rescinds the section."
+        }
+      ]
     }
   },
   "held_rule_ids": [

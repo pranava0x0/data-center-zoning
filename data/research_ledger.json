@@ -178,11 +178,31 @@
    "targets": 20,
    "minutes_per_unit": 0.5,
    "tokens_per_unit": 10641
+  },
+  {
+   "date": "2026-12-01",
+   "batch": "ordinance targets round 6a (15 targets)",
+   "subagent_tokens": 200379,
+   "tool_calls": 107,
+   "minutes": 9.2,
+   "targets": 15,
+   "minutes_per_unit": 0.6,
+   "tokens_per_unit": 13359
+  },
+  {
+   "date": "2026-12-01",
+   "batch": "ordinance targets round 6b (15 targets)",
+   "subagent_tokens": 210394,
+   "tool_calls": 113,
+   "minutes": 11.3,
+   "targets": 15,
+   "minutes_per_unit": 0.8,
+   "tokens_per_unit": 14026
   }
  ],
  "totals": {
-  "subagent_tokens": 3971468,
-  "tool_calls": 1856,
-  "agent_minutes": 222.9
+  "subagent_tokens": 4382241,
+  "tool_calls": 2076,
+  "agent_minutes": 243.4
  }
 }

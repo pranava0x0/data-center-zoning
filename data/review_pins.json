@@ -1583,5 +1583,17 @@
   "me-brunswick-dc-moratorium-definition": {
     "sha256": "98f710cba997ff5547f023ee935936551f1ec5ac70993001d8fa0ad6c67dfdfc",
     "record_sha256": "a508304faabf909ab7b663a0052108b34699bdab15ff14286c3688b9fe75face"
+  },
+  "wi-columbia-county-data-center-definition": {
+    "sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+    "record_sha256": "7d161746b1986c97f09a2b433049a3c6290eb5af9460541fdb35d16f26e36641"
+  },
+  "wi-columbia-county-data-center-use-table": {
+    "sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+    "record_sha256": "3455c82a564612f025c64d8f98878f8cfbdae8285316be0d3989ebb1d912a25b"
+  },
+  "wi-columbia-county-data-center-moratorium": {
+    "sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+    "record_sha256": "263ad7beaa121d69d728a5457a6d169a6823cf7762afb86aba34375b216a9d17"
   }
 }

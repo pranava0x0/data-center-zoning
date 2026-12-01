@@ -4,7 +4,7 @@
 
 | What the atlas counts | Records |
 |---|---:|
-| Published rules and official permitting requirements | 384 |
+| Published rules and official permitting requirements | 387 |
 | Ordinance candidates withheld from default results | 28 |
 | Dated or explicitly undated project history records | 14,479 |
 | Distinct permit keys | 5,654 (245 active, 1,895 historical, 3,514 current status unconfirmed) |
@@ -26,10 +26,10 @@ The [COMPASS cross-check](../output/compass_crosscheck.json) reconciles 34,466 f
 
 | Viewport | Cold open | Filter change | Local history |
 |---|---:|---:|---:|
-| desktop | 174 ms | 8 ms | 221 ms |
-| tablet | 97 ms | 3 ms | 202 ms |
-| phone | 106 ms | 5 ms | 200 ms |
-| small-phone | 136 ms | 3 ms | 261 ms |
+| desktop | 177 ms | 11 ms | 217 ms |
+| tablet | 102 ms | 3 ms | 197 ms |
+| phone | 102 ms | 3 ms | 200 ms |
+| small-phone | 104 ms | 3 ms | 202 ms |
 
 | Task | Maximum actions / swipes / navigations across measured viewports |
 |---|---:|

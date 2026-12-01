@@ -3,21 +3,20 @@
     "denominator": 272,
     "cutoff": "2026-11-29",
     "status_counts": {
-      "blocked": 97,
-      "no_dc_provision_found": 26,
-      "no_zoning_authority": 42,
-      "not_reviewed": 30,
+      "blocked": 111,
+      "no_dc_provision_found": 37,
+      "no_zoning_authority": 45,
       "partial": 19,
       "pathway_table": 43,
-      "pending_only": 15
+      "pending_only": 17
     },
     "with_pathway_table": 43,
     "with_any_dc_rule": 62,
-    "completed_or_explained": 111,
-    "statement": "43 of 272 target jurisdictions have a reviewed data-center pathway table; 111 of 272 have a table or a recorded reason none applies."
+    "completed_or_explained": 125,
+    "statement": "43 of 272 target jurisdictions have a reviewed data-center pathway table; 125 of 272 have a table or a recorded reason none applies."
   },
   "editions": {
-    "published": 384,
+    "published": 387,
     "adopted": 65,
     "effective": 55,
     "expires": 15,
@@ -35,7 +34,7 @@
       "broader": 5
     }
   },
-  "pending": 58,
+  "pending": 60,
   "review_queue": 0,
   "tracker_linked_measures": 19
 }

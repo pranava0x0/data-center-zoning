@@ -6,7 +6,7 @@
     "specific: defined term (dc-dc-eef-definition)": 3,
     "specific: scanned page, visual review only": 33,
     "specific: term elsewhere in instrument": 3,
-    "specific: term in quote": 107,
+    "specific: term in quote": 110,
     "specific: term on cited page": 3,
     "specific: term within 1500 characters of quote": 148
   },
@@ -3032,6 +3032,36 @@
       "basis": "specific: term within 1500 characters of quote",
       "note": "",
       "locator": "Data Centers, Q&A re existing Markley use, MGL Ch 40A §6; district of existing facility",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wi-columbia-county-data-center-use-table",
+      "state": "WI",
+      "jurisdiction": "Columbia County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Columbia County Code Table 12.115.02(1), Industrial Use Group, 'Data Center' row; Sec. 12.115.02(1) legend",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wi-columbia-county-data-center-definition",
+      "state": "WI",
+      "jurisdiction": "Columbia County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Columbia County Code Sec. 12.155.06(5), Industrial Use Group definitions (PDF text amended through Nov 10, 2026)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "wi-columbia-county-data-center-moratorium",
+      "state": "WI",
+      "jurisdiction": "Columbia County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Columbia County Code Sec. 12.125.33 Data Center Moratorium",
       "quote_occurrences": 1
     },
     {
