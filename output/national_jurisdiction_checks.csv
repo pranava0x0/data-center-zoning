@@ -372,7 +372,7 @@ CT,counties,09190,Western Connecticut Planning Region,,,No municipal source join
 DE,counties,10001,Kent County,Census government unit,https://www.co.kent.de.us/,Website unavailable,0,0,0
 DE,counties,10003,New Castle County,Census government unit,https://www.nccde.org,Website unavailable,0,0,0
 DE,counties,10005,Sussex County,Census government unit,https://www.sussexcounty.net/,Website unavailable,0,0,0
-DC,counties,11001,District of Columbia,,,No municipal source joined,0,0,0
+DC,counties,11001,District of Columbia,,,Cited ordinance or permit rule,0,0,4
 FL,counties,12001,Alachua County,Census government unit,https://www.alachuacounty.us,No mention on pages read,1,0,0
 FL,counties,12003,Baker County,Census government unit,https://www.bakercountyfl.org,Website unavailable,0,0,0
 FL,counties,12005,Bay County,Census government unit,https://www.baycountyfl.gov,No mention on pages read,1,0,0
@@ -828,7 +828,7 @@ IN,counties,18149,Starke County,Census government unit,https://www.co.starke.in.
 IN,counties,18151,Steuben County,,,No municipal source joined,0,0,0
 IN,counties,18153,Sullivan County,,,No municipal source joined,0,0,0
 IN,counties,18155,Switzerland County,Census government unit,https://www.switzerlandcounty.com,Website unavailable,0,0,0
-IN,counties,18157,Tippecanoe County,Census government unit,https://www.tippecanoe.in.gov,No mention on pages read,1,0,0
+IN,counties,18157,Tippecanoe County,Census government unit,https://www.tippecanoe.in.gov,Cited ordinance or permit rule,1,0,1
 IN,counties,18159,Tipton County,Census government unit,https://www.tiptoncounty.in.gov,Website unavailable,0,0,0
 IN,counties,18161,Union County,Census government unit,https://www.unioncountyin.gov,Website unavailable,0,0,0
 IN,counties,18163,Vanderburgh County,Census government unit,https://www.vanderburghgov.org/,No mention on pages read,1,0,0
@@ -12134,7 +12134,7 @@ IN,place,1882376,West Baden Springs town,,,No municipal source joined,0,0,0
 IN,place,1882556,West College Corner town,,,No municipal source joined,0,0,0
 IN,place,1882700,Westfield city,Census government unit,https://www.westfield.in.gov/,No mention on pages read,3,0,0
 IN,place,1882790,West Harrison town,UScityURL exact GEOID,https://townofwestharrison.org/,No mention on pages read,1,0,0
-IN,place,1882862,West Lafayette city,Census government unit,https://www.city.west-lafayette.in.us/,Website unavailable,0,0,0
+IN,place,1882862,West Lafayette city,Census government unit,https://www.city.west-lafayette.in.us/,Cited ordinance or permit rule,0,0,1
 IN,place,1882934,West Lebanon town,UScityURL exact GEOID,https://www.westlebanonindiana.com/,No mention on pages read,2,0,0
 IN,statistical place,1883042,West Middleton CDP,,,Statistical geography; no government assumed,0,0,0
 IN,statistical place,1883204,Westphalia CDP,,,Statistical geography; no government assumed,0,0,0
@@ -17379,7 +17379,7 @@ MN,place,2755438,Roosevelt city,,,No municipal source joined,0,0,0
 MN,place,2755510,Roscoe city,,,No municipal source joined,0,0,0
 MN,place,2755546,Roseau city,Census government unit,https://city.roseau.mn.us,No mention on pages read,3,0,0
 MN,place,2755600,Rose Creek city,,,No municipal source joined,0,0,0
-MN,place,2755726,Rosemount city,Census government unit,https://www.ci.rosemount.mn.us,No mention on pages read,1,0,0
+MN,place,2755726,Rosemount city,Census government unit,https://www.ci.rosemount.mn.us,Cited ordinance or permit rule,1,0,1
 MN,place,2755852,Roseville city,Census government unit,https://www.cityofroseville.com,No mention on pages read,1,0,0
 MN,place,2756014,Rothsay city,Census government unit,https://www.rothsay.org,Website unavailable,0,0,0
 MN,place,2756086,Round Lake city,Census government unit,https://www.roundlk.net,No mention on pages read,1,0,0
@@ -37970,7 +37970,7 @@ CT,cousubs,0917052070,New Haven town,,,No municipal source joined,0,0,0
 CT,cousubs,0917053890,North Branford town,,,No municipal source joined,0,0,0
 CT,cousubs,0917054870,North Haven town,,,No municipal source joined,0,0,0
 CT,cousubs,0917057600,Orange town,,,No municipal source joined,0,0,0
-CT,cousubs,0917078740,Wallingford town,,,No municipal source joined,0,0,0
+CT,cousubs,0917078740,Wallingford town,,,Cited ordinance or permit rule,0,0,4
 CT,cousubs,0917082870,West Haven town,,,No municipal source joined,0,0,0
 CT,cousubs,0917087700,Woodbridge town,,,No municipal source joined,0,0,0
 CT,other county subdivision,0918000000,County subdivisions not defined,,,Statistical geography; no government assumed,0,0,0
@@ -46203,7 +46203,7 @@ ME,cousubs,2300386865,Winterville plantation,,,No municipal source joined,0,0,0
 ME,cousubs,2300387215,Woodland town,,,No municipal source joined,0,0,0
 ME,cousubs,2300502655,Baldwin town,,,No municipal source joined,0,0,0
 ME,cousubs,2300507170,Bridgton town,Census government unit,https://www.bridgtonmaine.org,Website unavailable,0,0,0
-ME,cousubs,2300508430,Brunswick town,Census government unit,https://www.brunswickme.org/,No mention on pages read,1,0,0
+ME,cousubs,2300508430,Brunswick town,Census government unit,https://www.brunswickme.org/,Cited ordinance or permit rule,1,0,2
 ME,cousubs,2300510180,Cape Elizabeth town,Census government unit,https://www.capeelizabeth.com/,No mention on pages read,3,0,0
 ME,cousubs,2300511125,Casco town,Census government unit,https://WWW.CASCOMAINE.ORG,No mention on pages read,2,0,0
 ME,cousubs,2300512300,Chebeague Island town,Census government unit,https://www.townofchebeagueisland.org/,No mention on pages read,3,0,0
@@ -55577,7 +55577,7 @@ NJ,cousubs,3402938550,Lakewood township,Census government unit,https://twp.lakew
 NJ,other county subdivision,3402939390,Lavallette borough,,,Statistical geography; no government assumed,0,0,0
 NJ,cousubs,3402940560,Little Egg Harbor township,Census government unit,https://www.leht.com/,No mention on pages read,1,0,0
 NJ,cousubs,3402941250,Long Beach township,Census government unit,https://longbeachtownship.com/,No mention on pages read,3,0,0
-NJ,cousubs,3402943140,Manchester township,Census government unit,https://www.manchestertwp.com/,Possible mention on pages read,3,2,0
+NJ,cousubs,3402943140,Manchester township,Census government unit,https://www.manchestertwp.com/,Cited ordinance or permit rule,3,2,1
 NJ,other county subdivision,3402943380,Mantoloking borough,,,Statistical geography; no government assumed,0,0,0
 NJ,cousubs,3402954300,Ocean township,Census government unit,https://www.townshipofocean.org/,Website unavailable,0,0,0
 NJ,other county subdivision,3402954450,Ocean Gate borough,,,Statistical geography; no government assumed,0,0,0

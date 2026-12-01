@@ -91,42 +91,42 @@
   },
   "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page202.html": {
     "url": "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page202.html",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page205.html": {
     "url": "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page205.html",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page283.html": {
     "url": "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page283.html",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page379.html": {
     "url": "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page379.html",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page408.html": {
     "url": "https://online.encodeplus.com/regs/loudouncounty-va-zo/ereader/ereader/files/basic-html/page408.html",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://ecode360.com/49622412": {
     "url": "https://ecode360.com/49622412",
-    "attempted_at": "2026-12-01T01:05:50+00:00",
+    "attempted_at": "2026-12-01T01:20:17+00:00",
     "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://www.leesburgva.gov/home/showpublisheddocument/4542/638908610481770000": {
     "url": "https://www.leesburgva.gov/home/showpublisheddocument/4542/638908610481770000",
-    "attempted_at": "2026-12-01T01:05:52+00:00",
+    "attempted_at": "2026-12-01T01:20:19+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod": {
     "url": "https://www.pwcva.gov/department/planning-office/dpa2026-00006-data-center-opportunity-zone-overlay-district-dcozod",
-    "attempted_at": "2026-12-01T01:05:53+00:00",
+    "attempted_at": "2026-12-01T01:20:20+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://www.loudounwater.org/industrial-pretreatment-program-faq": {
@@ -149,7 +149,7 @@
   },
   "https://www.deq.virginia.gov/home/showpublisheddocument/27426/638730560926670000": {
     "url": "https://www.deq.virginia.gov/home/showpublisheddocument/27426/638730560926670000",
-    "attempted_at": "2026-12-01T01:05:52+00:00",
+    "attempted_at": "2026-12-01T01:20:19+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://www.deq.virginia.gov/home/showpublisheddocument/32825": {
@@ -481,7 +481,7 @@
   },
   "https://static.azdeq.gov/permits/cgp/2025permit.pdf": {
     "url": "https://static.azdeq.gov/permits/cgp/2025permit.pdf",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://logis.loudoun.gov/weblogis/": {
@@ -504,7 +504,7 @@
   },
   "https://www.cityoflewisville.com/Home/Components/News/News/8405/": {
     "url": "https://www.cityoflewisville.com/Home/Components/News/News/8405/",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:19+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://www.azleg.gov/ars/45/00512.htm": {
@@ -541,7 +541,7 @@
   },
   "https://www.maranaaz.gov/Government/Data-Centers": {
     "url": "https://www.maranaaz.gov/Government/Data-Centers",
-    "attempted_at": "2026-12-01T01:05:52+00:00",
+    "attempted_at": "2026-12-01T01:20:19+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://documents.jamescitycountyva.gov/Minutes/AdoptedResolutions/2025/November/Adpt_DataCtrFacrevres11122025.pdf": {
@@ -645,7 +645,7 @@
   },
   "https://www.nrhtx.com/1226/What-People-Are-Talking-About": {
     "url": "https://www.nrhtx.com/1226/What-People-Are-Talking-About",
-    "attempted_at": "2026-12-01T01:05:52+00:00",
+    "attempted_at": "2026-12-01T01:20:20+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://nrhtx.legistar.com/View.ashx?M=F&ID=15705650&GUID=59EE1769-D60A-4F18-BB55-43249655A2B7": {
@@ -695,7 +695,7 @@
   },
   "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_10858796/File/Brunswick%20Brief%202026/Brunswick%20Brief%20-%2010212026.pdf": {
     "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_10858796/File/Brunswick%20Brief%202026/Brunswick%20Brief%20-%2010212026.pdf",
-    "attempted_at": "2026-12-01T01:05:49+00:00",
+    "attempted_at": "2026-12-01T01:20:16+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://townoftroutville-va.gov/townordinances.php": {
@@ -745,7 +745,7 @@
   },
   "https://online.encodeplus.com/regs/chesterfieldcounty-va-zomod/doc-view.aspx?ajax=0&pn=0&secid=1485": {
     "url": "https://online.encodeplus.com/regs/chesterfieldcounty-va-zomod/doc-view.aspx?ajax=0&pn=0&secid=1485",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://law.lis.virginia.gov/admincode/title9/agency25/chapter610/section50/": {
@@ -1021,7 +1021,7 @@
   },
   "https://codelibrary.amlegal.com/codes/dubuqueia/latest/dubuque_ia/0-0-0-59603": {
     "url": "https://codelibrary.amlegal.com/codes/dubuqueia/latest/dubuque_ia/0-0-0-59603",
-    "attempted_at": "2026-12-01T01:05:49+00:00",
+    "attempted_at": "2026-12-01T01:20:16+00:00",
     "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://www.iowadnr.gov/programs-services/business-regulatory-assistance/regulations-data-centers": {
@@ -2453,12 +2453,12 @@
   },
   "https://ecode360.com/51175313": {
     "url": "https://ecode360.com/51175313",
-    "attempted_at": "2026-12-01T01:05:50+00:00",
+    "attempted_at": "2026-12-01T01:20:17+00:00",
     "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://ecode360.com/51762948": {
     "url": "https://ecode360.com/51762948",
-    "attempted_at": "2026-12-01T01:05:50+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "https://ecode360.com/RE6455/laws/LF2738431.pdf": {
@@ -2559,7 +2559,7 @@
   },
   "https://kansascity.legistar1.com/kansascity/attachments/2dc9cb72-5c66-47c0-9319-a100e13ed798.pdf": {
     "url": "https://kansascity.legistar1.com/kansascity/attachments/2dc9cb72-5c66-47c0-9319-a100e13ed798.pdf",
-    "attempted_at": "2026-12-01T01:05:50+00:00",
+    "attempted_at": "2026-12-01T01:20:17+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://www.dallascountyiowa.gov/DocumentCenter/View/305/Chapter-45-Zoning-Ordinance-for-the-Unincorporated-Areas-of-Dallas-County-PDF": {
@@ -2609,7 +2609,7 @@
   },
   "https://baltimore.legistar1.com/baltimore/attachments/e9427893-48d0-4565-9083-bbe314905725.pdf": {
     "url": "https://baltimore.legistar1.com/baltimore/attachments/e9427893-48d0-4565-9083-bbe314905725.pdf",
-    "attempted_at": "2026-12-01T01:05:49+00:00",
+    "attempted_at": "2026-12-01T01:20:16+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://dconc.gov/DurhamCo-News/From-the-Desk-to-the-County-Manager-August-28-2026.htm": {
@@ -2623,12 +2623,12 @@
   },
   "https://s3-us-west-2.amazonaws.com/municipalcodeonline.com-new/bluffdale/ordinances/pdf/Ord_2022-07.pdf": {
     "url": "https://s3-us-west-2.amazonaws.com/municipalcodeonline.com-new/bluffdale/ordinances/pdf/Ord_2022-07.pdf",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:18+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://www.cheyennecity.org/files/sharedassets/public/v/36/departments/planningdevelopment/udc/udc-2026-07-09.pdf": {
     "url": "https://www.cheyennecity.org/files/sharedassets/public/v/36/departments/planningdevelopment/udc/udc-2026-07-09.pdf",
-    "attempted_at": "2026-12-01T01:05:51+00:00",
+    "attempted_at": "2026-12-01T01:20:19+00:00",
     "error": "ValueError: robots preflight HTTP 403"
   },
   "https://ecode360.com/GA6318/laws/LF2440024.pdf": {
@@ -2696,12 +2696,12 @@
   },
   "https://cms3.revize.com/revize/maidennc/Document%20Center/Government/Code%20Of%20Ordinances/Maiden%20UDO.pdf": {
     "url": "https://cms3.revize.com/revize/maidennc/Document%20Center/Government/Code%20Of%20Ordinances/Maiden%20UDO.pdf",
-    "attempted_at": "2026-12-01T01:05:49+00:00",
+    "attempted_at": "2026-12-01T01:20:16+00:00",
     "error": "ValueError: robots disallows this URL"
   },
   "https://mcclibrary.blob.core.usgovcloudapi.net/codecontent/11625/320724/Unified%20Development%20Code.pdf": {
     "url": "https://mcclibrary.blob.core.usgovcloudapi.net/codecontent/11625/320724/Unified%20Development%20Code.pdf",
-    "attempted_at": "2026-12-01T01:05:50+00:00",
+    "attempted_at": "2026-12-01T01:20:17+00:00",
     "error": "ValueError: robots preflight HTTP 400"
   },
   "https://bridgewaternj.gov/government/meeting-documents/2026-township-council-meeting-documents/2026-council-meeting-items/2026-ordinances/1842-26-15-amending-chapter-126-new-requirements-for-data-centers/file": {
@@ -2810,6 +2810,69 @@
     "sha256": "5ed0254c60a7e349cb8244294aa7a328d440f4f66f1bcf7b96d3371fdc309fa1",
     "text_sha256": "3403da199cc8f3b728bbc04e0bc34763e0ddc63521dbcd1913cd12e2c3a3b38d",
     "bytes": 1515068,
+    "adapter": "pdf"
+  },
+  "https://rosemountmn.gov/DocumentCenter/View/8294/Interim-Ordinance-Data-Centers": {
+    "url": "https://rosemountmn.gov/DocumentCenter/View/8294/Interim-Ordinance-Data-Centers",
+    "resolved": "https://rosemountmn.gov/DocumentCenter/View/8294/Interim-Ordinance-Data-Centers",
+    "fetched_at": "2026-12-01T01:20:19+00:00",
+    "sha256": "4782a4631844224e8c75425b5e727c13fbf9d44b1b18cd524009c2be18e0512b",
+    "text_sha256": "8dcd0e879626c7f5e3920a3651a2bef2db2d74ecb7b0e1be468424a51aaabbe7",
+    "bytes": 232517,
+    "adapter": "pdf"
+  },
+  "https://www.brunswickme.gov/AgendaCenter/ViewFile/Item/4141?fileID=36727": {
+    "url": "https://www.brunswickme.gov/AgendaCenter/ViewFile/Item/4141?fileID=36727",
+    "resolved": "https://www.brunswickme.gov/AgendaCenter/ViewFile/Item/4141?fileID=36727",
+    "fetched_at": "2026-12-01T01:20:20+00:00",
+    "sha256": "98f710cba997ff5547f023ee935936551f1ec5ac70993001d8fa0ad6c67dfdfc",
+    "text_sha256": "e138da29019cda5d695ea7e2fcca89c489a470c8c0293170c0c6944c41b40a3d",
+    "bytes": 788868,
+    "adapter": "pdf"
+  },
+  "https://manchestertwp.com/wp-content/uploads/2026/09/September-14-2026.pdf": {
+    "url": "https://manchestertwp.com/wp-content/uploads/2026/09/September-14-2026.pdf",
+    "resolved": "https://manchestertwp.com/wp-content/uploads/2026/09/September-14-2026.pdf",
+    "fetched_at": "2026-12-01T01:20:20+00:00",
+    "sha256": "f4853669bef7cb198cd415f6629eb1c57f1fb7a61ac94351bb82123bd04be2d9",
+    "text_sha256": "75def88baaa62b46ddc82c91bc2553ed301051e9c01c125b0977672fd057b6cc",
+    "bytes": 177410,
+    "adapter": "pdf"
+  },
+  "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20B_4.pdf": {
+    "url": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20B_4.pdf",
+    "resolved": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20B_4.pdf",
+    "fetched_at": "2026-12-01T01:20:19+00:00",
+    "sha256": "faee1ba8db1b30b6a103f5edf65c061424a52d475c4b6f80cea9214a862d94e1",
+    "text_sha256": "35ef30a6d3bf6bc9524f3aa1f26af086d78b9318244f0a3a4224e0291d717ded",
+    "bytes": 875814,
+    "adapter": "pdf"
+  },
+  "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf": {
+    "url": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf",
+    "resolved": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf",
+    "fetched_at": "2026-12-01T01:20:22+00:00",
+    "sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+    "text_sha256": "c7df9c5170bbf46ced75cc39101638feb7dfb304958ca71eafe178bb3e167594",
+    "bytes": 778023,
+    "adapter": "pdf"
+  },
+  "https://www.wallingfordct.gov/Customer-Content/www/CMS/files/Updated_Regulations_09-16-2025.pdf": {
+    "url": "https://www.wallingfordct.gov/Customer-Content/www/CMS/files/Updated_Regulations_09-16-2025.pdf",
+    "resolved": "https://www.wallingfordct.gov/Customer-Content/www/CMS/files/Updated_Regulations_09-16-2025.pdf",
+    "fetched_at": "2026-12-01T01:20:25+00:00",
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "text_sha256": "8f8192f2e78c683e60fb5bba49313519c053edd97eec3d0944a09a7adfe54762",
+    "bytes": 5270337,
+    "adapter": "pdf"
+  },
+  "https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF": {
+    "url": "https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF",
+    "resolved": "https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF",
+    "fetched_at": "2026-12-01T01:20:32+00:00",
+    "sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+    "text_sha256": "99fe37e4a560e49cef82f43ca16156c8599ed6e5a3dfb28a68a63b3f8629f294",
+    "bytes": 14582851,
     "adapter": "pdf"
   }
 }

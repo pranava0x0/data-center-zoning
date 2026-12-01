@@ -17,6 +17,19 @@ NEAR = 1500
 GENERAL_REVIEWED = {
     'ks-desoto-classification': 'NAICS industry title in a general use-classification table; the row records how a general category is applied.',
 }
+# Defined terms a code uses in place of "data center": term -> the published definition rule whose quote says the
+# term includes data centers. A row whose quote uses the term passes through that definition.
+DEFINED_TERMS = {
+    'electronic equipment facility': 'dc-dc-eef-definition',
+}
+
+
+def defined_term(r, published):
+    for term, rule_id in DEFINED_TERMS.items():
+        d = published.get(rule_id)
+        if d and d['state'] == r['state'] and DC.search(d['evidence']) and term in r['evidence'].lower():
+            return f'specific: defined term ({rule_id})'
+    return None
 
 
 def page_text(r):
@@ -31,7 +44,7 @@ def page_text(r):
         return ''
 
 
-def audit(r):
+def audit(r, published=None):
     specific = r['scope_class'] != 'general'
     term = DC if r['scope_class'] == 'data_center_specific' else LARGE
     if not specific:
@@ -51,6 +64,9 @@ def audit(r):
     page = page_text(r)
     if page and term.search(page):
         return 'specific: term on cited page', ''
+    via = defined_term(r, published or {})
+    if via:
+        return via, 'the cited code defines the term to include data centers'
     if r.get('visual_review') and not page.strip():
         return 'specific: scanned page, visual review only', r['visual_review'].get('method', '')
     if term.search(text) or term.search(page):
@@ -61,8 +77,9 @@ def audit(r):
 def main():
     rows = [r for r in c.read(c.OUT / 'rules.json', []) if r['check'] in ('snapshot_match', 'visual_source_check')]
     out = []
+    published = {r['id']: r for r in rows}
     for r in rows:
-        basis, note = audit(r)
+        basis, note = audit(r, published)
         t = c.CACHE / (r['sha256'] + '.txt')
         repeats = c.norm(t.read_text()).count(c.norm(r['evidence'])) if t.exists() else None
         out.append(dict(id=r['id'], state=r['state'], jurisdiction=r['jurisdiction'], scope_class=r['scope_class'], basis=basis, note=note, locator=r['locator'], quote_occurrences=repeats))

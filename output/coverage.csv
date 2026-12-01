@@ -102,7 +102,7 @@ IN,18149,counties,Starke County,41.284478,-86.644636,,retrieval failed,0,https:/
 IN,18151,counties,Steuben County,41.643467,-85.002405,,screened: limited discovery,0,https://www.co.steuben.in.us/departments/plan_commission/index.php,0,2
 IN,18153,counties,Sullivan County,39.089225,-87.415843,,no local website identified,0,,0,0
 IN,18155,counties,Switzerland County,38.825854,-85.029681,,retrieval failed,0,https://www.switzerlandcounty.com,0,0
-IN,18157,counties,Tippecanoe County,40.389133,-86.893554,,screened: limited discovery,0,https://www.tippecanoe.in.gov,0,1
+IN,18157,counties,Tippecanoe County,40.389133,-86.893554,,matched source,1,https://www.tippecanoe.in.gov,0,1
 IN,18159,counties,Tipton County,40.310229,-86.056207,,retrieval failed,0,https://www.tiptoncounty.in.gov,0,0
 IN,18161,counties,Union County,39.623094,-84.925145,,retrieval failed,0,https://www.unioncountyin.gov,0,0
 IN,18163,counties,Vanderburgh County,38.02007,-87.586166,,screened: limited discovery,0,https://www.evansvillegov.org/,0,1
@@ -1507,7 +1507,7 @@ IN,1882376,place,West Baden Springs town,38.56942,-86.611762,,no local website i
 IN,1882556,place,West College Corner town,39.569415,-84.818973,,no local website identified,0,,0,0
 IN,1882700,place,Westfield city,40.03601,-86.15221,westfieldin.gov,screened: limited discovery,0,https://westfieldin.gov/m/newsflash/home/detail/134,0,3
 IN,1882790,place,West Harrison town,39.257846,-84.822336,,screened: limited discovery,0,https://townofwestharrison.org/,0,1
-IN,1882862,place,West Lafayette city,40.443707,-86.923616,,retrieval failed,0,https://www.city.west-lafayette.in.us/,0,0
+IN,1882862,place,West Lafayette city,40.443707,-86.923616,,matched source,1,https://www.westlafayette.in.gov/,0,0
 IN,1882934,place,West Lebanon town,40.272365,-87.386167,,screened: limited discovery,0,https://westlebanonindiana.com/ordinances/,0,2
 IN,1883276,place,Westport town,39.177709,-85.573693,townofwestportin.gov,screened: limited discovery,0,https://townofwestportin.gov/cgi-sys/suspendedpage.cgi,0,1
 IN,1883384,place,West Terre Haute town,39.463763,-87.4506,westterrehautein.gov,retrieval failed,0,https://westterrehautein.gov/,0,0
@@ -7346,6 +7346,7 @@ CA,06037,counties,Los Angeles County,34.196398,-118.261862,,matched source,1,,0,
 CA,06073,counties,San Diego County,33.023604,-116.776117,,matched source,1,,0,0
 CA,06075,counties,San Francisco County,37.727239,-123.032229,,matched source,1,,0,0
 CO,08013,counties,Boulder County,40.094971,-105.39771,,matched source,1,,0,0
+DC,11001,counties,District of Columbia,38.904243,-77.016524,,matched source,4,,0,0
 FL,12127,counties,Volusia County,29.057769,-81.161792,,matched source,1,,0,0
 FL,12131,counties,Walton County,30.571247,-86.162798,,matched source,1,,0,0
 GA,13097,counties,Douglas County,33.701242,-84.767314,,matched source,4,,0,0
@@ -7395,6 +7396,7 @@ MI,2650620,place,Mancelona village,44.902406,-85.061282,,matched source,2,,0,0
 MI,2669035,place,Rochester Hills city,42.663484,-83.159196,,matched source,1,,0,0
 MN,2717288,place,Eagan city,44.815217,-93.162816,,matched source,2,,0,0
 MN,2743000,place,Minneapolis city,44.963324,-93.26832,,matched source,1,,0,0
+MN,2755726,place,Rosemount city,44.745814,-93.068864,,matched source,1,,0,0
 MO,2938000,place,Kansas City city,39.125155,-94.550313,,evidence held,3,,0,0
 MO,2965000,place,St. Louis city,38.635699,-90.244582,,matched source,4,,0,0
 NH,3362900,place,Portsmouth city,43.060594,-70.780349,,matched source,2,,0,0
@@ -7413,9 +7415,12 @@ WA,5357115,place,Quincy city,47.235877,-119.849079,,matched source,1,,0,0
 WA,5363000,place,Seattle city,47.619335,-122.351538,,matched source,2,,0,0
 WI,5548000,place,Madison city,43.087815,-89.429856,,matched source,1,,0,0
 WY,5613900,place,Cheyenne city,41.128275,-104.799155,,evidence held,1,,0,0
+CT,0917078740,cousubs,Wallingford town,41.458657,-72.804516,,matched source,4,,0,0
+ME,2300508430,cousubs,Brunswick town,43.896431,-69.973487,,matched source,2,,0,0
 MN,2711503736,cousubs,Barry township,46.03077,-92.875446,,matched source,1,,0,0
 NH,3301557460,cousubs,Nottingham town,43.129847,-71.131859,,matched source,1,,0,0
 NJ,3401524840,cousubs,Franklin township,39.59884,-75.020874,,matched source,1,,0,0
+NJ,3402943140,cousubs,Manchester township,39.961624,-74.375315,,matched source,1,,0,0
 NJ,3403507720,cousubs,Bridgewater township,40.592358,-74.60401,,matched source,5,,0,0
 NY,3607754892,cousubs,Oneonta town,42.425114,-75.099919,,matched source,2,,0,0
 NY,3608755211,cousubs,Orangetown town,41.053687,-73.94809,,evidence held,1,,0,0

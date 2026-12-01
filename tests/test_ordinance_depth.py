@@ -167,6 +167,12 @@ class ScopeAudit(unittest.TestCase):
     def test_general_quote_naming_data_centers_is_flagged(self):
         self.assertEqual(sa.audit(rule(scope_class='general', evidence='data center'))[0], 'general: quote names a data center term')
 
+    def test_defined_term_passes_through_its_definition(self):
+        d = rule(id='dc-dc-eef-definition', state='DC', evidence='The term includes Data Center, Server Farm')
+        r = rule(id='u', state='DC', evidence='An electronic equipment facility is permitted', sha256='none')
+        self.assertEqual(sa.audit(r, {d['id']: d})[0], 'specific: defined term (dc-dc-eef-definition)')
+        self.assertEqual(sa.audit(r, {})[0], 'specific: term not found in source')
+
     def test_published_audit_has_no_failures(self):
         audit = json.loads((ROOT / 'output/scope_audit.json').read_text())
         self.assertEqual(audit['failed'], [])

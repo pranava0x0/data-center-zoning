@@ -17,11 +17,11 @@ State order follows operating, under-construction and planned listings in the [d
 | [Florida](../viewer/index.html#view=permits&state=FL) | 141 | Miami-Dade County (4), Orange County (4) | Eatonville town (3) | 3 | 51 | 4 |
 | [Pennsylvania](../viewer/index.html#view=permits&state=PA) | 132 | Venango County (32) | Green Tree borough (1), Philadelphia city (1), Pittsburgh city (1) | 30 | 142 | 14 |
 | [Washington](../viewer/index.html#view=permits&state=WA) | 117 | Grant County (33) | Quincy city (33) | 4 | 91 | 14 |
-| [Indiana](../viewer/index.html#view=permits&state=IN) | 106 | St. Joseph County (10) | Columbus city (2), West Lafayette city (2) | 14 | 480 | 14 |
-| [New Jersey](../viewer/index.html#view=permits&state=NJ) | 103 | Hudson County (14) | Secaucus town (11) | 7 | 47 | 10 |
+| [Indiana](../viewer/index.html#view=permits&state=IN) | 106 | St. Joseph County (10) | Columbus city (2), West Lafayette city (2) | 16 | 480 | 14 |
+| [New Jersey](../viewer/index.html#view=permits&state=NJ) | 103 | Hudson County (14) | Secaucus town (11) | 8 | 47 | 10 |
 | [Oregon](../viewer/index.html#view=permits&state=OR) | 101 | Morrow County (38) | Hillsboro city (33) | 6 | 260 | 48 |
 | [North Carolina](../viewer/index.html#view=permits&state=NC) | 99 | Durham County (5), Mecklenburg County (5) | Charlotte city (5), Durham city (5) | 14 | 148 | 19 |
-| [Minnesota](../viewer/index.html#view=permits&state=MN) | 89 | Hennepin County (6) | Chaska city (4), Minneapolis city (4) | 6 | 51 | 13 |
+| [Minnesota](../viewer/index.html#view=permits&state=MN) | 89 | Hennepin County (6) | Chaska city (4), Minneapolis city (4) | 7 | 51 | 13 |
 | [Missouri](../viewer/index.html#view=permits&state=MO) | 88 | Clay County (7) | Kansas City city (15) | 5 | 21 | 15 |
 | [Colorado](../viewer/index.html#view=permits&state=CO) | 87 | Arapahoe County (11) | Centennial city (7) | 3 | 76 | 11 |
 | [Michigan](../viewer/index.html#view=permits&state=MI) | 75 | Wayne County (4) | Detroit city (2) | 6 | 24 | 5 |
@@ -41,7 +41,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [Mississippi](../viewer/index.html#view=permits&state=MS) | 36 | Madison County (9) | Ridgeland city (4) | 5 | 32 | 2 |
 | [South Carolina](../viewer/index.html#view=permits&state=SC) | 32 | Berkeley County (9) | Columbia city (1), Greenville city (1), Myrtle Beach city (1), North Charleston city (1) | 2 | 38 | 16 |
 | [Alabama](../viewer/index.html#view=permits&state=AL) | 31 | Madison County (7) | Huntsville city (7) | 3 | 50 | 10 |
-| [Connecticut](../viewer/index.html#view=permits&state=CT) | 31 | Western Connecticut Planning Region (2) | Norwalk city (1), Stamford city (1) | 1 | 8 | 0 |
+| [Connecticut](../viewer/index.html#view=permits&state=CT) | 31 | Western Connecticut Planning Region (2) | Norwalk city (1), Stamford city (1) | 5 | 8 | 0 |
 | [Louisiana](../viewer/index.html#view=permits&state=LA) | 28 | East Baton Rouge Parish (3) | Baton Rouge city (3) | 8 | 33 | 7 |
 | [New Mexico](../viewer/index.html#view=permits&state=NM) | 28 | Bernalillo County (9) | Albuquerque city (7) | 9 | 40 | 14 |
 | [West Virginia](../viewer/index.html#view=permits&state=WV) | 27 | Kanawha County (1), Morgan County (1) | Bath (Berkeley Springs) town (1), South Charleston city (1) | 5 | 13 | 0 |
@@ -53,9 +53,9 @@ State order follows operating, under-construction and planned listings in the [d
 | [Montana](../viewer/index.html#view=permits&state=MT) | 19 | Custer County (1), Granite County (1), Yellowstone County (1) | Billings city (1), Philipsburg town (1) | 2 | 15 | 0 |
 | [South Dakota](../viewer/index.html#view=permits&state=SD) | 17 | Minnehaha County (2) | Sioux Falls city (1) | 8 | 9 | 0 |
 | [Delaware](../viewer/index.html#view=permits&state=DE) | 16 | — | — | 1 | 3 | 0 |
-| [Maine](../viewer/index.html#view=permits&state=ME) | 15 | Cumberland County (2) | Portland city (1) | 1 | 1 | 0 |
+| [Maine](../viewer/index.html#view=permits&state=ME) | 15 | Cumberland County (2) | Portland city (1) | 3 | 1 | 0 |
 | [Rhode Island](../viewer/index.html#view=permits&state=RI) | 14 | — | — | 1 | 3 | 0 |
-| [District of Columbia](../viewer/index.html#view=permits&state=DC) | 13 | District of Columbia (1) | — | 2 | 18 | 0 |
+| [District of Columbia](../viewer/index.html#view=permits&state=DC) | 13 | District of Columbia (1) | — | 6 | 18 | 0 |
 | [Puerto Rico](../viewer/index.html#view=permits&state=PR) | 11 | Guaynabo Municipio (1), San Juan Municipio (1) | — | 1 | 33 | 0 |
 | [Vermont](../viewer/index.html#view=permits&state=VT) | 9 | Windham County (1) | — | 1 | 8 | 0 |
 | [American Samoa](../viewer/index.html#view=permits&state=AS) | — | — | — | 1 | 1 | 1 |

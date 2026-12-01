@@ -1046,6 +1046,12 @@ Parke County Board of Commissioners
 
 The county excludes small server rooms that support another permitted use.
 
+Use table: small data centers by right, large by special exception
+
+Area Plan Commission of Tippecanoe County
+
+Data centers up to 10,000 square feet are permitted in nine districts; larger ones need a special exception in I2.
+
 Moratorium on data center applications and permits: Wabash County, up to 18 months
 
 Wabash County Board of Commissioners
@@ -1063,6 +1069,12 @@ Water feasibility study: data center applications
 Warren County Commissioners
 
 Projects that rely on a nonpublic water source must also submit a study every two years after operations begin.
+
+Use table: small data centers by right, large by special exception
+
+Area Plan Commission of Tippecanoe County
+
+Data centers up to 10,000 square feet are permitted in nine districts; larger ones need a special exception in I2.
 
 Construction stormwater general permit
 
@@ -1628,6 +1640,12 @@ Township of Franklin, Gloucester County
 
 Franklin Township in Gloucester County prohibits data centers in all zoning districts.
 
+Prohibition: data centers not permitted in the township
+
+Manchester Township Council
+
+Manchester repealed its earlier data center approval and declared data centers not permitted anywhere in the township.
+
 Construction stormwater general permit 5G3
 
 New Jersey Department of Agriculture / Soil Conservation Program
@@ -1789,6 +1807,12 @@ Construction stormwater permit requirement: Minn. R. ch. 7090
 Minnesota Office of the Revisor of Statutes / Pollution Control Agency
 
 Construction that disturbs one acre or more, or smaller parts of a plan reaching one acre, needs this permit.
+
+Moratorium: one-year pause on data centers
+
+Rosemount City Council
+
+Rosemount barred new or expanded data centers for one year while it studies regulation.
 
 Conditional use permit: data center in Industrial and Heavy Industrial districts
 
@@ -2264,6 +2288,30 @@ Connecticut Department of Energy and Environmental Protection
 
 Private projects of one to under five acres need local approval and an erosion control plan, with no state registration.
 
+Definition: data center
+
+Wallingford Planning and Zoning Commission
+
+Wallingford defines a data center as a facility that runs servers to store, process and distribute electronic data.
+
+Noise study: sound analysis and continuous monitoring
+
+Wallingford Planning and Zoning Commission
+
+A data center needs an acoustic engineer's sound analysis and must monitor its sound continuously.
+
+Setback: data center 500 feet from residential districts
+
+Wallingford Planning and Zoning Commission
+
+Data center buildings must sit 500 feet from residential districts and stay under 60 feet tall.
+
+Special permit: data centers only in the Watershed Interchange district
+
+Wallingford Planning and Zoning Commission
+
+Data centers need a special permit and are allowed only in the WI district, with a cap on total floor area.
+
 Exemption from local building permits: certified high-impact data center
 
 State of West Virginia
@@ -2438,6 +2486,18 @@ Delaware Department of Natural Resources and Environmental Control
 
 Construction with one acre or more of disturbance must submit a notice of intent before plan approval.
 
+Definition: data center for the moratorium
+
+Brunswick Town Council
+
+The moratorium defines a data center as a facility mainly housing climate-controlled equipment that processes digital data.
+
+Moratorium: 180-day pause on data centers of 1 MW or more
+
+Brunswick Town Council
+
+Brunswick paused permits for new or expanded data centers of 1 megawatt or more for 180 days.
+
 Stormwater project approval requirement: 38 M.R.S. § 420-D
 
 Maine Legislature
@@ -2456,11 +2516,35 @@ Department of Buildings
 
 New construction, additions and Level 3 alterations need an energy worksheet through January 31, 2027, or COMcheck for commercial-code applicants.
 
+Definition: electronic equipment facility includes data centers
+
+DC Zoning Commission
+
+The zoning regulations define an electronic equipment facility to include data centers, server farms and co-location facilities.
+
 Certificate of occupancy
 
 Department of Buildings
 
 A new certificate is needed after new construction or alteration, or a change in ownership, occupancy load or use.
+
+Prohibition: data centers not allowed in residential zones
+
+DC Zoning Commission
+
+Data centers are expressly not permitted in the R-Use Group A, B and C residential zones.
+
+Use rule: data centers in mixed-use zones by floor share
+
+DC Board of Zoning Adjustment
+
+In MU-Use Group F zones a data center is allowed by right up to a quarter of above-ground floor area.
+
+Use rule: data centers in industrial PDR zones
+
+DC Board of Zoning Adjustment
+
+Large data centers in PDR zones must stay set distances from Metrorail stations and rivers or seek a special exception.
 
 Permiso Único: operating permit for nonresidential buildings
 

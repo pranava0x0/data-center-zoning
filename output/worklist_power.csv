@@ -4424,8 +4424,10 @@ power,6,IN,1831000,Hammond city,place,matched source,audit remaining topics and 
 power,6,IN,18,Indiana,state,matched source,audit remaining topics and monitor changes,,https://www.in.gov/dnr/water/water-availability-use-rights/significant-water-withdrawal-facility-registration/ | https://www.in.gov/idem/stormwater/construction-land-disturbance-permitting/applicability-of-the-csgp/,3
 power,6,IN,18089,Lake County,counties,matched source,audit remaining topics and monitor changes,https://www.lakecountyin.org/,https://lakecountyin.gov/departments/planning-commission/ordinances-c/amendments/ord%202590%20data%20center.pdf,3
 power,6,IN,18121,Parke County,counties,matched source,audit remaining topics and monitor changes,https://www.parkecountyin.gov,https://www.in.gov/counties/parke/files/2026/Data-Center-Ordinance-2026-11.pdf,3
+power,6,IN,18157,Tippecanoe County,counties,matched source,audit remaining topics and monitor changes,https://www.tippecanoe.in.gov,https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF,3
 power,6,IN,18169,Wabash County,counties,matched source,audit remaining topics and monitor changes,https://www.wabashcounty.in.gov,https://www.in.gov/counties/wabash/ordinances/,3
 power,6,IN,18171,Warren County,counties,matched source,audit remaining topics and monitor changes,https://WWW.WARRENCO.NET,https://www.warrencounty.in.gov/Documents/How%20Do%20I/Documents%20and%20Forms/Government%20Document%20Center/Ordinances/2026/Ordinance%202026-0803B%20Amending%20Regulation%20of%20Siting%20Data%20Centers%20Concerning%20Water%20Use.pdf?t=202608171342270,3
+power,6,IN,1882862,West Lafayette city,place,matched source,audit remaining topics and monitor changes,https://www.westlafayette.in.gov/,https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF,3
 power,6,IN,1800300208,Aboite township,cousubs,retrieval failed,locate a readable government source,https://www.aboitetownship.com,,4
 power,6,IN,18001,Adams County,counties,screened: limited discovery,inspect full local code or request records,https://www.co.adams.in.us,,4
 power,6,IN,1800640,Advance town,place,screened: limited discovery,inspect full local code or request records,https://townofadvance.com/,,4
@@ -4955,7 +4957,6 @@ power,6,IN,1875248,Tell City city,place,screened: limited discovery,inspect full
 power,6,IN,1875428,Terre Haute city,place,screened: limited discovery,inspect full local code or request records,https://www.terrehaute.in.gov/,,4
 power,6,IN,1818375590,Thorncreek township,cousubs,retrieval failed,locate a readable government source,https://home.whitleynet.org/tttrustee/,,4
 power,6,IN,1875626,Thorntown town,place,screened: limited discovery,inspect full local code or request records,https://townofthorntown.com/,,4
-power,6,IN,18157,Tippecanoe County,counties,screened: limited discovery,inspect full local code or request records,https://www.tippecanoe.in.gov,,4
 power,6,IN,1809975878,Tippecanoe township,cousubs,screened: limited discovery,inspect full local code or request records,https://www.in.gov/townships/tippecanoe50,,4
 power,6,IN,18159,Tipton County,counties,retrieval failed,locate a readable government source,https://www.tiptoncounty.in.gov,,4
 power,6,IN,1876184,Topeka town,place,screened: limited discovery,inspect full local code or request records,https://topeka-in.gov/,,4
@@ -5011,7 +5012,6 @@ power,6,IN,1882052,Waynetown town,place,screened: limited discovery,inspect full
 power,6,IN,1815782070,Wea township,cousubs,screened: limited discovery,inspect full local code or request records,https://www.tippecanoe.in.gov,,4
 power,6,IN,18179,Wells County,counties,screened: limited discovery,inspect full local code or request records,https://www.wellscounty.org,,4
 power,6,IN,1882790,West Harrison town,place,screened: limited discovery,inspect full local code or request records,https://townofwestharrison.org/,,4
-power,6,IN,1882862,West Lafayette city,place,retrieval failed,locate a readable government source,https://www.westlafayette.in.gov/,,4
 power,6,IN,1882934,West Lebanon town,place,screened: limited discovery,inspect full local code or request records,https://www.westlebanonindiana.com/,,4
 power,6,IN,1883384,West Terre Haute town,place,retrieval failed,locate a readable government source,https://westterrehautein.gov/,,4
 power,6,IN,1809982304,West township,cousubs,screened: limited discovery,inspect full local code or request records,https://www.in.gov/townships/west50,,4

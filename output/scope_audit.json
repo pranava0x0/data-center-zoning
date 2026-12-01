@@ -3,11 +3,12 @@
   "counts": {
     "general": 86,
     "general: reviewed classification row": 1,
+    "specific: defined term (dc-dc-eef-definition)": 3,
     "specific: scanned page, visual review only": 33,
     "specific: term elsewhere in instrument": 3,
-    "specific: term in quote": 97,
+    "specific: term in quote": 107,
     "specific: term on cited page": 3,
-    "specific: term within 1500 characters of quote": 147
+    "specific: term within 1500 characters of quote": 148
   },
   "failed": [],
   "repeated_quotes": [
@@ -1434,6 +1435,16 @@
       "quote_occurrences": 0
     },
     {
+      "id": "in-tippecanoe-dc-use-table",
+      "state": "IN",
+      "jurisdiction": "Tippecanoe County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Unified Zoning Ordinance 3rd Ed., 3-2 Permitted Use Table p. 3.19 (PDF p. 183), 1-10-2 definitions, footnote 75; Amendment 123",
+      "quote_occurrences": 1
+    },
+    {
       "id": "in-wabash-pause",
       "state": "IN",
       "jurisdiction": "Wabash County",
@@ -1462,6 +1473,16 @@
       "note": "Read rendered page 2, V(D)(2)(b) study at application and (e) two-year recurrence only for nonpublic sources.",
       "locator": "Ordinance 2026-0803B, §2, V(D)(2)(b),(e)",
       "quote_occurrences": 0
+    },
+    {
+      "id": "in-westlafayette-dc-use-table",
+      "state": "IN",
+      "jurisdiction": "West Lafayette",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Unified Zoning Ordinance 3rd Ed., 3-2 Permitted Use Table p. 3.19 (PDF p. 183), 1-10-2 definitions, footnote 75; Amendment 123",
+      "quote_occurrences": 1
     },
     {
       "id": "ca-state-construction-water-screen",
@@ -2374,6 +2395,16 @@
       "quote_occurrences": 1
     },
     {
+      "id": "nj-manchester-dc-prohibition",
+      "state": "NJ",
+      "jurisdiction": "Manchester",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ordinance #26-48, Section 4 (introduced 2026-08-24); Regular Meeting Minutes of September 14, 2026, p. 3 (second reading, roll call 5-0)",
+      "quote_occurrences": 1
+    },
+    {
       "id": "nj-state-construction-water-screen",
       "state": "NJ",
       "jurisdiction": "New Jersey",
@@ -2631,6 +2662,16 @@
       "basis": "general",
       "note": "",
       "locator": "Minnesota Rules, chapter 7090: construction activity definition",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "mn-rosemount-dc-moratorium",
+      "state": "MN",
+      "jurisdiction": "Rosemount",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Ordinance No. 2026-03, Sections 3, 5 and 6, PDF pp. 2-3",
       "quote_occurrences": 1
     },
     {
@@ -3344,6 +3385,46 @@
       "quote_occurrences": 1
     },
     {
+      "id": "ct-wallingford-dc-definition",
+      "state": "CT",
+      "jurisdiction": "Wallingford",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning Regs Sec. 2.2 Specific Terms, Data Center",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ct-wallingford-dc-noise",
+      "state": "CT",
+      "jurisdiction": "Wallingford",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning Regs Sec. 4.10.C.4.d-f (PDF pp.97-98)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ct-wallingford-dc-setback-height",
+      "state": "CT",
+      "jurisdiction": "Wallingford",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning Regs Sec. 4.10.C.4.b-c (PDF p.97)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "ct-wallingford-dc-wi-special-permit",
+      "state": "CT",
+      "jurisdiction": "Wallingford",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Zoning Regs Sec. 4.10.C.4, Watershed Interchange (WI) District (PDF p.96)",
+      "quote_occurrences": 1
+    },
+    {
       "id": "wv-hidc-local-building",
       "state": "WV",
       "jurisdiction": "West Virginia",
@@ -3634,6 +3715,26 @@
       "quote_occurrences": 1
     },
     {
+      "id": "me-brunswick-dc-moratorium-definition",
+      "state": "ME",
+      "jurisdiction": "Brunswick",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Data Center Moratorium, para. 4 (memo attachment 1)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "me-brunswick-dc-moratorium",
+      "state": "ME",
+      "jurisdiction": "Brunswick",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "Data Center Moratorium, para. 2-3 (attachment 1 to Planning & Development memo of July 27, 2026, pp. 4-5)",
+      "quote_occurrences": 1
+    },
+    {
       "id": "me-state-construction-water-screen",
       "state": "ME",
       "jurisdiction": "Maine",
@@ -3664,6 +3765,16 @@
       "quote_occurrences": 1
     },
     {
+      "id": "dc-dc-eef-definition",
+      "state": "DC",
+      "jurisdiction": "District of Columbia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "11-B DCMR, Subtitle B, definition of Electronic Equipment Facility (EEF)",
+      "quote_occurrences": 1
+    },
+    {
       "id": "dc-occupancy",
       "state": "DC",
       "jurisdiction": "District of Columbia",
@@ -3671,6 +3782,36 @@
       "basis": "general",
       "note": "",
       "locator": "Overview of Permitting Process, Certificate of Occupancy",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "dc-dc-eef-r-zones-prohibited",
+      "state": "DC",
+      "jurisdiction": "District of Columbia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: defined term (dc-dc-eef-definition)",
+      "note": "the cited code defines the term to include data centers",
+      "locator": "11-U DCMR 203.1(q)(1), R-Use Groups A, B and C special exception uses",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "dc-dc-eef-mu-group-f",
+      "state": "DC",
+      "jurisdiction": "District of Columbia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: defined term (dc-dc-eef-definition)",
+      "note": "the cited code defines the term to include data centers",
+      "locator": "11-U DCMR 515.1 (matter of right) and 516.1 (special exception), MU-Use Group F; zones per Table U 500.2",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "dc-dc-eef-pdr",
+      "state": "DC",
+      "jurisdiction": "District of Columbia",
+      "scope_class": "data_center_specific",
+      "basis": "specific: defined term (dc-dc-eef-definition)",
+      "note": "the cited code defines the term to include data centers",
+      "locator": "11-U DCMR 801.1 (matter of right) and 802.1 (special exception), PDR zones",
       "quote_occurrences": 1
     },
     {

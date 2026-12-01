@@ -1,9 +1,9 @@
 {
-  "known_positive_localities": 135,
+  "known_positive_localities": 142,
   "outcomes": {
-    "no candidate from source screen": 62,
-    "no readable linked pages": 49,
-    "mention discovered": 24
+    "no candidate from source screen": 65,
+    "no readable linked pages": 52,
+    "mention discovered": 25
   },
   "states": [
     "AL",
@@ -11,6 +11,8 @@
     "AZ",
     "CA",
     "CO",
+    "CT",
+    "DC",
     "FL",
     "GA",
     "IA",
@@ -22,6 +24,7 @@
     "LA",
     "MA",
     "MD",
+    "ME",
     "MI",
     "MN",
     "MO",

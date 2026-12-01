@@ -1527,5 +1527,61 @@
   "co-denver-dc-moratorium": {
     "sha256": "22e2b5bbacbde44c7604851c602315c2120c589c2c13e84a543a63497c73db23",
     "record_sha256": "dac6795c62a7d5a5b8028d3667206904c1119c581cae73c0f1e7da11838b5451"
+  },
+  "mn-rosemount-dc-moratorium": {
+    "sha256": "4782a4631844224e8c75425b5e727c13fbf9d44b1b18cd524009c2be18e0512b",
+    "record_sha256": "0a850e07be3a214e1f2a196d59f2bc52eb9a12f0dee49047aa7de282cff4bdd2"
+  },
+  "in-westlafayette-dc-use-table": {
+    "sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+    "record_sha256": "53a94f3bbdb718e756358ec2607d619fce4dfaed42501189f42f028d39eb5577"
+  },
+  "in-tippecanoe-dc-use-table": {
+    "sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+    "record_sha256": "aa4bf5726072b09ae5025b9dcd91c3c418ec1a8d9f9a0aaf131836c200d61a98"
+  },
+  "nj-manchester-dc-prohibition": {
+    "sha256": "f4853669bef7cb198cd415f6629eb1c57f1fb7a61ac94351bb82123bd04be2d9",
+    "record_sha256": "eef9e3cf5909a4a91b12df4f085b97a8b3380653acfd6da7730ac66597ea5330"
+  },
+  "dc-dc-eef-definition": {
+    "sha256": "faee1ba8db1b30b6a103f5edf65c061424a52d475c4b6f80cea9214a862d94e1",
+    "record_sha256": "b6b4cdab78c9a31e607b02437f79e46d306284e96d6c63ca7f6116e6cd0076fd"
+  },
+  "dc-dc-eef-mu-group-f": {
+    "sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+    "record_sha256": "ef0c0b0bb09e9fbe7b7112387bc03afc735175d24cf1bffbf331187ec2c11f17"
+  },
+  "dc-dc-eef-pdr": {
+    "sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+    "record_sha256": "7d9e151aab1dc82013e76a1de7057d9c9fb838b50db09207167c01558f70b6b8"
+  },
+  "dc-dc-eef-r-zones-prohibited": {
+    "sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+    "record_sha256": "07cda19af3bf2573d1784a9fc916a780f8851a200dd98bcdc0712dbfadeae748"
+  },
+  "ct-wallingford-dc-definition": {
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "record_sha256": "6a3cb1d051f0338f35ded3626e9b427f33ae9d8b734cbf683439175ec0131cbe"
+  },
+  "ct-wallingford-dc-wi-special-permit": {
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "record_sha256": "8bc993f3ce5efc19015d06832bcc9df575d8748892bcca9ed32dafb7033fe713"
+  },
+  "ct-wallingford-dc-setback-height": {
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "record_sha256": "0beb30aabba88db0ac56504f0eb297a803caa484f09395e2db30cda2e987d365"
+  },
+  "ct-wallingford-dc-noise": {
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "record_sha256": "fc6ef9db06c0b7bdcd6fe99ca3529c5c1648f679a1bfedbeb0fc729bbdb77bc7"
+  },
+  "me-brunswick-dc-moratorium": {
+    "sha256": "98f710cba997ff5547f023ee935936551f1ec5ac70993001d8fa0ad6c67dfdfc",
+    "record_sha256": "f86eb3cdec9680868194663f866368e6867fdd03607261f4f38610a9f430f7c2"
+  },
+  "me-brunswick-dc-moratorium-definition": {
+    "sha256": "98f710cba997ff5547f023ee935936551f1ec5ac70993001d8fa0ad6c67dfdfc",
+    "record_sha256": "a508304faabf909ab7b663a0052108b34699bdab15ff14286c3688b9fe75face"
   }
 }

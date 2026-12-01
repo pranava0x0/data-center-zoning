@@ -1129,6 +1129,148 @@
           "qualifier": "Map amendment adding parcels to the overlay; the overlay's use regulations are in separate overlay ordinances whose PDFs have no text layer."
         }
       ]
+    },
+    "mn-rosemount-dc-moratorium": {
+      "source_url": "https://rosemountmn.gov/DocumentCenter/View/8294/Interim-Ordinance-Data-Centers",
+      "source_sha256": "4782a4631844224e8c75425b5e727c13fbf9d44b1b18cd524009c2be18e0512b",
+      "locator": "Ordinance No. 2026-03, Sections 3, 5 and 6, PDF pp. 2-3",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "one-year moratorium (ends earlier if a data center zoning amendment takes effect); no application to establish or expand a data center is accepted, processed or approved; existing or approved data center projects exempt from the building-permit bar"
+        }
+      ]
+    },
+    "in-westlafayette-dc-use-table": {
+      "source_url": "https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF",
+      "source_sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+      "locator": "Unified Zoning Ordinance 3rd Ed., 3-2 Permitted Use Table p. 3.19 (PDF p. 183), 1-10-2 definitions, footnote 75; Amendment 123",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "NB, NBU, OR, GB, CB, CBW, I1, I2 and I3 districts",
+          "qualifier": "Data Center (10,000 sq ft gross floor area or less) is a permitted use (P) in these districts per the table columns",
+          "trigger": "10,000 sq ft gross floor area or less"
+        },
+        {
+          "path": "special exception",
+          "district_or_area": "I2 Industrial",
+          "qualifier": "Large Data Center (over 10,000 sq ft gross floor area) is allowed only by special exception; footnote 75 says the land use category ceases to exist in the Permitted Use Table as of November 30, 2026",
+          "trigger": "over 10,000 sq ft gross floor area"
+        }
+      ]
+    },
+    "in-tippecanoe-dc-use-table": {
+      "source_url": "https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF",
+      "source_sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+      "locator": "Unified Zoning Ordinance 3rd Ed., 3-2 Permitted Use Table p. 3.19 (PDF p. 183), 1-10-2 definitions, footnote 75; Amendment 123",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "NB, NBU, OR, GB, CB, CBW, I1, I2 and I3 districts",
+          "qualifier": "Data Center (10,000 sq ft gross floor area or less) is a permitted use (P) in these districts per the table columns",
+          "trigger": "10,000 sq ft gross floor area or less"
+        },
+        {
+          "path": "special exception",
+          "district_or_area": "I2 Industrial",
+          "qualifier": "Large Data Center (over 10,000 sq ft gross floor area) is allowed only by special exception; footnote 75 says the land use category ceases to exist in the Permitted Use Table as of November 30, 2026",
+          "trigger": "over 10,000 sq ft gross floor area"
+        }
+      ]
+    },
+    "nj-manchester-dc-prohibition": {
+      "source_url": "https://manchestertwp.com/wp-content/uploads/2026/09/September-14-2026.pdf",
+      "source_sha256": "f4853669bef7cb198cd415f6629eb1c57f1fb7a61ac94351bb82123bd04be2d9",
+      "locator": "Ordinance #26-48, Section 4 (introduced 2026-08-24); Regular Meeting Minutes of September 14, 2026, p. 3 (second reading, roll call 5-0)",
+      "paths": [
+        {
+          "path": "prohibited",
+          "district_or_area": "Township-wide, including the Block 62 Lots 30 & 31.01 redevelopment area",
+          "qualifier": "Ordinance 26-48 Section 4: data centers are not permitted within the Township; prior redevelopment-plan permission (Ord. 25-27) repealed"
+        }
+      ]
+    },
+    "dc-dc-eef-mu-group-f": {
+      "source_url": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf",
+      "source_sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+      "locator": "11-U DCMR 515.1 (matter of right) and 516.1 (special exception), MU-Use Group F; zones per Table U 500.2",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "MU-Use Group F zones",
+          "qualifier": "EEF is matter of right if it is at most 25% of above-ground gross floor area or is below ground floor.",
+          "trigger": "no more than 25% of above-ground gross floor area, or below ground floor"
+        },
+        {
+          "path": "planned development",
+          "district_or_area": "MU-Use Group F zones",
+          "qualifier": "An EEF above 50% of building floor area is allowed only if approved as part of a planned unit development.",
+          "trigger": "more than 50% of building gross floor area"
+        },
+        {
+          "path": "special exception",
+          "district_or_area": "MU-Use Group F zones",
+          "qualifier": "EEF not meeting the matter-of-right test needs BZA special exception; may not exceed 50% of building gross floor area and must show it will not harm street life.",
+          "trigger": "more than 25% of above-ground gross floor area, up to 50%"
+        }
+      ]
+    },
+    "dc-dc-eef-pdr": {
+      "source_url": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf",
+      "source_sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+      "locator": "11-U DCMR 801.1 (matter of right) and 802.1 (special exception), PDR zones",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "PDR zones",
+          "qualifier": "Utilities (basic), including EEF, matter of right; EEF over 25% of building floor area also needs 800 ft from Metrorail and 1,250 ft from a river.",
+          "trigger": "EEF exceeding 25% of gross floor area of a building triggers the distance conditions"
+        },
+        {
+          "path": "special exception",
+          "district_or_area": "PDR zones",
+          "qualifier": "Utilities (basic) not meeting the matter-of-right conditions, including an EEF, need BZA special exception; BZA weighs street-life and economic-development factors."
+        }
+      ]
+    },
+    "dc-dc-eef-r-zones-prohibited": {
+      "source_url": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf",
+      "source_sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+      "locator": "11-U DCMR 203.1(q)(1), R-Use Groups A, B and C special exception uses",
+      "paths": [
+        {
+          "path": "prohibited",
+          "district_or_area": "R-Use Groups A, B and C (residential house zones)",
+          "qualifier": "Utility special exception excludes electronic equipment facilities."
+        }
+      ]
+    },
+    "ct-wallingford-dc-wi-special-permit": {
+      "source_url": "https://www.wallingfordct.gov/Customer-Content/www/CMS/files/Updated_Regulations_09-16-2025.pdf",
+      "source_sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+      "locator": "Zoning Regs Sec. 4.10.C.4, Watershed Interchange (WI) District (PDF p.96)",
+      "paths": [
+        {
+          "path": "special use permit",
+          "district_or_area": "WI (Watershed Interchange) District",
+          "qualifier": "Special Permit under Sec. 7.5 with Commission review; district-wide cap 350,000 sq ft, 250,000 sq ft gross floor area per parcel."
+        }
+      ]
+    },
+    "me-brunswick-dc-moratorium": {
+      "source_url": "https://www.brunswickme.gov/AgendaCenter/ViewFile/Item/4141?fileID=36727",
+      "source_sha256": "98f710cba997ff5547f023ee935936551f1ec5ac70993001d8fa0ad6c67dfdfc",
+      "locator": "Data Center Moratorium, para. 2-3 (attachment 1 to Planning & Development memo of July 27, 2026, pp. 4-5)",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Town-wide",
+          "qualifier": "Applies to new, enlarged or expanded data centers; 180 days from effective date unless extended by Council order. Expiry date computed (June 1 + 180 days); extension status not found.",
+          "trigger": "electrical capacity of 1 megawatt or greater"
+        }
+      ]
     }
   },
   "held_rule_ids": [

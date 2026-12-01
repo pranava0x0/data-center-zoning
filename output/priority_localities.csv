@@ -39,7 +39,7 @@ reviewed_local_register_rows,reviewed_local_permit_keys,all_permit_keys_at_locat
 0,0,0,0,0,0,,,WA,statistical place,Picnic Point CDP,5354213,1,0,0,0,,
 0,0,2,0,0,2,,,IN,Reported county,St. Joseph County,18141,10,0,333,3,,https://oas.dhs.in.gov/reports/rwservlet?dfbsepnpdf&report=plan_design_release04292005.rdf&p_release_id=545876
 0,0,0,0,0,0,,,IN,place,Columbus city,1814734,2,2,0,0,https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2026/07/03_Zoning-Districts.pdf,
-0,0,0,0,0,0,,,IN,place,West Lafayette city,1882862,2,0,0,0,,
+0,0,0,0,0,0,,,IN,place,West Lafayette city,1882862,2,1,0,0,https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF,
 0,0,0,0,0,0,,,IN,cousubs,Olive township,1814156556,8,0,0,0,,
 0,0,0,0,0,0,,,IN,statistical place,Granger CDP,1828800,2,0,0,0,,
 0,0,2,1,0,1,,,NJ,Reported county,Hudson County,34017,14,0,20,7,,https://dspace.njstatelib.org/server/api/core/bitstreams/be5629b1-3bef-4d71-80b4-2a6b559dddc7/content#page=10
@@ -129,7 +129,7 @@ reviewed_local_register_rows,reviewed_local_permit_keys,all_permit_keys_at_locat
 0,0,0,0,0,0,,,CT,cousubs,Norwalk town,0919056060,1,0,0,0,,
 0,0,0,0,0,0,,,CT,cousubs,Stamford town,0919073070,1,0,0,0,,
 0,0,0,0,0,0,,,CT,cousubs,Trumbull town,0912077200,1,0,5,0,,https://portal.ct.gov/-/media/csc/3_petitions-medialibrary/petitions_medialibrary/mediapetitionnos1201-1300/20210510-bloom-listofcompletedsites.pdf?rev=87bd3557e5a948e7baf6e9e34c2a4746&hash=E9EDC78C314D45057C9BA9E56A188210
-0,0,0,0,0,0,,,CT,cousubs,Wallingford town,0917078740,1,0,0,0,,
+0,0,0,0,0,0,,,CT,cousubs,Wallingford town,0917078740,1,4,0,0,https://www.wallingfordct.gov/Customer-Content/www/CMS/files/Updated_Regulations_09-16-2025.pdf,
 0,0,0,0,0,0,,,CT,statistical place,Glastonbury Center CDP,0931270,1,0,0,0,,
 3,3,3,0,0,3,East Baton Rouge building permits,https://data.brla.gov/resource/7fq7-8j7r.json?%24where=permitnumber%3D%27187000%27,LA,Reported county,East Baton Rouge Parish,22033,3,0,3,0,,https://data.brla.gov/resource/7fq7-8j7r.json?%24where=permitnumber%3D%27187000%27
 0,0,0,0,0,0,,,LA,place,Baton Rouge city,2205000,3,0,0,0,,
@@ -161,10 +161,10 @@ reviewed_local_register_rows,reviewed_local_permit_keys,all_permit_keys_at_locat
 0,0,0,0,0,0,,,SD,cousubs,Benton township,4609904860,1,0,0,0,,
 0,0,0,0,0,0,,,ME,Reported county,Cumberland County,23005,2,0,0,0,,
 0,0,0,0,0,0,,,ME,place,Portland city,2360545,1,0,0,0,,
-0,0,0,0,0,0,,,ME,cousubs,Brunswick town,2300508430,1,0,0,0,,
+0,0,0,0,0,0,,,ME,cousubs,Brunswick town,2300508430,1,2,0,0,https://www.brunswickme.gov/AgendaCenter/ViewFile/Item/4141?fileID=36727,
 0,0,0,0,0,0,,,ME,cousubs,Limestone town,2300339300,1,0,0,0,,
 0,0,0,0,0,0,,,ME,statistical place,Brunswick CDP,2308395,1,0,0,0,,
-0,0,18,0,9,9,,,DC,Reported county,District of Columbia,11001,1,0,18,0,,https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/16/query?f=html&where=PERMIT_ID%3D%27BCIV2300023%27&outFields=%2A
+0,0,18,0,9,9,,,DC,Reported county,District of Columbia,11001,1,4,18,0,https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20B_4.pdf,https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/FeatureServer/16/query?f=html&where=PERMIT_ID%3D%27BCIV2300023%27&outFields=%2A
 0,0,0,0,0,0,,,DC,statistical place,Washington city,1150000,1,0,0,0,,
 0,0,3,0,1,2,,,PR,Reported county,Guaynabo Municipio,72061,1,0,4,0,,https://sigejp.pr.gov/server/rest/services/MIPR/Permisos/MapServer/2/query?f=pjson&where=Caso%3D%272026-682058-PU-451913%27&outFields=Caso%2CSiglas%2CNomProy%2CEstado%2CMunicipio%2CAgencia%2CRadicado%2CF_Estado%2CTramite&returnGeometry=false
 0,0,4,0,0,4,,,PR,Reported county,San Juan Municipio,72127,1,0,10,0,,https://sigejp.pr.gov/server/rest/services/MIPR/Permisos/MapServer/2/query?f=pjson&where=Caso%3D%272025-625108-PGE-302461%27&outFields=Caso%2CSiglas%2CNomProy%2CEstado%2CMunicipio%2CAgencia%2CRadicado%2CF_Estado%2CTramite&returnGeometry=false

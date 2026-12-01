@@ -5,31 +5,31 @@ AZ,04,Arizona,state,13,336,509,90,20,199,117,0,0,0
 AR,05,Arkansas,state,3,4,29,2,2,1,1,0,0,0
 CA,06,California,state,16,273,547,113,33,206,34,0,0,1
 CO,08,Colorado,state,3,39,76,11,2,28,9,0,0,0
-CT,09,Connecticut,state,1,1,8,0,0,0,1,0,0,0
+CT,09,Connecticut,state,5,1,8,0,0,0,1,0,0,0
 DE,10,Delaware,state,1,0,3,0,0,0,0,0,0,0
-DC,11,District of Columbia,state,2,18,18,0,0,9,9,0,0,0
+DC,11,District of Columbia,state,6,18,18,0,0,9,9,0,0,0
 FL,12,Florida,state,3,26,51,4,3,13,10,0,0,0
 GA,13,Georgia,state,15,96,364,228,6,7,83,0,0,4
 HI,15,Hawaii,state,1,5,9,0,0,3,2,0,0,0
 ID,16,Idaho,state,4,4,11,3,1,2,1,0,1,0
 IL,17,Illinois,state,13,245,403,153,23,181,41,0,0,1
-IN,18,Indiana,state,14,12,480,14,5,3,4,0,0,0
+IN,18,Indiana,state,16,12,480,14,5,3,4,0,0,0
 IA,19,Iowa,state,7,1014,4701,62,0,114,900,0,0,0
 KS,20,Kansas,state,4,1,12,2,0,1,0,0,0,0
 KY,21,Kentucky,state,4,2,15,5,0,2,0,0,0,0
 LA,22,Louisiana,state,8,20,33,7,10,2,8,0,0,0
-ME,23,Maine,state,1,0,1,0,0,0,0,0,0,0
+ME,23,Maine,state,3,0,1,0,0,0,0,0,0,0
 MD,24,Maryland,state,2,24,65,14,0,11,13,0,0,0
 MA,25,Massachusetts,state,1,139,160,2,6,48,85,0,1,0
 MI,26,Michigan,state,6,4,24,5,0,0,4,0,0,0
-MN,27,Minnesota,state,6,12,51,13,0,10,2,0,0,1
+MN,27,Minnesota,state,7,12,51,13,0,10,2,0,0,1
 MS,28,Mississippi,state,5,15,32,2,11,1,3,0,0,0
 MO,29,Missouri,state,5,6,21,15,3,3,0,0,0,0
 MT,30,Montana,state,2,5,15,0,0,4,1,0,0,0
 NE,31,Nebraska,state,3,29,151,16,0,11,18,0,0,1
 NV,32,Nevada,state,4,31,108,59,0,21,10,0,0,1
 NH,33,New Hampshire,state,4,0,5,0,0,0,0,0,0,0
-NJ,34,New Jersey,state,7,15,47,10,6,1,8,0,0,0
+NJ,34,New Jersey,state,8,15,47,10,6,1,8,0,0,0
 NM,35,New Mexico,state,9,11,40,14,3,4,4,3,4,0
 NY,36,New York,state,4,157,506,0,2,11,144,0,0,0
 NC,37,North Carolina,state,14,121,148,19,13,101,7,0,0,2
@@ -828,7 +828,7 @@ IN,18149,Starke County,counties,0,0,0,0,0,0,0,0,0,0
 IN,18151,Steuben County,counties,0,0,0,0,0,0,0,0,0,0
 IN,18153,Sullivan County,counties,0,0,0,0,0,0,0,0,0,0
 IN,18155,Switzerland County,counties,0,0,0,0,0,0,0,0,0,0
-IN,18157,Tippecanoe County,counties,0,0,7,0,0,0,0,0,0,0
+IN,18157,Tippecanoe County,counties,1,0,7,0,0,0,0,0,0,0
 IN,18159,Tipton County,counties,0,0,0,0,0,0,0,0,0,0
 IN,18161,Union County,counties,0,0,0,0,0,0,0,0,0,0
 IN,18163,Vanderburgh County,counties,0,0,0,0,0,0,0,0,0,0

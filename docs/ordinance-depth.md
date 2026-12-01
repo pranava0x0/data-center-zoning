@@ -40,6 +40,10 @@ then on the cited page of a scanned document. A specific label whose archived in
 fails the build. A general row that quotes a data-center term is reported for review. Results:
 [`output/scope_audit.json`](../output/scope_audit.json).
 
+Some codes regulate data centers under a defined term (the DC Zoning Regulations' "Electronic Equipment
+Facility" includes Data Center). `DEFINED_TERMS` in the audit maps such a term to its published definition rule;
+a row that quotes the term passes only if that definition rule's own quote names data centers.
+
 Short quotes such as a table heading can occur many times in a code. `repeated_quotes` lists them: for those
 rows the locator, not the quote alone, identifies the passage.
 
