@@ -15,6 +15,10 @@ def row(**k):
 
 
 class FeatureRules(unittest.TestCase):
+    def test_document_attachment_is_not_a_pole_attachment(self):
+        self.assertNotEqual(tr.feature_for(row(title='Telecommunications policy', summary='The policy is Attachment 1 to the ordinance.'))['feature'], 'pole_attachment')
+        self.assertEqual(tr.feature_for(row(title='Overhead work', evidence='Facilities may attach to existing utility poles with a permit.'))['feature'], 'pole_attachment')
+
     def test_feet_is_not_a_fee(self):
         p = row(title='Open-cut restoration: repave 10 feet each side', category='Restoration', evidence='Replacing all disturbed street markings.')
         self.assertEqual(tr.feature_for(p)['feature'], 'restoration')

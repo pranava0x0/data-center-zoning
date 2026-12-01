@@ -122,6 +122,6 @@ the collector checks on every replay. The original files stay in the local cache
 [`telecom_fetch.py`](../scripts/collectors/virginia/statewide/telecom_fetch.py) writes both.
 
 Committing whole pages had carried the publishers' page code into the public repo, including browser Google Maps
-keys from 22 city pages, which raised GitHub secret-scanning alerts. The keys belong to those cities and are served
+keys in 23 saved city pages, which raised GitHub secret-scanning alerts. The keys belong to those cities and are served
 by their live sites, so the alerts were dismissed rather than history rewritten. A test fails if an HTML or PDF file
 or a Google API key is committed under `data/telecom`. Replaying from text gives byte-identical telecom outputs.

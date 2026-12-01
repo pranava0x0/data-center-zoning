@@ -48,7 +48,7 @@ def review_section():
     queue = json.loads((R / 'output/ordinance/review_queue.json').read_text())
     if not queue:
         return '<h2>Source changes awaiting review</h2><p>None in this build. When a cited source changes, its rule is held and the passage diff appears here with both retrieval dates.</p>'
-    items = ''.join('<li><a href="records.html#' + html.escape(q['rule_id'], quote=True) + '">' + html.escape(q['rule_id']) + '</a>: pinned copy retrieved ' + html.escape(str(q.get('pinned_fetched_at') or 'unknown')) + ', current copy ' + html.escape(str(q.get('fetched_at') or 'unknown')) + '; quote ' + ('not compared' if 'quote_in_current' not in q else 'still present' if q['quote_in_current'] else 'no longer found') + '<pre>' + html.escape('\n'.join(q.get('diff') or [q.get('note', '')])) + '</pre></li>' for q in queue)
+    items = ''.join('<li>' + html.escape(q['rule_id']) + ' (held; <a href="' + html.escape(q['url'], quote=True) + '">official source</a>): pinned copy retrieved ' + html.escape(str(q.get('pinned_fetched_at') or 'unknown')) + ', current copy ' + html.escape(str(q.get('fetched_at') or 'unknown')) + '; quote ' + ('not compared' if 'quote_in_current' not in q else 'still present' if q['quote_in_current'] else 'no longer found') + '<pre>' + html.escape('\n'.join(q.get('diff') or [q.get('note', '')])) + '</pre></li>' for q in queue)
     return '<h2>Source changes awaiting review</h2><ul>' + items + '</ul>'
 
 
