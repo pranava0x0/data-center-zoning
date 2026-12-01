@@ -173,5 +173,117 @@
     "accepted": "eba3d7cfae986f324b0abebe189a56c1891348fa3120f9d9122e485ad926ad3c",
     "reason": "Round 2 hotspot rules (2026-11-30): pathway rows read from the cited source by a research agent and checked by the integrating reviewer; Dickey County's other-district prohibition rests on the code's unlisted-uses-prohibited clause.",
     "date": "2026-11-30"
+  },
+  {
+    "rule_id": "ca-sf-county-layer-dc-moratorium",
+    "previous": null,
+    "accepted": "6baa3fec459e46288749e3141e1d75360ee77127e6e1eeb14d6174e115b24d31",
+    "reason": "New round 3 target research (2026-11-30): pathways read from the cited use table or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "ca-sf-dc-moratorium",
+    "previous": null,
+    "accepted": "6baa3fec459e46288749e3141e1d75360ee77127e6e1eeb14d6174e115b24d31",
+    "reason": "New round 3 target research (2026-11-30): pathways read from the cited use table or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "ia-warren-hi-data-center-cup",
+    "previous": null,
+    "accepted": "c13c43dd5ae967462fb9f987bf0642161776dd5b3de83ec302e14e77c1d4c88e",
+    "reason": "New round 3 target research (2026-11-30): pathways read from the cited use table or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "mn-minneapolis-dc-moratorium",
+    "previous": null,
+    "accepted": "79f7248ad880971055642f5c98ed55ee14575dee54b2ec186bcc9b46b5092513",
+    "reason": "New round 3 target research (2026-11-30): pathways read from the cited use table or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "nc-durham-county-dc-moratorium",
+    "previous": null,
+    "accepted": "a8d1051619e1015c43ed855e2b6927172d33e3862e814bc766e29258d7648e95",
+    "reason": "New round 3 target research (2026-11-30): pathways read from the cited use table or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "nm-los-lunas-dc-use-table",
+    "previous": null,
+    "accepted": "6171c3c158663a36d1e8a152d6ca1d7382a319dde536a86da5e1ef52dcb852c5",
+    "reason": "New round 3 target research (2026-11-30): pathways read from the cited use table or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "tx-garland-land-use-matrix-data-center",
+    "previous": null,
+    "accepted": "8f192777d423ae5a0b81728c59d201d9202afffbc863c0fa172579278eb34aeb",
+    "reason": "New round 3 target research (2026-11-30): pathways read from the cited use table or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "tx-plano-dc-use-table",
+    "previous": null,
+    "accepted": "5dfbc93bfc0e8a0eaaed709c1ee344b70620e775cd8f5cc07fa6d09e7745a11a",
+    "reason": "New round 3 target research (2026-11-30): pathways read from the cited use table or moratorium; first review",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "ca-sf-county-layer-dc-moratorium",
+    "previous": "6baa3fec459e46288749e3141e1d75360ee77127e6e1eeb14d6174e115b24d31",
+    "accepted": "4184f5e89a9a7f9d813eeda409949ca947e8333b149e58017f410ccab17bd953",
+    "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "ca-sf-dc-moratorium",
+    "previous": "6baa3fec459e46288749e3141e1d75360ee77127e6e1eeb14d6174e115b24d31",
+    "accepted": "4184f5e89a9a7f9d813eeda409949ca947e8333b149e58017f410ccab17bd953",
+    "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "ia-warren-hi-data-center-cup",
+    "previous": "c13c43dd5ae967462fb9f987bf0642161776dd5b3de83ec302e14e77c1d4c88e",
+    "accepted": "97813e43fb6d287795d953a4b779c7c5e29dcc3731eb141a26081a2f5b5dacd3",
+    "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "mn-minneapolis-dc-moratorium",
+    "previous": "79f7248ad880971055642f5c98ed55ee14575dee54b2ec186bcc9b46b5092513",
+    "accepted": "9d085c3101a761c100ec79160d61cd93cb6b495171fcb58ad85071bae1184ccc",
+    "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "nc-durham-county-dc-moratorium",
+    "previous": "a8d1051619e1015c43ed855e2b6927172d33e3862e814bc766e29258d7648e95",
+    "accepted": "a8d1051619e1015c43ed855e2b6927172d33e3862e814bc766e29258d7648e95",
+    "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "nm-los-lunas-dc-use-table",
+    "previous": "6171c3c158663a36d1e8a152d6ca1d7382a319dde536a86da5e1ef52dcb852c5",
+    "accepted": "b6e76d0396f5326f68d8ec095ef68c4e79039c4f2baf7a8d6de24b38130bafd1",
+    "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "tx-garland-land-use-matrix-data-center",
+    "previous": "8f192777d423ae5a0b81728c59d201d9202afffbc863c0fa172579278eb34aeb",
+    "accepted": "28f3f9552b5cd733628bc5aa334b2f29590bcf1582e186f9cc07519c4464e5b1",
+    "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
+    "date": "2026-12-01"
+  },
+  {
+    "rule_id": "tx-plano-dc-use-table",
+    "previous": "5dfbc93bfc0e8a0eaaed709c1ee344b70620e775cd8f5cc07fa6d09e7745a11a",
+    "accepted": "0477809ae40121016c3bcef6b0cb753bf34c2029a2cc5b23d640358aabc52699",
+    "reason": "Round 3 target research (2026-11-30): triggers limited to stated size or load thresholds",
+    "date": "2026-12-01"
   }
 ]

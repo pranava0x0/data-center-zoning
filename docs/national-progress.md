@@ -7,8 +7,8 @@ State order follows operating, under-construction and planned listings in the [d
 | State or territory | Listed sites | Leading county (markers) | Leading city or town (markers) | Rules | History rows | Federal subset |
 |---|---:|---|---|---:|---:|---:|
 | [Virginia](../viewer/index.html#view=permits&state=VA) | 591 | Loudoun County (228) | Manassas city (4) | 45 | 3544 | 632 |
-| [Texas](../viewer/index.html#view=permits&state=TX) | 561 | Bexar County (58) | San Antonio city (46) | 15 | 962 | 214 |
-| [California](../viewer/index.html#view=permits&state=CA) | 343 | Santa Clara County (74) | Santa Clara city (53) | 11 | 547 | 113 |
+| [Texas](../viewer/index.html#view=permits&state=TX) | 561 | Bexar County (58) | San Antonio city (46) | 18 | 962 | 214 |
+| [California](../viewer/index.html#view=permits&state=CA) | 343 | Santa Clara County (74) | Santa Clara city (53) | 16 | 547 | 113 |
 | [Ohio](../viewer/index.html#view=permits&state=OH) | 238 | Franklin County (32) | New Albany city (38) | 15 | 273 | 122 |
 | [Georgia](../viewer/index.html#view=permits&state=GA) | 232 | Douglas County (22) | Alpharetta city (9) | 15 | 364 | 228 |
 | [Arizona](../viewer/index.html#view=permits&state=AZ) | 176 | Maricopa County (69) | Mesa city (17) | 13 | 509 | 90 |
@@ -20,15 +20,15 @@ State order follows operating, under-construction and planned listings in the [d
 | [Indiana](../viewer/index.html#view=permits&state=IN) | 106 | St. Joseph County (10) | Columbus city (2), West Lafayette city (2) | 12 | 480 | 14 |
 | [New Jersey](../viewer/index.html#view=permits&state=NJ) | 103 | Hudson County (14) | Secaucus town (11) | 2 | 47 | 10 |
 | [Oregon](../viewer/index.html#view=permits&state=OR) | 101 | Morrow County (38) | Hillsboro city (33) | 6 | 260 | 48 |
-| [North Carolina](../viewer/index.html#view=permits&state=NC) | 99 | Durham County (5), Mecklenburg County (5) | Charlotte city (5), Durham city (5) | 12 | 148 | 19 |
-| [Minnesota](../viewer/index.html#view=permits&state=MN) | 89 | Hennepin County (6) | Chaska city (4), Minneapolis city (4) | 5 | 51 | 13 |
+| [North Carolina](../viewer/index.html#view=permits&state=NC) | 99 | Durham County (5), Mecklenburg County (5) | Charlotte city (5), Durham city (5) | 13 | 148 | 19 |
+| [Minnesota](../viewer/index.html#view=permits&state=MN) | 89 | Hennepin County (6) | Chaska city (4), Minneapolis city (4) | 6 | 51 | 13 |
 | [Missouri](../viewer/index.html#view=permits&state=MO) | 88 | Clay County (7) | Kansas City city (15) | 1 | 21 | 15 |
 | [Colorado](../viewer/index.html#view=permits&state=CO) | 87 | Arapahoe County (11) | Centennial city (7) | 2 | 76 | 11 |
 | [Michigan](../viewer/index.html#view=permits&state=MI) | 75 | Wayne County (4) | Detroit city (2) | 6 | 24 | 5 |
 | [Tennessee](../viewer/index.html#view=permits&state=TN) | 74 | Williamson County (6) | Brentwood city (3), Franklin city (3), Gallatin city (3) | 5 | 57 | 7 |
 | [Nevada](../viewer/index.html#view=permits&state=NV) | 73 | Clark County (23) | Henderson city (2), Las Vegas city (2), North Las Vegas city (2) | 4 | 108 | 59 |
 | [Utah](../viewer/index.html#view=permits&state=UT) | 69 | Salt Lake County (13) | Bluffdale city (5), Eagle Mountain city (5) | 4 | 108 | 46 |
-| [Iowa](../viewer/index.html#view=permits&state=IA) | 67 | Polk County (24) | West Des Moines city (25) | 4 | 4701 | 62 |
+| [Iowa](../viewer/index.html#view=permits&state=IA) | 67 | Polk County (24) | West Des Moines city (25) | 7 | 4701 | 62 |
 | [Maryland](../viewer/index.html#view=permits&state=MD) | 62 | Baltimore city (6) | Baltimore city (6) | 2 | 65 | 14 |
 | [Oklahoma](../viewer/index.html#view=permits&state=OK) | 60 | Tulsa County (8) | Tulsa city (7) | 7 | 54 | 16 |
 | [Massachusetts](../viewer/index.html#view=permits&state=MA) | 56 | Middlesex County (2) | Lowell city (1), Somerville city (1) | 1 | 160 | 2 |
@@ -43,7 +43,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [Alabama](../viewer/index.html#view=permits&state=AL) | 31 | Madison County (7) | Huntsville city (7) | 1 | 50 | 10 |
 | [Connecticut](../viewer/index.html#view=permits&state=CT) | 31 | Western Connecticut Planning Region (2) | Norwalk city (1), Stamford city (1) | 1 | 8 | 0 |
 | [Louisiana](../viewer/index.html#view=permits&state=LA) | 28 | East Baton Rouge Parish (3) | Baton Rouge city (3) | 8 | 33 | 7 |
-| [New Mexico](../viewer/index.html#view=permits&state=NM) | 28 | Bernalillo County (9) | Albuquerque city (7) | 6 | 40 | 14 |
+| [New Mexico](../viewer/index.html#view=permits&state=NM) | 28 | Bernalillo County (9) | Albuquerque city (7) | 9 | 40 | 14 |
 | [West Virginia](../viewer/index.html#view=permits&state=WV) | 27 | Kanawha County (1), Morgan County (1) | Bath (Berkeley Springs) town (1), South Charleston city (1) | 5 | 13 | 0 |
 | [New Hampshire](../viewer/index.html#view=permits&state=NH) | 24 | Rockingham County (2) | Portsmouth city (1) | 4 | 5 | 0 |
 | [Hawaii](../viewer/index.html#view=permits&state=HI) | 23 | — | — | 1 | 9 | 0 |

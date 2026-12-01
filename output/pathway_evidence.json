@@ -725,17 +725,163 @@
           "qualifier": "I-2 permits any use permitted in I-1"
         }
       ]
+    },
+    "tx-garland-land-use-matrix-data-center": {
+      "source_url": "https://ecode360.com/GA6318/laws/LF2440024.pdf",
+      "source_sha256": "b4bc0914b6a4b30e23e4eb02026aab2076fa14a930f349666d8adfe6d6d3e3c5",
+      "locator": "GDC Ch. 2 Attachment 1 Land Use Matrix (as reproduced in Ord. 7595, Exhibit B, p. 31 of PDF)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "HC Heavy Commercial",
+          "qualifier": "allowed by right (P) in Land Use Matrix"
+        },
+        {
+          "path": "permitted use",
+          "district_or_area": "IN Industrial",
+          "qualifier": "allowed by right (P) in Land Use Matrix"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "AG, SF-E, SF-10, SF-7, SF-5, SFA, 2F, MF, NO, NS, CR, LC, UR",
+          "qualifier": "blank cell in Land Use Matrix means prohibited in the district"
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "CO Commercial Office",
+          "qualifier": "allowed only upon approval of a Specific Use Provision (SUP)"
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "UB Urban Business",
+          "qualifier": "allowed only upon approval of a Specific Use Provision (SUP)"
+        }
+      ]
+    },
+    "ia-warren-hi-data-center-cup": {
+      "source_url": "https://www.warrencountyia.gov/wp-content/uploads/2026/01/2026-all-ordinance.pdf",
+      "source_sha256": "ad5c2fa183cc61f7e52d2058f6df0202843fe02cb807eabb324752453f0a0be8",
+      "locator": "Ch. 41 s.41.11 Table of Uses (p. 41-36) and legend; Ch. 42 Data Centers (pp. 42-71 to 42-73); Ch. 40 s.40.05 definition 37",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "HI Heavy Industrial",
+          "qualifier": "conditional use with supplemental standards (C*) granted by the Board of Adjustment; Ch. 42 standards apply"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "AG, RR, PR, VR, PCD, C, LI, FPC",
+          "qualifier": "blank cell in Table of Uses means not permitted"
+        }
+      ]
+    },
+    "ca-sf-dc-moratorium": {
+      "source_url": "https://files.sfplanning.org/documents/publications/45-Day%20Data%20Center%20Moratorium%20Report%20Initial%20Assessment%20of%20Land%20Use%20and%20Environmental%20Issues.pdf",
+      "source_sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+      "locator": "Planning Department 45-Day Data Center Moratorium Report (Nov. 10, 2026) p.7; Ord. No. 215-26, Board File 261021",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "No approvals or authorizations for data centers as defined in the ordinance for 45 days (Gov. Code 65858); extension ordinance BF 261175 proposed."
+        }
+      ]
+    },
+    "nc-durham-county-dc-moratorium": {
+      "source_url": "https://dconc.gov/DurhamCo-News/From-the-Desk-to-the-County-Manager-August-28-2026.htm",
+      "source_sha256": "d05a419ee879b44dffcdbf3614043b660246cb7ceffcaad287d0f1ec23a51863",
+      "locator": "BOCC meeting Aug. 24, 2026, as reported in County Manager newsletter Aug. 28, 2026",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Unincorporated Durham County (county jurisdiction)",
+          "qualifier": "Nine months from approval (reported to run to May 2027); new or expanded data centers beyond 100,000 total sq ft barred; smaller enterprise or edge facilities exempt.",
+          "trigger": "New or expanded data center over 100,000 sq ft total"
+        }
+      ]
+    },
+    "nm-los-lunas-dc-use-table": {
+      "source_url": "https://www.loslunasnm.gov/DocumentCenter/View/15178/Ordinance-481_Zoning-Code-Update-PDF",
+      "source_sha256": "8f2fd5327ea84efa623cd822ea030f84ed9c891142e9072c1d41f422fdc3899b",
+      "locator": "Table 17.08.020(1) use 14.100, PDF p.55; Sec. 17.10.050(F)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "M-1 and M-2",
+          "qualifier": "P = Permissive; column assignment inferred from 17.10.050(F), which names M-1, M-2 and C-2; subject to 200 ft residential separation."
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "All other districts in the use table (A-R, R-R, R-1, R-M, R-2, R-3, R-4, C-1, SU, TOD-MU, TOD-R)",
+          "qualifier": "Legend: blank = Prohibited."
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "C-2",
+          "qualifier": "D = Designated: Designated Use Permit from Village Council on Planning and Zoning Commission recommendation; primary building limited to 30,000 sq ft."
+        }
+      ]
+    },
+    "mn-minneapolis-dc-moratorium": {
+      "source_url": "https://www.minneapolismn.gov/business-services/planning-zoning/amendments/proposed-adopted/data-centers/",
+      "source_sha256": "e9a3cd1f7396cf0660f0e20d9dc153a3157a82baaa9c4159629ce425944af2ce",
+      "locator": "City project page 'Data centers' (updated Nov. 23, 2026); interim ordinance in Title 21 (Code ch. 597 per search results, text not read)",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide (reported exemption for downtown data centers under 350,000 sq ft not verified on a city page)",
+          "qualifier": "Expired as of the city's Nov. 23, 2026 page; no permanent data center rule is in effect."
+        }
+      ]
+    },
+    "tx-plano-dc-use-table": {
+      "source_url": "https://content.civicplus.com/api/assets/tx-plano/fc707d33-03b6-4993-9a8a-9244962a2c91?cache=1800",
+      "source_sha256": "414a85de992b723ffb23fd1112eee9bc73f8aa8eba94cf3f6545bc2a8e6e142e",
+      "locator": "Zoning Ordinance (Sept. 1, 2025) Sec. 14.200 Nonresidential Districts Use Table, PDF p.245; Sec. 14.100, PDF p.237; Sec. 6.100",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "O-2, LC, CE, RE, RT, LI-1, LI-2",
+          "qualifier": "P = use permitted in district indicated. Column positions read from the PDF text layer (blank cells collapse), consistent across the table header order."
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "Residential districts (Sec. 14.100) and O-1, R, UMU, BG, NBD",
+          "qualifier": "Blank = use is prohibited in district indicated."
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "CC, CB-1, RC",
+          "qualifier": "S = may be approved upon specific use permit; City Council after public hearing and Planning & Zoning Commission recommendation (Sec. 6.100)."
+        }
+      ]
+    },
+    "ca-sf-county-layer-dc-moratorium": {
+      "source_url": "https://files.sfplanning.org/documents/publications/45-Day%20Data%20Center%20Moratorium%20Report%20Initial%20Assessment%20of%20Land%20Use%20and%20Environmental%20Issues.pdf",
+      "source_sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+      "locator": "Planning Department 45-Day Data Center Moratorium Report (Nov. 10, 2026) p.7; Ord. No. 215-26, Board File 261021",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "No approvals or authorizations for data centers as defined in the ordinance for 45 days (Gov. Code 65858); extension ordinance BF 261175 proposed."
+        }
+      ]
     }
   },
   "held_rule_ids": [
+    "md-baltimore-city-county-layer-data-center-moratorium",
+    "md-baltimore-city-data-center-moratorium",
     "mo-kansas-city-dc-use-tables",
+    "ut-bluffdale-dc-use-table",
     "va-brunswick-b1",
     "va-fred-campus",
     "va-lees-pec-spex",
     "va-lou-legacy-use",
     "va-lou-spex",
     "va-pwc-dc-overlay-retained-byright",
-    "va-pwc-dc-sup-outside-overlay"
+    "va-pwc-dc-sup-outside-overlay",
+    "wy-cheyenne-udc-data-center-table"
   ],
-  "held_entries": 13
+  "held_entries": 26
 }

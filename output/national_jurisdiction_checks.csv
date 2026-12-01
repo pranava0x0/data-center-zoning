@@ -274,8 +274,8 @@ CA,counties,06065,Riverside County,Census government unit,https://www.co.riversi
 CA,counties,06067,Sacramento County,Census government unit,https://www.saccounty.gov/,No mention on pages read,2,0,0
 CA,counties,06069,San Benito County,Census government unit,https://www.san-benito.ca.us,Website unavailable,0,0,0
 CA,counties,06071,San Bernardino County,Census government unit,https://www.sbcounty.gov,No mention on pages read,1,0,0
-CA,counties,06073,San Diego County,Census government unit,https://www.sdcounty.ca.gov,No mention on pages read,1,0,0
-CA,counties,06075,San Francisco County,,,No municipal source joined,0,0,0
+CA,counties,06073,San Diego County,Census government unit,https://www.sdcounty.ca.gov,Cited ordinance or permit rule,1,0,1
+CA,counties,06075,San Francisco County,,,Cited ordinance or permit rule,0,0,1
 CA,counties,06077,San Joaquin County,Census government unit,https://www.sjgov.org,Possible mention on pages read,2,1,0
 CA,counties,06079,San Luis Obispo County,Census government unit,https://www.co.slo.ca.us,Website unavailable,0,0,0
 CA,counties,06081,San Mateo County,Census government unit,https://www.smcgov.org,No mention on pages read,3,0,0
@@ -932,7 +932,7 @@ IA,counties,19173,Taylor County,,,No municipal source joined,0,0,0
 IA,counties,19175,Union County,Census government unit,https://www.unioncountyiowa.org,Website unavailable,0,0,0
 IA,counties,19177,Van Buren County,,,No municipal source joined,0,0,0
 IA,counties,19179,Wapello County,Census government unit,https://www.wapellocounty.org,No mention on pages read,2,0,0
-IA,counties,19181,Warren County,Census government unit,https://www.co.warren.ia.us/,Website unavailable,0,0,0
+IA,counties,19181,Warren County,Census government unit,https://www.co.warren.ia.us/,Cited ordinance or permit rule,0,0,3
 IA,counties,19183,Washington County,Census government unit,https://co.washington.ia.us,Website unavailable,0,0,0
 IA,counties,19185,Wayne County,,,No municipal source joined,0,0,0
 IA,counties,19187,Webster County,Census government unit,https://www.webstercountyia.org,Website unavailable,0,0,0
@@ -1974,7 +1974,7 @@ NC,counties,37055,Dare County,Census government unit,https://www.darenc.com,Webs
 NC,counties,37057,Davidson County,Census government unit,https://www.co.davidson.nc.us/,No mention on pages read,1,0,0
 NC,counties,37059,Davie County,Census government unit,https://www.co.davie.nc.us/,Website unavailable,0,0,0
 NC,counties,37061,Duplin County,Census government unit,https://www.duplincountync.com,Website unavailable,0,0,0
-NC,counties,37063,Durham County,Census government unit,https://www.co.durham.nc.us/,Website unavailable,0,0,0
+NC,counties,37063,Durham County,Census government unit,https://www.co.durham.nc.us/,Cited ordinance or permit rule,0,0,1
 NC,counties,37065,Edgecombe County,Census government unit,https://www.edgecombecountync.gov/,Possible mention on pages read,3,3,0
 NC,counties,37067,Forsyth County,Census government unit,https://www.forgen.cc,Website unavailable,0,0,0
 NC,counties,37069,Franklin County,Census government unit,https://www.franklincountync.us,Website unavailable,0,0,0
@@ -6587,7 +6587,7 @@ CA,place,0666000,San Diego city,Census government unit,https://www.sandiego.gov/
 CA,statistical place,0666004,San Diego Country Estates CDP,,,Statistical geography; no government assumed,0,0,0
 CA,place,0666070,San Dimas city,Census government unit,https://cityofsandimas.com,Website unavailable,0,0,0
 CA,place,0666140,San Fernando city,Census government unit,https://www.ci.san-fernando.ca.us/,Website unavailable,0,0,0
-CA,place,0667000,San Francisco city,Census government unit,https://www.sfgov.org,No mention on pages read,1,0,0
+CA,place,0667000,San Francisco city,Census government unit,https://www.sfgov.org,Cited ordinance or permit rule,1,0,3
 CA,place,0667042,San Gabriel city,Census government unit,https://www.sangabrielcity.com/,No mention on pages read,2,0,0
 CA,place,0667056,Sanger city,Census government unit,https://www.ci.sanger.ca.us,No mention on pages read,3,0,0
 CA,statistical place,0667070,San Geronimo CDP,,,Statistical geography; no government assumed,0,0,0
@@ -17225,7 +17225,7 @@ MN,place,2742254,Millerville city,,,No municipal source joined,0,0,0
 MN,place,2742290,Millville city,,,No municipal source joined,0,0,0
 MN,place,2742362,Milroy city,UScityURL exact GEOID,https://milroymn.govoffice2.com/,No mention on pages read,1,0,0
 MN,place,2742398,Miltona city,Census government unit,https://miltona.org,No mention on pages read,1,0,0
-MN,place,2743000,Minneapolis city,Census government unit,https://www.ci.minneapolis.mn.us,No mention on pages read,3,0,0
+MN,place,2743000,Minneapolis city,Census government unit,https://www.ci.minneapolis.mn.us,Cited ordinance or permit rule,3,0,1
 MN,place,2743036,Minneiska city,Census government unit,https://www.minneiskamn.com/,Website unavailable,0,0,0
 MN,place,2743126,Minneota city,Census government unit,https://www.minneota.com,No mention on pages read,1,0,0
 MN,place,2743144,Minnesota City city,,,No municipal source joined,0,0,0
@@ -21374,7 +21374,7 @@ NM,statistical place,3542320,Los Alamos CDP,,,Statistical geography; no governme
 NM,statistical place,3542600,Los Cerrillos CDP,,,Statistical geography; no government assumed,0,0,0
 NM,statistical place,3542740,Los Chaves CDP,,,Statistical geography; no government assumed,0,0,0
 NM,statistical place,3543300,Los Luceros CDP,,,Statistical geography; no government assumed,0,0,0
-NM,place,3543370,Los Lunas village,Census government unit,https://www.loslunasnm.gov/,No mention on pages read,1,0,0
+NM,place,3543370,Los Lunas village,Census government unit,https://www.loslunasnm.gov/,Cited ordinance or permit rule,1,0,3
 NM,statistical place,3543510,Los Ojos CDP,,,Statistical geography; no government assumed,0,0,0
 NM,place,3543930,Los Ranchos de Albuquerque village,Census government unit,https://www.losranchosnm.gov,No mention on pages read,1,0,0
 NM,place,3544420,Loving village,,,No municipal source joined,0,0,0
@@ -30746,7 +30746,7 @@ TX,statistical place,4828176,Garden City CDP,,,Statistical geography; no governm
 TX,statistical place,4828200,Gardendale CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4828248,Garden Ridge city,Census government unit,https://www.ci.garden-ridge.tx.us,No mention on pages read,2,0,0
 TX,statistical place,4828320,Garfield CDP,,,Statistical geography; no government assumed,0,0,0
-TX,place,4829000,Garland city,Census government unit,https://www.garlandtx.gov,No mention on pages read,1,0,0
+TX,place,4829000,Garland city,Census government unit,https://www.garlandtx.gov,Cited ordinance or permit rule,1,0,1
 TX,statistical place,4829012,Garner CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4829036,Garrett town,Census government unit,https://www.cityofgarrett.com,Website unavailable,0,0,0
 TX,place,4829060,Garrison city,UScityURL exact GEOID,https://garrisontx.us/home,Website unavailable,0,0,0
@@ -31455,7 +31455,7 @@ TX,place,4857908,Pittsburg city,Census government unit,https://www.pittsburgtexa
 TX,statistical place,4857932,Placedo CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4857968,Plains town,UScityURL exact GEOID,https://crossplains.org/,Website unavailable,0,0,0
 TX,place,4857980,Plainview city,Census government unit,https://www.ci.plainview.tx.us,Website unavailable,0,0,0
-TX,place,4858016,Plano city,Census government unit,https://www.plano.gov,No mention on pages read,1,0,0
+TX,place,4858016,Plano city,Census government unit,https://www.plano.gov,Cited ordinance or permit rule,1,0,2
 TX,place,4858040,Plantersville city,UScityURL exact GEOID,https://cityofplantersville.net/,No mention on pages read,2,0,0
 TX,place,4858088,Pleak village,Census government unit,https://www.villageofpleak.com,No mention on pages read,3,0,0
 TX,statistical place,4858232,Pleasant Hill CDP,,,Statistical geography; no government assumed,0,0,0

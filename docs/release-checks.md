@@ -4,8 +4,8 @@
 
 | What the atlas counts | Records |
 |---|---:|
-| Published rules and official permitting requirements | 333 |
-| Ordinance candidates withheld from default results | 21 |
+| Published rules and official permitting requirements | 349 |
+| Ordinance candidates withheld from default results | 25 |
 | Dated or explicitly undated project history records | 14,479 |
 | Distinct permit keys | 5,654 (245 active, 1,895 historical, 3,514 current status unconfirmed) |
 | Federal records already included in history | 2,034 |
@@ -22,14 +22,14 @@ The [COMPASS cross-check](../output/compass_crosscheck.json) reconciles 34,466 f
 
 **Geographic limits.** The first pass reconciled 72,418 geographic entries and 91,811 government units across 50 states, DC and the five inhabited territories. Some are overlapping geographies, statistical places or special districts. 102 leading county, city or township entries have no matched action in our reviewed local registers. [State-by-state counts](national-progress.md) distinguish local provisions, statewide requirements and federal records.
 
-**Browser results.** 5,700 passing assertions. Cold-open measurements are from local Chrome on the test machine, not cellular or production-network benchmarks. The single-file download was 2.81 MB. Tests also opened an isolated copy without its neighboring files.
+**Browser results.** 5,700 passing assertions. Cold-open measurements are from local Chrome on the test machine, not cellular or production-network benchmarks. The single-file download was 2.82 MB. Tests also opened an isolated copy without its neighboring files.
 
 | Viewport | Cold open | Filter change | Local history |
 |---|---:|---:|---:|
-| desktop | 166 ms | 12 ms | 224 ms |
-| tablet | 104 ms | 3 ms | 203 ms |
-| phone | 104 ms | 38 ms | 284 ms |
-| small-phone | 173 ms | 3 ms | 381 ms |
+| desktop | 194 ms | 7 ms | 224 ms |
+| tablet | 104 ms | 3 ms | 211 ms |
+| phone | 103 ms | 4 ms | 208 ms |
+| small-phone | 93 ms | 3 ms | 203 ms |
 
 | Task | Maximum actions / swipes / navigations across measured viewports |
 |---|---:|

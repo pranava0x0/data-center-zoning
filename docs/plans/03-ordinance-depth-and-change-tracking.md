@@ -73,7 +73,7 @@ Built; method in [ordinance-depth.md](../ordinance-depth.md).
 | Plan item | Status |
 |---|---|
 | Hotspot target list | Done: 272 targets frozen with cutoff 2026-11-29 |
-| Pathway table per target | In progress: 20 of 272 have a table; 51 of 272 have a table or a recorded reason none applies; 48 blocked by code publishers; 150 not yet reviewed |
+| Pathway table per target | In progress: 28 of 272 have a table; 72 of 272 have a table or a recorded reason none applies; 62 blocked by code publishers or robots.txt; 110 not yet reviewed |
 | `silent` value and `trigger` column | Done, with logged review of every pathway change |
 | Dated editions with explicit `unknown` | Done for every rule; supersedes links remain rare (0) |
 | Moratorium register | Done: 24 measures, 31 actions, 20 matched to archived text, 10 with verified start and end |

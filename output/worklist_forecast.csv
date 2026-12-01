@@ -381,9 +381,11 @@ forecast,2,TX,4876864,Weatherford city,place,screened: candidate only,review can
 forecast,2,TX,4877620,Westlake town,place,screened: candidate only,review candidate passage,https://www.westlake-tx.org/,https://www.westlake-tx.org/ | https://www.westlake-tx.org/m/newsflash/home/detail/822 | https://www.westlake-tx.org/m/newsflash/home/detail/821,1
 forecast,2,TX,4815976,College Station city,place,matched source,audit remaining topics and monitor changes,https://cstx.gov,https://blog.cstx.gov/2026/10/22/live-from-city-hall-thursdays-city-council-meeting-oct-22/amp/,3
 forecast,2,TX,4822612,Edgewood town,place,matched source,audit remaining topics and monitor changes,https://edgewoodtexas.org/,https://edgewoodtexas.org/government/ordinances/ | https://edgewoodtexas.org/wp-content/uploads/2026/06/Ordinance-060826-2-Zoning-Regulations-regarding-Data-Centers.pdf,3
+forecast,2,TX,4829000,Garland city,place,matched source,audit remaining topics and monitor changes,https://garlandtx.gov/,https://ecode360.com/GA6318/laws/LF2440024.pdf,3
 forecast,2,TX,4842508,Lewisville city,place,matched source,audit remaining topics and monitor changes,https://cityoflewisvilletx.gov,https://cityoflewisville.legistar.com/View.ashx?M=F&ID=15521612&GUID=84DADB7F-9895-4C27-9065-FE4D9F3422DD,3
 forecast,2,TX,4845384,McAllen city,place,matched source,audit remaining topics and monitor changes,https://www.mcallen.net/,https://www.mcallen.net/docs/default-source/planning-files/udc_adopted-02-09-2026.pdf,3
 forecast,2,TX,4852356,North Richland Hills city,place,matched source,audit remaining topics and monitor changes,,https://nrhtx.legistar.com/View.ashx?M=F&ID=15705650&GUID=59EE1769-D60A-4F18-BB55-43249655A2B7,3
+forecast,2,TX,4858016,Plano city,place,matched source,audit remaining topics and monitor changes,https://plano.gov/,https://content.civicplus.com/api/assets/tx-plano/fc707d33-03b6-4993-9a8a-9244962a2c91?cache=1800,3
 forecast,2,TX,4861196,Red Oak city,place,matched source,audit remaining topics and monitor changes,https://www.redoaktx.org/,https://ecode360.com/RE6455/laws/LF2738431.pdf,3
 forecast,2,TX,4865600,San Marcos city,place,matched source,audit remaining topics and monitor changes,https://sanmarcostx.gov,https://www.sanmarcostx.gov/4772/June-16-2026-City-Council-Recap,3
 forecast,2,TX,4871756,Talty town,place,matched source,audit remaining topics and monitor changes,,https://www.taltytexas.com/page/article/76,3
@@ -786,7 +788,6 @@ forecast,2,TX,48167,Galveston County,counties,retrieval failed,locate a readable
 forecast,2,TX,4828068,Galveston city,place,screened: limited discovery,inspect full local code or request records,https://galvestontx.gov/,,4
 forecast,2,TX,4828080,Ganado city,place,screened: limited discovery,inspect full local code or request records,https://cityofganado.com/,,4
 forecast,2,TX,4828248,Garden Ridge city,place,screened: limited discovery,inspect full local code or request records,https://www.ci.garden-ridge.tx.us/,,4
-forecast,2,TX,4829000,Garland city,place,screened: limited discovery,inspect full local code or request records,https://garlandtx.gov/,,4
 forecast,2,TX,4829036,Garrett town,place,screened: limited discovery,inspect full local code or request records,https://cityofgarrett.com/,,4
 forecast,2,TX,4829060,Garrison city,place,retrieval failed,locate a readable government source,https://garrisontx.us/home,,4
 forecast,2,TX,48169,Garza County,counties,screened: limited discovery,inspect full local code or request records,https://garzacounty.gov/,,4
@@ -1246,7 +1247,6 @@ forecast,2,TX,4857800,Piney Point Village city,place,screened: limited discovery
 forecast,2,TX,4857908,Pittsburg city,place,screened: limited discovery,inspect full local code or request records,https://pittsburgtx.gov/,,4
 forecast,2,TX,4857968,Plains town,place,retrieval failed,locate a readable government source,https://crossplains.org/,,4
 forecast,2,TX,4857980,Plainview city,place,screened: limited discovery,inspect full local code or request records,https://www.plainviewtx.org/,,4
-forecast,2,TX,4858016,Plano city,place,screened: limited discovery,inspect full local code or request records,https://plano.gov/,,4
 forecast,2,TX,4858040,Plantersville city,place,screened: limited discovery,inspect full local code or request records,https://cityofplantersville.net/,,4
 forecast,2,TX,4858088,Pleak village,place,screened: limited discovery,inspect full local code or request records,https://villageofpleak.com/,,4
 forecast,2,TX,4858400,Pleasant Valley town,place,retrieval failed,locate a readable government source,https://pleasantvalleytexas.com/,,4
@@ -7165,6 +7165,7 @@ forecast,9,LA,2282565,Wisner town,place,no local website identified,find or conf
 forecast,10,NM,35007,Colfax County,counties,screened: candidate only,review candidate passage,https://www.co.colfax.nm.us,https://www.co.colfax.nm.us/government/ordinances_new.php,1
 forecast,10,NM,35023,Hidalgo County,counties,screened: candidate only,review candidate passage,http://www.hidalgocounty.org,https://hidalgocounty.org/,1
 forecast,10,NM,3542180,Lordsburg city,place,screened: candidate only,review candidate passage,https://cityoflordsburg.com/,https://cityoflordsburg.com/ | https://cityoflordsburg.com/departments/public-safety/code-enforcement/,1
+forecast,10,NM,3543370,Los Lunas village,place,matched source,audit remaining topics and monitor changes,https://loslunasnm.gov/,https://www.loslunasnm.gov/DocumentCenter/View/15178/Ordinance-481_Zoning-Code-Update-PDF,3
 forecast,10,NM,35,New Mexico,state,matched source,audit remaining topics and monitor changes,,https://www.env.nm.gov/air-quality/permitting-section-home-page/,3
 forecast,10,NM,35049,Santa Fe County,counties,matched source,audit remaining topics and monitor changes,https://santafecountynm.gov,https://www.santafecountynm.gov/uploads/documents/Ordinance_2026-06.pdf | https://www.santafecountynm.gov/documents/ordinances/Ordinance_2026-06.pdf,3
 forecast,10,NM,3501780,Alamogordo city,place,screened: limited discovery,locate a readable government source,https://alamogordo.gov/,,4
@@ -7228,7 +7229,6 @@ forecast,10,NM,3539940,Las Vegas city,place,screened: limited discovery,inspect 
 forecast,10,NM,35025,Lea County,counties,screened: limited discovery,inspect full local code or request records,https://leacountyfair.gov/,,4
 forecast,10,NM,35027,Lincoln County,counties,screened: limited discovery,inspect full local code or request records,https://lincolncountynm.gov/,,4
 forecast,10,NM,35028,Los Alamos County,counties,retrieval failed,locate a readable government source,https://losalamosnm.gov/,,4
-forecast,10,NM,3543370,Los Lunas village,place,screened: limited discovery,inspect full local code or request records,https://loslunasnm.gov/,,4
 forecast,10,NM,3543930,Los Ranchos de Albuquerque village,place,screened: limited discovery,inspect full local code or request records,https://losranchosnm.gov/,,4
 forecast,10,NM,3544490,Lovington city,place,screened: limited discovery,inspect full local code or request records,https://www.lovington.org/,,4
 forecast,10,NM,35029,Luna County,counties,screened: limited discovery,inspect full local code or request records,https://www.lunacountynm.us,,4

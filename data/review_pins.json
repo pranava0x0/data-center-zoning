@@ -1379,5 +1379,69 @@
   "ia-dallas-co-i1-data-center": {
     "sha256": "021b4c5ce24224bd2dddfdd47085a2c4c3a20334026e51b4aaea714d2f684da4",
     "record_sha256": "58e350baa1f60f1ab462f57ce338f7ed9d6f125324bf75bbe1be3649aa6323b5"
+  },
+  "tx-garland-land-use-matrix-data-center": {
+    "sha256": "b4bc0914b6a4b30e23e4eb02026aab2076fa14a930f349666d8adfe6d6d3e3c5",
+    "record_sha256": "d9c522144fb1282a9b7877771b36aa120c32baff16cce2edd831595ad22f8b58"
+  },
+  "ia-warren-hi-data-center-cup": {
+    "sha256": "ad5c2fa183cc61f7e52d2058f6df0202843fe02cb807eabb324752453f0a0be8",
+    "record_sha256": "bb3fd8e6673653fff0e10ce1193c2191db979397fc7252e4089f053df55ea620"
+  },
+  "ia-warren-data-center-setback": {
+    "sha256": "ad5c2fa183cc61f7e52d2058f6df0202843fe02cb807eabb324752453f0a0be8",
+    "record_sha256": "1c4133ef232efe543c4d605e19b16d2fe081619b979d438177db5bc8e018479c"
+  },
+  "ia-warren-data-center-noise": {
+    "sha256": "ad5c2fa183cc61f7e52d2058f6df0202843fe02cb807eabb324752453f0a0be8",
+    "record_sha256": "9d4b687ec7dc5859069ae40446bc06ed1796ca00c5ef7b8865a40b29ec3345c6"
+  },
+  "ca-sandiego-county-data-center-major-use-permit": {
+    "sha256": "3b26bc1bcf0b74cfd2cc885fc7b823e14b0554a4ec8b521db12d0e44b4a8f8b5",
+    "record_sha256": "b6a5075fcfee90c2eeeeba98c25f87cd1514c152d874396383b5abcb588ea35a"
+  },
+  "ca-sf-dc-moratorium": {
+    "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+    "record_sha256": "30811ce9a6548986b6bc821f47f277e22b98b4d4fac9b21434ccdaf58e67f851"
+  },
+  "nc-durham-county-dc-moratorium": {
+    "sha256": "d05a419ee879b44dffcdbf3614043b660246cb7ceffcaad287d0f1ec23a51863",
+    "record_sha256": "bb82f34bacad0864700e5cbc18f297b4af0f189850650f66aa25479ed1f154ef"
+  },
+  "nm-los-lunas-dc-use-table": {
+    "sha256": "8f2fd5327ea84efa623cd822ea030f84ed9c891142e9072c1d41f422fdc3899b",
+    "record_sha256": "7f1df0b11e468a414da05b6f675da886b55b43c6271193a10f5ad455a3263b5f"
+  },
+  "nm-los-lunas-dc-separation": {
+    "sha256": "8f2fd5327ea84efa623cd822ea030f84ed9c891142e9072c1d41f422fdc3899b",
+    "record_sha256": "2335365e0330e4f11f834830a08de85b6b201ba120121d2f79b4b693b8bc89e2"
+  },
+  "nm-los-lunas-dc-definition": {
+    "sha256": "8f2fd5327ea84efa623cd822ea030f84ed9c891142e9072c1d41f422fdc3899b",
+    "record_sha256": "c0704f153747d513f79d6f42d75366daaf52aa9512ac7d9ef0df5be78a78ea8a"
+  },
+  "mn-minneapolis-dc-moratorium": {
+    "sha256": "e9a3cd1f7396cf0660f0e20d9dc153a3157a82baaa9c4159629ce425944af2ce",
+    "record_sha256": "3f1d3bdba9877900e0e9e6be36095c0363b054b1b4b46bf66c90af74bdbca0b4"
+  },
+  "tx-plano-dc-definition": {
+    "sha256": "414a85de992b723ffb23fd1112eee9bc73f8aa8eba94cf3f6545bc2a8e6e142e",
+    "record_sha256": "6f3602f07dd5fdd5b5c798aca656eb9f4a25598bbb924d2c8e346cd1956b0980"
+  },
+  "ca-sf-county-layer-dc-moratorium": {
+    "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+    "record_sha256": "9bcf3bc51204e48d845d7f733b3c07663a45aa422ba49e22e52b4fa8e3ea9b0a"
+  },
+  "tx-plano-dc-use-table": {
+    "sha256": "414a85de992b723ffb23fd1112eee9bc73f8aa8eba94cf3f6545bc2a8e6e142e",
+    "record_sha256": "b7f98b4fc2922e7529c34e7bd2272edb00ec9d2d4d455783e8933073e832b093"
+  },
+  "ca-sf-dc-ise-cu": {
+    "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+    "record_sha256": "63b659969792f6904e1ddf92c747087f29b24f9634d3ea939593ec13abeaa493"
+  },
+  "ca-sf-dc-ise-definition": {
+    "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+    "record_sha256": "4a542f38586b4b06d7eeded6cbd0e16456e7e0cd2cb9d05e4e1c53d60e727cb0"
   }
 }
