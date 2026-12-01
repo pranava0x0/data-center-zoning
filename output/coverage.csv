@@ -16,7 +16,7 @@ AZ,04007,counties,Gila County,33.789618,-110.81187,gilacountyaz.gov,screened: li
 AZ,04009,counties,Graham County,32.931828,-109.87831,,retrieval failed,0,https://www.graham.az.gov/,0,0
 AZ,04011,counties,Greenlee County,33.238872,-109.242323,,screened: limited discovery,0,https://greenlee.az.gov/ova_dep/planning-and-zoning/,0,2
 AZ,04012,counties,La Paz County,33.72761,-114.038806,lapaz.gov,screened: limited discovery,0,https://lapaz.gov/346/Community-Development---GIS,0,3
-AZ,04013,counties,Maricopa County,33.345176,-112.49893,maricopa.gov,screened: limited discovery,0,https://www.maricopa.gov/797/Planning-Development,0,3
+AZ,04013,counties,Maricopa County,33.345176,-112.49893,maricopa.gov,matched source,2,https://www.maricopa.gov/797/Planning-Development,0,3
 AZ,04015,counties,Mohave County,35.717705,-113.749689,mohave.gov,matched source,1,https://mohave.gov/,0,0
 AZ,04017,counties,Navajo County,35.390785,-110.321025,navajocountyaz.gov|navajocountysheriff.gov,retrieval failed,0,https://www.co.navajo.az.us/,0,0
 AZ,04019,counties,Pima County,32.128038,-111.783657,,screened: limited discovery,0,https://www.pima.gov/,0,1
@@ -102,7 +102,7 @@ IN,18149,counties,Starke County,41.284478,-86.644636,,retrieval failed,0,https:/
 IN,18151,counties,Steuben County,41.643467,-85.002405,,screened: limited discovery,0,https://www.co.steuben.in.us/departments/plan_commission/index.php,0,2
 IN,18153,counties,Sullivan County,39.089225,-87.415843,,no local website identified,0,,0,0
 IN,18155,counties,Switzerland County,38.825854,-85.029681,,retrieval failed,0,https://www.switzerlandcounty.com,0,0
-IN,18157,counties,Tippecanoe County,40.389133,-86.893554,,screened: limited discovery,0,https://www.tippecanoe.in.gov,0,1
+IN,18157,counties,Tippecanoe County,40.389133,-86.893554,,matched source,1,https://www.tippecanoe.in.gov,0,1
 IN,18159,counties,Tipton County,40.310229,-86.056207,,retrieval failed,0,https://www.tiptoncounty.in.gov,0,0
 IN,18161,counties,Union County,39.623094,-84.925145,,retrieval failed,0,https://www.unioncountyin.gov,0,0
 IN,18163,counties,Vanderburgh County,38.02007,-87.586166,,screened: limited discovery,0,https://www.evansvillegov.org/,0,1
@@ -1073,7 +1073,7 @@ IN,1813852,place,Cloverdale town,39.521221,-86.798689,,screened: limited discove
 IN,1814050,place,Coatesville town,39.688449,-86.669388,,screened: limited discovery,0,https://conectatuviaje.com/,0,1
 IN,1814284,place,Colfax town,40.194182,-86.666942,,no local website identified,0,,0,0
 IN,1814716,place,Columbia City city,41.163051,-85.478751,,screened: limited discovery,0,https://www.whitleycounty.in.gov/,0,1
-IN,1814734,place,Columbus city,39.207041,-85.921671,,screened: limited discovery,0,https://www.columbus.in.gov/community-development/,0,3
+IN,1814734,place,Columbus city,39.207041,-85.921671,,matched source,2,https://www.columbus.in.gov/community-development/,0,3
 IN,1814932,place,Connersville city,39.658023,-85.141747,connersvillein.gov,screened: limited discovery,0,https://connersvillein.gov/,0,1
 IN,1814986,place,Converse town,40.578913,-85.87537,,retrieval failed,0,https://www.townofconverse.com,0,0
 IN,1815220,place,Corunna town,41.435859,-85.14415,,no local website identified,0,,0,0
@@ -1507,7 +1507,7 @@ IN,1882376,place,West Baden Springs town,38.56942,-86.611762,,no local website i
 IN,1882556,place,West College Corner town,39.569415,-84.818973,,no local website identified,0,,0,0
 IN,1882700,place,Westfield city,40.03601,-86.15221,westfieldin.gov,screened: limited discovery,0,https://westfieldin.gov/m/newsflash/home/detail/134,0,3
 IN,1882790,place,West Harrison town,39.257846,-84.822336,,screened: limited discovery,0,https://townofwestharrison.org/,0,1
-IN,1882862,place,West Lafayette city,40.443707,-86.923616,,retrieval failed,0,https://www.city.west-lafayette.in.us/,0,0
+IN,1882862,place,West Lafayette city,40.443707,-86.923616,,matched source,1,https://www.westlafayette.in.gov/,0,0
 IN,1882934,place,West Lebanon town,40.272365,-87.386167,,screened: limited discovery,0,https://westlebanonindiana.com/ordinances/,0,2
 IN,1883276,place,Westport town,39.177709,-85.573693,townofwestportin.gov,screened: limited discovery,0,https://townofwestportin.gov/cgi-sys/suspendedpage.cgi,0,1
 IN,1883384,place,West Terre Haute town,39.463763,-87.4506,westterrehautein.gov,retrieval failed,0,https://westterrehautein.gov/,0,0
@@ -2218,7 +2218,7 @@ NM,3539380,place,Las Cruces city,32.326444,-106.789695,lascruces.gov,screened: l
 NM,3539940,place,Las Vegas city,35.604818,-105.217023,lasvegasnm.gov,screened: limited discovery,0,https://www.lasvegasnm.gov/general-7-1,0,2
 NM,3542040,place,Logan village,35.355482,-103.45302,,no local website identified,0,,0,0
 NM,3542180,place,Lordsburg city,32.343777,-108.70212,,screened: candidate only,0,https://cityoflordsburg.com/departments/public-safety/code-enforcement/,0,2
-NM,3543370,place,Los Lunas village,34.80087,-106.788691,loslunasnm.gov,screened: limited discovery,0,https://loslunasnm.gov/,0,1
+NM,3543370,place,Los Lunas village,34.80087,-106.788691,loslunasnm.gov,matched source,3,https://loslunasnm.gov/,0,1
 NM,3543930,place,Los Ranchos de Albuquerque village,35.161952,-106.645737,losranchosnm.gov,screened: limited discovery,0,https://www.losranchosnm.gov/,0,1
 NM,3544420,place,Loving village,32.286235,-104.097756,,no local website identified,0,,0,0
 NM,3544490,place,Lovington city,32.944466,-103.349225,,screened: limited discovery,0,https://www.lovington.org/city-forms-and-documents/ordinances/,0,3
@@ -2435,7 +2435,7 @@ OH,3915336,place,Clarksburg village,39.5058,-83.154339,,no local website identif
 OH,3915406,place,Clarksville village,39.401781,-83.988901,,no local website identified,0,,0,0
 OH,3915588,place,Clay Center village,41.573088,-83.364124,,no local website identified,0,,0,0
 OH,3915644,place,Clayton city,39.869541,-84.325438,,screened: limited discovery,0,https://www.clayton.oh.us/Calendar.aspx?EID=1645,0,2
-OH,3916000,place,Cleveland city,41.478462,-81.679435,clevelandohio.gov,screened: limited discovery,0,https://www.clevelandohio.gov/city-hall/boards-commissions/planning,0,3
+OH,3916000,place,Cleveland city,41.478462,-81.679435,clevelandohio.gov,matched source,1,https://www.clevelandohio.gov/city-hall/boards-commissions/planning,0,3
 OH,3916014,place,Cleveland Heights city,41.511075,-81.561766,clevelandheights.gov,screened: limited discovery,0,https://clevelandheights.gov/Calendar.aspx?EID=2981,0,2
 OH,3916028,place,Cleves village,39.164583,-84.741377,clevesoh.gov,screened: limited discovery,0,https://www.clevesoh.gov/ordinances,0,3
 OH,3916056,place,Clifton village,39.797226,-83.825423,,screened: limited discovery,0,https://villageofclifton.com/,0,1
@@ -2492,7 +2492,7 @@ OH,3922288,place,Donnelsville village,39.915404,-83.94297,,no local website iden
 OH,3922456,place,Dover city,40.530048,-81.481028,,screened: limited discovery,0,https://www.doverohio.com/,0,1
 OH,3922568,place,Doylestown village,40.970003,-81.695695,,screened: limited discovery,0,https://www.doylestown.com/,0,1
 OH,3922610,place,Dresden village,40.122226,-82.013446,,screened: limited discovery,0,https://villageofdresden.com/ordinances-%26-resolutions,0,2
-OH,3922694,place,Dublin city,40.113304,-83.145774,,screened: limited discovery,0,https://dublinohiousa.gov/calendar-events/board-of-zoning-appeals/?occurrence=2026-11-19&time=1795113000,0,3
+OH,3922694,place,Dublin city,40.113304,-83.145774,,matched source,1,https://dublinohiousa.gov/calendar-events/board-of-zoning-appeals/?occurrence=2026-11-19&time=1795113000,0,3
 OH,3922946,place,Dunkirk village,40.788135,-83.642567,,screened: limited discovery,0,https://villageofdunkirk.com/ordinances,0,3
 OH,3922974,place,Dupont village,41.055364,-84.300798,,no local website identified,0,,0,0
 OH,3923324,place,East Canton village,40.789011,-81.285015,eastcantonohio.gov,retrieval failed,0,https://www.eastcantonvillage.com,0,0
@@ -2619,7 +2619,7 @@ OH,3935168,place,Higginsport village,38.789761,-83.966967,,no local website iden
 OH,3935210,place,Highland village,39.343946,-83.600079,,no local website identified,0,,0,0
 OH,3935252,place,Highland Heights city,41.551783,-81.469127,highlandhtsohio.gov,screened: limited discovery,0,https://highlandhtsohio.gov/Calendar.aspx?EID=1790,0,2
 OH,3935255,place,Highland Hills village,41.449692,-81.519098,,screened: limited discovery,0,https://www.vhhohio.org/,0,1
-OH,3935476,place,Hilliard city,40.034719,-83.157788,hilliardohio.gov,screened: limited discovery,0,https://hilliardohio.gov/,0,1
+OH,3935476,place,Hilliard city,40.034719,-83.157788,hilliardohio.gov,matched source,1,https://hilliardohio.gov/,0,1
 OH,3935532,place,Hills and Dales village,40.829118,-81.444012,,no local website identified,0,,0,0
 OH,3935560,place,Hillsboro city,39.212287,-83.611182,,screened: limited discovery,0,https://www.hillsboroohio.net/,0,1
 OH,3935658,place,Hiram village,41.311453,-81.142868,hiramvlgohio.gov,retrieval failed,0,https://hiramvlgohio.gov/,0,0
@@ -3298,12 +3298,12 @@ TN,4725760,place,Farragut town,35.87618,-84.180016,townoffarragut.gov,screened: 
 TN,4725920,place,Fayetteville city,35.150178,-86.562298,,screened: limited discovery,0,https://www.fayettevilletn.com/,0,1
 TN,4726160,place,Finger city,35.357019,-88.616995,,no local website identified,0,,0,0
 TN,4727020,place,Forest Hills city,36.069968,-86.83623,,screened: limited discovery,0,https://www.cityofforesthills.com/page/planning,0,3
-TN,4727740,place,Franklin city,35.914025,-86.852161,franklin-tn.gov|franklintn.gov,retrieval failed,0,https://www.franklintn.gov,0,0
+TN,4727740,place,Franklin city,35.914025,-86.852161,franklin-tn.gov|franklintn.gov,matched source,1,https://franklin-tn.gov/,0,0
 TN,4727960,place,Friendship city,35.908436,-89.241445,,no local website identified,0,,0,0
 TN,4728060,place,Friendsville city,35.756353,-84.131961,friendsvilletn.gov,screened: limited discovery,0,https://www.friendsvilletn.gov/event/zoning-planning-board,0,3
 TN,4728380,place,Gadsden town,35.776782,-88.986126,,retrieval failed,0,https://gadsden-tn.gov/,0,0
 TN,4728420,place,Gainesboro town,36.363219,-85.64868,,no local website identified,0,,0,0
-TN,4728540,place,Gallatin city,36.381524,-86.467021,gallatin-tn.gov|gallatintn.gov,retrieval failed,0,https://www.gallatinonthemove.com,0,0
+TN,4728540,place,Gallatin city,36.381524,-86.467021,gallatin-tn.gov|gallatintn.gov,matched source,2,https://gallatin-tn.gov/,0,0
 TN,4728560,place,Gallaway city,35.320853,-89.60846,gallawaytn.gov,retrieval failed,0,https://gallawaytn.gov/,0,0
 TN,4728680,place,Garland town,35.587779,-89.753096,,no local website identified,0,,0,0
 TN,4728740,place,Gates town,35.840544,-89.408085,,no local website identified,0,,0,0
@@ -3928,7 +3928,7 @@ TX,4828008,place,Gallatin city,31.896854,-95.152062,,retrieval failed,0,https://
 TX,4828068,place,Galveston city,29.186328,-94.965758,galvestontx.gov,screened: limited discovery,0,https://galvestontx.gov/,0,1
 TX,4828080,place,Ganado city,29.041704,-96.511029,,screened: limited discovery,0,https://cityofganado.com/,0,1
 TX,4828248,place,Garden Ridge city,29.636465,-98.292472,,screened: limited discovery,0,https://www.ci.garden-ridge.tx.us/119/Ordinances,0,2
-TX,4829000,place,Garland city,32.909826,-96.630334,garlandtx.gov,screened: limited discovery,0,https://garlandtx.gov/,0,1
+TX,4829000,place,Garland city,32.909826,-96.630334,garlandtx.gov,matched source,1,https://garlandtx.gov/,0,1
 TX,4829036,place,Garrett town,32.374072,-96.65252,,screened: limited discovery,0,https://cityofgarrett.com/planning-%26-zoning,0,3
 TX,4829060,place,Garrison city,31.826034,-94.493774,,retrieval failed,0,https://garrisontx.us/home,0,0
 TX,4829108,place,Gary City town,32.027728,-94.3679,,no local website identified,0,,0,0
@@ -4240,7 +4240,7 @@ TX,4847892,place,Mesquite city,32.75955,-96.584164,,screened: limited discovery,
 TX,4847916,place,Mexia city,31.680693,-96.483203,,screened: limited discovery,0,https://www.cityofmexia.com/,0,1
 TX,4847988,place,Miami city,35.692312,-100.641563,,no local website identified,0,,0,0
 TX,4848072,place,Midland city,32.024642,-102.113467,,screened: limited discovery,0,https://www.midlandtexas.gov/m/newsflash/home/detail/2007,0,3
-TX,4848096,place,Midlothian city,32.468198,-96.990724,midlothiantx.gov,screened: limited discovery,0,https://www.midlothian.tx.us,0,2
+TX,4848096,place,Midlothian city,32.468198,-96.990724,midlothiantx.gov,matched source,1,https://midlothiantx.gov/,0,0
 TX,4848180,place,Midway city,31.02512,-95.7565,,no local website identified,0,,0,0
 TX,4848336,place,Milano city,30.705313,-96.852687,,screened: limited discovery,0,https://www.cityofmilano.org/,0,1
 TX,4848372,place,Mildred town,32.046271,-96.324898,,no local website identified,0,,0,0
@@ -4386,7 +4386,7 @@ TX,4857800,place,Piney Point Village city,29.756515,-95.51544,,screened: limited
 TX,4857908,place,Pittsburg city,32.999188,-94.96678,pittsburgtx.gov,screened: limited discovery,0,https://pittsburgtx.gov/,0,1
 TX,4857968,place,Plains town,33.188332,-102.82148,,retrieval failed,0,https://crossplains.org/,0,0
 TX,4857980,place,Plainview city,34.191118,-101.7235,,screened: limited discovery,0,https://www.plainviewtx.org/Calendar.aspx?EID=2483,0,2
-TX,4858016,place,Plano city,33.050769,-96.747944,plano.gov,screened: limited discovery,0,https://www.plano.gov/,0,1
+TX,4858016,place,Plano city,33.050769,-96.747944,plano.gov,matched source,2,https://www.plano.gov/,0,1
 TX,4858040,place,Plantersville city,30.334288,-95.86414,,screened: limited discovery,0,https://cityofplantersville.net/ordinances-announcements,0,2
 TX,4858088,place,Pleak village,29.474336,-95.802291,,screened: limited discovery,0,https://villageofpleak.com/information-center/,0,3
 TX,4858280,place,Pleasanton city,28.964036,-98.495963,pleasantontx.gov,screened: limited discovery,0,https://pleasantontx.gov/departments/community_development_services/index.php,0,2
@@ -4436,7 +4436,7 @@ TX,4860672,place,Ransom Canyon town,33.530315,-101.685343,,retrieval failed,0,ht
 TX,4860752,place,Ravenna city,33.670474,-96.240886,,retrieval failed,0,https://www.ravennatexas.com/,0,0
 TX,4860836,place,Raymondville city,26.475708,-97.777744,,screened: limited discovery,0,https://raymondvilletx.us/city-hall/,0,2
 TX,4861172,place,Red Lick city,33.485081,-94.161474,,screened: limited discovery,0,https://cityofredlicktx.com/wp-content/uploads/2026/11/Ordinance-2026-STR-1.docx,0,2
-TX,4861196,place,Red Oak city,32.509552,-96.78398,,screened: limited discovery,0,https://www.redoaktx.org/Calendar.aspx?EID=4906,0,3
+TX,4861196,place,Red Oak city,32.509552,-96.78398,,matched source,1,https://www.redoaktx.org/Calendar.aspx?EID=4906,0,3
 TX,4861340,place,Redwater city,33.358722,-94.253693,,screened: limited discovery,0,https://www.redwatertexas.com,0,1
 TX,4861436,place,Refugio town,28.307445,-97.274981,,no local website identified,0,,0,0
 TX,4861508,place,Reklaw city,31.86659,-94.981549,,retrieval failed,0,https://cityofreklaw.org/,0,0
@@ -4620,7 +4620,7 @@ TX,4871960,place,Taylor Lake Village city,29.574804,-95.05526,,retrieval failed,
 TX,4871966,place,Taylor Landing city,29.866412,-94.129171,,screened: limited discovery,0,https://taylorlanding.com/city-ordinances,0,2
 TX,4872020,place,Teague city,31.629487,-96.280818,,retrieval failed,0,https://www.cityofteaguetx.com,0,0
 TX,4872080,place,Tehuacana town,31.743177,-96.540199,,screened: limited discovery,0,https://www.tehuacana.com/,0,1
-TX,4872176,place,Temple city,31.104936,-97.388512,,screened: candidate only,0,https://www.templetx.gov/community/data_center_development.php,0,2
+TX,4872176,place,Temple city,31.104936,-97.388512,,evidence held,2,https://www.templetx.gov/community/data_center_development.php,0,2
 TX,4872188,place,Tenaha town,31.943709,-94.245706,,no local website identified,0,,0,0
 TX,4872284,place,Terrell city,32.725827,-96.298003,terrelltx.gov,retrieval failed,0,https://www.cityofterrell.org,0,0
 TX,4872296,place,Terrell Hills city,29.477084,-98.447196,,screened: limited discovery,0,https://www.terrell-hills.com/city-government/code-of-ordinances,0,2
@@ -7342,60 +7342,92 @@ WV,54,state,West Virginia,38.647285,-80.618327,,matched source,5,,0,0
 WI,55,state,Wisconsin,44.630907,-89.709392,,matched source,1,,0,0
 WY,56,state,Wyoming,42.989659,-107.544392,,matched source,1,,0,0
 PR,72,state,Puerto Rico,18.217648,-66.410799,,matched source,1,,0,0
+CA,06037,counties,Los Angeles County,34.196398,-118.261862,,matched source,1,,0,0
+CA,06073,counties,San Diego County,33.023604,-116.776117,,matched source,1,,0,0
+CA,06075,counties,San Francisco County,37.727239,-123.032229,,matched source,1,,0,0
 CO,08013,counties,Boulder County,40.094971,-105.39771,,matched source,1,,0,0
+DC,11001,counties,District of Columbia,38.904243,-77.016524,,matched source,4,,0,0
 FL,12127,counties,Volusia County,29.057769,-81.161792,,matched source,1,,0,0
 FL,12131,counties,Walton County,30.571247,-86.162798,,matched source,1,,0,0
 GA,13097,counties,Douglas County,33.701242,-84.767314,,matched source,4,,0,0
 GA,13137,counties,Habersham County,34.634392,-83.525875,,matched source,4,,0,0
 ID,16005,counties,Bannock County,42.692921,-112.228982,,matched source,3,,0,0
+IA,19049,counties,Dallas County,41.68532,-94.040706,,matched source,1,,0,0
+IA,19181,counties,Warren County,41.332446,-93.568751,,matched source,3,,0,0
 KS,20173,counties,Sedgwick County,37.681045,-97.461054,,matched source,1,,0,0
 KY,21111,counties,Jefferson County,38.189532,-85.657624,,matched source,2,,0,0
 MD,24021,counties,Frederick County,39.470176,-77.397636,,matched source,1,,0,0
+MD,24510,counties,Baltimore city,39.300032,-76.610476,,evidence held,1,,0,0
 MN,27141,counties,Sherburne County,45.453166,-93.769164,,matched source,1,,0,0
 MT,30063,counties,Missoula County,47.027263,-113.892691,,matched source,1,,0,0
 NE,31153,counties,Sarpy County,41.115064,-96.109125,,matched source,2,,0,0
+NC,37063,counties,Durham County,36.033828,-78.878125,,matched source,1,,0,0
 NC,37147,counties,Pitt County,35.59249,-77.372739,,matched source,2,,0,0
 NC,37151,counties,Randolph County,35.709915,-79.806215,,matched source,4,,0,0
+ND,38021,counties,Dickey County,46.107756,-98.496518,,matched source,4,,0,0
+OR,41049,counties,Morrow County,45.425496,-119.602311,,matched source,3,,0,0
+OR,41059,counties,Umatilla County,45.5912,-118.73388,,matched source,1,,0,0
 SD,46013,counties,Brown County,45.589254,-98.352175,,matched source,3,,0,0
 SD,46089,counties,McPherson County,45.784249,-99.211421,,matched source,4,,0,0
 WA,53017,counties,Douglas County,47.741763,-119.694622,,evidence held,2,,0,0
+WI,55021,counties,Columbia County,43.471882,-89.330472,,matched source,3,,0,0
 WY,56021,counties,Laramie County,41.29283,-104.660395,,matched source,1,,0,0
+AL,0107000,place,Birmingham city,33.527174,-86.797036,,matched source,2,,0,0
 AR,0515190,place,Conway city,35.074404,-92.467004,,matched source,2,,0,0
+CA,0666000,place,San Diego city,32.830391,-117.120923,,matched source,1,,0,0
+CA,0667000,place,San Francisco city,37.727239,-123.032229,,matched source,3,,0,0
 CA,0668000,place,San Jose city,37.296011,-121.814552,,matched source,1,,0,0
 CA,0669084,place,Santa Clara city,37.364621,-121.967973,,matched source,7,,0,0
+CO,0820000,place,Denver city,39.76185,-104.881105,,matched source,1,,0,0
 GA,1304000,place,Atlanta city,33.762909,-84.422675,,matched source,2,,0,0
 GA,1309544,place,Bowdon city,33.537837,-85.253976,,matched source,1,,0,0
 GA,1334596,place,Grayson city,33.890751,-83.958148,,matched source,1,,0,0
 GA,1352192,place,Monroe city,33.797481,-83.718728,,matched source,2,,0,0
 IL,1703012,place,Aurora city,41.763455,-88.290099,,matched source,5,,0,0
 IL,1704845,place,Belleville city,38.515973,-89.989779,,matched source,1,,0,0
+IL,1714000,place,Chicago city,41.837045,-87.684939,,matched source,4,,0,0
+IL,1719161,place,DeKalb city,41.928186,-88.747585,,matched source,1,,0,0
 IL,1780645,place,Westmont village,41.794371,-87.97286,,matched source,1,,0,0
 IA,1922395,place,Dubuque city,42.498901,-90.707258,,evidence held,1,,0,0
 KS,2017850,place,De Soto city,38.941825,-94.985296,,matched source,2,,0,0
+MD,2404000,place,Baltimore city,39.300032,-76.610476,,evidence held,1,,0,0
 MA,2537000,place,Lowell city,42.638995,-71.32102,,matched source,1,,0,0
 MI,2638380,place,Hillman village,45.06683,-83.893657,,matched source,2,,0,0
 MI,2650620,place,Mancelona village,44.902406,-85.061282,,matched source,2,,0,0
 MI,2669035,place,Rochester Hills city,42.663484,-83.159196,,matched source,1,,0,0
 MN,2717288,place,Eagan city,44.815217,-93.162816,,matched source,2,,0,0
+MN,2743000,place,Minneapolis city,44.963324,-93.26832,,matched source,1,,0,0
+MN,2755726,place,Rosemount city,44.745814,-93.068864,,matched source,1,,0,0
+MO,2938000,place,Kansas City city,39.125155,-94.550313,,evidence held,3,,0,0
+MO,2965000,place,St. Louis city,38.635699,-90.244582,,matched source,4,,0,0
 NH,3362900,place,Portsmouth city,43.060594,-70.780349,,matched source,2,,0,0
 NC,3712000,place,Charlotte city,35.209045,-80.83099,,matched source,2,,0,0
+NC,3724080,place,Forest City town,35.334708,-81.870751,,matched source,1,,0,0
+NC,3740660,place,Maiden town,35.591493,-81.231539,,evidence held,1,,0,0
 NC,3758920,place,Saluda city,35.237523,-82.346908,,matched source,3,,0,0
 ND,3807200,place,Bismarck city,46.814572,-100.768568,,matched source,8,,0,0
 OK,4075000,place,Tulsa city,36.127949,-95.902316,,matched source,4,,0,0
 OR,4134100,place,Hillsboro city,45.526798,-122.935395,,matched source,1,,0,0
 PA,4277304,place,Trappe borough,40.199095,-75.475379,,matched source,2,,0,0
 SC,4568425,place,Springdale town,33.960007,-81.112059,,matched source,1,,0,0
+UT,4906810,place,Bluffdale city,40.474551,-111.940262,,evidence held,1,,0,0
 UT,4920810,place,Eagle Mountain city,40.314272,-112.011983,,matched source,1,,0,0
 WA,5357115,place,Quincy city,47.235877,-119.849079,,matched source,1,,0,0
 WA,5363000,place,Seattle city,47.619335,-122.351538,,matched source,2,,0,0
 WI,5548000,place,Madison city,43.087815,-89.429856,,matched source,1,,0,0
+WY,5613900,place,Cheyenne city,41.128275,-104.799155,,evidence held,1,,0,0
+CT,0917078740,cousubs,Wallingford town,41.458657,-72.804516,,matched source,4,,0,0
+ME,2300508430,cousubs,Brunswick town,43.896431,-69.973487,,matched source,2,,0,0
 MN,2711503736,cousubs,Barry township,46.03077,-92.875446,,matched source,1,,0,0
 NH,3301557460,cousubs,Nottingham town,43.129847,-71.131859,,matched source,1,,0,0
 NJ,3401524840,cousubs,Franklin township,39.59884,-75.020874,,matched source,1,,0,0
+NJ,3402943140,cousubs,Manchester township,39.961624,-74.375315,,matched source,1,,0,0
+NJ,3403507720,cousubs,Bridgewater township,40.592358,-74.60401,,matched source,5,,0,0
 NY,3607754892,cousubs,Oneonta town,42.425114,-75.099919,,matched source,2,,0,0
 NY,3608755211,cousubs,Orangetown town,41.053687,-73.94809,,evidence held,1,,0,0
 PA,4203754880,cousubs,North Centre township,41.062413,-76.360403,,matched source,4,,0,0
 PA,4204975208,cousubs,Summit township,42.044497,-80.049325,,matched source,4,,0,0
+PA,4207967456,cousubs,Salem township,41.105979,-76.183579,,matched source,1,,0,0
 PA,4210357728,cousubs,Palmyra township,41.396999,-75.217929,,matched source,1,,0,0
 PA,4212113136,cousubs,Cherrytree township,41.574215,-79.708502,,matched source,1,,0,0
 PA,4212718104,cousubs,Damascus township,41.705569,-75.130577,,matched source,5,,0,0

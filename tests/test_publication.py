@@ -12,7 +12,7 @@ from urllib.parse import urlsplit, unquote
 R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'scripts'))
 from pipeline.publish_site import feature_rows, build, BASE
-from collectors.virginia.statewide.telecom_right_of_way import parse_vdot
+from lib.telecom_evidence import parse_vdot
 
 
 class Publication(unittest.TestCase):
@@ -101,8 +101,9 @@ class Publication(unittest.TestCase):
         held={r['id'] for r in self.csv('telecom-held.csv')}
         self.assertFalse(published & held)
         self.assertEqual(published | held,set(all_rows))
-        self.assertEqual(len(published),42)
-        self.assertEqual(len(held),6)
+        self.assertEqual(len(published),197)
+        self.assertEqual(len(held),7)
+        self.assertTrue(all(all_rows[i]['document_status']!='adopted' and all_rows[i].get('hold_reason') for i in held))
         features=json.loads((self.d/'features.json').read_text())
         feature_ids={r['rule_id'] for r in features if r['technology']=='fiber_telecom'}
         self.assertFalse(feature_ids & held)
@@ -118,7 +119,7 @@ class Publication(unittest.TestCase):
         self.assertIn('adjacent or approximately adjacent',town['condition'])
         self.assertIn('devoted to public use',town['condition'])
         html=(self.site/'telecom.html').read_text()
-        self.assertIn('Held research (6)',html)
+        self.assertIn('Held research (7)',html)
         self.assertIn('not established as current adopted requirements',html)
         for instrument in self.t['instruments']:
             if instrument['status']!='APPROVED' and instrument['instrument_type']!='easement_authorization':
@@ -130,14 +131,16 @@ class Publication(unittest.TestCase):
         self.assertEqual(len(rows),323)
         self.assertEqual(len({r['authority_id'] for r in rows}),323)
         self.assertTrue(all(r['state']=='VA' and r['roster_vintage']=='2022' for r in rows))
-        self.assertTrue(all('ownership' in r['row_control'] or 'Not established' in r['row_control'] for r in rows))
+        self.assertTrue(all(r['row_control']==r['road_maintenance_summary'] and 'not fee ownership' in r['road_maintenance_limits'] for r in rows))
+        self.assertEqual({r['road_maintenance'] for r in rows},{'locality_maintained','county_maintained','vdot_presumed','vdot_agency'})
+        self.assertTrue(all(r['road_maintenance_evidence']=='inferred from absence' for r in rows if r['road_maintenance']=='vdot_presumed'))
         leesburg=next(r for r in rows if r['authority']=='Town Of Leesburg')
         self.assertEqual(leesburg['source_review'],'partial')
         self.assertIn('leesburg',json.loads(leesburg['blocked_check_ids']))
         coverage=json.loads((self.d/'coverage.json').read_text())
         self.assertEqual((coverage['fiber_telecom']['numerator'],coverage['fiber_telecom']['denominator']),(3,4))
-        self.assertEqual((coverage['fiber_telecom_virginia']['numerator'],coverage['fiber_telecom_virginia']['denominator']),(9,323))
-        self.assertEqual(sum(r['source_review']=='verified' for r in rows),9)
+        self.assertEqual((coverage['fiber_telecom_virginia']['numerator'],coverage['fiber_telecom_virginia']['denominator']),(10,323))
+        self.assertEqual(sum(r['source_review']=='verified' for r in rows),10)
         self.assertTrue(any(r['source_review']=='not reviewed' and json.loads(r['history_review'])==['not searched'] for r in rows))
 
     def test_unavailable_sources_are_not_zero_findings(self):
@@ -153,7 +156,8 @@ class Publication(unittest.TestCase):
         policy=json.loads((R/'tests/uat-budgets.json').read_text())
         scale=policy['portableScale']
         rows=len(self.csv('data-center-history.csv'))+sum(len(self.t[k]) for k in ('provisions','instruments','events'))
-        limit=min(scale['hardCapBytes'],policy['max']['coldAssetBytes']+max(0,rows-scale['baselineRows'])*scale['bytesPerAdditionalRow'])
+        requirements=len(json.loads((R/'output/rules.json').read_text()))+len(self.t['provisions'])
+        limit=min(scale['hardCapBytes'],policy['max']['coldAssetBytes']+max(0,rows-scale['baselineRows'])*scale['bytesPerAdditionalRow']+max(0,requirements-scale['baselineRequirements'])*scale['bytesPerAdditionalRequirement'])
         self.assertLessEqual((self.site/'index.html').stat().st_size,limit)
 
     def test_csv_cells_do_not_execute_formulas(self):

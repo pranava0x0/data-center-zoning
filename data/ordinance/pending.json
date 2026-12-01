@@ -1,0 +1,574 @@
+[
+ {
+  "id": "az-goodyear-dc-conditional-use",
+  "state": "AZ",
+  "jurisdiction": "City of Goodyear",
+  "geoid": "0428380",
+  "title": "In the new Zoning Ordinance dated July 1, 2026, data centers are permitted with conditions (C) in I-1 and I-2 under Sec. 3.11.16, which requires electric and wa",
+  "url": "https://public.destinyhosted.com/goodydocs/2026/CC/20260706_2200/3175_Ordinance_No._2026-1652_with_Exhibit.pdf",
+  "locator": "Zoning Ordinance Table 2.3.2 (Data centers row); Sec. 3.11.16.A.1; Exhibit A to Ord. 2026-1652, PDF pp. 35, 94-97",
+  "stage": "agenda item",
+  "reported_date": "2026-07-06",
+  "note": "Council packet copy has blank vote line; adoption on 2026-07-06 is supported by a staff presentation recommending adoption (effective 30 days after adoption) and local press, not by a signed copy.",
+  "evidence": "Data centers are permitted to operate as a principal use in Industrial Districts subject to the requirements of this section."
+ },
+ {
+  "id": "az-goodyear-dc-setback",
+  "state": "AZ",
+  "jurisdiction": "City of Goodyear",
+  "geoid": "0428380",
+  "title": "Data center buildings and cooling or generator equipment must sit at least 300 feet from residentially zoned property or existing dwellings and other noise-sens",
+  "url": "https://public.destinyhosted.com/goodydocs/2026/CC/20260706_2200/3175_Ordinance_No._2026-1652_with_Exhibit.pdf",
+  "locator": "Zoning Ordinance Sec. 3.11.16.C.1.a, Exhibit A p. 95",
+  "stage": "agenda item",
+  "reported_date": "2026-07-06",
+  "note": "Council packet copy has blank vote line; adoption on 2026-07-06 is supported by a staff presentation recommending adoption (effective 30 days after adoption) and local press, not by a signed copy.",
+  "evidence": "A minimum setback of three hundred (300) feet shall be provided from any property that is zoned for residential use"
+ },
+ {
+  "id": "az-goodyear-dc-definition",
+  "state": "AZ",
+  "jurisdiction": "City of Goodyear",
+  "geoid": "0428380",
+  "title": "Defines data centers as a facility or portion of a facility housing networked computer systems used for remote storage, processing and distribution of data; sma",
+  "url": "https://public.destinyhosted.com/goodydocs/2026/CC/20260706_2200/3175_Ordinance_No._2026-1652_with_Exhibit.pdf",
+  "locator": "Zoning Ordinance Article 8 definitions; Sec. 3.11.16.A.2",
+  "stage": "agenda item",
+  "reported_date": "2026-07-06",
+  "note": "Council packet copy has blank vote line; adoption on 2026-07-06 is supported by a staff presentation recommending adoption (effective 30 days after adoption) and local press, not by a signed copy.",
+  "evidence": "A facility or portion of a facility housing networked computer systems and telecommunications equipment used for remote storage, processing, and distribution of data."
+ },
+ {
+  "id": "oh-dublin-wid-dc-removal",
+  "state": "OH",
+  "jurisdiction": "City of Dublin",
+  "geoid": "3922694",
+  "title": "Council Ordinance 33-26 removes data centers as permitted or conditional uses from the West Innovation District (ID-1, ID-2, ID-3, ID-6) use tables in Zoning Co",
+  "url": "https://dublinohiousa.gov/alpha/wp-content/uploads/2024/11/07-01-2026-Council-Meeting-Minutes.pdf",
+  "locator": "Ord. 33-26 (amending Zoning Code 153.002, 153.016, 153.037-153.042, 153.236), Council minutes July 1, 2026, p.6; staff memo June 2, 2026 p.5",
+  "stage": "agenda item",
+  "reported_date": "2026-07-01",
+  "note": "Text read from the meeting packet; no signed ordinance or minutes recording the vote was archived.",
+  "evidence": "for the Removal of Data Centers as Permitted or Conditional Uses"
+ },
+ {
+  "id": "il-itasca-dc-removed-or-roc",
+  "state": "IL",
+  "jurisdiction": "Village of Itasca",
+  "geoid": "1737907",
+  "title": "Ordinance 2168-26 removes Data Centers as a permitted use from the O-R Office Research and ROC Regional Office Center districts (Zoning Ordinance 9.02 and 10.02",
+  "url": "https://itasca.com/AgendaCenter/ViewFile/Agenda/_03032026-1252?packet=true",
+  "locator": "Ord. 2168-26 title and Sections 9.02, 10.02 (Exhibits A, B); Village Board packet Mar 3, 2026 p.53; adoption on consent agenda Mar 16, 2026 (draft minutes, Apr 7 packet p.8-9)",
+  "stage": "agenda item",
+  "reported_date": "2026-03-16",
+  "note": "Text read from the meeting packet; no signed ordinance or minutes recording the vote was archived.",
+  "evidence": "TO REMOVE DATA CENTERS AS A PERMITTED USE FROM THE O-R DISTRICT AND THE ROC DISTRICT"
+ },
+ {
+  "id": "il-itasca-dc-special-use-m",
+  "state": "IL",
+  "jurisdiction": "Village of Itasca",
+  "geoid": "1737907",
+  "title": "Ordinance 2168-26 changes Data Centers in the M Limited Manufacturing district (Zoning Ordinance 11.03) from a permitted use to a special use, decided by the Vi",
+  "url": "https://itasca.com/AgendaCenter/ViewFile/Agenda/_03032026-1252?packet=true",
+  "locator": "Ord. 2168-26 title and Section 11.03 (Exhibit C); Village Board packet Mar 3, 2026 p.53; adopted on consent agenda Mar 16, 2026",
+  "stage": "agenda item",
+  "reported_date": "2026-03-16",
+  "note": "Text read from the meeting packet; no signed ordinance or minutes recording the vote was archived.",
+  "evidence": "ALLOWING DATA CENTERS AS A SPECIAL USE IN THE M DISTRICT ONLY"
+ },
+ {
+  "id": "va-county-51153-pending-1",
+  "target_id": "va-county-51153",
+  "title": "Staff-recommended ZTA text attached to Planning Commission resolution (Sec. 32-509.03/.05/.06: by-right in O/M districts inside overlay; SUP in B-1; data centers prohibited in agricultural, residential, PMR, B-2, B-3, V). PC recommended 120-day window and 500-ft setback to homes/schools; whether Board adopted these changes not confirmed.",
+  "url": "https://www.pwcva.gov/assets/2026-08/DPA2026-00006.pdf",
+  "reported_date": "2026-09-09",
+  "stage": "planning commission recommendation",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "va-place-5148952-pending-1",
+  "target_id": "va-place-5148952",
+  "title": "Ordinance O-2026-455, ZTA #2026-0001 Data Center/Industrial Standards, 2nd reading agenda item (data center permitted in I-1/I-2, prohibited elsewhere)",
+  "url": "https://d3n9y02raazwpg.cloudfront.net/manassascity/1119ed03-d9fb-11f0-bb28-005056a89546-c100f652-1dcb-4b3e-a5d5-e9ca6c63a770-1771881693.pdf",
+  "reported_date": "2026-02-23",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "tx-place-4827000-pending-1",
+  "target_id": "tx-place-4827000",
+  "title": "Zoning ordinance amendments for data centers (industrial districts only; 250-ft separation; crypto mining prohibited per press) - Zoning Commission recommended denial 7-4",
+  "url": "https://www.fortworthtexas.gov/datacenters",
+  "reported_date": "2026-07-08",
+  "stage": "planning commission recommendation",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "tx-place-4827000-pending-2",
+  "target_id": "tx-place-4827000",
+  "title": "90-day data center moratorium ordinance: first public hearing 2026-11-10; second hearing/first reading 2027-01-12; adoption vote 2027-02-23 (supermajority)",
+  "url": "https://www.fortworthtexas.gov/datacenters",
+  "reported_date": "2027-02-23",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "tx-place-4827000-pending-3",
+  "target_id": "tx-place-4827000",
+  "title": "Data Center & Infrastructure Commission recommendation: data center zoning supplemental standards with 350-ft Neighbor Protection Distance",
+  "url": "https://www.fortworthtexas.gov/files/assets/public/v/1/city-manager/documents/data-centers/11-10-2026-data-center-infrastructure-commission-final-report.pdf",
+  "reported_date": "2026-11-10",
+  "stage": "planning commission recommendation",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "tx-place-4805000-pending-1",
+  "target_id": "tx-place-4805000",
+  "title": "Resolution initiating Title 25 amendments for data center uses, site development regulations and business/permit requirements (item 61)",
+  "url": "https://services.austintexas.gov/council_meetings/action_notes.cfm?mid=1501",
+  "reported_date": "2026-08-27",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "tx-place-4819000-pending-1",
+  "target_id": "tx-place-4819000",
+  "title": "Council member memo requesting authorization of public hearing on Dallas Development Code amendments for data centers (primary memo not located; lead from press)",
+  "url": "https://dallascityhall.com/departments/pnv/Pages/Code-Amendments.aspx",
+  "reported_date": "2026-08",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "tx-place-4861196-pending-1",
+  "target_id": "tx-place-4861196",
+  "title": "ZC25-26 rezone ~212.8 acres PD-164R1 to PD-164R2 for data center complex",
+  "url": "https://www.redoaktx.org/ArchiveCenter/ViewFile/Item/3471",
+  "reported_date": "2025-12-08",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "nv-county-32003-pending-1",
+  "target_id": "nv-county-32003",
+  "title": "Commission direction to craft a county data center ordinance for unincorporated Clark County (press lead, no county document located)",
+  "url": "https://www.reviewjournal.com/news/politics-and-government/clark-county/clark-county-to-discuss-possible-regulations-for-future-data-centers-3845655/",
+  "reported_date": "2026-07-07",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "oh-place-3922694-pending-1",
+  "target_id": "oh-place-3922694",
+  "title": "ID-2 and ID-3 text amendments (permitted uses, setbacks, screening), WID",
+  "url": "https://dublinohiousa.gov/west-innovation-district-rezoning/",
+  "reported_date": "2026-11-16",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "oh-place-3935476-pending-1",
+  "target_id": "oh-place-3935476",
+  "title": "Chapter 1116.08 I-270 Corridor (I) District draft: \"Office, data center\" SP in two subdistricts (columns I-6/I-FE by layout); \"Computer Server Facility\" building type permitted I-FE only; adoption not verified in a primary source",
+  "url": "https://hilliardohio.gov/wp-content/uploads/2025/05/Chapter-1116-with-I-270-Corridor-District.pdf",
+  "reported_date": "2025-05",
+  "stage": "draft",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "oh-county-39089-pending-1",
+  "target_id": "oh-county-39089",
+  "title": "St. Albans Township text amendment excluding data centers from conditional uses (Licking County Planning Commission approved Feb 2026; trustees hearing 3/10/26) - township, not county; outcome not verified",
+  "url": "https://www.stalbanstwp.org/pdf/DATA-CENTER-PACKET.pdf",
+  "reported_date": "2026-03-10",
+  "stage": "hearing scheduled",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "oh-township-3915939046-pending-1",
+  "target_id": "oh-township-3915939046",
+  "title": "Jerome Township zoning text amendment (Arts 2,4,5,6; IPD uses, 662.01(6) data center standards): LUC staff report",
+  "url": "https://www.lucplanning.com/_files/ugd/540e57_81865bc8ff7041099519a052291085ba.pdf",
+  "reported_date": "2025-01-08",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "oh-township-3915939046-pending-2",
+  "target_id": "oh-township-3915939046",
+  "title": "Jerome Township nine-month pause on new data center development (news report)",
+  "url": "https://wysu.org/ohio-news/2025-09-09/jerome-township-puts-pause-on-new-data-center-development-for-nine-months",
+  "reported_date": "2025-09-09",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "il-place-1714000-pending-1",
+  "target_id": "il-place-1714000",
+  "title": "Data Center Moratorium Ordinance: 12-month pause on new data centers and material expansions (Mayor Johnson; Alds. Hadden, Manaa-Hoppenworth, Robinson)",
+  "url": "https://www.chicago.gov/city/en/depts/mayor/press_room/press_releases/2026/september/data-center-moratorium.html",
+  "reported_date": "2026-09-23",
+  "stage": "introduced",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "il-place-1714000-pending-2",
+  "target_id": "il-place-1714000",
+  "title": "Ald. Conway ordinance to require planned-development review for data centers (news report only)",
+  "url": "https://news.wttw.com/2026/09/28/energy-benchmarks-possible-moratorium-among-topics-driving-chicago-s-data-center",
+  "reported_date": "2026-09",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ca-place-0666000-pending-1",
+  "target_id": "ca-place-0666000",
+  "title": "Permanent data center land use regulations and Data Center Stakeholder Working Group (EO 2026-2)",
+  "url": "https://www.sandiego.gov/sites/default/files/2026-10/mtg-eo-data-center-2026-2.pdf",
+  "reported_date": "2026-10-22",
+  "stage": "draft",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ca-place-0644000-pending-1",
+  "target_id": "ca-place-0644000",
+  "title": "Council File 26-0262 Data Center Zoning & Regulatory Framework",
+  "url": "https://cityclerk.lacity.org/onlinedocs/2026/26-0262_PC_PM_03-18-2026.pdf",
+  "reported_date": "2026-03-18",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "il-county-17031-pending-1",
+  "target_id": "il-county-17031",
+  "title": "Proposed comprehensive amendment to Cook County Zoning Ordinance (no data center terms)",
+  "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2025-04/Amendment%20to%20Cook%20County%20Zoning%20Ordinance.pdf",
+  "reported_date": "2025-04",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ga-place-1372122-pending-1",
+  "target_id": "ga-place-1372122",
+  "title": "TA26-003 / ORD2026-024: repeal Ord. 2024-034 and replace with data center regulations (M-1/M-2 only, SUP for all, 2,640 ft residential setback, 1 per 30,000 residents cap, 20-acre minimum lot, utility capacity certification). Planning Commission recommended approval with revisions (M-2 only) on 2026-07-15",
+  "url": "https://www.cityofsouthfultonga.gov/DocumentCenter/View/15891/Text-Amendment",
+  "reported_date": "2026-08-11",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "oh-place-3918000-pending-1",
+  "target_id": "oh-place-3918000",
+  "title": "Council package of three hyperscale data center laws (sewer fees, decommissioning, guardrails) - Hardin/Wyche",
+  "url": "https://www.axios.com/local/columbus/2026/09/17/hardin-wyche-propose-new-data-center-guardrails",
+  "reported_date": "2026-09-17",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "oh-place-3918000-pending-2",
+  "target_id": "oh-place-3918000",
+  "title": "Wyche draft data center decommissioning legislation (new Chapter 4119)",
+  "url": "https://christopherwyche.substack.com/p/draft-legislation-data-center-decommissioning",
+  "reported_date": "2026",
+  "stage": "draft",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "nj-franklin-somerset-dc-bi-ban",
+  "state": "NJ",
+  "jurisdiction": "Franklin Township (Somerset County)",
+  "geoid": "3403524900",
+  "title": "Ordinance 4507-26 removes data centers as a permitted principal use in the Business and Industry (B-I) zone and states warehouse uses do not include data center",
+  "url": "https://franklintwpnj.granicus.com/MinutesViewer.php?view_id=1&clip_id=3740&doc_id=c1f3b0d1-6fd8-11f1-9494-005056a89546",
+  "locator": "Township Council minutes June 9, 2026, Ord. 4507-26 (amending Code ch. 112, Sched. 1, B-I); council draft text Apr 2026",
+  "stage": "agenda item",
+  "reported_date": "2026-06-09",
+  "note": "Adoption reported, but the archived text is not the adopted instrument.",
+  "evidence": "She praised the proactive measure of not permitting data centers."
+ },
+ {
+  "id": "ca-county-06037-pending-1",
+  "target_id": "ca-county-06037",
+  "title": "Motion: Safeguarding Public and Environmental Health from Data Centers (Title 22 amendment to define data centers and prohibit large-scale ones in all zones; moratorium readiness)",
+  "url": "https://file.lacounty.gov/SDSInter/bos/supdocs/221824.pdf",
+  "reported_date": "2026-10-06",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ok-county-40143-pending-1",
+  "target_id": "ok-county-40143",
+  "title": "PUD-871 Project Clydesdale (AG to IL with PUD overlay; defines Data Center, permits data centers)",
+  "url": "https://tulsaplanning.org/tmapc/agendas/exhibits/PUD-871.pdf",
+  "reported_date": "2025-06-04",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "or-hermiston-hdc-overlay",
+  "state": "OR",
+  "jurisdiction": "Hermiston",
+  "geoid": "4133700",
+  "title": "Ordinance 2374 adds a Hyperscale Data Center (HDC) Overlay at Code 157.058 and applies it, with Heavy Industrial (M-2) zoning, to the roughly 810-acre urban gro",
+  "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/hrmstnor-meet-6a02c22330774a33b1dfc04cce5a8aa6/ITEM-Attachment-001-33daf91db5844f9ead26a2ac07f89b3e.pdf",
+  "locator": "Ord. 2374 Sec. 2(3) and Sec. 4; staff report p.3 describing overlay purpose",
+  "stage": "agenda item",
+  "reported_date": "2025-09-08",
+  "note": "Adoption reported, but the archived text is not the adopted instrument.",
+  "evidence": "A new section 157.058 (Hyperscale Data Center (HDC) Overlay) shall be inserted immediately following 157.056 (Heavy Industrial Zone)."
+ },
+ {
+  "id": "co-place-0812815-pending-1",
+  "target_id": "co-place-0812815",
+  "title": "Ordinance 2026-O-07 LDC minor and technical amendments (Industry, Light definition lists data centers)",
+  "url": "https://www.centennialco.gov/files/sharedassets/public/v/1/documents/city-clerk/public-hearings/2026-o-07-ldc-technical-amendments.docx.pdf",
+  "reported_date": "2026-06-02",
+  "stage": "draft",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "md-place-2404000-pending-1",
+  "target_id": "md-place-2404000",
+  "title": "Council Bill 26-0174 Zoning - Conditional Use - Health Equity Assessment - Data Centers",
+  "url": "https://webapi.legistar.com/v1/baltimore/matters/10496",
+  "reported_date": "2026-03-23",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "md-place-2404000-pending-2",
+  "target_id": "md-place-2404000",
+  "title": "Council Bill 26-0217 Data Centers Over 5 Megawatts - Moratorium",
+  "url": "https://webapi.legistar.com/v1/baltimore/matters/10599",
+  "reported_date": "unknown",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "md-county-24510-pending-1",
+  "target_id": "md-county-24510",
+  "title": "Council Bill 26-0174 Zoning - Conditional Use - Health Equity Assessment - Data Centers",
+  "url": "https://webapi.legistar.com/v1/baltimore/matters/10496",
+  "reported_date": "2026-03-23",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "md-county-24510-pending-2",
+  "target_id": "md-county-24510",
+  "title": "Council Bill 26-0217 Data Centers Over 5 Megawatts - Moratorium",
+  "url": "https://webapi.legistar.com/v1/baltimore/matters/10599",
+  "reported_date": "unknown",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ut-county-49049-pending-1",
+  "target_id": "ut-county-49049",
+  "title": "Planning Commission Final Recommendation, data center text amendment (Sec. 8.132, 12.72; Data Center Overlay)",
+  "url": "https://codev.utahcounty.gov/api/media/file/2026-09%20-%20Sec%208.132%2C%2012.72%20Data%20Center%20-%20PC%20Final%20Recommendation%20(2026-10-20)%20Clean.pdf",
+  "reported_date": "2026-10-20",
+  "stage": "planning commission recommendation",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ca-county-06075-pending-1",
+  "target_id": "ca-county-06075",
+  "title": "Ordinance extending data center moratorium 10 months 15 days (BF 261175)",
+  "url": "https://files.sfplanning.org/documents/publications/45-Day%20Data%20Center%20Moratorium%20Report%20Initial%20Assessment%20of%20Land%20Use%20and%20Environmental%20Issues.pdf",
+  "reported_date": "2026-10-27",
+  "stage": "introduced",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ca-place-0667000-pending-1",
+  "target_id": "ca-place-0667000",
+  "title": "Ordinance extending data center moratorium 10 months 15 days (BF 261175)",
+  "url": "https://files.sfplanning.org/documents/publications/45-Day%20Data%20Center%20Moratorium%20Report%20Initial%20Assessment%20of%20Land%20Use%20and%20Environmental%20Issues.pdf",
+  "reported_date": "2026-10-27",
+  "stage": "introduced",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "nc-county-37063-pending-1",
+  "target_id": "nc-county-37063",
+  "title": "UDO text amendment for permanent data center regulations (staff drafting)",
+  "url": "https://dconc.gov/DurhamCo-News/From-the-Desk-to-the-County-Manager-August-28-2026.htm",
+  "reported_date": "2026-08-24",
+  "stage": "draft",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "nc-place-3719000-pending-1",
+  "target_id": "nc-place-3719000",
+  "title": "City of Durham data center moratorium through 2027-05-03 (reported; adoption text unreadable, durhamnc.gov 403)",
+  "url": "https://www.durhamnc.gov/CivicSend/ViewMessage/message/296456",
+  "reported_date": "2026-06-15",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "mn-place-2743000-pending-1",
+  "target_id": "mn-place-2743000",
+  "title": "Data center zoning ordinance (replacement for vetoed 2026-00639), Planning Commission hearing",
+  "url": "https://www.minneapolismn.gov/business-services/planning-zoning/amendments/proposed-adopted/data-centers/",
+  "reported_date": "2026-12-14",
+  "stage": "planning commission recommendation",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "co-place-0804000-pending-1",
+  "target_id": "co-place-0804000",
+  "title": "Ord. 2026-43 moratorium on applications with a data center as primary use",
+  "url": "https://www.auroragov.org/common/pages/GetFile.ashx?key=lj1GAS%2FD",
+  "reported_date": "2026",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "co-place-0804000-pending-2",
+  "target_id": "co-place-0804000",
+  "title": "Ord. 2026-51 remove data centers as permitted use in MU-OI (reported adopted Oct. 12, 2026)",
+  "url": "https://www.auroragov.org/city_hall/public_records/codes___ordinances",
+  "reported_date": "2026-10-12",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "fl-county-12095-pending-1",
+  "target_id": "fl-county-12095",
+  "title": "Ordinance establishing temporary moratorium on certain data centers, unincorporated Orange County (26-1353)",
+  "url": "https://apps.ocfl.net/eAgenda/archive/Agenda_12-01-26/Agenda_12-01-26.pdf",
+  "reported_date": "2026-12-01",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ks-county-20091-pending-1",
+  "target_id": "ks-county-20091",
+  "title": "Zoning Regulations Update (new county zoning code, installment drafts)",
+  "url": "https://www.jocogov.org/department/planning/zoning-regulations/zoning-regulations-update",
+  "reported_date": "2026",
+  "stage": "draft",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "fl-place-1219650-pending-1",
+  "target_id": "fl-place-1219650",
+  "title": "Ordinance 2025-1 proposed LDC text: Sec. 64-266 lists Data center as permitted by right in I-1",
+  "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/eatnvllefl-meet-13185e419a094d55ba81414b106b6ef5/ITEM-Attachment-001-de5dfcff10e3466db2d861ecd60f4767.pdf",
+  "reported_date": "unknown",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "nj-township-3403507720-pending-1",
+  "target_id": "nj-township-3403507720",
+  "title": "Ord. 26-21 amending Greymark Office Tract Redevelopment Plan to prohibit data centers",
+  "url": "https://www.bridgewaternj.gov/add-legal-notice/mayor-council-notices/1851-notice-of-introduction-of-ordinance-26-21-amending-the-graymark-office-tract-redevel-plan/file",
+  "reported_date": "2026-10-15",
+  "stage": "introduced",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "in-place-1814734-pending-1",
+  "target_id": "in-place-1814734",
+  "title": "Bartholomew County Commissioners first reading to reclassify communication service exchanges (data centers) from permitted to conditional use",
+  "url": "https://citizenportal.ai/articles/11802434/Indiana/Bartholomew-County/Commissioners-advance-first-reading-to-reclassify-data-centers-as-conditional-use",
+  "reported_date": "unknown",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "tn-place-4728540-pending-1",
+  "target_id": "tn-place-4728540",
+  "title": "Ordinance O26-09-67: data center application moratorium (cut from 12 to 6 months) and data center definition revision",
+  "url": "https://www.gallatintn.gov/AgendaCenter/ViewFile/Agenda/_10062026-1001",
+  "reported_date": "2026-10-06",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "pa-township-4207967456-pending-1",
+  "target_id": "pa-township-4207967456",
+  "title": "10-2026 Overlay Ordinance (expansion of SDC-O, approx. 4,466 acres, Salem 3 campus)",
+  "url": "https://www.salemtwp.org/zoning-code-enforcement",
+  "reported_date": "2026-10-27",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "ga-place-1328968-pending-1",
+  "target_id": "ga-place-1328968",
+  "title": "Reported amendment prohibiting new data centers in all zoning districts (news lead only)",
+  "url": "https://www.ajc.com/business/2026/10/lovejoy-data-center-ban/",
+  "reported_date": "2026-03-01",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "fl-place-1235000-pending-1",
+  "target_id": "fl-place-1235000",
+  "title": "Data center moratorium bill (Peluso/Holder), applies to applications not found sufficient before 2026-11-01",
+  "url": "https://jaxtoday.org/wp-content/uploads/2026/11/Data_Center_Moratorium-bill.pdf",
+  "reported_date": "2026-11-19",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "mi-place-2622000-pending-1",
+  "target_id": "mi-place-2622000",
+  "title": "Council resolution requesting mayor consider two-year data center moratorium (non-binding)",
+  "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-03/Resolution%20Requesting%20Moratorium%20on%20Data%20Centers.pdf",
+  "reported_date": "2026-03-17",
+  "stage": "agenda item",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "mi-township-2604521520-pending-1",
+  "target_id": "mi-township-2604521520",
+  "title": "Data centers zoning text amendment (definition, special land use in Industrial district)",
+  "url": "https://www.deltami.gov/departments/planning/current_applications.php",
+  "reported_date": "2026-04-20",
+  "stage": "planning commission recommendation",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "pa-township-4209145080-pending-1",
+  "target_id": "pa-township-4209145080",
+  "title": "Ordinance repealing and replacing Chapter 143 Zoning and Zoning Map (draft with Data Center use)",
+  "url": "https://www.lowerprovidence.org/DocumentCenter/View/3232/Combined-Draft-for-Transmission-to-Planning-Commissions-4916-2611-3967",
+  "reported_date": "2026-11-05",
+  "stage": "hearing scheduled",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "me-township-2300508430-pending-1",
+  "target_id": "me-township-2300508430",
+  "title": "Initial draft data center zoning amendments (Council workshop discussion)",
+  "url": "https://www.brunswickme.gov/AgendaCenter/ViewFile/Item/4141?fileID=36727",
+  "reported_date": "2026-07-27",
+  "stage": "draft",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "mt-county-30017-pending-1",
+  "target_id": "mt-county-30017",
+  "title": "Custer County Zoning Regulations, public review draft August 2026 (Sec. 4.7 Data Centers and Digital Asset Mining; hyperscale data centers conditional use in I-1)",
+  "url": "https://custercountymt.gov/wp-content/uploads/2026/08/Custer-County-Zoning-Regulations-PUBLIC-REVIEW-DRAFT.pdf",
+  "reported_date": "unknown",
+  "stage": "draft",
+  "note": "Listed by the target review; not adopted."
+ },
+ {
+  "id": "wi-township-5502780525-pending-1",
+  "target_id": "wi-township-5502780525",
+  "title": "Dodge County proposed temporary moratorium on new data center development in county-zoned unincorporated areas (public hearing notice)",
+  "url": "https://www.co.dodge.wi.gov/p/~board/county-news/post/dodge-county-to-hold-public-hearing-for-data-center-moratorium",
+  "reported_date": "2026-08-03",
+  "stage": "hearing scheduled",
+  "note": "Listed by the target review; not adopted."
+ }
+]

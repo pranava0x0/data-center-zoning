@@ -40,6 +40,8 @@ Topic
 
 Zoning pathway
 
+Adopted or effective since
+
 Include statewide rules
 
 Include unverified records
@@ -378,17 +380,17 @@ Mecklenburg County
 
 Noise at a neighboring property line may not exceed 70 dBA, with listed exceptions.
 
-Use-permission
+Special use permit: new data center outside the overlay
 
-Prince William County Planning Office
+Prince William Board of County Supervisors
 
-Outside the overlay, a new data center in the enumerated business, office or industrial districts, or in designated office/industrial land bays of PBD or PMD, requires a special use permit.
+Outside the amended Data Center Opportunity Zone Overlay, a new data center must go through the special use permit process.
 
-Use-permission
+By-right data center use: retained overlay parcels
 
-Prince William County Planning Office
+Prince William Board of County Supervisors
 
-Properties already within the overlay that qualify under one of the five retention paths can keep existing by-right permissions.
+Parcels that stay in the closed overlay under one of five eligibility pathways keep their existing by-right data center permissions.
 
 Permitted use: data center in Light Industrial, Industrial and PID districts
 
@@ -468,6 +470,12 @@ Virginia State Water Control Board
 
 Withdrawals of 10,000 gallons a day or more from nontidal waters, or 2 million from tidal waters, are not small.
 
+Planned development: data center campus in PD-191
+
+Red Oak City Council
+
+Ordinance 26-014 adds data centers as a primary use in the 800-acre PD-191 and prohibits cryptocurrency mining there.
+
 Definition of data center: College Station UDO
 
 City of College Station
@@ -498,6 +506,12 @@ City of Edgewood
 
 Before occupancy, applicants must document utility and cooling capacity and file a third-party electrical inspection.
 
+Use table: data centers by right or by Specific Use Provision
+
+Garland City Council
+
+Data centers are allowed by right in Heavy Commercial and Industrial districts and need a Specific Use Provision in two others.
+
 Special use permit: data center in Light Industrial, Warehouse and Heavy Industrial
 
 Lewisville City Council, after Planning and Zoning Commission hearing
@@ -516,6 +530,12 @@ City of McAllen
 
 Data centers need at least one parking space per 1,000 square feet under the use table.
 
+Planned development: data center allowed on PD-182
+
+Midlothian City Council
+
+A 174-acre planned development on Forbes Road allows a data center alongside light industrial uses.
+
 Special use permit: data center over 10,000 sq ft in C-2, I-1 or I-2
 
 North Richland Hills City Council
@@ -527,6 +547,18 @@ Special use permit: data center up to 10,000 sq ft in C-1, C-2, I-1 or I-2
 North Richland Hills City Council
 
 A new data center of 10,000 square feet or less in C-1, C-2, I-1 or I-2 needs a council-approved special use permit.
+
+Definition: data center, including server farms
+
+Plano City Council
+
+Plano counts server farms, telecom hotels and co-location centers as data centers when that is the primary use.
+
+Use table: data centers by right or by specific use permit
+
+Plano City Council
+
+Data centers are permitted in seven office, commercial and industrial districts and need a specific use permit in three.
 
 Prohibition of data centers in all city zoning districts
 
@@ -540,6 +572,18 @@ City of Talty Board of Alderpersons (City Council), after Planning and Zoning Co
 
 A data center needs a conditional use permit; the published caption does not say which districts qualify.
 
+Conditional use
+
+City of Temple City Council (Unified Development Code)
+
+Temple's Unified Development Code lists Large and Small Data Centers as separate uses in the Sec.
+
+Definition
+
+City of Temple City Council (Unified Development Code)
+
+Temple defines Data Center (Large) as a use designed to house 10,000 square feet or more where most space holds computers, servers and telecommunications equipment; Data Center (Small) is the same use under 10,000 square feet.
+
 Construction stormwater general permit TXR150000
 
 Texas Commission on Environmental Quality
@@ -551,6 +595,24 @@ Pause on permits for infrastructure directly supporting data centers
 Texas Commission on Environmental Quality
 
 TCEQ reported on October 19, 2026 that it paused permits for data center infrastructure and is screening applications.
+
+Permitted use: data center in Technology Flex
+
+Dublin City Council
+
+A city-hosted copy of Zoning Code 153.044 lists data center as a permitted (P) use in the Technology Flex district.
+
+Planned unit development: data centers in the Grener PUD
+
+Hilliard City Council
+
+The Grener planned unit development permits data centers and sets data-center facade, screening and buffer standards.
+
+Moratorium: pause on standalone data centers
+
+Cleveland City Council
+
+Cleveland stopped issuing permits for new standalone data centers and extended the pause through January 29, 2027.
 
 Conditional use: data center in Industrial district
 
@@ -738,6 +800,18 @@ Town of Marana
 
 Developers must identify a different supply for cooling and humidity control.
 
+Definition: data center in the county zoning ordinance
+
+Maricopa County Board of Supervisors
+
+The county defines data centers broadly, including cryptocurrency mining, AI training, cloud computing and colocation.
+
+Plan of development approval: data center with on-site generation in IND-2 or IND-3
+
+Maricopa County Board of Supervisors
+
+Data centers with on-site power generation need plan of development approval in IND-2 and IND-3.
+
 Parking minimum: data center 1 space per 5,000 sq ft, then 1 per 10,000
 
 City of Mesa
@@ -810,6 +884,24 @@ U.S. Environmental Protection Agency
 
 Eligible New Mexico construction discharges use NMR100000 outside Indian Country and NMR10I000 for most Indian Country.
 
+Definition: data center
+
+Village of Los Lunas Council
+
+The zoning code defines a data center as a facility built to store, process and transmit digital data.
+
+Separation: 200 feet from residential
+
+Village of Los Lunas Council
+
+A data center near a residential zone or lot needs 200 feet of separation, measured between property lines.
+
+Use table: data centers in industrial zones, by permit in C-2
+
+Village of Los Lunas Council
+
+Data centers are permitted in M-1 and M-2 and need a Council-issued designated use permit in C-2.
+
 Air permit: stationary emissions equipment including generators
 
 Mississippi Department of Environmental Quality
@@ -839,6 +931,24 @@ Permitted use: data center in Technical Industrial Park district
 City of Ridgeland Mayor and Board of Aldermen
 
 Ordinance 2023-09 lists data centers as permitted in the Technical Industrial Park, though site and building review still apply.
+
+Setback: data center 500 feet from arterial streets
+
+Franklin Board of Mayor and Aldermen
+
+A data center building must sit 500 feet from an arterial street unless it cannot be seen from it.
+
+Separation: data center 500 feet from homes
+
+Gallatin City Council
+
+A data center must sit 200 feet from property lines and 500 feet from any residence.
+
+Use table: data centers only in two industrial districts
+
+Gallatin Planning Commission
+
+Data centers are allowed with conditions and Planning Commission approval only in the SD-RI and SD-HI districts.
 
 Moratorium on data center permits: Nashville and Davidson County, until December 1, 2026
 
@@ -875,6 +985,18 @@ Moratorium on new data center applications: Boone County, June 16, 2026 to June 
 Boone County Board of Commissioners
 
 The pause covers land under county zoning outside incorporated towns and cities, from June 16, 2026 through June 15, 2027.
+
+Conditional use: data centers as communication service exchanges
+
+Columbus Board of Zoning Appeals
+
+In the city, data centers need conditional use approval in seven office, commercial, public and industrial districts.
+
+Definition: communication service exchange includes data centers
+
+Columbus Common Council
+
+The zoning ordinance's communication service exchange definition names data centers and server farms.
 
 Parking requirement: data center, one space per employee plus 10 percent
 
@@ -924,6 +1046,12 @@ Parke County Board of Commissioners
 
 The county excludes small server rooms that support another permitted use.
 
+Use table: small data centers by right, large by special exception
+
+Area Plan Commission of Tippecanoe County
+
+Data centers up to 10,000 square feet are permitted in nine districts; larger ones need a special exception in I2.
+
 Moratorium on data center applications and permits: Wabash County, up to 18 months
 
 Wabash County Board of Commissioners
@@ -942,11 +1070,59 @@ Warren County Commissioners
 
 Projects that rely on a nonpublic water source must also submit a study every two years after operations begin.
 
+Use table: small data centers by right, large by special exception
+
+Area Plan Commission of Tippecanoe County
+
+Data centers up to 10,000 square feet are permitted in nine districts; larger ones need a special exception in I2.
+
 Construction stormwater general permit
 
 California State Water Resources Control Board
 
 Construction disturbing at least one acre, including aggregated smaller phases of one development, needs coverage under the construction general permit.
+
+Moratorium on data center development: San Diego
+
+San Diego City Council
+
+The City Council unanimously ratified a temporary citywide moratorium on data center development in October 2026.
+
+Planning Director determination: large data centers not allowed
+
+Los Angeles County Department of Regional Planning
+
+The Planning Director determined in September 2026 that large-scale data centers are not an allowed use in unincorporated areas.
+
+Staff guidance: large data centers need a Major Use Permit
+
+San Diego County Planning & Development Services
+
+County staff treat large data centers as major utilities that need a discretionary Major Use Permit in most zones.
+
+Planning guidance: data centers need conditional use
+
+San Francisco Planning Department
+
+Planning staff say data centers fall under Internet Service Exchange, which usually needs Conditional Use authorization.
+
+Definition: data centers as Internet Service Exchange
+
+San Francisco Planning Department
+
+Planning staff read the Internet Service Exchange definition as covering data centers.
+
+Moratorium: 45-day pause on data center approvals
+
+San Francisco Board of Supervisors
+
+San Francisco paused data center approvals citywide for 45 days, through November 30, 2026 unless extended.
+
+Moratorium: 45-day pause on data center approvals
+
+San Francisco Board of Supervisors
+
+San Francisco paused data center approvals citywide for 45 days, through November 30, 2026 unless extended.
 
 Special use permit: data center in Industrial Park (IP) district
 
@@ -1152,6 +1328,36 @@ City of Belleville City Council, after Zoning Board of Appeals advisory report
 
 A data center is now a special use in both the Light Industry and Heavy Industry districts.
 
+Executive order: data center equipment noise rules
+
+Mayor of Chicago
+
+A mayoral executive order directs new noise rules for data center cooling equipment and generators; no limits are set yet.
+
+Executive order: review of planned developments with data centers
+
+Mayor of Chicago
+
+A mayoral executive order adds city review of planned developments that include data centers.
+
+Planned development: data centers in PD 553
+
+Chicago City Council
+
+Planned Development 553 at 2800 South Ashland permits data centers with accessory generators and chillers.
+
+Planned development: data centers and carrier hotels in PD 675
+
+Chicago City Council
+
+Planned Development 675 permits data centers and carrier hotels and requires an on-site contact for neighbors.
+
+Permitted use: data center in industrial districts
+
+DeKalb City Council
+
+Ordinance 2020-026 added data centers to the permitted uses in DeKalb industrial districts.
+
 Construction stormwater general permit
 
 Illinois Environmental Protection Agency
@@ -1320,6 +1526,12 @@ Pennsylvania Governor and Department of Environmental Protection
 
 For qualifying data center permits, Pennsylvania DEP requires proof of local plan fit and zoning and subdivision approvals.
 
+Rezoning: 118 acres added to the data center overlay
+
+Salem Township Board of Supervisors
+
+Salem Township moved about 118 acres into its Special Data Center Overlay District.
+
 Backup generator emissions standard: EPA Tier 4 or equivalent
 
 Summit Township
@@ -1392,11 +1604,47 @@ Washington Department of Ecology
 
 Sites disturbing one acre or more that discharge stormwater to surface waters need coverage, and Ecology can designate smaller sites.
 
+Definition: data center and hyperscale data center
+
+Bridgewater Township Council
+
+Any use drawing 2 MW or more per acre counts as a data center; 80 MW or more is hyperscale.
+
+Noise study: sound studies before and after construction
+
+Bridgewater Township Council
+
+A data center proposal must include sound studies before and after construction, including low-frequency noise.
+
+Prohibition: data centers not allowed in any zone
+
+Bridgewater Township Council
+
+Data centers are prohibited in every zone except by use variance or under the Greymark redevelopment plan.
+
+Setback: data center generators 300 feet from property lines
+
+Bridgewater Township Council
+
+Data center generators must sit 300 feet from property lines, and on-site fuel and battery storage are barred.
+
+Utility capacity: approval letter and closed-loop cooling
+
+Bridgewater Township Council
+
+A data center application needs a utility approval letter, on-site renewable power and closed-loop cooling.
+
 Prohibition of data centers in all zoning districts: Franklin Township, Gloucester County
 
 Township of Franklin, Gloucester County
 
 Franklin Township in Gloucester County prohibits data centers in all zoning districts.
+
+Prohibition: data centers not permitted in the township
+
+Manchester Township Council
+
+Manchester repealed its earlier data center approval and declared data centers not permitted anywhere in the township.
 
 Construction stormwater general permit 5G3
 
@@ -1410,11 +1658,35 @@ City of Hillsboro
 
 Hillsboro adopted a 120-day moratorium on new data center and battery storage applications on July 27, 2026.
 
+Site plan review: data center in Airport Light Industrial
+
+Morrow County Planning Department
+
+Data centers are allowed in the Airport Light Industrial zone with administrative site plan review.
+
+Site plan review: data center in General Industrial
+
+Morrow County Planning Department
+
+Data centers are allowed in General Industrial with site plan review, or a conditional use permit above the zone's limits.
+
+Site plan review: data center in Port Industrial
+
+Morrow County Planning Department
+
+Data centers are allowed in the Port Industrial zone with administrative site plan review.
+
 Construction stormwater general permit 1200-C
 
 Oregon Department of Environmental Quality
 
 Construction disturbing an acre or more needs 1200-C coverage and an approved erosion control plan before starting.
+
+Zoning permit: data center in Depot Industrial subareas 2 and 3
+
+Umatilla County Planning Department
+
+Data centers are permitted with a zoning permit in Depot Industrial subareas 2 and 3.
 
 Moratorium on telecommunications and data storage facility applications: Charlotte, to Oct. 18, 2027
 
@@ -1427,6 +1699,24 @@ Exemption from moratorium: facilities supporting internal operations
 Charlotte City Council
 
 Facilities mainly supporting an owner's internal operations are exempt from the pause, but underlying zoning and construction requirements still apply.
+
+Moratorium: nine-month pause on large data centers
+
+Durham Board of County Commissioners
+
+The county paused new data centers and expansions beyond 100,000 square feet for nine months.
+
+Use table: data centers only in M-1 Industrial
+
+Town of Forest City Board of Commissioners
+
+Data centers are permitted only in the M-1 Industrial District.
+
+Definition
+
+Town of Maiden Board of Commissioners
+
+The Unified Development Ordinance lists data centers, along with data processing facilities and call centers, as examples of the Industrial Service use category, so a data center is classified and regulated as Industrial Service.
 
 Construction stormwater general permits NCG01 and NCG25
 
@@ -1506,11 +1796,23 @@ Eagan City Council
 
 New or expanded data center applications over 20 MW, or within 500 feet of homes, are paused during the study.
 
+Moratorium: six-month pause on new data centers, now expired
+
+Minneapolis City Council
+
+The city's six-month pause on most new data centers has expired, and a permanent ordinance was vetoed.
+
 Construction stormwater permit requirement: Minn. R. ch. 7090
 
 Minnesota Office of the Revisor of Statutes / Pollution Control Agency
 
 Construction that disturbs one acre or more, or smaller parts of a plan reaching one acre, needs this permit.
+
+Moratorium: one-year pause on data centers
+
+Rosemount City Council
+
+Rosemount barred new or expanded data centers for one year while it studies regulation.
 
 Conditional use permit: data center in Industrial and Heavy Industrial districts
 
@@ -1518,11 +1820,53 @@ Sherburne County Board of Commissioners, after Planning Advisory Commission revi
 
 A data center needs a conditional use permit in the Industrial and Heavy Industrial districts and is barred in six others.
 
+Definition: data center in the zoning code
+
+Kansas City City Council
+
+Ordinance 251031 defines a data center as a building dedicated to storing, managing, processing or transmitting digital data.
+
+Floor area cap: data centers in business and downtown districts
+
+Kansas City City Council
+
+In business and downtown districts, data centers may occupy no more than half of the ground floor area.
+
+Special use permit or by-right use: data centers by district
+
+Kansas City City Council
+
+Data centers need a special use permit in B4, DC and DX and are permitted in M1 through M4.
+
 Construction stormwater general permit
 
 Missouri Department of Natural Resources
 
 Construction disturbing one acre or more needs a Missouri land disturbance permit; smaller phases count when the plan reaches one acre.
+
+Conditional use: data centers by size tier and district
+
+City of St. Louis Board of Aldermen
+
+Data centers need a conditional use permit, and larger tiers are allowed in fewer districts.
+
+Definition: data center and its size tiers
+
+City of St. Louis Board of Aldermen
+
+The city defines data centers and sorts them into Micro, Standard and Major tiers by floor area and power.
+
+Noise limit: data center sound above baseline
+
+City of St. Louis Board of Aldermen
+
+Data center noise at the property line may rise no more than 5 dBC above the measured baseline.
+
+Setback: data center distance from homes, schools and parks
+
+City of St. Louis Board of Aldermen
+
+Data center buildings and generators must sit 150 to 600 feet from homes, schools, parks and transit centers.
 
 Permitted use: data center under 50 kW in Light Industrial and General Industrial districts
 
@@ -1535,6 +1879,12 @@ Discharge permit requirement: C.R.S. § 25-8-501(1)
 Colorado General Assembly, Office of Legislative Legal Services
 
 Discharging a pollutant from a point source to state water needs a division permit; routing it through a ditch is prohibited.
+
+Moratorium: one-year pause on new data centers
+
+Denver City Council
+
+Denver stopped accepting or approving new data centers and expansions from May 21, 2026 to May 21, 2027.
 
 Environmental and community impact analysis: data center application
 
@@ -1572,6 +1922,12 @@ Rochester Hills City Council
 
 The city added 180 days to its data center development moratorium that had been set to end September 5, 2026.
 
+Use permission
+
+Bluffdale City Council
+
+Bluffdale's nonresidential use table (as amended by Ordinance 2022-07) lists Data center as permitted in the HC, RC, I-1 and I-2 zones and not allowed in the other nonresidential zones.
+
 Development agreement: site-plan entitlement for the QTS campus
 
 Eagle Mountain City Council, after Planning Commission advisory review
@@ -1596,6 +1952,12 @@ Utah Legislature
 
 Before approving a new large data center, a city or county must notify the state water divisions and the water provider.
 
+Permitted use: data center in Light and Heavy Industrial
+
+Dallas County Board of Supervisors
+
+Data centers are a permitted use in the I-1 district, and I-2 allows any I-1 use.
+
 Moratorium
 
 City of Dubuque, official code publisher
@@ -1619,6 +1981,36 @@ Water withdrawal permit: 25,000 gallons or more in 24 hours
 Iowa Department of Natural Resources
 
 A permit is required when an entity takes at least 25,000 gallons from surface water or groundwater in a day.
+
+Conditional use permit: data center in Heavy Industrial only
+
+Warren County Board of Adjustment
+
+Data centers need a conditional use permit and are allowed only in the Heavy Industrial district.
+
+Noise limit: data center sound at the property line
+
+Warren County Board of Supervisors
+
+Data center noise at the property line is capped at 60 decibels by day and 50 at night.
+
+Setback: data center not next to homes
+
+Warren County Board of Supervisors
+
+A data center may not adjoin a residential district or use and must sit 75 feet from listed sensitive uses.
+
+Moratorium
+
+Baltimore City Council; signed by the Mayor 2026-06-16
+
+Baltimore City's Ordinance 26-128 (Council Bill 26-0158) adds data centers of 10 MW or more to the uses prohibited in every zoning district for a one-year period while the Planning Department studies conditional use standards.
+
+Moratorium
+
+Baltimore City Council; signed by the Mayor 2026-06-16
+
+Baltimore City's Ordinance 26-128 (Council Bill 26-0158) adds data centers of 10 MW or more to the uses prohibited in every zoning district for a one-year period while the Planning Department studies conditional use standards.
 
 Critical Digital Infrastructure Overlay Zone: data center site plan
 
@@ -1680,6 +2072,24 @@ City of Lowell Department of Planning and Development
 
 A lawfully pre-existing nonconforming use may continue until a change of use or two years of abandonment.
 
+Conditional use: data centers in the two industrial districts
+
+Columbia County Planning and Zoning Committee
+
+Data centers need a conditional use permit and are allowed only in the I-1 and I-2 industrial districts.
+
+Definition: data center
+
+Columbia County Board of Supervisors
+
+The county zoning ordinance defines a data center as a facility mainly for storing and processing digital data.
+
+Moratorium: 12-month pause on data center permits
+
+Columbia County Board of Supervisors
+
+The county stopped accepting data center applications and granting permits for 12 months in county-zoned areas.
+
 Moratorium on zoning approvals: new data centers over 10,000 sq ft, Madison, one year
 
 City of Madison, Department of Planning and Community and Economic Development
@@ -1739,6 +2149,12 @@ Exception for applications already scheduled for hearing: Louisville Metro pause
 Louisville Metro Council
 
 Applications already scheduled for a public hearing on the effective date may continue to be processed and decided.
+
+Use permission
+
+City of Cheyenne Planning and Development Department; City Council
+
+Table 5-1 allows Data Centers by right in the LI, HI, MUE and BP districts and by conditional use in the NB, CB, CBD and MUB districts; they are prohibited elsewhere.
 
 Permitted use: data center on lots 1–5, Switchgrass Industrial Park PUD
 
@@ -1800,6 +2216,30 @@ City of Bismarck
 
 Applicants need written verification of power from the electric provider and water, including fire suppression, from the city.
 
+Conditional use permit: data center in the Agricultural District
+
+Dickey County Board of Commissioners
+
+Data centers need a conditional use permit in the Agricultural District; the county code prohibits unlisted uses elsewhere.
+
+Noise limit: data center sound at nearby structures
+
+Dickey County
+
+The county caps data center sound measured at receiving structures and requires a noise plan.
+
+Setback: data center half a mile from churches, schools and homes
+
+Dickey County
+
+A data center must sit at least half a mile from any church, school or occupied residence.
+
+Utility verification: grid-connected data center
+
+Dickey County
+
+A grid-connected data center needs utility verification of capacity before it can receive a conditional use permit.
+
 Construction stormwater general permit: North Dakota
 
 North Dakota Department of Environmental Quality
@@ -1848,11 +2288,47 @@ Alabama Department of Environmental Management
 
 One disturbed acre, or a common plan totaling one acre, triggers coverage; Lake Martin has a lower trigger.
 
+Separation: hyperscale data centers away from homes and transit
+
+Birmingham City Council
+
+Hyperscale data centers must sit 500 feet from residential districts and 1,000 feet from major transit facilities.
+
+On-site power: gas turbines and 24/7 diesel barred
+
+Birmingham City Council
+
+Data centers may not generate power on site with gas turbines or round-the-clock diesel generators.
+
 Construction stormwater general permit: Connecticut
 
 Connecticut Department of Energy and Environmental Protection
 
 Private projects of one to under five acres need local approval and an erosion control plan, with no state registration.
+
+Definition: data center
+
+Wallingford Planning and Zoning Commission
+
+Wallingford defines a data center as a facility that runs servers to store, process and distribute electronic data.
+
+Noise study: sound analysis and continuous monitoring
+
+Wallingford Planning and Zoning Commission
+
+A data center needs an acoustic engineer's sound analysis and must monitor its sound continuously.
+
+Setback: data center 500 feet from residential districts
+
+Wallingford Planning and Zoning Commission
+
+Data center buildings must sit 500 feet from residential districts and stay under 60 feet tall.
+
+Special permit: data centers only in the Watershed Interchange district
+
+Wallingford Planning and Zoning Commission
+
+Data centers need a special permit and are allowed only in the WI district, with a cap on total floor area.
 
 Exemption from local building permits: certified high-impact data center
 
@@ -2028,6 +2504,18 @@ Delaware Department of Natural Resources and Environmental Control
 
 Construction with one acre or more of disturbance must submit a notice of intent before plan approval.
 
+Definition: data center for the moratorium
+
+Brunswick Town Council
+
+The moratorium defines a data center as a facility mainly housing climate-controlled equipment that processes digital data.
+
+Moratorium: 180-day pause on data centers of 1 MW or more
+
+Brunswick Town Council
+
+Brunswick paused permits for new or expanded data centers of 1 megawatt or more for 180 days.
+
 Stormwater project approval requirement: 38 M.R.S. § 420-D
 
 Maine Legislature
@@ -2046,11 +2534,35 @@ Department of Buildings
 
 New construction, additions and Level 3 alterations need an energy worksheet through January 31, 2027, or COMcheck for commercial-code applicants.
 
+Definition: electronic equipment facility includes data centers
+
+DC Zoning Commission
+
+The zoning regulations define an electronic equipment facility to include data centers, server farms and co-location facilities.
+
 Certificate of occupancy
 
 Department of Buildings
 
 A new certificate is needed after new construction or alteration, or a change in ownership, occupancy load or use.
+
+Prohibition: data centers not allowed in residential zones
+
+DC Zoning Commission
+
+Data centers are expressly not permitted in the R-Use Group A, B and C residential zones.
+
+Use rule: data centers in mixed-use zones by floor share
+
+DC Board of Zoning Adjustment
+
+In MU-Use Group F zones a data center is allowed by right up to a quarter of above-ground floor area.
+
+Use rule: data centers in industrial PDR zones
+
+DC Board of Zoning Adjustment
+
+Large data centers in PDR zones must stay set distances from Metrorail stations and rivers or seek a special exception.
 
 Permiso Único: operating permit for nonresidential buildings
 

@@ -20,7 +20,8 @@
         {
           "path": "special exception",
           "district_or_area": "I-2; I-3; I-4",
-          "qualifier": "Building exceeds 80000 square feet of gross floor area"
+          "qualifier": "Building exceeds 80000 square feet of gross floor area",
+          "trigger": "Building GFA >80,000 ft²."
         }
       ]
     },
@@ -32,7 +33,8 @@
         {
           "path": "special exception",
           "district_or_area": "C-3; C-4",
-          "qualifier": "Building exceeds 40000 square feet of gross floor area"
+          "qualifier": "Building exceeds 40000 square feet of gross floor area",
+          "trigger": "Building GFA >40,000 ft²."
         }
       ]
     },
@@ -222,7 +224,8 @@
         {
           "path": "temporary pause",
           "district_or_area": "Ohio Township in Clermont County",
-          "qualifier": "Dated township moratorium; check later action"
+          "qualifier": "Dated township moratorium; check later action",
+          "trigger": "Twelve months; check for amendment or termination."
         }
       ]
     },
@@ -234,7 +237,8 @@
         {
           "path": "temporary pause",
           "district_or_area": "City of Reno",
-          "qualifier": "Acceptance of data-center CUP applications; check early replacement"
+          "qualifier": "Acceptance of data-center CUP applications; check early replacement",
+          "trigger": "New data center conditional use permit application"
         }
       ]
     },
@@ -246,7 +250,8 @@
         {
           "path": "temporary pause",
           "district_or_area": "County jurisdiction",
-          "qualifier": "Covered project at or above 1 MW; exclusions and vesting apply"
+          "qualifier": "Covered project at or above 1 MW; exclusions and vesting apply",
+          "trigger": "Proposed aggregate IT load ≥1 MW; exceptions in §§2, 4, 6."
         }
       ]
     },
@@ -258,7 +263,8 @@
         {
           "path": "temporary pause",
           "district_or_area": "Metropolitan permitting jurisdiction",
-          "qualifier": "Through the date specified by the amended measure; check subsequent action"
+          "qualifier": "Through the date specified by the amended measure; check subsequent action",
+          "trigger": "Covered data center development in Nashville and Davidson County; temporal overlay."
         }
       ]
     },
@@ -270,7 +276,8 @@
         {
           "path": "temporary pause",
           "district_or_area": "Unincorporated county zoning jurisdiction",
-          "qualifier": "Date bounded; internal IT facilities excluded"
+          "qualifier": "Date bounded; internal IT facilities excluded",
+          "trigger": "Covered application during the stated moratorium"
         }
       ]
     },
@@ -330,7 +337,8 @@
         {
           "path": "special use permit",
           "district_or_area": "C-1; C-2; I-1; I-2",
-          "qualifier": "New data center at or below 10000 square feet"
+          "qualifier": "New data center at or below 10000 square feet",
+          "trigger": "Floor area <= 10,000 square feet"
         }
       ]
     },
@@ -342,7 +350,8 @@
         {
           "path": "special use permit",
           "district_or_area": "C-2; I-1; I-2",
-          "qualifier": "New data center over 10000 square feet"
+          "qualifier": "New data center over 10000 square feet",
+          "trigger": "Floor area > 10,000 square feet"
         }
       ]
     },
@@ -354,7 +363,8 @@
         {
           "path": "conditional use",
           "district_or_area": "Commercial Business; Industrial Business",
-          "qualifier": "Township approval required; minimum 50 acres."
+          "qualifier": "Township approval required; minimum 50 acres.",
+          "trigger": "minimum lot area >= 50 acres"
         }
       ]
     },
@@ -366,7 +376,8 @@
         {
           "path": "permitted use",
           "district_or_area": "Light Industrial; General Industrial",
-          "qualifier": "Under 50 kW in unincorporated Boulder County."
+          "qualifier": "Under 50 kW in unincorporated Boulder County.",
+          "trigger": "permitted scale < 50 kW"
         }
       ]
     },
@@ -513,16 +524,798 @@
           "qualifier": "Pike County township; see §11.804."
         }
       ]
+    },
+    "tx-redoak-pd191-dc": {
+      "source_url": "https://ecode360.com/RE6455/laws/LF2738431.pdf",
+      "source_sha256": "d8154565c05bc03606d5509ebafbc45c535034217039e73bbe01c9b769c2081e",
+      "locator": "Ord. No. 26-014 (ZC26-07), Sec. 4 and Exhibit C Planned Development Standards 6.13.1",
+      "paths": [
+        {
+          "path": "planned development",
+          "district_or_area": "PD-191 (about 800.4 acres, formerly AG)",
+          "qualifier": "Data Center listed as primary use added to Table 6.1 uses; accessory uses by right only if accessory to a data center",
+          "trigger": "site-specific rezoning ordinance"
+        }
+      ]
+    },
+    "az-maricopa-county-dc-pod-ind": {
+      "source_url": "https://www.maricopa.gov/DocumentCenter/View/4785/P-18---Zoning-Ordinance-PDF",
+      "source_sha256": "e5276ceea6aa07c783c555531ced5eac31e201efbdfb097a69f228161f5f75ee",
+      "locator": "Chapter 6 use table, Industrial - General Industrial, p. 6-14; legend 'POD - Plan of Development'; Sec. 305 POD process",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "IND-2",
+          "qualifier": "plan of development (POD) approval required; cell mapped from PDF column position",
+          "trigger": "data center with compensatory power generation"
+        },
+        {
+          "path": "permitted use",
+          "district_or_area": "IND-3",
+          "qualifier": "plan of development (POD) approval required; cell mapped from PDF column position",
+          "trigger": "data center with compensatory power generation"
+        },
+        {
+          "path": "silent",
+          "district_or_area": "IND-1",
+          "qualifier": "row has no entry in the IND-1 column of the page-6-14 table; other districts' columns on that page also blank"
+        }
+      ]
+    },
+    "oh-dublin-tf-dc-use": {
+      "source_url": "https://dublinohiousa.gov/dev/dev/wp-content/uploads/2021/03/C4_153.044-Technology-Flex-District.pdf",
+      "source_sha256": "a304cad908a5fc54eb19342a6d7b5e54e46c9914d823ca5a9d51bb8eba9064cf",
+      "locator": "Zoning Code 153.044(B)(4) Table of uses, PDF p.1",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "Technology Flex (TF) District",
+          "qualifier": "P = Permitted per table legend \"P=Permitted C=Conditional S=Size Limited T=Time Limited\"; Data Center row: P"
+        }
+      ]
+    },
+    "oh-hilliard-grener-pud-dc-use": {
+      "source_url": "https://hilliardohio.gov/wp-content/uploads/2020/09/Grener-PUD-Text-Final.pdf",
+      "source_sha256": "dc9e8bbe132746f578eec1e01476c63689b16c2167bc4f7aa21d6ecd1470f87c",
+      "locator": "Grener PUD Development Plan Text (dated June 4, 2020), Permitted Uses item 2; Development Standards item 2, PDF pp.1-3",
+      "paths": [
+        {
+          "path": "planned development",
+          "district_or_area": "Grener PUD, 4678 Cosgray Road (parcels 050-009807, 050-011197, 050-011455)",
+          "qualifier": "Data centers permitted outright within the PUD; final development plan reviewed as Level B site plan; council ordinance number not located"
+        }
+      ]
+    },
+    "il-dekalb-dc-permitted-industrial": {
+      "source_url": "https://cityofdekalb.com/1321/2020-Ordinances",
+      "source_sha256": "e10e417da80c875d99e8a6fb0506f238459c21b5f6783b5edb6f33d5d673eda5",
+      "locator": "Ordinance 2020-026 (title as listed in the city 2020 ordinance index); amends UDO Chapter 23; scanned ordinance PDF has no text layer",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "Industrial zoning districts of the UDO (specific district codes not read; ordinance PDF is a scan)",
+          "qualifier": "Ordinance text image not machine-readable; later UDO amendments not checked (codified UDO not retrievable)"
+        }
+      ]
+    },
+    "il-chicago-pd553-dc-use": {
+      "source_url": "https://gisapps.chicago.gov/gisimages/zoning_pds/PD553.pdf",
+      "source_sha256": "006dad4c637b671f4ed7fca0f4a5360dd438b7b21a59e4ae426f1f3e6d9f078b",
+      "locator": "PD 553 amendment ordinance (Application 22536, SO2024-0012184) Statement 5, PDF p.7",
+      "paths": [
+        {
+          "path": "planned development",
+          "district_or_area": "PD 553 Subareas A and B (2800 S. Ashland Ave.)",
+          "qualifier": "Permitted use within the planned development statements"
+        }
+      ]
+    },
+    "il-chicago-pd675-dc-use": {
+      "source_url": "https://gisapps.chicago.gov/gisimages/zoning_pds/PD675.pdf",
+      "source_sha256": "a402967e7bd01cfee0081dbce7c01b11098abac044a16e6132e52f4cb45b9afc",
+      "locator": "PD 675 Statements 5 and 16, as adopted 1998 and amended 2014 (SO2014-1448)",
+      "paths": [
+        {
+          "path": "planned development",
+          "district_or_area": "PD 675 Subareas 1 and 2",
+          "qualifier": "Permitted use within the planned development statements"
+        }
+      ]
+    },
+    "ca-sandiego-dc-moratorium": {
+      "source_url": "https://www.sandiego.gov/mayor/mayor-gloria-statement-city-councils-unanimous-vote-ratify-data-center-moratorium-san-diego",
+      "source_sha256": "0a98c0e7f8deb884e1c2d319c3174f02cfb5612ebb6a0815abb7701fb12d7711",
+      "locator": "Mayor press release Oct. 27, 2026 (council vote Oct. 26); Executive Order 2026-2; CEQA Notice of Exemption SCH 2026101138 (posted 10/29/2026)",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "Interim urgency moratorium on data center development, establishment, intensification and expansion; ordinance number and duration not in sources read (Gov. Code 65858 interim ordinances start at 45 days, extendable)"
+        }
+      ]
+    },
+    "nd-dickey-county-dc-cup": {
+      "source_url": "https://dickeynd.com/ufile/quicklinks/ql_6a60d1e50d53f_2026_zoning_ordinance.pdf",
+      "source_sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+      "locator": "Zoning Ordinance 5.1.1(c)(16), 4.2.4, 5.1.2(d), 5.1.3(e), 5.1.4(d), PDF pp.47-52",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "Agricultural District",
+          "qualifier": "Listed conditional use; application, Planning and Zoning Commission hearing and Board of County Commissioners approval; must also meet Sec. 7.20 standards.",
+          "trigger": "Any data center"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "Commercial/Industrial, Rural Residential and Recreational Districts",
+          "qualifier": "Data center is not named in these districts' use lists; Sec. 4.2.4 prohibits any use not listed as permitted or conditional."
+        }
+      ]
+    },
+    "or-morrow-mg-data-center": {
+      "source_url": "https://www.morrowcountyor.gov/sites/default/files/fileattachments/planning/page/8881/3.070_mg_rev5.pdf",
+      "source_sha256": "188d69b4ba8877776c6f5284660c2baa238a31b5b6fb86976803c602e0b5b6db",
+      "locator": "MCZO Art. 3 Sec. 3.070(B)(1), (C)(1) (version 01.08.25)",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "MG General Industrial",
+          "qualifier": "if use will occupy over 70% of the land area designated or perceptibly emit odor, fumes, glare or noise at a residence within 500 feet",
+          "trigger": "exceeds 3.070(C)(1) standards"
+        },
+        {
+          "path": "permitted use",
+          "district_or_area": "MG General Industrial",
+          "qualifier": "administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",
+          "trigger": "Planning Director finds criteria met"
+        }
+      ]
+    },
+    "or-morrow-pi-data-center": {
+      "source_url": "https://www.morrowcountyor.gov/sites/default/files/fileattachments/planning/page/8881/3.073_pi_rev4.pdf",
+      "source_sha256": "c139a37db36ce47d3dea90eef004834e6a67931105ec7dc417907b725cd59e93",
+      "locator": "MCZO Art. 3 Sec. 3.073(B)(5) (version 01.08.25)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "PI Port Industrial",
+          "qualifier": "administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",
+          "trigger": "Planning Director finds criteria met"
+        }
+      ]
+    },
+    "or-morrow-ali-data-center": {
+      "source_url": "https://www.morrowcountyor.gov/sites/default/files/fileattachments/planning/page/8881/3.076_ali_rev4.pdf",
+      "source_sha256": "b92d4a9cd82c0ebd75025db61e07dece11da39fe80062f7859e8fb6ae42df761",
+      "locator": "MCZO Art. 3 Sec. 3.076(D)(1) (version 01.08.25)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "ALI Airport Light Industrial",
+          "qualifier": "administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",
+          "trigger": "Planning Director finds criteria met"
+        }
+      ]
+    },
+    "or-umatilla-co-di-data-center": {
+      "source_url": "https://www.co.umatilla.or.us/fileadmin/user_upload/Community_Development/Planning/Umatilla_County_Development_Code_October_21__2026.pdf",
+      "source_sha256": "34bc38893a4583f9d369bc5bb46bc1e7bcfe16444ed6e4798f9542de204b07e8",
+      "locator": "Umatilla County Development Code (rev. Oct. 21, 2026) Sec. 152.237(B)(7)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "DI Depot Industrial, Subareas 2 and 3",
+          "qualifier": "zoning permit under Sec. 152.025, subject to Sec. 152.239-152.241 limits and master plan/design review"
+        }
+      ]
+    },
+    "ia-dallas-co-i1-data-center": {
+      "source_url": "https://www.dallascountyiowa.gov/DocumentCenter/View/305/Chapter-45-Zoning-Ordinance-for-the-Unincorporated-Areas-of-Dallas-County-PDF",
+      "source_sha256": "021b4c5ce24224bd2dddfdd47085a2c4c3a20334026e51b4aaea714d2f684da4",
+      "locator": "Dallas County Code Ch. 45 (Zoning Ordinance), Sec. 45.19A.1.E; 45.19B.1.A",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "I-1 Light Industrial",
+          "qualifier": "listed as example of Infrastructure and Communications Uses; bulk and adjacency limits in 45.19A apply"
+        },
+        {
+          "path": "permitted use",
+          "district_or_area": "I-2 Heavy Industrial",
+          "qualifier": "I-2 permits any use permitted in I-1"
+        }
+      ]
+    },
+    "tx-garland-land-use-matrix-data-center": {
+      "source_url": "https://ecode360.com/GA6318/laws/LF2440024.pdf",
+      "source_sha256": "b4bc0914b6a4b30e23e4eb02026aab2076fa14a930f349666d8adfe6d6d3e3c5",
+      "locator": "GDC Ch. 2 Attachment 1 Land Use Matrix (as reproduced in Ord. 7595, Exhibit B, p. 31 of PDF)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "HC Heavy Commercial",
+          "qualifier": "allowed by right (P) in Land Use Matrix"
+        },
+        {
+          "path": "permitted use",
+          "district_or_area": "IN Industrial",
+          "qualifier": "allowed by right (P) in Land Use Matrix"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "AG, SF-E, SF-10, SF-7, SF-5, SFA, 2F, MF, NO, NS, CR, LC, UR",
+          "qualifier": "blank cell in Land Use Matrix means prohibited in the district"
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "CO Commercial Office",
+          "qualifier": "allowed only upon approval of a Specific Use Provision (SUP)"
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "UB Urban Business",
+          "qualifier": "allowed only upon approval of a Specific Use Provision (SUP)"
+        }
+      ]
+    },
+    "ia-warren-hi-data-center-cup": {
+      "source_url": "https://www.warrencountyia.gov/wp-content/uploads/2026/01/2026-all-ordinance.pdf",
+      "source_sha256": "ad5c2fa183cc61f7e52d2058f6df0202843fe02cb807eabb324752453f0a0be8",
+      "locator": "Ch. 41 s.41.11 Table of Uses (p. 41-36) and legend; Ch. 42 Data Centers (pp. 42-71 to 42-73); Ch. 40 s.40.05 definition 37",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "HI Heavy Industrial",
+          "qualifier": "conditional use with supplemental standards (C*) granted by the Board of Adjustment; Ch. 42 standards apply"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "AG, RR, PR, VR, PCD, C, LI, FPC",
+          "qualifier": "blank cell in Table of Uses means not permitted"
+        }
+      ]
+    },
+    "ca-sf-dc-moratorium": {
+      "source_url": "https://files.sfplanning.org/documents/publications/45-Day%20Data%20Center%20Moratorium%20Report%20Initial%20Assessment%20of%20Land%20Use%20and%20Environmental%20Issues.pdf",
+      "source_sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+      "locator": "Planning Department 45-Day Data Center Moratorium Report (Nov. 10, 2026) p.7; Ord. No. 215-26, Board File 261021",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "No approvals or authorizations for data centers as defined in the ordinance for 45 days (Gov. Code 65858); extension ordinance BF 261175 proposed."
+        }
+      ]
+    },
+    "nc-durham-county-dc-moratorium": {
+      "source_url": "https://dconc.gov/DurhamCo-News/From-the-Desk-to-the-County-Manager-August-28-2026.htm",
+      "source_sha256": "d05a419ee879b44dffcdbf3614043b660246cb7ceffcaad287d0f1ec23a51863",
+      "locator": "BOCC meeting Aug. 24, 2026, as reported in County Manager newsletter Aug. 28, 2026",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Unincorporated Durham County (county jurisdiction)",
+          "qualifier": "Nine months from approval (reported to run to May 2027); new or expanded data centers beyond 100,000 total sq ft barred; smaller enterprise or edge facilities exempt.",
+          "trigger": "New or expanded data center over 100,000 sq ft total"
+        }
+      ]
+    },
+    "nm-los-lunas-dc-use-table": {
+      "source_url": "https://www.loslunasnm.gov/DocumentCenter/View/15178/Ordinance-481_Zoning-Code-Update-PDF",
+      "source_sha256": "8f2fd5327ea84efa623cd822ea030f84ed9c891142e9072c1d41f422fdc3899b",
+      "locator": "Table 17.08.020(1) use 14.100, PDF p.55; Sec. 17.10.050(F)",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "M-1 and M-2",
+          "qualifier": "P = Permissive; column assignment inferred from 17.10.050(F), which names M-1, M-2 and C-2; subject to 200 ft residential separation."
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "All other districts in the use table (A-R, R-R, R-1, R-M, R-2, R-3, R-4, C-1, SU, TOD-MU, TOD-R)",
+          "qualifier": "Legend: blank = Prohibited."
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "C-2",
+          "qualifier": "D = Designated: Designated Use Permit from Village Council on Planning and Zoning Commission recommendation; primary building limited to 30,000 sq ft."
+        }
+      ]
+    },
+    "mn-minneapolis-dc-moratorium": {
+      "source_url": "https://www.minneapolismn.gov/business-services/planning-zoning/amendments/proposed-adopted/data-centers/",
+      "source_sha256": "e9a3cd1f7396cf0660f0e20d9dc153a3157a82baaa9c4159629ce425944af2ce",
+      "locator": "City project page 'Data centers' (updated Nov. 23, 2026); interim ordinance in Title 21 (Code ch. 597 per search results, text not read)",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide (reported exemption for downtown data centers under 350,000 sq ft not verified on a city page)",
+          "qualifier": "Expired as of the city's Nov. 23, 2026 page; no permanent data center rule is in effect."
+        }
+      ]
+    },
+    "tx-plano-dc-use-table": {
+      "source_url": "https://content.civicplus.com/api/assets/tx-plano/fc707d33-03b6-4993-9a8a-9244962a2c91?cache=1800",
+      "source_sha256": "414a85de992b723ffb23fd1112eee9bc73f8aa8eba94cf3f6545bc2a8e6e142e",
+      "locator": "Zoning Ordinance (Sept. 1, 2025) Sec. 14.200 Nonresidential Districts Use Table, PDF p.245; Sec. 14.100, PDF p.237; Sec. 6.100",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "O-2, LC, CE, RE, RT, LI-1, LI-2",
+          "qualifier": "P = use permitted in district indicated. Column positions read from the PDF text layer (blank cells collapse), consistent across the table header order."
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "Residential districts (Sec. 14.100) and O-1, R, UMU, BG, NBD",
+          "qualifier": "Blank = use is prohibited in district indicated."
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "CC, CB-1, RC",
+          "qualifier": "S = may be approved upon specific use permit; City Council after public hearing and Planning & Zoning Commission recommendation (Sec. 6.100)."
+        }
+      ]
+    },
+    "ca-sf-county-layer-dc-moratorium": {
+      "source_url": "https://files.sfplanning.org/documents/publications/45-Day%20Data%20Center%20Moratorium%20Report%20Initial%20Assessment%20of%20Land%20Use%20and%20Environmental%20Issues.pdf",
+      "source_sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+      "locator": "Planning Department 45-Day Data Center Moratorium Report (Nov. 10, 2026) p.7; Ord. No. 215-26, Board File 261021",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "No approvals or authorizations for data centers as defined in the ordinance for 45 days (Gov. Code 65858); extension ordinance BF 261175 proposed."
+        }
+      ]
+    },
+    "co-denver-dc-moratorium": {
+      "source_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Denver-Zoning-Code/Text-Amendments/Data-Centers",
+      "source_sha256": "22e2b5bbacbde44c7604851c602315c2120c589c2c13e84a543a63497c73db23",
+      "locator": "Data Centers in Denver page, About the Moratorium and Common Questions; CB 26-0431",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "city will not accept, process or approve applications for new primary-use data centers or expansions of existing data centers; extension possible by Council approval"
+        }
+      ]
+    },
+    "mo-stlouis-dc-use-table": {
+      "source_url": "https://www.stlouis-mo.gov/government/city-laws/upload/legislative/Ordinances/BOAPdf/72181.pdf",
+      "source_sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+      "locator": "Ord. 72181 (BB 49), new Zoning Code 26.77.030 Use Table, PDF p. 6; 26.77.020 definitions",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "H Area Commercial",
+          "qualifier": "Micro data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "under 10,000 gross sq ft and under 5 MW maximum power demand"
+        },
+        {
+          "path": "conditional use permit",
+          "district_or_area": "I Central Business",
+          "qualifier": "Micro data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "under 10,000 gross sq ft and under 5 MW maximum power demand"
+        },
+        {
+          "path": "conditional use permit",
+          "district_or_area": "I Central Business",
+          "qualifier": "Standard data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+        },
+        {
+          "path": "conditional use permit",
+          "district_or_area": "J Industrial",
+          "qualifier": "Micro data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "under 10,000 gross sq ft and under 5 MW maximum power demand"
+        },
+        {
+          "path": "conditional use permit",
+          "district_or_area": "J Industrial",
+          "qualifier": "Standard data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+        },
+        {
+          "path": "conditional use permit",
+          "district_or_area": "K Unrestricted",
+          "qualifier": "Major data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+        },
+        {
+          "path": "conditional use permit",
+          "district_or_area": "K Unrestricted",
+          "qualifier": "Micro data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "under 10,000 gross sq ft and under 5 MW maximum power demand"
+        },
+        {
+          "path": "conditional use permit",
+          "district_or_area": "K Unrestricted",
+          "qualifier": "Standard data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+        },
+        {
+          "path": "conditional use permit",
+          "district_or_area": "L Jefferson Memorial",
+          "qualifier": "Micro data center: conditional use permit (C) in Use Table 26.77.030",
+          "trigger": "under 10,000 gross sq ft and under 5 MW maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "A-E Residential Districts (A through E dwelling districts)",
+          "qualifier": "Major data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "A-E Residential Districts (A through E dwelling districts)",
+          "qualifier": "Micro data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "under 10,000 gross sq ft and under 5 MW maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "A-E Residential Districts (A through E dwelling districts)",
+          "qualifier": "Standard data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "F Neighborhood Commercial",
+          "qualifier": "Major data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "F Neighborhood Commercial",
+          "qualifier": "Micro data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "under 10,000 gross sq ft and under 5 MW maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "F Neighborhood Commercial",
+          "qualifier": "Standard data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "G Local Commercial and Office",
+          "qualifier": "Major data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "G Local Commercial and Office",
+          "qualifier": "Micro data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "under 10,000 gross sq ft and under 5 MW maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "G Local Commercial and Office",
+          "qualifier": "Standard data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "H Area Commercial",
+          "qualifier": "Major data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "H Area Commercial",
+          "qualifier": "Standard data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "I Central Business",
+          "qualifier": "Major data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "J Industrial",
+          "qualifier": "Major data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "L Jefferson Memorial",
+          "qualifier": "Major data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "L Jefferson Memorial",
+          "qualifier": "Standard data center: not allowed (NA) in Use Table 26.77.030",
+          "trigger": "over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+        }
+      ]
+    },
+    "nj-bridgewater-dc-not-permitted": {
+      "source_url": "https://bridgewaternj.gov/government/meeting-documents/2026-township-council-meeting-documents/2026-council-meeting-items/2026-ordinances/1842-26-15-amending-chapter-126-new-requirements-for-data-centers/file",
+      "source_sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+      "locator": "Ord. 26-15 recitals (PDF pp. 1-2); Code 126-324.A as quoted",
+      "paths": [
+        {
+          "path": "planned development",
+          "district_or_area": "Greymark Redevelopment Plan area (1200 Route 22)",
+          "qualifier": "data center allowed there by the redevelopment plan, not by the zoning districts"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "All zone districts",
+          "qualifier": "unlisted uses are prohibited under 126-324.A; only a use variance under N.J.S.A. 40:55D-70(d) is an alternative"
+        }
+      ]
+    },
+    "oh-cleveland-dc-moratorium": {
+      "source_url": "https://www.clevelandcitycouncil.gov/cleveland-city-council-meeting-highlights-october-19-2026",
+      "source_sha256": "01bdb4aa67b4023a19479638255caf249e613ee885acc7a2ec52bb138aa6b8ac",
+      "locator": "City Council meeting highlights, Oct. 19, 2026 (extension); Ord. 556-2026 passed July 15, 2026, effective July 20, 2026",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "no review or issuance of use, building or zoning permits for new standalone principal-use data centers or expansion of existing standalone data centers; ends early if new regulations take effect"
+        }
+      ]
+    },
+    "nc-forestcity-udo-data-centers": {
+      "source_url": "https://www.townofforestcity.com/sites/default/files/uploads/business/economic-development/forest-city-udo-as-amended-10-5-2026.pdf",
+      "source_sha256": "bdbadab99df75c945d8ba7357c3d00de672e7b48d9f1fc541969e27d2baa6ba6",
+      "locator": "UDO Ch. 3 Permitted Uses Table, Industrial, Warehousing, Transportation & Utility Uses (p. 3-11, PDF p. 39); legend on same table; 3.2.11 M-1 Industrial District; UDO as amended Oct. 5, 2026",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "M-1 Industrial District",
+          "qualifier": "P = Permitted Use in the Permitted Uses Table"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "R-20, R-15, R-8, R-6, R-4, OI, C-1, C-T, C-2, C-3 and PRD districts",
+          "qualifier": "blank cell = Not Permitted per table legend; unlisted uses are prohibited"
+        }
+      ]
+    },
+    "in-columbus-dc-comm-exchange-cu": {
+      "source_url": "https://www.columbus.in.gov/planning/wp-content/uploads/sites/9/2026/07/03_Zoning-Districts.pdf",
+      "source_sha256": "5ed0254c60a7e349cb8244294aa7a328d440f4f66f1bcf7b96d3371fdc309fa1",
+      "locator": "Zoning Ordinance Table 3.1 Use Matrix p.59 (Communications / Utility Uses); amended by City of Columbus Ord. #15, 2026",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "CO, CC, CR, P, I1, I2, I3 (City of Columbus jurisdiction)",
+          "qualifier": "Conditional use; matrix code C(C). Matrix columns read from PDF layout. Table 3.1 lists the use as 'communication service exchange'."
+        }
+      ]
+    },
+    "tx-midlothian-pd182-data-center": {
+      "source_url": "https://ecode360.com/MI6405/laws/LF2414760.pdf",
+      "source_sha256": "fbff472664ca74c327b3440e3e7a6bb5d0913b2a0a6f24b1bba70b4ff4ce9623",
+      "locator": "Ord. 2025-26 Sec. 2.C and 2.E (PDF pp.2-3); passed June 24, 2025",
+      "paths": [
+        {
+          "path": "planned development",
+          "district_or_area": "PD-182, 173.94 acres off Forbes Road SW of V.V. Jones Road (formerly A and PD-164)",
+          "qualifier": "Site-specific planned development on Light Industrial base zoning adding Data Center as an allowed use; detailed site plan required before permits."
+        }
+      ]
+    },
+    "tn-gallatin-dc-use-table": {
+      "source_url": "https://gallatintn.gov/DocumentCenter/View/12058",
+      "source_sha256": "dc0fd45096711b5faca75cc4dcee8a192ede5ea58226bddfc718fa34b11ed1e4",
+      "locator": "Zoning Ordinance Art. 9, Table 9.1.1.3-A (Manufacturing/Industrial Uses) p.9-3 and Sec. 9.1.8 note 31; adoption date taken from Art. 9 text 'adoption of this Ordinance on September 1, 2026'",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "SD-RI and SD-HI",
+          "qualifier": "Permitted with Conditions (PC): Planning Commission approval, findings on nuisance and utility impact, and the 200 ft / 500 ft separations in note 31. Column order read from the table header."
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "CD-1, CD-2A, CD-2, CD-3L, CD-3, CD-4, CD-4A, CD-4C, CD-5, SD-LIV, CD-CV",
+          "qualifier": "Marked NP (not permitted) in Table 9.1.1.3-A."
+        }
+      ]
+    },
+    "pa-salem-luzerne-sdco-ord3": {
+      "source_url": "https://www.salemtwp.org/_files/ugd/9bfdbd_64403f74e20d416193624aa87847006b.pdf",
+      "source_sha256": "6a000c6655fca78aeb548252f4c31396e97638bc1104ea2602be6b47ea512746",
+      "locator": "Ordinance No. 3, Sec. 1 (PDF p.1); township zoning page lists it as '03-2025 Overlay Ordinance & Map'",
+      "paths": [
+        {
+          "path": "rezoning",
+          "district_or_area": "SDC-O Special Data Center Overlay District; 118.05 acres (six parcels) formerly C-1 and B3",
+          "qualifier": "Map amendment adding parcels to the overlay; the overlay's use regulations are in separate overlay ordinances whose PDFs have no text layer."
+        }
+      ]
+    },
+    "mn-rosemount-dc-moratorium": {
+      "source_url": "https://rosemountmn.gov/DocumentCenter/View/8294/Interim-Ordinance-Data-Centers",
+      "source_sha256": "4782a4631844224e8c75425b5e727c13fbf9d44b1b18cd524009c2be18e0512b",
+      "locator": "Ordinance No. 2026-03, Sections 3, 5 and 6, PDF pp. 2-3",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Citywide",
+          "qualifier": "one-year moratorium (ends earlier if a data center zoning amendment takes effect); no application to establish or expand a data center is accepted, processed or approved; existing or approved data center projects exempt from the building-permit bar"
+        }
+      ]
+    },
+    "in-westlafayette-dc-use-table": {
+      "source_url": "https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF",
+      "source_sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+      "locator": "Unified Zoning Ordinance 3rd Ed., 3-2 Permitted Use Table p. 3.19 (PDF p. 183), 1-10-2 definitions, footnote 75; Amendment 123",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "NB, NBU, OR, GB, CB, CBW, I1, I2 and I3 districts",
+          "qualifier": "Data Center (10,000 sq ft gross floor area or less) is a permitted use (P) in these districts per the table columns",
+          "trigger": "10,000 sq ft gross floor area or less"
+        },
+        {
+          "path": "special exception",
+          "district_or_area": "I2 Industrial",
+          "qualifier": "Large Data Center (over 10,000 sq ft gross floor area) is allowed only by special exception; footnote 75 says the land use category ceases to exist in the Permitted Use Table as of November 30, 2026",
+          "trigger": "over 10,000 sq ft gross floor area"
+        }
+      ]
+    },
+    "in-tippecanoe-dc-use-table": {
+      "source_url": "https://tippecanoe.in.gov/DocumentCenter/View/37843/Unified-Zoning-Ordinance-UZO-Third-Edition-PDF",
+      "source_sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+      "locator": "Unified Zoning Ordinance 3rd Ed., 3-2 Permitted Use Table p. 3.19 (PDF p. 183), 1-10-2 definitions, footnote 75; Amendment 123",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "NB, NBU, OR, GB, CB, CBW, I1, I2 and I3 districts",
+          "qualifier": "Data Center (10,000 sq ft gross floor area or less) is a permitted use (P) in these districts per the table columns",
+          "trigger": "10,000 sq ft gross floor area or less"
+        },
+        {
+          "path": "special exception",
+          "district_or_area": "I2 Industrial",
+          "qualifier": "Large Data Center (over 10,000 sq ft gross floor area) is allowed only by special exception; footnote 75 says the land use category ceases to exist in the Permitted Use Table as of November 30, 2026",
+          "trigger": "over 10,000 sq ft gross floor area"
+        }
+      ]
+    },
+    "nj-manchester-dc-prohibition": {
+      "source_url": "https://manchestertwp.com/wp-content/uploads/2026/09/September-14-2026.pdf",
+      "source_sha256": "f4853669bef7cb198cd415f6629eb1c57f1fb7a61ac94351bb82123bd04be2d9",
+      "locator": "Ordinance #26-48, Section 4 (introduced 2026-08-24); Regular Meeting Minutes of September 14, 2026, p. 3 (second reading, roll call 5-0)",
+      "paths": [
+        {
+          "path": "prohibited",
+          "district_or_area": "Township-wide, including the Block 62 Lots 30 & 31.01 redevelopment area",
+          "qualifier": "Ordinance 26-48 Section 4: data centers are not permitted within the Township; prior redevelopment-plan permission (Ord. 25-27) repealed"
+        }
+      ]
+    },
+    "dc-dc-eef-mu-group-f": {
+      "source_url": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf",
+      "source_sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+      "locator": "11-U DCMR 515.1 (matter of right) and 516.1 (special exception), MU-Use Group F; zones per Table U 500.2",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "MU-Use Group F zones",
+          "qualifier": "EEF is matter of right if it is at most 25% of above-ground gross floor area or is below ground floor.",
+          "trigger": "no more than 25% of above-ground gross floor area, or below ground floor"
+        },
+        {
+          "path": "planned development",
+          "district_or_area": "MU-Use Group F zones",
+          "qualifier": "An EEF above 50% of building floor area is allowed only if approved as part of a planned unit development.",
+          "trigger": "more than 50% of building gross floor area"
+        },
+        {
+          "path": "special exception",
+          "district_or_area": "MU-Use Group F zones",
+          "qualifier": "EEF not meeting the matter-of-right test needs BZA special exception; may not exceed 50% of building gross floor area and must show it will not harm street life.",
+          "trigger": "more than 25% of above-ground gross floor area, up to 50%"
+        }
+      ]
+    },
+    "dc-dc-eef-pdr": {
+      "source_url": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf",
+      "source_sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+      "locator": "11-U DCMR 801.1 (matter of right) and 802.1 (special exception), PDR zones",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "PDR zones",
+          "qualifier": "Utilities (basic), including EEF, matter of right; EEF over 25% of building floor area also needs 800 ft from Metrorail and 1,250 ft from a river.",
+          "trigger": "EEF exceeding 25% of gross floor area of a building triggers the distance conditions"
+        },
+        {
+          "path": "special exception",
+          "district_or_area": "PDR zones",
+          "qualifier": "Utilities (basic) not meeting the matter-of-right conditions, including an EEF, need BZA special exception; BZA weighs street-life and economic-development factors."
+        }
+      ]
+    },
+    "dc-dc-eef-r-zones-prohibited": {
+      "source_url": "https://dcoz.dc.gov/sites/default/files/dc/sites/dcoz/publication/attachments/Subtitle%20U_14.pdf",
+      "source_sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+      "locator": "11-U DCMR 203.1(q)(1), R-Use Groups A, B and C special exception uses",
+      "paths": [
+        {
+          "path": "prohibited",
+          "district_or_area": "R-Use Groups A, B and C (residential house zones)",
+          "qualifier": "Utility special exception excludes electronic equipment facilities."
+        }
+      ]
+    },
+    "ct-wallingford-dc-wi-special-permit": {
+      "source_url": "https://www.wallingfordct.gov/Customer-Content/www/CMS/files/Updated_Regulations_09-16-2025.pdf",
+      "source_sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+      "locator": "Zoning Regs Sec. 4.10.C.4, Watershed Interchange (WI) District (PDF p.96)",
+      "paths": [
+        {
+          "path": "special use permit",
+          "district_or_area": "WI (Watershed Interchange) District",
+          "qualifier": "Special Permit under Sec. 7.5 with Commission review; district-wide cap 350,000 sq ft, 250,000 sq ft gross floor area per parcel."
+        }
+      ]
+    },
+    "me-brunswick-dc-moratorium": {
+      "source_url": "https://www.brunswickme.gov/AgendaCenter/ViewFile/Item/4141?fileID=36727",
+      "source_sha256": "98f710cba997ff5547f023ee935936551f1ec5ac70993001d8fa0ad6c67dfdfc",
+      "locator": "Data Center Moratorium, para. 2-3 (attachment 1 to Planning & Development memo of July 27, 2026, pp. 4-5)",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "Town-wide",
+          "qualifier": "Applies to new, enlarged or expanded data centers; 180 days from effective date unless extended by Council order. Expiry date computed (June 1 + 180 days); extension status not found.",
+          "trigger": "electrical capacity of 1 megawatt or greater"
+        }
+      ]
+    },
+    "wi-columbia-county-data-center-use-table": {
+      "source_url": "https://www.co.columbia.wi.us/columbiacounty/Portals/3/OrdinanceChapter12Sub100/Chapter12Subchapter100.pdf",
+      "source_sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+      "locator": "Columbia County Code Table 12.115.02(1), Industrial Use Group, 'Data Center' row; Sec. 12.115.02(1) legend",
+      "paths": [
+        {
+          "path": "conditional use permit",
+          "district_or_area": "Light Industrial (I-1) and General Industrial (I-2)",
+          "qualifier": "'C' marks a conditional use; the row points to Sec. 12.125.33, the data center moratorium."
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "Light Commercial (C-1), General Commercial (C-2), Highway Interchange (C-3)",
+          "qualifier": "Empty cell in the table; Sec. 12.115.02(1) says an empty cell means the land use is prohibited in that district."
+        }
+      ]
+    },
+    "wi-columbia-county-data-center-moratorium": {
+      "source_url": "https://www.co.columbia.wi.us/columbiacounty/Portals/3/OrdinanceChapter12Sub100/Chapter12Subchapter100.pdf",
+      "source_sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+      "locator": "Columbia County Code Sec. 12.125.33 Data Center Moratorium",
+      "paths": [
+        {
+          "path": "temporary pause",
+          "district_or_area": "All county-zoned areas (all zoning districts under the Columbia County Zoning Ordinance)",
+          "qualifier": "12 months from the date the ordinance is published, unless the County Board earlier adopts amendments or rescinds the section."
+        }
+      ]
     }
   },
   "held_rule_ids": [
+    "md-baltimore-city-county-layer-data-center-moratorium",
+    "md-baltimore-city-data-center-moratorium",
+    "mo-kansas-city-dc-use-tables",
+    "tx-temple-dc-use-table",
+    "ut-bluffdale-dc-use-table",
     "va-brunswick-b1",
     "va-fred-campus",
     "va-lees-pec-spex",
     "va-lou-legacy-use",
     "va-lou-spex",
-    "va-pwc-outside",
-    "va-pwc-overlay"
+    "va-pwc-dc-overlay-retained-byright",
+    "va-pwc-dc-sup-outside-overlay",
+    "wy-cheyenne-udc-data-center-table"
   ],
-  "held_entries": 8
+  "held_entries": 30
 }

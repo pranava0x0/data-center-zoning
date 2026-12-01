@@ -155,7 +155,7 @@ AZ,counties,04007,Gila County,Census government unit,https://www.gilacountyaz.go
 AZ,counties,04009,Graham County,Census government unit,https://www.graham.az.gov/,Website unavailable,0,0,0
 AZ,counties,04011,Greenlee County,Census government unit,https://www.co.greenlee.az.us/,Website unavailable,0,0,0
 AZ,counties,04012,La Paz County,Census government unit,https://www.co.lapaz.az.us,Website unavailable,0,0,0
-AZ,counties,04013,Maricopa County,Census government unit,https://www.maricopa.gov/,No mention on pages read,3,0,0
+AZ,counties,04013,Maricopa County,Census government unit,https://www.maricopa.gov/,Cited ordinance or permit rule,3,0,2
 AZ,counties,04015,Mohave County,Census government unit,https://www.co.mohave.az.us/,Cited ordinance or permit rule,0,0,1
 AZ,counties,04017,Navajo County,Census government unit,https://www.co.navajo.az.us/,Website unavailable,0,0,0
 AZ,counties,04019,Pima County,Census government unit,https://www.pima.gov/,No mention on pages read,1,0,0
@@ -256,7 +256,7 @@ CA,counties,06029,Kern County,Census government unit,https://www.co.kern.ca.us,W
 CA,counties,06031,Kings County,Census government unit,https://www.countyofkings.com/,Website unavailable,0,0,0
 CA,counties,06033,Lake County,Census government unit,https://www.w.co.lake.ca.us,Website unavailable,0,0,0
 CA,counties,06035,Lassen County,Census government unit,https://www.co.lassen.ca.us,Website unavailable,0,0,0
-CA,counties,06037,Los Angeles County,Census government unit,https://www.lacounty.gov,No mention on pages read,1,0,0
+CA,counties,06037,Los Angeles County,Census government unit,https://www.lacounty.gov,Cited ordinance or permit rule,1,0,1
 CA,counties,06039,Madera County,Census government unit,https://www.maderacounty.com,Website unavailable,0,0,0
 CA,counties,06041,Marin County,Census government unit,https://www.co.marin.ca.us,Website unavailable,0,0,0
 CA,counties,06043,Mariposa County,Census government unit,https://www.mariposacounty.org,No mention on pages read,2,0,0
@@ -274,8 +274,8 @@ CA,counties,06065,Riverside County,Census government unit,https://www.co.riversi
 CA,counties,06067,Sacramento County,Census government unit,https://www.saccounty.gov/,No mention on pages read,2,0,0
 CA,counties,06069,San Benito County,Census government unit,https://www.san-benito.ca.us,Website unavailable,0,0,0
 CA,counties,06071,San Bernardino County,Census government unit,https://www.sbcounty.gov,No mention on pages read,1,0,0
-CA,counties,06073,San Diego County,Census government unit,https://www.sdcounty.ca.gov,No mention on pages read,1,0,0
-CA,counties,06075,San Francisco County,,,No municipal source joined,0,0,0
+CA,counties,06073,San Diego County,Census government unit,https://www.sdcounty.ca.gov,Cited ordinance or permit rule,1,0,1
+CA,counties,06075,San Francisco County,,,Cited ordinance or permit rule,0,0,1
 CA,counties,06077,San Joaquin County,Census government unit,https://www.sjgov.org,Possible mention on pages read,2,1,0
 CA,counties,06079,San Luis Obispo County,Census government unit,https://www.co.slo.ca.us,Website unavailable,0,0,0
 CA,counties,06081,San Mateo County,Census government unit,https://www.smcgov.org,No mention on pages read,3,0,0
@@ -372,7 +372,7 @@ CT,counties,09190,Western Connecticut Planning Region,,,No municipal source join
 DE,counties,10001,Kent County,Census government unit,https://www.co.kent.de.us/,Website unavailable,0,0,0
 DE,counties,10003,New Castle County,Census government unit,https://www.nccde.org,Website unavailable,0,0,0
 DE,counties,10005,Sussex County,Census government unit,https://www.sussexcounty.net/,Website unavailable,0,0,0
-DC,counties,11001,District of Columbia,,,No municipal source joined,0,0,0
+DC,counties,11001,District of Columbia,,,Cited ordinance or permit rule,0,0,4
 FL,counties,12001,Alachua County,Census government unit,https://www.alachuacounty.us,No mention on pages read,1,0,0
 FL,counties,12003,Baker County,Census government unit,https://www.bakercountyfl.org,Website unavailable,0,0,0
 FL,counties,12005,Bay County,Census government unit,https://www.baycountyfl.gov,No mention on pages read,1,0,0
@@ -828,7 +828,7 @@ IN,counties,18149,Starke County,Census government unit,https://www.co.starke.in.
 IN,counties,18151,Steuben County,,,No municipal source joined,0,0,0
 IN,counties,18153,Sullivan County,,,No municipal source joined,0,0,0
 IN,counties,18155,Switzerland County,Census government unit,https://www.switzerlandcounty.com,Website unavailable,0,0,0
-IN,counties,18157,Tippecanoe County,Census government unit,https://www.tippecanoe.in.gov,No mention on pages read,1,0,0
+IN,counties,18157,Tippecanoe County,Census government unit,https://www.tippecanoe.in.gov,Cited ordinance or permit rule,1,0,1
 IN,counties,18159,Tipton County,Census government unit,https://www.tiptoncounty.in.gov,Website unavailable,0,0,0
 IN,counties,18161,Union County,Census government unit,https://www.unioncountyin.gov,Website unavailable,0,0,0
 IN,counties,18163,Vanderburgh County,Census government unit,https://www.vanderburghgov.org/,No mention on pages read,1,0,0
@@ -866,7 +866,7 @@ IA,counties,19041,Clay County,Census government unit,https://www.co.clay.ia.us,N
 IA,counties,19043,Clayton County,Census government unit,https://www.claytoncountyia.gov,Website unavailable,0,0,0
 IA,counties,19045,Clinton County,Census government unit,https://www.clintoncountyiowa.com/Default.asp,Website unavailable,0,0,0
 IA,counties,19047,Crawford County,Census government unit,https://www.crawfordcounty.org,Website unavailable,0,0,0
-IA,counties,19049,Dallas County,Census government unit,https://www.co.dallas.ia.us,Website unavailable,0,0,0
+IA,counties,19049,Dallas County,Census government unit,https://www.co.dallas.ia.us,Cited ordinance or permit rule,0,0,1
 IA,counties,19051,Davis County,,,No municipal source joined,0,0,0
 IA,counties,19053,Decatur County,"CISA .gov registry, exact organization",https://decaturcountyiowa.gov/,Website unavailable,0,0,0
 IA,counties,19055,Delaware County,,,No municipal source joined,0,0,0
@@ -932,7 +932,7 @@ IA,counties,19173,Taylor County,,,No municipal source joined,0,0,0
 IA,counties,19175,Union County,Census government unit,https://www.unioncountyiowa.org,Website unavailable,0,0,0
 IA,counties,19177,Van Buren County,,,No municipal source joined,0,0,0
 IA,counties,19179,Wapello County,Census government unit,https://www.wapellocounty.org,No mention on pages read,2,0,0
-IA,counties,19181,Warren County,Census government unit,https://www.co.warren.ia.us/,Website unavailable,0,0,0
+IA,counties,19181,Warren County,Census government unit,https://www.co.warren.ia.us/,Cited ordinance or permit rule,0,0,3
 IA,counties,19183,Washington County,Census government unit,https://co.washington.ia.us,Website unavailable,0,0,0
 IA,counties,19185,Wayne County,,,No municipal source joined,0,0,0
 IA,counties,19187,Webster County,Census government unit,https://www.webstercountyia.org,Website unavailable,0,0,0
@@ -1974,7 +1974,7 @@ NC,counties,37055,Dare County,Census government unit,https://www.darenc.com,Webs
 NC,counties,37057,Davidson County,Census government unit,https://www.co.davidson.nc.us/,No mention on pages read,1,0,0
 NC,counties,37059,Davie County,Census government unit,https://www.co.davie.nc.us/,Website unavailable,0,0,0
 NC,counties,37061,Duplin County,Census government unit,https://www.duplincountync.com,Website unavailable,0,0,0
-NC,counties,37063,Durham County,Census government unit,https://www.co.durham.nc.us/,Website unavailable,0,0,0
+NC,counties,37063,Durham County,Census government unit,https://www.co.durham.nc.us/,Cited ordinance or permit rule,0,0,1
 NC,counties,37065,Edgecombe County,Census government unit,https://www.edgecombecountync.gov/,Possible mention on pages read,3,3,0
 NC,counties,37067,Forsyth County,Census government unit,https://www.forgen.cc,Website unavailable,0,0,0
 NC,counties,37069,Franklin County,Census government unit,https://www.franklincountync.us,Website unavailable,0,0,0
@@ -2053,7 +2053,7 @@ ND,counties,38013,Burke County,Census government unit,https://www.burkecountynd.
 ND,counties,38015,Burleigh County,Census government unit,https://www.burleighco.com,No mention on pages read,1,0,0
 ND,counties,38017,Cass County,Census government unit,https://www.casscountynd.gov,Website unavailable,0,0,0
 ND,counties,38019,Cavalier County,,,No municipal source joined,0,0,0
-ND,counties,38021,Dickey County,Census government unit,https://www.dickeynd.gov,Website unavailable,0,0,0
+ND,counties,38021,Dickey County,Census government unit,https://www.dickeynd.gov,Cited ordinance or permit rule,0,0,4
 ND,counties,38023,Divide County,,,No municipal source joined,0,0,0
 ND,counties,38025,Dunn County,Census government unit,https://www.dunncountynd.org,No mention on pages read,1,0,0
 ND,counties,38027,Eddy County,,,No municipal source joined,0,0,0
@@ -2285,12 +2285,12 @@ OR,counties,41041,Lincoln County,Census government unit,https://www.co.lincoln.o
 OR,counties,41043,Linn County,Census government unit,https://www.co.linn.or.us/,Website unavailable,0,0,0
 OR,counties,41045,Malheur County,Census government unit,https://www.malheurco.org/,No mention on pages read,1,0,0
 OR,counties,41047,Marion County,Census government unit,https://co.marion.or.us/,No mention on pages read,2,0,0
-OR,counties,41049,Morrow County,Census government unit,https://www.morrowcountyoregon.com/,Website unavailable,0,0,0
+OR,counties,41049,Morrow County,Census government unit,https://www.morrowcountyoregon.com/,Cited ordinance or permit rule,0,0,3
 OR,counties,41051,Multnomah County,Census government unit,https://www.multco.us,No mention on pages read,1,0,0
 OR,counties,41053,Polk County,Census government unit,https://www.co.polk.or.us/,No mention on pages read,1,0,0
 OR,counties,41055,Sherman County,Census government unit,https://www.sherman-county.com/,Website unavailable,0,0,0
 OR,counties,41057,Tillamook County,Census government unit,https://www.co.tillamook.or.us/,Website unavailable,0,0,0
-OR,counties,41059,Umatilla County,Census government unit,https://www.umatillacounty.net,No mention on pages read,3,0,0
+OR,counties,41059,Umatilla County,Census government unit,https://www.umatillacounty.net,Cited ordinance or permit rule,3,0,1
 OR,counties,41061,Union County,Census government unit,https://www.unioncounty.org,No mention on pages read,1,0,0
 OR,counties,41063,Wallowa County,Census government unit,https://www.wallowa.co.or.us,Website unavailable,0,0,0
 OR,counties,41065,Wasco County,Census government unit,https://www.co.wasco.or.us/,No mention on pages read,3,0,0
@@ -3110,7 +3110,7 @@ WI,counties,55013,Burnett County,Census government unit,https://www.burnettcount
 WI,counties,55015,Calumet County,Census government unit,https://www.co.calumet.wi.us/,No mention on pages read,1,0,0
 WI,counties,55017,Chippewa County,Census government unit,https://www.co.chippewa.wi.us/,No mention on pages read,1,0,0
 WI,counties,55019,Clark County,Census government unit,https://www.co.clark.wi.us/,No mention on pages read,3,0,0
-WI,counties,55021,Columbia County,Census government unit,https://www.co.columbia.wi.us/,No mention on pages read,3,0,0
+WI,counties,55021,Columbia County,Census government unit,https://www.co.columbia.wi.us/,Cited ordinance or permit rule,3,0,3
 WI,counties,55023,Crawford County,Census government unit,https://crawfordcountywi.org/,No mention on pages read,1,0,0
 WI,counties,55025,Dane County,Census government unit,https://www.countyofdane.com,No mention on pages read,2,0,0
 WI,counties,55027,Dodge County,Census government unit,https://www.co.dodge.wi.us,No mention on pages read,1,0,0
@@ -3322,7 +3322,7 @@ AL,place,0105812,Berlin town,Census government unit,https://berlinal.gov/,No men
 AL,place,0105932,Berry town,Census government unit,https://www.townofberryalabama.org,No mention on pages read,2,0,0
 AL,place,0105980,Bessemer city,Census government unit,https://www.bessemeral.org,Possible mention on pages read,2,1,0
 AL,place,0106460,Billingsley town,,,No municipal source joined,0,0,0
-AL,place,0107000,Birmingham city,Census government unit,https://www.informationbirmingham.com,No mention on pages read,2,0,0
+AL,place,0107000,Birmingham city,Census government unit,https://www.informationbirmingham.com,Cited ordinance or permit rule,2,0,2
 AL,place,0107120,Black town,,,No municipal source joined,0,0,0
 AL,place,0107456,Blountsville town,UScityURL exact GEOID,https://www.blountsvilleal.com/,No mention on pages read,1,0,0
 AL,statistical place,0107588,Blue Ridge CDP,,,Statistical geography; no government assumed,0,0,0
@@ -6583,11 +6583,11 @@ CA,place,0665042,San Buenaventura (Ventura) city,UScityURL exact GEOID,https://w
 CA,place,0665070,San Carlos city,Census government unit,https://www.cityofsancarlos.org,No mention on pages read,2,0,0
 CA,place,0665084,San Clemente city,Census government unit,https://san-clemente.org/,No mention on pages read,2,0,0
 CA,place,0665112,Sand City city,UScityURL exact GEOID,https://www.sandcity.org/,No mention on pages read,2,0,0
-CA,place,0666000,San Diego city,Census government unit,https://www.sandiego.gov/,No mention on pages read,3,0,0
+CA,place,0666000,San Diego city,Census government unit,https://www.sandiego.gov/,Cited ordinance or permit rule,3,0,1
 CA,statistical place,0666004,San Diego Country Estates CDP,,,Statistical geography; no government assumed,0,0,0
 CA,place,0666070,San Dimas city,Census government unit,https://cityofsandimas.com,Website unavailable,0,0,0
 CA,place,0666140,San Fernando city,Census government unit,https://www.ci.san-fernando.ca.us/,Website unavailable,0,0,0
-CA,place,0667000,San Francisco city,Census government unit,https://www.sfgov.org,No mention on pages read,1,0,0
+CA,place,0667000,San Francisco city,Census government unit,https://www.sfgov.org,Cited ordinance or permit rule,1,0,3
 CA,place,0667042,San Gabriel city,Census government unit,https://www.sangabrielcity.com/,No mention on pages read,2,0,0
 CA,place,0667056,Sanger city,Census government unit,https://www.ci.sanger.ca.us,No mention on pages read,3,0,0
 CA,statistical place,0667070,San Geronimo CDP,,,Statistical geography; no government assumed,0,0,0
@@ -7050,7 +7050,7 @@ CO,place,0819355,De Beque town,UScityURL exact GEOID,https://townofdebeque.color
 CO,place,0819630,Deer Trail town,Census government unit,https://www.deertrailcolorado.org,No mention on pages read,1,0,0
 CO,place,0819795,Del Norte town,UScityURL exact GEOID,https://www.delnortecolorado.com/,No mention on pages read,3,0,0
 CO,place,0819850,Delta city,Census government unit,https://www.cityofdelta.net,No mention on pages read,2,0,0
-CO,place,0820000,Denver city,Census government unit,https://www.denvergov.org/,No mention on pages read,2,0,0
+CO,place,0820000,Denver city,Census government unit,https://www.denvergov.org/,Cited ordinance or permit rule,2,0,1
 CO,statistical place,0820275,Derby CDP,,,Statistical geography; no government assumed,0,0,0
 CO,place,0820440,Dillon town,Census government unit,https://www.townofdillon.com,Website unavailable,0,0,0
 CO,place,0820495,Dinosaur town,UScityURL exact GEOID,https://townofdinosaur.colorado.gov/,Website unavailable,0,0,0
@@ -9991,7 +9991,7 @@ IL,place,1713074,Cherry Valley village,Census government unit,https://www.cherry
 IL,place,1713139,Chester city,Census government unit,https://www.chesterill.com,Website unavailable,0,0,0
 IL,place,1713165,Chesterfield village,,,No municipal source joined,0,0,0
 IL,statistical place,1713230,Chestnut CDP,,,Statistical geography; no government assumed,0,0,0
-IL,place,1714000,Chicago city,Census government unit,https://www.cityofchicago.org,No mention on pages read,2,0,0
+IL,place,1714000,Chicago city,Census government unit,https://www.cityofchicago.org,Cited ordinance or permit rule,2,0,4
 IL,place,1714026,Chicago Heights city,Census government unit,https://www.chicagoheights.net/,Website unavailable,0,0,0
 IL,place,1714065,Chicago Ridge village,Census government unit,https://www.chicagoridge.org/,No mention on pages read,2,0,0
 IL,place,1714117,Chillicothe city,Census government unit,https://www.ci.chillicothe.il.us/,Website unavailable,0,0,0
@@ -10076,7 +10076,7 @@ IL,place,1718940,Deer Creek village,Census government unit,https://www.deercreek
 IL,place,1718992,Deerfield village,Census government unit,https://www.deerfield.il.us,No mention on pages read,1,0,0
 IL,place,1719031,Deer Grove village,,,No municipal source joined,0,0,0
 IL,place,1719083,Deer Park village,Census government unit,https://www.villageofdeerpark.com,No mention on pages read,2,0,0
-IL,place,1719161,DeKalb city,UScityURL exact GEOID,https://www.cityofdekalb.com/,Possible mention on pages read,3,1,0
+IL,place,1719161,DeKalb city,UScityURL exact GEOID,https://www.cityofdekalb.com/,Cited ordinance or permit rule,3,1,1
 IL,place,1719200,De Land village,,,No municipal source joined,0,0,0
 IL,place,1719226,Delavan city,Census government unit,https://www.delavanil.org,No mention on pages read,3,0,0
 IL,place,1719499,De Pue village,UScityURL exact GEOID,https://villageofdepue.com/,Website unavailable,0,0,0
@@ -11375,7 +11375,7 @@ IN,statistical place,1814104,Coesse CDP,,,Statistical geography; no government a
 IN,statistical place,1814176,Colburn CDP,,,Statistical geography; no government assumed,0,0,0
 IN,place,1814284,Colfax town,,,No municipal source joined,0,0,0
 IN,place,1814716,Columbia City city,UScityURL exact GEOID,https://www.whitleygov.com/,No mention on pages read,1,0,0
-IN,place,1814734,Columbus city,Census government unit,https://www.columbus.in.gov,No mention on pages read,3,0,0
+IN,place,1814734,Columbus city,Census government unit,https://www.columbus.in.gov,Cited ordinance or permit rule,3,0,2
 IN,statistical place,1814788,Commiskey CDP,,,Statistical geography; no government assumed,0,0,0
 IN,place,1814932,Connersville city,Census government unit,https://www.connersvillecommunity.com,No mention on pages read,1,0,0
 IN,place,1814986,Converse town,Census government unit,https://www.townofconverse.com,Website unavailable,0,0,0
@@ -12134,7 +12134,7 @@ IN,place,1882376,West Baden Springs town,,,No municipal source joined,0,0,0
 IN,place,1882556,West College Corner town,,,No municipal source joined,0,0,0
 IN,place,1882700,Westfield city,Census government unit,https://www.westfield.in.gov/,No mention on pages read,3,0,0
 IN,place,1882790,West Harrison town,UScityURL exact GEOID,https://townofwestharrison.org/,No mention on pages read,1,0,0
-IN,place,1882862,West Lafayette city,Census government unit,https://www.city.west-lafayette.in.us/,Website unavailable,0,0,0
+IN,place,1882862,West Lafayette city,Census government unit,https://www.city.west-lafayette.in.us/,Cited ordinance or permit rule,0,0,1
 IN,place,1882934,West Lebanon town,UScityURL exact GEOID,https://www.westlebanonindiana.com/,No mention on pages read,2,0,0
 IN,statistical place,1883042,West Middleton CDP,,,Statistical geography; no government assumed,0,0,0
 IN,statistical place,1883204,Westphalia CDP,,,Statistical geography; no government assumed,0,0,0
@@ -17225,7 +17225,7 @@ MN,place,2742254,Millerville city,,,No municipal source joined,0,0,0
 MN,place,2742290,Millville city,,,No municipal source joined,0,0,0
 MN,place,2742362,Milroy city,UScityURL exact GEOID,https://milroymn.govoffice2.com/,No mention on pages read,1,0,0
 MN,place,2742398,Miltona city,Census government unit,https://miltona.org,No mention on pages read,1,0,0
-MN,place,2743000,Minneapolis city,Census government unit,https://www.ci.minneapolis.mn.us,No mention on pages read,3,0,0
+MN,place,2743000,Minneapolis city,Census government unit,https://www.ci.minneapolis.mn.us,Cited ordinance or permit rule,3,0,1
 MN,place,2743036,Minneiska city,Census government unit,https://www.minneiskamn.com/,Website unavailable,0,0,0
 MN,place,2743126,Minneota city,Census government unit,https://www.minneota.com,No mention on pages read,1,0,0
 MN,place,2743144,Minnesota City city,,,No municipal source joined,0,0,0
@@ -17379,7 +17379,7 @@ MN,place,2755438,Roosevelt city,,,No municipal source joined,0,0,0
 MN,place,2755510,Roscoe city,,,No municipal source joined,0,0,0
 MN,place,2755546,Roseau city,Census government unit,https://city.roseau.mn.us,No mention on pages read,3,0,0
 MN,place,2755600,Rose Creek city,,,No municipal source joined,0,0,0
-MN,place,2755726,Rosemount city,Census government unit,https://www.ci.rosemount.mn.us,No mention on pages read,1,0,0
+MN,place,2755726,Rosemount city,Census government unit,https://www.ci.rosemount.mn.us,Cited ordinance or permit rule,1,0,1
 MN,place,2755852,Roseville city,Census government unit,https://www.cityofroseville.com,No mention on pages read,1,0,0
 MN,place,2756014,Rothsay city,Census government unit,https://www.rothsay.org,Website unavailable,0,0,0
 MN,place,2756086,Round Lake city,Census government unit,https://www.roundlk.net,No mention on pages read,1,0,0
@@ -18892,7 +18892,7 @@ MO,statistical place,2964370,St. George CDP,,,Statistical geography; no governme
 MO,place,2964424,St. James city,UScityURL exact GEOID,https://stjamesmo.org/,No mention on pages read,1,0,0
 MO,place,2964478,St. John city,UScityURL exact GEOID,https://www.cityofstjohn.org/,No mention on pages read,1,0,0
 MO,place,2964550,St. Joseph city,"CISA .gov registry, exact organization",https://stjosephmo.gov/,Possible mention on pages read,2,1,0
-MO,place,2965000,St. Louis city,UScityURL exact GEOID,https://www.stlouis-mo.gov/,No mention on pages read,2,0,0
+MO,place,2965000,St. Louis city,UScityURL exact GEOID,https://www.stlouis-mo.gov/,Cited ordinance or permit rule,2,0,4
 MO,place,2965018,St. Martins city,UScityURL exact GEOID,https://www.stmartinsmo.us/,No mention on pages read,1,0,0
 MO,place,2965034,St. Mary city,UScityURL exact GEOID,https://www.cityofstmarymo.com/,Website unavailable,0,0,0
 MO,place,2965108,St. Paul city,UScityURL exact GEOID,https://cityofstpaulmissouri.com/,Website unavailable,0,0,0
@@ -21374,7 +21374,7 @@ NM,statistical place,3542320,Los Alamos CDP,,,Statistical geography; no governme
 NM,statistical place,3542600,Los Cerrillos CDP,,,Statistical geography; no government assumed,0,0,0
 NM,statistical place,3542740,Los Chaves CDP,,,Statistical geography; no government assumed,0,0,0
 NM,statistical place,3543300,Los Luceros CDP,,,Statistical geography; no government assumed,0,0,0
-NM,place,3543370,Los Lunas village,Census government unit,https://www.loslunasnm.gov/,No mention on pages read,1,0,0
+NM,place,3543370,Los Lunas village,Census government unit,https://www.loslunasnm.gov/,Cited ordinance or permit rule,1,0,3
 NM,statistical place,3543510,Los Ojos CDP,,,Statistical geography; no government assumed,0,0,0
 NM,place,3543930,Los Ranchos de Albuquerque village,Census government unit,https://www.losranchosnm.gov,No mention on pages read,1,0,0
 NM,place,3544420,Loving village,,,No municipal source joined,0,0,0
@@ -23189,7 +23189,7 @@ NC,place,3723600,Flat Rock village,Census government unit,https://www.villageoff
 NC,statistical place,3723640,Flat Rock CDP,,,Statistical geography; no government assumed,0,0,0
 NC,place,3723760,Fletcher town,Census government unit,https://www.fletchernc.org,No mention on pages read,2,0,0
 NC,place,3723980,Fontana Dam town,,,No municipal source joined,0,0,0
-NC,place,3724080,Forest City town,UScityURL exact GEOID,https://www.townofforestcity.com/,No mention on pages read,2,0,0
+NC,place,3724080,Forest City town,UScityURL exact GEOID,https://www.townofforestcity.com/,Cited ordinance or permit rule,2,0,1
 NC,place,3724170,Forest Hills village,Census government unit,https://www.villageofforesthills.org,No mention on pages read,3,0,0
 NC,statistical place,3724198,Forest Oaks CDP,,,Statistical geography; no government assumed,0,0,0
 NC,statistical place,3724380,Foscoe CDP,,,Statistical geography; no government assumed,0,0,0
@@ -24348,7 +24348,7 @@ OH,place,3915406,Clarksville village,,,No municipal source joined,0,0,0
 OH,statistical place,3915434,Clarktown CDP,,,Statistical geography; no government assumed,0,0,0
 OH,place,3915588,Clay Center village,,,No municipal source joined,0,0,0
 OH,place,3915644,Clayton city,Census government unit,https://www.clayton.oh.us/,No mention on pages read,2,0,0
-OH,place,3916000,Cleveland city,Census government unit,https://www.city.cleveland.oh.us/,No mention on pages read,3,0,0
+OH,place,3916000,Cleveland city,Census government unit,https://www.city.cleveland.oh.us/,Cited ordinance or permit rule,3,0,1
 OH,place,3916014,Cleveland Heights city,Census government unit,https://www.clevelandheights.com/,No mention on pages read,2,0,0
 OH,place,3916028,Cleves village,Census government unit,https://WWW.CLEVES.ORG,No mention on pages read,1,0,0
 OH,place,3916056,Clifton village,Census government unit,https://www.villageofclifton.com,No mention on pages read,1,0,0
@@ -24428,7 +24428,7 @@ OH,place,3922610,Dresden village,UScityURL exact GEOID,https://www.villageofdres
 OH,statistical place,3922624,Drexel CDP,,,Statistical geography; no government assumed,0,0,0
 OH,statistical place,3922660,Dry Ridge CDP,,,Statistical geography; no government assumed,0,0,0
 OH,statistical place,3922674,Dry Run CDP,,,Statistical geography; no government assumed,0,0,0
-OH,place,3922694,Dublin city,Census government unit,https://www.dublin.oh.us/,No mention on pages read,3,0,0
+OH,place,3922694,Dublin city,Census government unit,https://www.dublin.oh.us/,Cited ordinance or permit rule,3,0,1
 OH,statistical place,3922820,Duncan Falls CDP,,,Statistical geography; no government assumed,0,0,0
 OH,statistical place,3922848,Dundee CDP,,,Statistical geography; no government assumed,0,0,0
 OH,place,3922946,Dunkirk village,Census government unit,https://www.villageofdunkirk.community.officelive.com,Website unavailable,0,0,0
@@ -24601,7 +24601,7 @@ OH,place,3935252,Highland Heights city,Census government unit,https://www.highla
 OH,place,3935255,Highland Hills village,Census government unit,https://www.vhhohio.org,No mention on pages read,1,0,0
 OH,statistical place,3935256,Highland Holiday CDP,,,Statistical geography; no government assumed,0,0,0
 OH,statistical place,3935322,Highpoint CDP,,,Statistical geography; no government assumed,0,0,0
-OH,place,3935476,Hilliard city,Census government unit,https://www.hilliardohio.gov,No mention on pages read,1,0,0
+OH,place,3935476,Hilliard city,Census government unit,https://www.hilliardohio.gov,Cited ordinance or permit rule,1,0,1
 OH,place,3935532,Hills and Dales village,,,No municipal source joined,0,0,0
 OH,place,3935560,Hillsboro city,Census government unit,https://www.hillsboroohio.net,No mention on pages read,1,0,0
 OH,statistical place,3935613,Hilltop CDP,,,Statistical geography; no government assumed,0,0,0
@@ -29826,12 +29826,12 @@ TN,statistical place,4726580,Flintville CDP,,,Statistical geography; no governme
 TN,place,4727020,Forest Hills city,Census government unit,https://www.cityofforesthills.com,No mention on pages read,3,0,0
 TN,statistical place,4727640,Fowlkes CDP,,,Statistical geography; no government assumed,0,0,0
 TN,statistical place,4727700,Frankewing CDP,,,Statistical geography; no government assumed,0,0,0
-TN,place,4727740,Franklin city,Census government unit,https://www.franklintn.gov,Website unavailable,0,0,0
+TN,place,4727740,Franklin city,Census government unit,https://www.franklintn.gov,Cited ordinance or permit rule,0,0,1
 TN,place,4727960,Friendship city,,,No municipal source joined,0,0,0
 TN,place,4728060,Friendsville city,"CISA .gov registry, exact organization",https://friendsvilletn.gov/,No mention on pages read,3,0,0
 TN,place,4728380,Gadsden town,"CISA .gov registry, exact organization",https://gadsden-tn.gov/,Website unavailable,0,0,0
 TN,place,4728420,Gainesboro town,,,No municipal source joined,0,0,0
-TN,place,4728540,Gallatin city,Census government unit,https://www.gallatinonthemove.com,Website unavailable,0,0,0
+TN,place,4728540,Gallatin city,Census government unit,https://www.gallatinonthemove.com,Cited ordinance or permit rule,0,0,2
 TN,place,4728560,Gallaway city,"CISA .gov registry, exact organization",https://gallawaytn.gov/,Website unavailable,0,0,0
 TN,place,4728680,Garland town,,,No municipal source joined,0,0,0
 TN,place,4728740,Gates town,,,No municipal source joined,0,0,0
@@ -30746,7 +30746,7 @@ TX,statistical place,4828176,Garden City CDP,,,Statistical geography; no governm
 TX,statistical place,4828200,Gardendale CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4828248,Garden Ridge city,Census government unit,https://www.ci.garden-ridge.tx.us,No mention on pages read,2,0,0
 TX,statistical place,4828320,Garfield CDP,,,Statistical geography; no government assumed,0,0,0
-TX,place,4829000,Garland city,Census government unit,https://www.garlandtx.gov,No mention on pages read,1,0,0
+TX,place,4829000,Garland city,Census government unit,https://www.garlandtx.gov,Cited ordinance or permit rule,1,0,1
 TX,statistical place,4829012,Garner CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4829036,Garrett town,Census government unit,https://www.cityofgarrett.com,Website unavailable,0,0,0
 TX,place,4829060,Garrison city,UScityURL exact GEOID,https://garrisontx.us/home,Website unavailable,0,0,0
@@ -31234,7 +31234,7 @@ TX,place,4847916,Mexia city,Census government unit,https://www.cityofmexia.com,N
 TX,place,4847988,Miami city,,,No municipal source joined,0,0,0
 TX,statistical place,4848048,Midfield CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4848072,Midland city,Census government unit,https://www.midlandtexas.gov,No mention on pages read,3,0,0
-TX,place,4848096,Midlothian city,Census government unit,https://www.midlothian.tx.us,No mention on pages read,2,0,0
+TX,place,4848096,Midlothian city,Census government unit,https://www.midlothian.tx.us,Cited ordinance or permit rule,2,0,1
 TX,place,4848180,Midway city,,,No municipal source joined,0,0,0
 TX,statistical place,4848272,Midway North CDP,,,Statistical geography; no government assumed,0,0,0
 TX,statistical place,4848280,Midway South CDP,,,Statistical geography; no government assumed,0,0,0
@@ -31455,7 +31455,7 @@ TX,place,4857908,Pittsburg city,Census government unit,https://www.pittsburgtexa
 TX,statistical place,4857932,Placedo CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4857968,Plains town,UScityURL exact GEOID,https://crossplains.org/,Website unavailable,0,0,0
 TX,place,4857980,Plainview city,Census government unit,https://www.ci.plainview.tx.us,Website unavailable,0,0,0
-TX,place,4858016,Plano city,Census government unit,https://www.plano.gov,No mention on pages read,1,0,0
+TX,place,4858016,Plano city,Census government unit,https://www.plano.gov,Cited ordinance or permit rule,1,0,2
 TX,place,4858040,Plantersville city,UScityURL exact GEOID,https://cityofplantersville.net/,No mention on pages read,2,0,0
 TX,place,4858088,Pleak village,Census government unit,https://www.villageofpleak.com,No mention on pages read,3,0,0
 TX,statistical place,4858232,Pleasant Hill CDP,,,Statistical geography; no government assumed,0,0,0
@@ -31544,7 +31544,7 @@ TX,statistical place,4861040,Redfield CDP,,,Statistical geography; no government
 TX,statistical place,4861076,Redford CDP,,,Statistical geography; no government assumed,0,0,0
 TX,statistical place,4861124,Redland CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4861172,Red Lick city,UScityURL exact GEOID,https://www.cityofredlicktx.com/,No mention on pages read,2,0,0
-TX,place,4861196,Red Oak city,Census government unit,https://www.redoaktx.org,No mention on pages read,3,0,0
+TX,place,4861196,Red Oak city,Census government unit,https://www.redoaktx.org,Cited ordinance or permit rule,3,0,1
 TX,statistical place,4861280,Red Rock CDP,,,Statistical geography; no government assumed,0,0,0
 TX,place,4861340,Redwater city,Census government unit,https://www.redwatertexas.com,No mention on pages read,1,0,0
 TX,statistical place,4861352,Redwood CDP,,,Statistical geography; no government assumed,0,0,0
@@ -37970,7 +37970,7 @@ CT,cousubs,0917052070,New Haven town,,,No municipal source joined,0,0,0
 CT,cousubs,0917053890,North Branford town,,,No municipal source joined,0,0,0
 CT,cousubs,0917054870,North Haven town,,,No municipal source joined,0,0,0
 CT,cousubs,0917057600,Orange town,,,No municipal source joined,0,0,0
-CT,cousubs,0917078740,Wallingford town,,,No municipal source joined,0,0,0
+CT,cousubs,0917078740,Wallingford town,,,Cited ordinance or permit rule,0,0,4
 CT,cousubs,0917082870,West Haven town,,,No municipal source joined,0,0,0
 CT,cousubs,0917087700,Woodbridge town,,,No municipal source joined,0,0,0
 CT,other county subdivision,0918000000,County subdivisions not defined,,,Statistical geography; no government assumed,0,0,0
@@ -46203,7 +46203,7 @@ ME,cousubs,2300386865,Winterville plantation,,,No municipal source joined,0,0,0
 ME,cousubs,2300387215,Woodland town,,,No municipal source joined,0,0,0
 ME,cousubs,2300502655,Baldwin town,,,No municipal source joined,0,0,0
 ME,cousubs,2300507170,Bridgton town,Census government unit,https://www.bridgtonmaine.org,Website unavailable,0,0,0
-ME,cousubs,2300508430,Brunswick town,Census government unit,https://www.brunswickme.org/,No mention on pages read,1,0,0
+ME,cousubs,2300508430,Brunswick town,Census government unit,https://www.brunswickme.org/,Cited ordinance or permit rule,1,0,2
 ME,cousubs,2300510180,Cape Elizabeth town,Census government unit,https://www.capeelizabeth.com/,No mention on pages read,3,0,0
 ME,cousubs,2300511125,Casco town,Census government unit,https://WWW.CASCOMAINE.ORG,No mention on pages read,2,0,0
 ME,cousubs,2300512300,Chebeague Island town,Census government unit,https://www.townofchebeagueisland.org/,No mention on pages read,3,0,0
@@ -55577,7 +55577,7 @@ NJ,cousubs,3402938550,Lakewood township,Census government unit,https://twp.lakew
 NJ,other county subdivision,3402939390,Lavallette borough,,,Statistical geography; no government assumed,0,0,0
 NJ,cousubs,3402940560,Little Egg Harbor township,Census government unit,https://www.leht.com/,No mention on pages read,1,0,0
 NJ,cousubs,3402941250,Long Beach township,Census government unit,https://longbeachtownship.com/,No mention on pages read,3,0,0
-NJ,cousubs,3402943140,Manchester township,Census government unit,https://www.manchestertwp.com/,Possible mention on pages read,3,2,0
+NJ,cousubs,3402943140,Manchester township,Census government unit,https://www.manchestertwp.com/,Cited ordinance or permit rule,3,2,1
 NJ,other county subdivision,3402943380,Mantoloking borough,,,Statistical geography; no government assumed,0,0,0
 NJ,cousubs,3402954300,Ocean township,Census government unit,https://www.townshipofocean.org/,Website unavailable,0,0,0
 NJ,other county subdivision,3402954450,Ocean Gate borough,,,Statistical geography; no government assumed,0,0,0
@@ -55629,7 +55629,7 @@ NJ,cousubs,3403505560,Bernards township,Census government unit,https://www.berna
 NJ,other county subdivision,3403505590,Bernardsville borough,,,Statistical geography; no government assumed,0,0,0
 NJ,other county subdivision,3403506790,Bound Brook borough,,,Statistical geography; no government assumed,0,0,0
 NJ,cousubs,3403507180,Branchburg township,Census government unit,https://www.branchburg.nj.us/,No mention on pages read,3,0,0
-NJ,cousubs,3403507720,Bridgewater township,Census government unit,https://www.bridgewaternj.gov/,No mention on pages read,1,0,0
+NJ,cousubs,3403507720,Bridgewater township,Census government unit,https://www.bridgewaternj.gov/,Cited ordinance or permit rule,1,0,5
 NJ,other county subdivision,3403522890,Far Hills borough,,,Statistical geography; no government assumed,0,0,0
 NJ,cousubs,3403524900,Franklin township,Census government unit,https://www.franklintwpnj.org/,Website unavailable,0,0,0
 NJ,cousubs,3403527510,Green Brook township,Census government unit,https://www.greenbrooktwp.org,No mention on pages read,1,0,0
@@ -63412,7 +63412,7 @@ PA,cousubs,4207961656,Plymouth township,,,No municipal source joined,0,0,0
 PA,other county subdivision,4207962712,Pringle borough,,,Statistical geography; no government assumed,0,0,0
 PA,cousubs,4207964424,Rice township,Census government unit,https://www.ricetwp.com,Possible mention on pages read,3,1,0
 PA,cousubs,4207966272,Ross township,,,No municipal source joined,0,0,0
-PA,cousubs,4207967456,Salem township,,,No municipal source joined,0,0,0
+PA,cousubs,4207967456,Salem township,,,Cited ordinance or permit rule,0,0,1
 PA,other county subdivision,4207970224,Shickshinny borough,,,Statistical geography; no government assumed,0,0,0
 PA,cousubs,4207971216,Slocum township,,,No municipal source joined,0,0,0
 PA,cousubs,4207975064,Sugarloaf township,Census government unit,https://www.sugarloaftwp.org,No mention on pages read,3,0,0

@@ -45,7 +45,7 @@ function updateMapCounts(st,id){
  for(const b of document.querySelectorAll('[data-metric]')){const k=b.dataset.metric;b.firstElementChild.textContent=amount(ct,k);b.setAttribute('aria-pressed',String(k===mapMetric));b.title='Show '+metricNames[k].toLowerCase()+' on the map and in the list'}
  $('maptitle').textContent=(id&&(scoped.get(id)?.[1]||places.get(id)?.[3]))||sn.get(st)||'All states';
  $('unknownCount').replaceChildren();if(ct.hasHistory&&ct.unconfirmed){const b=el('button',ct.unconfirmed.toLocaleString()+' more permits have no confirmed status');b.onclick=()=>{selectMetric('unconfirmed');mobileMap(false)};$('unknownCount').append(b)}else if(!ct.hasHistory)$('unknownCount').textContent=federalOnly?'No federal records collected for this area.':'No permit files collected for this state.';
- if(mode==='telecom')$('unknownCount').textContent='Counts show documented records by locality, not surveyed routes. Statewide requirements are counted at state level only.';
+ if(mode==='telecom')$('unknownCount').textContent='Counts show documented records by locality, not surveyed routes. Statewide requirements are counted at state level only.'+(st==='VA'?' Heavy outline: the city or county maintains its own streets (FY 2026 state payments); elsewhere VDOT is presumed. Dashed outline: no source review yet.':'');
  $('mapkey').replaceChildren(el('span',metricNames[mapMetric]),...['0 in atlas','1–9','10–99','100+'].map((x,i)=>el('span',x,'keybin bin'+i)))
 }
 function localSearchNote(g){if(!g)return '';const n=g[10]||0;
@@ -63,6 +63,7 @@ function map(st,jid){
  lastState=st+mapMetric+federalOnly;m.replaceChildren();if(!geo.shapes.length)return;m.setAttribute('viewBox',geo.view);
  const nodes=[],markers=[];function bind(shape,state,id,name,isNational,available,extra=[],spot=null){
    const g=places.get(id),ct=countsFor(state,isNational?'':id,g?.[3]||name),num=ct[mapMetric],bin=!num?0:num<10?1:num<100?2:3,labels=(mode==='telecom'?['tc_rules','tc_instruments','tc_events']:['rules','active','historical','unconfirmed']).map(k=>(federalOnly&&k!=='rules'?'Federal · ':'')+metricNames[k]+': '+amount(ct,k));
+   if(mode==='telecom'){const road=(window.TELECOM.road_maintenance||{})[id];if(road){shape.classList.add('road-'+road[0],'review-'+road[2].replace(' ','-'));labels.push('Streets: '+({locality_maintained:'locally maintained',county_maintained:'county-maintained',vdot_presumed:'VDOT (inferred)'})[road[0]],'Source review: '+road[2])}}
    shape.classList.add(available?'on':'back','countbin'+bin);if(jid===id)shape.classList.add('active');shape.dataset.id=id;shape.dataset.value=num;
    shape.setAttribute('aria-label',[name,...labels].join(' · '));shape.setAttribute('role',available?'button':'img');
    if(num>0){markers.push([num,shape,g,spot])}

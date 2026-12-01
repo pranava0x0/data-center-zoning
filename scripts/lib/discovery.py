@@ -108,7 +108,7 @@ class SourceStore:
         dump(INDEX,self.index);return rec
 def rules():
     duplicate={(x["file"],x["id"]) for x in read(R/"data/duplicate_rule_sources.json",[])}
-    return [r for n in ('virginia','expansion','utility','extra_local','sweep_promotions','national_rules','national_codebook_rules','national/compass_code_sources_rules','national/filing_rules','national/current_book_rules','national/second_codebook_rules','national/alternate_published_rules','national/township_rules','national/douglas_ga_rules','national/codebook_ocr_rules','westmetro_rules','national_rules_terra','national_rules_astra','state_construction_rules') for r in read(R/f'data/{n}.json',[]) if (n,r['id']) not in duplicate]
+    return [r for n in ('virginia','expansion','utility','extra_local','sweep_promotions','national_rules','national_codebook_rules','national/compass_code_sources_rules','national/filing_rules','national/current_book_rules','national/second_codebook_rules','national/alternate_published_rules','national/township_rules','national/douglas_ga_rules','national/codebook_ocr_rules','westmetro_rules','national_rules_terra','national_rules_astra','state_construction_rules','ordinance_depth_rules') for r in read(R/f'data/{n}.json',[]) if (n,r['id']) not in duplicate]
 PATTERNS={
  'data_center':r'\b(?:data\s*cent(?:er|re)s?|server farms?|digital (?:storage|infrastructure) facilit(?:y|ies)|computer (?:storage|processing) facilit(?:y|ies))\b',
  'permission':r'\b(?:by[ -]right|as[ -]of[ -]right|special exception|conditional use|permitted uses?|specific use permits?|special use|moratorium|moratoria|prohibited uses?)\b',

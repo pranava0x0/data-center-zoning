@@ -70,7 +70,7 @@ def assess(checks, sources, frame=None, metadata=None):
             continue
         if check.get('source_review') == 'verified':
             source = sources.get(check.get('source_id'))
-            if not source or source.get('status') != 'retrieved' or not source.get('sha256') or not source.get('path'):
+            if not source or source.get('status') != 'retrieved' or not source.get('sha256') or not source.get('text_path'):
                 raise ValueError('Verified coverage lacks archived primary source: ' + check['id'])
             if str(source.get('capture_method','')).strip().lower() in ('search snippet', 'search index'):
                 raise ValueError('Discovery text cannot verify coverage: ' + check['id'])

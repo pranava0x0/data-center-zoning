@@ -53,7 +53,10 @@ def audit(r,index,baseline,seal):
     if not why:
         if r['id'] not in baseline and seal:baseline[r['id']]=pin
         if baseline.get(r['id'])!=pin:why='changed_since_review' if r['id'] in baseline else 'unsealed'
-    return dict(check=why or ('visual_source_check' if visual else 'snapshot_match'),sha256=h,visual_review=visual,fetched_at=src.get('fetched_at'),adapter=src.get('adapter'),fetch_error=src.get('error'))
+    return dict(check=why or ('visual_source_check' if visual else 'snapshot_match'),sha256=h,visual_review=visual,fetched_at=src.get('fetched_at'),adapter=src.get('adapter'),fetch_error=src.get('error'),
+                # How the pinned bytes were obtained. A page saved by hand (manual_capture.py) says so on the card and in the exports;
+                # who saved it stays in the source index.
+                capture_method=(src.get('capture_method') or 'HTTP response') if h else None)
 def main():
     a=argparse.ArgumentParser();a.add_argument('--seal-new',action='store_true',help='Pin newly researched records whose anchors match; never replaces an existing pin.')
     a.add_argument('--strict',action='store_true',help='Fail if any research row is held.');args=a.parse_args()
@@ -86,6 +89,11 @@ def main():
     if set(copy)-ids:raise ValueError('Card refers to missing ordinance: '+str(set(copy)-ids))
     for r in out:
         if r['id'] in copy:r['reader_brief']=copy[r['id']]['brief'] or ''
+    # Companion-tracker deep links for rules in the moratorium register (a cross-reference, not evidence).
+    from pipeline.ordinance_depth import TRACKER_LINK
+    links={rid:[TRACKER_LINK.format(id=i) for i in m.get('tracker_ids',[])] for m in c.read(R/'data/ordinance/moratoria.json',{'measures':[]})['measures'] for rid in m['rule_ids']}
+    for r in out:
+        if links.get(r['id']):r['tracker_links']=links[r['id']]
     from pipeline.card_identity import apply_rules
     apply_rules(out)  # title, issuer and role: data/card_identity_rules.tsv and data/fairfax_card_evidence.json
     out.sort(key=lambda r:(STATES.index(r['state']),r['jurisdiction']!='Loudoun County',r['jurisdiction'],r['topic'],r['id']))

@@ -1,0 +1,182 @@
+[
+ {
+  "stratum": "state",
+  "authority": "Virginia / Virginia Department of Transportation",
+  "provision_id": "va-telecom-other-owners",
+  "n_published_for_authority": 12
+ },
+ {
+  "stratum": "state",
+  "authority": "Virginia / Virginia General Assembly (Code of Virginia); administered by Virginia Department of Taxation",
+  "provision_id": "va-sales-tax-dc-network-equipment",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "state",
+  "authority": "Virginia / Virginia General Assembly (Code of Virginia)",
+  "provision_id": "va-telecom-wireless-no-moratorium",
+  "n_published_for_authority": 5
+ },
+ {
+  "stratum": "county",
+  "authority": "Henrico County",
+  "provision_id": "va-henrico-row-bond-routing",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "county",
+  "authority": "Fairfax County",
+  "provision_id": "va-telecom-fairfax-traffic",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "county",
+  "authority": "Arlington County",
+  "provision_id": "va-arlington-telecom-excavation",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "county",
+  "authority": "Loudoun County",
+  "provision_id": "va-loudoun-cable-franchise",
+  "n_published_for_authority": 7
+ },
+ {
+  "stratum": "city",
+  "authority": "Lynchburg",
+  "provision_id": "va-lynchburg-row-insurance",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "city",
+  "authority": "Alexandria",
+  "provision_id": "va-telecom-alexandria-small-cell-franchise",
+  "n_published_for_authority": 4
+ },
+ {
+  "stratum": "city",
+  "authority": "Falls Church",
+  "provision_id": "va-telecom-falls-church-row-bond",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "city",
+  "authority": "Colonial Heights",
+  "provision_id": "va-telecom-colonial-heights-franchise",
+  "n_published_for_authority": 4
+ },
+ {
+  "stratum": "city",
+  "authority": "Harrisonburg",
+  "provision_id": "va-telecom-harrisonburg-public-access-permit",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "city",
+  "authority": "Manassas",
+  "provision_id": "va-telecom-manassas-franchise",
+  "n_published_for_authority": 6
+ },
+ {
+  "stratum": "city",
+  "authority": "Richmond",
+  "provision_id": "va-richmond-telecom-plans",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "city",
+  "authority": "Virginia Beach",
+  "provision_id": "va-virginia-beach-seasonal-row",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "city",
+  "authority": "Danville",
+  "provision_id": "va-telecom-danville-excavation-permit",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "city",
+  "authority": "Bristol",
+  "provision_id": "va-telecom-bristol-row-permit",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "city",
+  "authority": "Winchester",
+  "provision_id": "va-telecom-winchester-franchise",
+  "n_published_for_authority": 3
+ },
+ {
+  "stratum": "city",
+  "authority": "Hopewell",
+  "provision_id": "va-telecom-hopewell-wrow-permit",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "city(fill)",
+  "authority": "Norfolk",
+  "provision_id": "va-telecom-norfolk-restoration",
+  "n_published_for_authority": 5
+ },
+ {
+  "stratum": "city(fill)",
+  "authority": "Williamsburg",
+  "provision_id": "va-telecom-williamsburg-row-permit",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "city(fill)",
+  "authority": "Newport News",
+  "provision_id": "va-telecom-newport-news-row-permit",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "town",
+  "authority": "Ashland",
+  "provision_id": "va-telecom-ashland-row-permit-bond-cost-estimate",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "town",
+  "authority": "Bedford",
+  "provision_id": "va-telecom-bedford-ord-23-7-row-use-fee",
+  "n_published_for_authority": 2
+ },
+ {
+  "stratum": "town",
+  "authority": "Chincoteague",
+  "provision_id": "va-telecom-chincoteague-street-break-warning-lights",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "town",
+  "authority": "Front Royal",
+  "provision_id": "va-telecom-front-royal-row-excavation-permit",
+  "n_published_for_authority": 4
+ },
+ {
+  "stratum": "town",
+  "authority": "Farmville",
+  "provision_id": "va-telecom-farmville-underground-utility-requirements",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "town",
+  "authority": "Vinton",
+  "provision_id": "va-telecom-vinton-row-use-fee-access-line",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "town",
+  "authority": "Broadway",
+  "provision_id": "va-telecom-broadway-opening-permit-required",
+  "n_published_for_authority": 1
+ },
+ {
+  "stratum": "town",
+  "authority": "Warrenton",
+  "provision_id": "va-telecom-warrenton-subdivision-utilities-in-row-approval",
+  "n_published_for_authority": 1
+ }
+]

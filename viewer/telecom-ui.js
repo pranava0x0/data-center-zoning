@@ -1,13 +1,14 @@
 'use strict';
 const T=window.TELECOM;
-const TELECOM_SCOPES={data_center_specific:'Data center connectivity',general:'General fiber & telecom'};
+const TELECOM_SCOPES={data_center_specific:'Data center connectivity',large_load_specific:'Large-load specific',general:'General fiber & telecom'};
+const FRAMEWORK_ROLES={state_framework:'State law limiting or setting local terms',state_agency_rule:'State agency rule',state_executive_directive:'State executive directive',state_agency_guidance:'State agency guidance',state_tax_incentive:'State tax incentive',local_rule:'Local rule',local_guidance:'Local guidance',project_condition:'Project condition (proffer)'};
 /* Category filter. Built here (no template change): inserted after #telecomFilters and shown or hidden with it. */
 function telecomScopeValue(){const s=document.getElementById('telecomScope');return s?s.value:''}
 (function telecomScopeControl(){
  const build=()=>{
   const anchor=document.getElementById('telecomFilters');if(!anchor||document.getElementById('telecomScope'))return;
   const label=document.createElement('label'),select=document.createElement('select');label.id='telecomScopeFilter';select.id='telecomScope';label.hidden=anchor.hidden;
-  for(const [v,t] of [['','All fiber & telecom'],['data_center_specific',TELECOM_SCOPES.data_center_specific],['general',TELECOM_SCOPES.general]]){const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)}
+  for(const [v,t] of [['','All fiber & telecom'],['data_center_specific',TELECOM_SCOPES.data_center_specific],['large_load_specific',TELECOM_SCOPES.large_load_specific],['general',TELECOM_SCOPES.general]]){const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)}
   label.append('Category',select);anchor.after(label);
   new MutationObserver(()=>{label.hidden=anchor.hidden}).observe(anchor,{attributes:true,attributeFilter:['hidden']});
   select.addEventListener('change',()=>{if(typeof update==='function')update()});
@@ -32,12 +33,14 @@ function telecomPlace(r){
 }
 function telecomCard(r){
  const p=el('article',null,'rowcard telecom-card'),h=el('div',null,'cardhead');h.append(el('h3',r.title),extLink('Source',r.url));
- const where=el('p',telecomPlace(r),'where');if(r.category_label){const b=el('span',r.category_label,'tc-scope tc-scope-'+(r.scope_class==='data_center_specific'?'dc':'general'));where.append(' ',b)}
+ const where=el('p',telecomPlace(r),'where');if(r.category_label){const b=el('span',r.category_label,'tc-scope tc-scope-'+(r.scope_class==='general'?'general':'dc'));where.append(' ',b)}
  if(r.row_kind==='requirement')where.append(' · '+nice(r.record_type));
  p.append(h,where,el('p',r.brief||r.summary||r.description,'brief'));
  const d=el('details',null,'record'),dl=el('dl');d.append(el('summary','Details'),dl);
  const source=el('span');source.append(r.source_title?r.source_title+' ':'',extLink('Open the record ↗',r.url));
  appendField(dl,'Category',r.category_label?r.category_label+(r.scope_basis?'. '+r.scope_basis:''):'');
+ appendField(dl,'Scope check',r.scope_check);
+ appendField(dl,'Legal role',r.framework_role?FRAMEWORK_ROLES[r.framework_role]||nice(r.framework_role):'');
  appendField(dl,'Source document',source);
  appendField(dl,'Where in the source',r.locator);
  appendField(dl,'Requirement and conditions',r.summary&&r.summary!==r.brief?r.summary:'');
@@ -63,15 +66,17 @@ function telecomCard(r){
  if(r.row_kind==='instrument'){const events=T.events.filter(e=>e.instrument_id===r.id);if(events.length){const list=el('ol');for(const e of events.sort((a,b)=>a.date.localeCompare(b.date))){const li=el('li');li.append(e.date+' · '+e.action+' ',extLink('Source',e.url));list.append(li)}const dd=el('dd');dd.append(list);dl.append(el('dt','Dated actions'),dd)}}
  p.append(d);return p;
 }
+const ROAD_NOTES={locality_maintained:'maintains its own streets; its street permit applies, plus VDOT on any state route',county_maintained:'maintains its own roads; the county permit applies, plus VDOT on interstate and primary routes',vdot_presumed:'is not on the state payment lists for locally maintained streets, so VDOT presumably maintains its public roads (inferred)'};
+function telecomRoadNote(j){const r=(T.road_maintenance||{})[j];return r?' Streets: '+r[1]+' '+ROAD_NOTES[r[0]]+' (FY 2026 CTB maintenance payments). Maintenance is not ownership, easement or franchise. Source review: '+r[2]+'.':''}
 function telecomUpdate(st,j,q){
  const kind=$('telecomKind').value;visible=telecomScope(telecomRows(kind),st,j).filter(r=>q.every(w=>JSON.stringify(r).toLowerCase().includes(w)));
  const dc=visible.filter(r=>r.scope_class==='data_center_specific').length,held=T.provisions.filter(p=>p.publication_status==='held').length;
  $('overview').replaceChildren(el('p',visible.length+' '+(kind?nice(kind)+' records':'requirements, instruments and dated actions')+' ('+dc+' data-center-specific, '+(visible.length-dc)+' general fiber & telecom). Applications and easement votes do not count as issued permits.'));
- $('context').hidden=false;$('context').replaceChildren(el('p','Data center connectivity records name data centers; some concern network equipment without naming fiber. General records cover the providers and work stated in each source. '+held+' research holds, including unadopted proffers and unverified historical text, are separate in Downloads.'));
+ $('context').hidden=false;$('context').replaceChildren(el('p','Data center connectivity records name data centers; some concern network equipment without naming fiber. General records cover the providers and work stated in each source. '+held+' research holds, including unadopted proffers and unverified historical text, are separate in Downloads.'+telecomRoadNote(j)));
  render();
 }
 function telecomCoverage(){
  const c=T.coverage_summary,v=c.virginia,p=c.pilot;
- return 'Virginia: '+v.numerator+'/'+v.denominator+' authority source checks ('+v.percent+'%; '+c.roster_vintage+' local-government roster plus VDOT). Original pilot: '+p.numerator+'/'+p.denominator+' ('+p.percent+'%). Leesburg permit process remains blocked; charter review is partial. Histories are bounded samples. National completeness unknown.';
+ return 'Virginia: '+v.numerator+'/'+v.denominator+' authority source checks ('+v.percent+'%; '+c.roster_vintage+' local-government roster plus VDOT).'+(c.street_authorities?' Street-maintaining authorities with a verified or partial review: '+c.street_authorities.numerator+'/'+c.street_authorities.denominator+'.':'')+' Original pilot: '+p.numerator+'/'+p.denominator+' ('+p.percent+'%).'+(c.road_maintenance?' Street maintenance: '+(c.road_maintenance.locality_maintained||0)+' cities and towns and '+(c.road_maintenance.county_maintained||0)+' counties maintain their own streets; VDOT for the rest.':'')+' Leesburg permit process remains blocked; charter review is partial. Histories are bounded samples. National completeness unknown.';
 }
 function telecomCoverageShort(){return 'Telecom: '+T.coverage_summary.virginia.percent+'% VA source checks; incomplete.'}

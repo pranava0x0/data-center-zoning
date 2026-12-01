@@ -487,6 +487,9 @@
   "portableScale": {
     "baselineRows": 6731,
     "bytesPerAdditionalRow": 150,
-    "hardCapBytes": 3500000
+    "hardCapBytes": 3500000,
+    "baselineRequirements": 379,
+    "bytesPerAdditionalRequirement": 600,
+    "requirementsNote": "Ordinance rules plus telecom requirements at the 2026-11-21 release (330 + 49). A requirement record carries quote, summary, card text and pathways, so it costs more than a history row."
   }
 }

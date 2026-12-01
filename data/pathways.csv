@@ -1,53 +1,163 @@
-rule_id,path,district_or_area,qualifier
-va-lou-phase1,special exception,IP; GI; MR-HI,March 2025 change; prior approvals and eligible legacy parcels require separate review
-va-lou-spex,special exception,OP; IP; GI; MR-HI,Principal use under the current use table; check footnotes and approved plans
-va-lou-legacy-use,permitted use,Route 28 CB; CI,Prior election and applicable standards required
-va-lou-legacy-use,special exception,Route 28 CO,Prior election and applicable standards required
-va-lees-pec-spex,special exception,PEC,Confirm town limits and governing approvals
-va-fx-industrial-gfa,special exception,I-2; I-3; I-4,Building exceeds 80000 square feet of gross floor area
-va-fx-commercial-gfa,special exception,C-3; C-4,Building exceeds 40000 square feet of gross floor area
-va-pwc-overlay,permitted use,DCOZOD retained parcels,Existing permissions only on qualifying parcels; confirm retention path
-va-pwc-outside,special use permit,Listed districts and designated office/industrial land bays outside overlay,See complete district list in the record
-va-fred-campus,permitted use,TOD,Campus on at least 150 contiguous acres after overlay designation
-va-ches-cup,conditional use permit,M-1; M-2,Outside Coastal Virginia Commerce Park
-va-ches-cup,permitted use,Coastal Virginia Commerce Park,Check the governing approval and separate public-service requirements
-va-jcc-industrial,special use permit,M-2,Industrial principal-use provision
-in-lake-special-exception,special exception,M-1; M-2,Unincorporated county; additional application requirements
-oh-new-albany-use,permitted use,GE; TMD,Base text only; site-specific rezoning can exclude primary data centers
-az-chandler-primary-use,planned development,PAD,Primary use only; designation alone is insufficient
-nv-reno-cup,conditional use permit,City zoning jurisdiction,Check the moratorium before treating applications as available
-ms-ridgeland-by-right,permitted use,Technical Industrial Park,Subject to site and building review
-tn-nashville-use,special exception,IR; IG,Large data centers as defined; check separate temporary pause
-tn-nashville-use,prohibited,All zoning districts,Only the separately defined campus category
-la-st-charles-industrial,permitted use,M-1; M-2,Subject to supplemental standards
-tx-san-marcos-districts,prohibited,All city zoning districts,Check vested or approved cases; do not extend to the ETJ
-tx-talty-cup,conditional use permit,Eligible districts not identified in published caption,Do not infer citywide eligibility
-tx-lewisville-sup,special use permit,Light Industrial; Warehouse; Heavy Industrial,Site review still required
-az-marana-principal,rezoning,Specific plan area,Principal data center must be explicitly approved
-az-mesa-pad,planned development,GI; HI,Principal use requires council authorization in the PAD overlay
-oh-clermont-ohio-twp-pause,temporary pause,Ohio Township in Clermont County,Dated township moratorium; check later action
-nv-reno-pause,temporary pause,City of Reno,Acceptance of data-center CUP applications; check early replacement
-nm-santa-fe-moratorium,temporary pause,County jurisdiction,Covered project at or above 1 MW; exclusions and vesting apply
-tn-nashville-pause,temporary pause,Metropolitan permitting jurisdiction,Through the date specified by the amended measure; check subsequent action
-in-boone-pause,temporary pause,Unincorporated county zoning jurisdiction,Date bounded; internal IT facilities excluded
-va-botetourt-ram,permitted use,RAM,County identifies Greenfield; town limits have separate zoning
-va-troutville-prohibition,prohibited,All town zoning districts,Dedicated facilities as defined in §240-95 within town limits
-va-brunswick-b1,conditional use permit,B-1,Board recap of case 26-037; confirm signed conditions
-va-chesterfield-cup,conditional use permit,County zoning jurisdiction,New projects; parcel-specific prior approvals require review
-va-henrico-principal,provisional use permit,M-1; M-2; M-3,P in this jurisdiction denotes a provisional permit
-tx-nrh-use-small,special use permit,C-1; C-2; I-1; I-2,New data center at or below 10000 square feet
-tx-nrh-use-general,special use permit,C-2; I-1; I-2,New data center over 10000 square feet
-pa-fairview-conditional,conditional use,Commercial Business; Industrial Business,Township approval required; minimum 50 acres.
-co-boulder-size,permitted use,Light Industrial; General Industrial,Under 50 kW in unincorporated Boulder County.
-va-pulaski-industry,permitted use,Light Industrial; Industrial; Planned Industrial,The airport overlay needs a separate underlying-zone check.
-va-franklin-enterprise-park,permitted use,Regional Enterprise Park,Listed as a permitted district use; does not issue an individual construction permit.
-tx-mcallen-industrial-approval,conditional use,I-2,Only the I-2 column has a conditional-use mark on the data center row.
-ga-habersham-special-use,special use permit,County zoning jurisdiction,Applies to primary and qualifying ancillary uses.
-ga-douglas-special-use,special use permit,OI; LI; LI-R; HI,Applies to the unincorporated county and the use defined in the NAICS 518210 row.
-alt-randolph-district,conditional district rezoning,HI-CD,Heavy Industrial Conditional District; not by-right in general industrial zoning.
-alt-mancelona-district,permitted use,Commercial; Light Industrial & Warehousing,Village definition excludes ordinary offices.
-alt-saluda-district,special use permit,C-3 Commercial,Applies to remote data processing as defined.
-alt-brown-permits,conditional use permit,H-I; AG-P,See petition requirements; a separate county building permit is also required.
-az-mohave-special,special use permit,A-D; M-1; M-2; M-X,Each district lists data centers as a special use.
-il-westmont-special,special use permit,O/R; M-1; M,The O/R-1 column does not allow the same use.
-pa-palmyra-pike-conditional,conditional use,Highway Commercial,Pike County township; see §11.804.
+rule_id,path,district_or_area,qualifier,trigger
+va-lou-phase1,special exception,IP; GI; MR-HI,March 2025 change; prior approvals and eligible legacy parcels require separate review,
+va-lou-spex,special exception,OP; IP; GI; MR-HI,Principal use under the current use table; check footnotes and approved plans,
+va-lou-legacy-use,permitted use,Route 28 CB; CI,Prior election and applicable standards required,"Valid pre-December 13, 2023 election; only the elected district applies."
+va-lou-legacy-use,special exception,Route 28 CO,Prior election and applicable standards required,"Valid pre-December 13, 2023 election; only the elected district applies."
+va-lees-pec-spex,special exception,PEC,Confirm town limits and governing approvals,
+va-fx-industrial-gfa,special exception,I-2; I-3; I-4,Building exceeds 80000 square feet of gross floor area,"Building GFA >80,000 ft²."
+va-fx-commercial-gfa,special exception,C-3; C-4,Building exceeds 40000 square feet of gross floor area,"Building GFA >40,000 ft²."
+va-fred-campus,permitted use,TOD,Campus on at least 150 contiguous acres after overlay designation,Campus within designated overlay on ≥150 contiguous acres.
+va-ches-cup,conditional use permit,M-1; M-2,Outside Coastal Virginia Commerce Park,
+va-ches-cup,permitted use,Coastal Virginia Commerce Park,Check the governing approval and separate public-service requirements,
+va-jcc-industrial,special use permit,M-2,Industrial principal-use provision,
+in-lake-special-exception,special exception,M-1; M-2,Unincorporated county; additional application requirements,
+oh-new-albany-use,permitted use,GE; TMD,Base text only; site-specific rezoning can exclude primary data centers,
+az-chandler-primary-use,planned development,PAD,Primary use only; designation alone is insufficient,
+nv-reno-cup,conditional use permit,City zoning jurisdiction,Check the moratorium before treating applications as available,
+ms-ridgeland-by-right,permitted use,Technical Industrial Park,Subject to site and building review,
+tn-nashville-use,special exception,IR; IG,Large data centers as defined; check separate temporary pause,
+tn-nashville-use,prohibited,All zoning districts,Only the separately defined campus category,
+la-st-charles-industrial,permitted use,M-1; M-2,Subject to supplemental standards,
+tx-san-marcos-districts,prohibited,All city zoning districts,Check vested or approved cases; do not extend to the ETJ,
+tx-talty-cup,conditional use permit,Eligible districts not identified in published caption,Do not infer citywide eligibility,
+tx-lewisville-sup,special use permit,Light Industrial; Warehouse; Heavy Industrial,Site review still required,
+az-marana-principal,rezoning,Specific plan area,Principal data center must be explicitly approved,
+az-mesa-pad,planned development,GI; HI,Principal use requires council authorization in the PAD overlay,
+oh-clermont-ohio-twp-pause,temporary pause,Ohio Township in Clermont County,Dated township moratorium; check later action,Twelve months; check for amendment or termination.
+nv-reno-pause,temporary pause,City of Reno,Acceptance of data-center CUP applications; check early replacement,New data center conditional use permit application
+nm-santa-fe-moratorium,temporary pause,County jurisdiction,Covered project at or above 1 MW; exclusions and vesting apply,"Proposed aggregate IT load ≥1 MW; exceptions in §§2, 4, 6."
+tn-nashville-pause,temporary pause,Metropolitan permitting jurisdiction,Through the date specified by the amended measure; check subsequent action,Covered data center development in Nashville and Davidson County; temporal overlay.
+in-boone-pause,temporary pause,Unincorporated county zoning jurisdiction,Date bounded; internal IT facilities excluded,Covered application during the stated moratorium
+va-botetourt-ram,permitted use,RAM,County identifies Greenfield; town limits have separate zoning,
+va-troutville-prohibition,prohibited,All town zoning districts,Dedicated facilities as defined in §240-95 within town limits,
+va-brunswick-b1,conditional use permit,B-1,Board recap of case 26-037; confirm signed conditions,
+va-chesterfield-cup,conditional use permit,County zoning jurisdiction,New projects; parcel-specific prior approvals require review,
+va-henrico-principal,provisional use permit,M-1; M-2; M-3,P in this jurisdiction denotes a provisional permit,
+tx-nrh-use-small,special use permit,C-1; C-2; I-1; I-2,New data center at or below 10000 square feet,"Floor area <= 10,000 square feet"
+tx-nrh-use-general,special use permit,C-2; I-1; I-2,New data center over 10000 square feet,"Floor area > 10,000 square feet"
+pa-fairview-conditional,conditional use,Commercial Business; Industrial Business,Township approval required; minimum 50 acres.,minimum lot area >= 50 acres
+co-boulder-size,permitted use,Light Industrial; General Industrial,Under 50 kW in unincorporated Boulder County.,permitted scale < 50 kW
+va-pulaski-industry,permitted use,Light Industrial; Industrial; Planned Industrial,The airport overlay needs a separate underlying-zone check.,
+va-franklin-enterprise-park,permitted use,Regional Enterprise Park,Listed as a permitted district use; does not issue an individual construction permit.,
+tx-mcallen-industrial-approval,conditional use,I-2,Only the I-2 column has a conditional-use mark on the data center row.,
+ga-habersham-special-use,special use permit,County zoning jurisdiction,Applies to primary and qualifying ancillary uses.,
+ga-douglas-special-use,special use permit,OI; LI; LI-R; HI,Applies to the unincorporated county and the use defined in the NAICS 518210 row.,
+alt-randolph-district,conditional district rezoning,HI-CD,Heavy Industrial Conditional District; not by-right in general industrial zoning.,
+alt-mancelona-district,permitted use,Commercial; Light Industrial & Warehousing,Village definition excludes ordinary offices.,
+alt-saluda-district,special use permit,C-3 Commercial,Applies to remote data processing as defined.,
+alt-brown-permits,conditional use permit,H-I; AG-P,See petition requirements; a separate county building permit is also required.,
+az-mohave-special,special use permit,A-D; M-1; M-2; M-X,Each district lists data centers as a special use.,
+il-westmont-special,special use permit,O/R; M-1; M,The O/R-1 column does not allow the same use.,
+pa-palmyra-pike-conditional,conditional use,Highway Commercial,Pike County township; see §11.804.,
+va-pwc-dc-sup-outside-overlay,special use permit,County zoning jurisdiction outside DCOZOD,"New data centers outside the overlay; the district list was read only in the staff draft, not the adopted Ord. 26-67",
+va-pwc-dc-overlay-retained-byright,permitted use,Retained DCOZOD parcels,meets one of five eligibility pathways in Sec. 32-509.03(2),eligibility; pending applications accepted for QC by 2026-12-21
+tx-redoak-pd191-dc,planned development,"PD-191 (about 800.4 acres, formerly AG)",Data Center listed as primary use added to Table 6.1 uses; accessory uses by right only if accessory to a data center,site-specific rezoning ordinance
+az-maricopa-county-dc-pod-ind,permitted use,IND-2,plan of development (POD) approval required; cell mapped from PDF column position,data center with compensatory power generation
+az-maricopa-county-dc-pod-ind,permitted use,IND-3,plan of development (POD) approval required; cell mapped from PDF column position,data center with compensatory power generation
+az-maricopa-county-dc-pod-ind,silent,IND-1,row has no entry in the IND-1 column of the page-6-14 table; other districts' columns on that page also blank,
+oh-dublin-tf-dc-use,permitted use,Technology Flex (TF) District,"P = Permitted per table legend ""P=Permitted C=Conditional S=Size Limited T=Time Limited""; Data Center row: P",
+oh-hilliard-grener-pud-dc-use,planned development,"Grener PUD, 4678 Cosgray Road (parcels 050-009807, 050-011197, 050-011455)",Data centers permitted outright within the PUD; final development plan reviewed as Level B site plan; council ordinance number not located,
+il-dekalb-dc-permitted-industrial,permitted use,Industrial zoning districts of the UDO (specific district codes not read; ordinance PDF is a scan),Ordinance text image not machine-readable; later UDO amendments not checked (codified UDO not retrievable),
+il-chicago-pd553-dc-use,planned development,PD 553 Subareas A and B (2800 S. Ashland Ave.),Permitted use within the planned development statements,
+il-chicago-pd675-dc-use,planned development,PD 675 Subareas 1 and 2,Permitted use within the planned development statements,
+ca-sandiego-dc-moratorium,temporary pause,Citywide,"Interim urgency moratorium on data center development, establishment, intensification and expansion; ordinance number and duration not in sources read (Gov. Code 65858 interim ordinances start at 45 days, extendable)",
+nd-dickey-county-dc-cup,conditional use permit,Agricultural District,"Listed conditional use; application, Planning and Zoning Commission hearing and Board of County Commissioners approval; must also meet Sec. 7.20 standards.",Any data center
+nd-dickey-county-dc-cup,prohibited,"Commercial/Industrial, Rural Residential and Recreational Districts",Data center is not named in these districts' use lists; Sec. 4.2.4 prohibits any use not listed as permitted or conditional.,
+or-morrow-mg-data-center,permitted use,MG General Industrial,"administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",Planning Director finds criteria met
+or-morrow-mg-data-center,conditional use permit,MG General Industrial,"if use will occupy over 70% of the land area designated or perceptibly emit odor, fumes, glare or noise at a residence within 500 feet",exceeds 3.070(C)(1) standards
+or-morrow-pi-data-center,permitted use,PI Port Industrial,"administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",Planning Director finds criteria met
+or-morrow-ali-data-center,permitted use,ALI Airport Light Industrial,"administrative site plan review (MCZO 5.020), notice and appeal; may be referred to Planning Commission",Planning Director finds criteria met
+or-umatilla-co-di-data-center,permitted use,"DI Depot Industrial, Subareas 2 and 3","zoning permit under Sec. 152.025, subject to Sec. 152.239-152.241 limits and master plan/design review",
+mo-kansas-city-dc-use-tables,special use permit,B4,data center use; standards 88-339 and 88-353; will-serve letter required,
+mo-kansas-city-dc-use-tables,special use permit,DC Downtown Core,data center use; standards 88-339 and 88-353; will-serve letter required,
+mo-kansas-city-dc-use-tables,special use permit,DX Downtown Mixed,data center use; standards 88-339 and 88-353; will-serve letter required,
+mo-kansas-city-dc-use-tables,prohibited,"O, B1, B2, B3, DR",use table shows no permission for data center in these districts,
+mo-kansas-city-dc-use-tables,permitted use,"M1, M2, M3, M4","data center is P in Table 140-1; will-serve letter and 88-339/88-353 standards apply; over 500,000 sq ft is large format use",
+ia-dallas-co-i1-data-center,permitted use,I-1 Light Industrial,listed as example of Infrastructure and Communications Uses; bulk and adjacency limits in 45.19A apply,
+ia-dallas-co-i1-data-center,permitted use,I-2 Heavy Industrial,I-2 permits any use permitted in I-1,
+wy-cheyenne-udc-data-center-table,permitted use,LI Light Industrial,permitted by right (P) in Table 5-1,
+wy-cheyenne-udc-data-center-table,permitted use,HI Heavy Industrial,permitted by right (P) in Table 5-1,
+wy-cheyenne-udc-data-center-table,permitted use,MUE Mixed Use Employment,permitted by right (P) in Table 5-1,
+wy-cheyenne-udc-data-center-table,permitted use,BP Business Park,permitted by right (P) in Table 5-1,
+wy-cheyenne-udc-data-center-table,conditional use permit,NB Neighborhood Business,"conditional discretionary review (C), Board of Adjustment conditional use approval",
+wy-cheyenne-udc-data-center-table,conditional use permit,CB Community Business,"conditional discretionary review (C), Board of Adjustment conditional use approval",
+wy-cheyenne-udc-data-center-table,conditional use permit,CBD Central Business District,"conditional discretionary review (C), Board of Adjustment conditional use approval",
+wy-cheyenne-udc-data-center-table,conditional use permit,MUB Mixed Use Business,"conditional discretionary review (C), Board of Adjustment conditional use approval",
+wy-cheyenne-udc-data-center-table,prohibited,"AG, AR, RR, LR, MR, HR, NR-1, NR-2, NR-3, P, MUR, AD, SS",blank cell in Table 5-1 means prohibited use,
+tx-garland-land-use-matrix-data-center,permitted use,HC Heavy Commercial,allowed by right (P) in Land Use Matrix,
+tx-garland-land-use-matrix-data-center,permitted use,IN Industrial,allowed by right (P) in Land Use Matrix,
+tx-garland-land-use-matrix-data-center,special use permit,CO Commercial Office,allowed only upon approval of a Specific Use Provision (SUP),
+tx-garland-land-use-matrix-data-center,special use permit,UB Urban Business,allowed only upon approval of a Specific Use Provision (SUP),
+tx-garland-land-use-matrix-data-center,prohibited,"AG, SF-E, SF-10, SF-7, SF-5, SFA, 2F, MF, NO, NS, CR, LC, UR",blank cell in Land Use Matrix means prohibited in the district,
+md-baltimore-city-data-center-moratorium,temporary pause,All zoning districts citywide,"the s.1-209 listing stays in effect for one year, then is abrogated automatically; Department of Planning must deliver an impact study and conditional use recommendations within 9 months",Data center of 10 MW or more
+md-baltimore-city-county-layer-data-center-moratorium,temporary pause,All zoning districts citywide,"the s.1-209 listing stays in effect for one year, then is abrogated automatically; Department of Planning must deliver an impact study and conditional use recommendations within 9 months",Data center of 10 MW or more
+ia-warren-hi-data-center-cup,conditional use permit,HI Heavy Industrial,conditional use with supplemental standards (C*) granted by the Board of Adjustment; Ch. 42 standards apply,
+ia-warren-hi-data-center-cup,prohibited,"AG, RR, PR, VR, PCD, C, LI, FPC",blank cell in Table of Uses means not permitted,
+ca-sf-dc-moratorium,temporary pause,Citywide,No approvals or authorizations for data centers as defined in the ordinance for 45 days (Gov. Code 65858); extension ordinance BF 261175 proposed.,
+nc-durham-county-dc-moratorium,temporary pause,Unincorporated Durham County (county jurisdiction),"Nine months from approval (reported to run to May 2027); new or expanded data centers beyond 100,000 total sq ft barred; smaller enterprise or edge facilities exempt.","New or expanded data center over 100,000 sq ft total"
+nm-los-lunas-dc-use-table,permitted use,M-1 and M-2,"P = Permissive; column assignment inferred from 17.10.050(F), which names M-1, M-2 and C-2; subject to 200 ft residential separation.",
+nm-los-lunas-dc-use-table,special use permit,C-2,"D = Designated: Designated Use Permit from Village Council on Planning and Zoning Commission recommendation; primary building limited to 30,000 sq ft.",
+nm-los-lunas-dc-use-table,prohibited,"All other districts in the use table (A-R, R-R, R-1, R-M, R-2, R-3, R-4, C-1, SU, TOD-MU, TOD-R)",Legend: blank = Prohibited.,
+mn-minneapolis-dc-moratorium,temporary pause,"Citywide (reported exemption for downtown data centers under 350,000 sq ft not verified on a city page)","Expired as of the city's Nov. 23, 2026 page; no permanent data center rule is in effect.",
+tx-plano-dc-use-table,permitted use,"O-2, LC, CE, RE, RT, LI-1, LI-2","P = use permitted in district indicated. Column positions read from the PDF text layer (blank cells collapse), consistent across the table header order.",
+tx-plano-dc-use-table,special use permit,"CC, CB-1, RC",S = may be approved upon specific use permit; City Council after public hearing and Planning & Zoning Commission recommendation (Sec. 6.100).,
+tx-plano-dc-use-table,prohibited,"Residential districts (Sec. 14.100) and O-1, R, UMU, BG, NBD",Blank = use is prohibited in district indicated.,
+ut-bluffdale-dc-use-table,permitted use,"HC, RC, I-1, I-2","P in the amended table; column order PO-1, GC-1, HC, RC, NC, I-1, I-2, SG-1, DR, CI read from the header. The ordinance carries no legend and the current code was not read, so later amendments are unchecked.",
+ut-bluffdale-dc-use-table,prohibited,"PO-1, GC-1, NC, SG-1, DR, CI","N in the table, assumed to mean not permitted (legend not in the ordinance).",
+ca-sf-county-layer-dc-moratorium,temporary pause,Citywide,No approvals or authorizations for data centers as defined in the ordinance for 45 days (Gov. Code 65858); extension ordinance BF 261175 proposed.,
+co-denver-dc-moratorium,temporary pause,Citywide,"city will not accept, process or approve applications for new primary-use data centers or expansions of existing data centers; extension possible by Council approval",
+mo-stlouis-dc-use-table,prohibited,A-E Residential Districts (A through E dwelling districts),Micro data center: not allowed (NA) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,prohibited,F Neighborhood Commercial,Micro data center: not allowed (NA) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,prohibited,G Local Commercial and Office,Micro data center: not allowed (NA) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,H Area Commercial,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,I Central Business,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,J Industrial,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,K Unrestricted,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,L Jefferson Memorial,Micro data center: conditional use permit (C) in Use Table 26.77.030,"under 10,000 gross sq ft and under 5 MW maximum power demand"
+mo-stlouis-dc-use-table,prohibited,A-E Residential Districts (A through E dwelling districts),Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,F Neighborhood Commercial,Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,G Local Commercial and Office,Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,H Area Commercial,Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,conditional use permit,I Central Business,Standard data center: conditional use permit (C) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,conditional use permit,J Industrial,Standard data center: conditional use permit (C) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,conditional use permit,K Unrestricted,Standard data center: conditional use permit (C) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,L Jefferson Memorial,Standard data center: not allowed (NA) in Use Table 26.77.030,"over 10,000 and under 250,000 gross sq ft, and over 5 MW but under 30 MW"
+mo-stlouis-dc-use-table,prohibited,A-E Residential Districts (A through E dwelling districts),Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,F Neighborhood Commercial,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,G Local Commercial and Office,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,H Area Commercial,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,I Central Business,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,J Industrial,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,conditional use permit,K Unrestricted,Major data center: conditional use permit (C) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+mo-stlouis-dc-use-table,prohibited,L Jefferson Memorial,Major data center: not allowed (NA) in Use Table 26.77.030,"over 250,000 and under 500,000 sq ft, or 30 MW or more maximum power demand"
+nj-bridgewater-dc-not-permitted,prohibited,All zone districts,unlisted uses are prohibited under 126-324.A; only a use variance under N.J.S.A. 40:55D-70(d) is an alternative,
+nj-bridgewater-dc-not-permitted,planned development,Greymark Redevelopment Plan area (1200 Route 22),"data center allowed there by the redevelopment plan, not by the zoning districts",
+oh-cleveland-dc-moratorium,temporary pause,Citywide,"no review or issuance of use, building or zoning permits for new standalone principal-use data centers or expansion of existing standalone data centers; ends early if new regulations take effect",
+nc-forestcity-udo-data-centers,permitted use,M-1 Industrial District,P = Permitted Use in the Permitted Uses Table,
+nc-forestcity-udo-data-centers,prohibited,"R-20, R-15, R-8, R-6, R-4, OI, C-1, C-T, C-2, C-3 and PRD districts",blank cell = Not Permitted per table legend; unlisted uses are prohibited,
+tx-temple-dc-use-table,conditional use permit,C (Commercial),Data Center (Large): conditional use permit required; column read from table layout on p.100.,"10,000 sq ft or more"
+tx-temple-dc-use-table,permitted use,LI (Light Industrial) and HI (Heavy Industrial),Data Center (Large) permitted by right in LI and HI.,"10,000 sq ft or more"
+tx-temple-dc-use-table,conditional use permit,GR (General Retail),Data Center (Small): conditional use permit required.,"less than 10,000 sq ft"
+tx-temple-dc-use-table,permitted use,"C, LI and HI","Data Center (Small) permitted by right in C, LI and HI.","less than 10,000 sq ft"
+in-columbus-dc-comm-exchange-cu,conditional use permit,"CO, CC, CR, P, I1, I2, I3 (City of Columbus jurisdiction)",Conditional use; matrix code C(C). Matrix columns read from PDF layout. Table 3.1 lists the use as 'communication service exchange'.,
+tx-midlothian-pd182-data-center,planned development,"PD-182, 173.94 acres off Forbes Road SW of V.V. Jones Road (formerly A and PD-164)",Site-specific planned development on Light Industrial base zoning adding Data Center as an allowed use; detailed site plan required before permits.,
+tn-gallatin-dc-use-table,permitted use,SD-RI and SD-HI,"Permitted with Conditions (PC): Planning Commission approval, findings on nuisance and utility impact, and the 200 ft / 500 ft separations in note 31. Column order read from the table header.",
+tn-gallatin-dc-use-table,prohibited,"CD-1, CD-2A, CD-2, CD-3L, CD-3, CD-4, CD-4A, CD-4C, CD-5, SD-LIV, CD-CV",Marked NP (not permitted) in Table 9.1.1.3-A.,
+pa-salem-luzerne-sdco-ord3,rezoning,SDC-O Special Data Center Overlay District; 118.05 acres (six parcels) formerly C-1 and B3,Map amendment adding parcels to the overlay; the overlay's use regulations are in separate overlay ordinances whose PDFs have no text layer.,
+mn-rosemount-dc-moratorium,temporary pause,Citywide,"one-year moratorium (ends earlier if a data center zoning amendment takes effect); no application to establish or expand a data center is accepted, processed or approved; existing or approved data center projects exempt from the building-permit bar",
+in-westlafayette-dc-use-table,special exception,I2 Industrial,"Large Data Center (over 10,000 sq ft gross floor area) is allowed only by special exception; footnote 75 says the land use category ceases to exist in the Permitted Use Table as of November 30, 2026","over 10,000 sq ft gross floor area"
+in-westlafayette-dc-use-table,permitted use,"NB, NBU, OR, GB, CB, CBW, I1, I2 and I3 districts","Data Center (10,000 sq ft gross floor area or less) is a permitted use (P) in these districts per the table columns","10,000 sq ft gross floor area or less"
+in-tippecanoe-dc-use-table,special exception,I2 Industrial,"Large Data Center (over 10,000 sq ft gross floor area) is allowed only by special exception; footnote 75 says the land use category ceases to exist in the Permitted Use Table as of November 30, 2026","over 10,000 sq ft gross floor area"
+in-tippecanoe-dc-use-table,permitted use,"NB, NBU, OR, GB, CB, CBW, I1, I2 and I3 districts","Data Center (10,000 sq ft gross floor area or less) is a permitted use (P) in these districts per the table columns","10,000 sq ft gross floor area or less"
+nj-manchester-dc-prohibition,prohibited,"Township-wide, including the Block 62 Lots 30 & 31.01 redevelopment area",Ordinance 26-48 Section 4: data centers are not permitted within the Township; prior redevelopment-plan permission (Ord. 25-27) repealed,
+dc-dc-eef-mu-group-f,permitted use,MU-Use Group F zones,EEF is matter of right if it is at most 25% of above-ground gross floor area or is below ground floor.,"no more than 25% of above-ground gross floor area, or below ground floor"
+dc-dc-eef-mu-group-f,special exception,MU-Use Group F zones,EEF not meeting the matter-of-right test needs BZA special exception; may not exceed 50% of building gross floor area and must show it will not harm street life.,"more than 25% of above-ground gross floor area, up to 50%"
+dc-dc-eef-mu-group-f,planned development,MU-Use Group F zones,An EEF above 50% of building floor area is allowed only if approved as part of a planned unit development.,more than 50% of building gross floor area
+dc-dc-eef-pdr,permitted use,PDR zones,"Utilities (basic), including EEF, matter of right; EEF over 25% of building floor area also needs 800 ft from Metrorail and 1,250 ft from a river.",EEF exceeding 25% of gross floor area of a building triggers the distance conditions
+dc-dc-eef-pdr,special exception,PDR zones,"Utilities (basic) not meeting the matter-of-right conditions, including an EEF, need BZA special exception; BZA weighs street-life and economic-development factors.",
+dc-dc-eef-r-zones-prohibited,prohibited,"R-Use Groups A, B and C (residential house zones)",Utility special exception excludes electronic equipment facilities.,
+ct-wallingford-dc-wi-special-permit,special use permit,WI (Watershed Interchange) District,"Special Permit under Sec. 7.5 with Commission review; district-wide cap 350,000 sq ft, 250,000 sq ft gross floor area per parcel.",
+me-brunswick-dc-moratorium,temporary pause,Town-wide,"Applies to new, enlarged or expanded data centers; 180 days from effective date unless extended by Council order. Expiry date computed (June 1 + 180 days); extension status not found.",electrical capacity of 1 megawatt or greater
+wi-columbia-county-data-center-use-table,conditional use permit,Light Industrial (I-1) and General Industrial (I-2),"'C' marks a conditional use; the row points to Sec. 12.125.33, the data center moratorium.",
+wi-columbia-county-data-center-use-table,prohibited,"Light Commercial (C-1), General Commercial (C-2), Highway Interchange (C-3)",Empty cell in the table; Sec. 12.115.02(1) says an empty cell means the land use is prohibited in that district.,
+wi-columbia-county-data-center-moratorium,temporary pause,All county-zoned areas (all zoning districts under the Columbia County Zoning Ordinance),"12 months from the date the ordinance is published, unless the County Board earlier adopts amendments or rescinds the section.",

@@ -1295,5 +1295,305 @@
   "va-fx-industrial-gfa": {
     "sha256": "c8c406346e3ce328d0719a057479e88773d06af7a4cac05ba928106c345c2c25",
     "record_sha256": "be745e572302bc549fe87181477bf89c487445ca47a65d242b56dbb1e4ee6951"
+  },
+  "tx-redoak-pd191-dc": {
+    "sha256": "d8154565c05bc03606d5509ebafbc45c535034217039e73bbe01c9b769c2081e",
+    "record_sha256": "e5d0c1d9bd3690857ffdf7bbb99e5b30f16e56d24e29e6ad9102f796448319f2"
+  },
+  "az-maricopa-county-dc-definition": {
+    "sha256": "e5276ceea6aa07c783c555531ced5eac31e201efbdfb097a69f228161f5f75ee",
+    "record_sha256": "ced076762329ba2288239c44fac6031899963d0e28f52330eebc6cd074ed05a6"
+  },
+  "az-maricopa-county-dc-pod-ind": {
+    "sha256": "e5276ceea6aa07c783c555531ced5eac31e201efbdfb097a69f228161f5f75ee",
+    "record_sha256": "b605a09174929cac69e6aa6a96ebfb966d4f9086f302dd99c332c0fb6b6d7f87"
+  },
+  "oh-dublin-tf-dc-use": {
+    "sha256": "a304cad908a5fc54eb19342a6d7b5e54e46c9914d823ca5a9d51bb8eba9064cf",
+    "record_sha256": "f131dadd3ee9e3b9b402ef6ce7fcc59cc0ce603473e9c33b794e092d9e6136a7"
+  },
+  "oh-hilliard-grener-pud-dc-use": {
+    "sha256": "dc9e8bbe132746f578eec1e01476c63689b16c2167bc4f7aa21d6ecd1470f87c",
+    "record_sha256": "0246d5df1f772e6642d377ad8439ebe76da4e05b73555f593658f3b1f46ab109"
+  },
+  "il-dekalb-dc-permitted-industrial": {
+    "sha256": "e10e417da80c875d99e8a6fb0506f238459c21b5f6783b5edb6f33d5d673eda5",
+    "record_sha256": "c472e4bfe03ccd94a5ebe7e436d09831a16af1c13dc9b4d6d5e1e518b287f6cf"
+  },
+  "il-chicago-eo-dc-noise": {
+    "sha256": "8dc5c9985a1d73cf40c68751a7c7de2df0c199158271ccbc8c8aa5c833de65bb",
+    "record_sha256": "005f020fe367449c2e7521fc0318e68638b6e6bcd2a79f8eaae6f9dda6d8063b"
+  },
+  "il-chicago-eo-dc-pd-review": {
+    "sha256": "8dc5c9985a1d73cf40c68751a7c7de2df0c199158271ccbc8c8aa5c833de65bb",
+    "record_sha256": "fcf4752ded7c07a26cb73c5bb985fdf53d3a38090363352347d5878ff36bfb22"
+  },
+  "il-chicago-pd553-dc-use": {
+    "sha256": "006dad4c637b671f4ed7fca0f4a5360dd438b7b21a59e4ae426f1f3e6d9f078b",
+    "record_sha256": "9cc0ee4a6370e62813a21335bf0366c449b9aac5eeeb17e69d3adbc807dd07fa"
+  },
+  "il-chicago-pd675-dc-use": {
+    "sha256": "a402967e7bd01cfee0081dbce7c01b11098abac044a16e6132e52f4cb45b9afc",
+    "record_sha256": "30077cba58ec0ec0c3e99768144c5d5a5566bb1b79638f6cd9fe3e96973307ce"
+  },
+  "ca-sandiego-dc-moratorium": {
+    "sha256": "0a98c0e7f8deb884e1c2d319c3174f02cfb5612ebb6a0815abb7701fb12d7711",
+    "record_sha256": "2ff38600f770608e0fb8b7a06f93892cbacbab07197201c8a8c7cbadc85a2804"
+  },
+  "nd-dickey-county-dc-cup": {
+    "sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+    "record_sha256": "c31b15ffdfe2e5a70a8cb71cb403ce7366df2387080c8b27e9e8c231bbb617d8"
+  },
+  "nd-dickey-county-dc-setbacks": {
+    "sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+    "record_sha256": "6b0d2c0d1ce6dd2eea4e1c78f5fcadd357765752f15c5a594d18eeba9f4a38fb"
+  },
+  "nd-dickey-county-dc-noise": {
+    "sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+    "record_sha256": "1621cf2d793015ef3f0ed40c3f09c024aeb15c9f410d3620694c9d4f87812f1e"
+  },
+  "nd-dickey-county-dc-utility": {
+    "sha256": "abd6cb29d620381fda57243dc6c469db05a9faba9b5773a29c731861c42954c4",
+    "record_sha256": "26906541d72b775c04cbb82376790b30a910d60acf67143a4a1d38c9a8bf6e0e"
+  },
+  "ca-la-county-dc-director-prohibition": {
+    "sha256": "48b090372e94c46496fb4e5d7c8c1f0f3e838bed62d54cdf16ae7d0587932636",
+    "record_sha256": "f5082bbe9363497c3765c3a51849e128b4688e7a3fad5bc15fb7c36ac106128e"
+  },
+  "or-morrow-mg-data-center": {
+    "sha256": "188d69b4ba8877776c6f5284660c2baa238a31b5b6fb86976803c602e0b5b6db",
+    "record_sha256": "0d79fc7387eb68cabd97ebc4297c21204cd1ec9d33353cbe61a798ec81e166e3"
+  },
+  "or-morrow-pi-data-center": {
+    "sha256": "c139a37db36ce47d3dea90eef004834e6a67931105ec7dc417907b725cd59e93",
+    "record_sha256": "487b12b189686a4f08eb04919dcfabbfb6580bec181dffbc973238b334d4d9cb"
+  },
+  "or-morrow-ali-data-center": {
+    "sha256": "b92d4a9cd82c0ebd75025db61e07dece11da39fe80062f7859e8fb6ae42df761",
+    "record_sha256": "95ec2721a80a87e4879971b2d31cc3220196d32ad52092a832412a427efd98d2"
+  },
+  "or-umatilla-co-di-data-center": {
+    "sha256": "34bc38893a4583f9d369bc5bb46bc1e7bcfe16444ed6e4798f9542de204b07e8",
+    "record_sha256": "970515233d51383bbfb223f02c2e2adb5f7046dcca23e75df381051e0fe38ff9"
+  },
+  "ia-dallas-co-i1-data-center": {
+    "sha256": "021b4c5ce24224bd2dddfdd47085a2c4c3a20334026e51b4aaea714d2f684da4",
+    "record_sha256": "58e350baa1f60f1ab462f57ce338f7ed9d6f125324bf75bbe1be3649aa6323b5"
+  },
+  "tx-garland-land-use-matrix-data-center": {
+    "sha256": "b4bc0914b6a4b30e23e4eb02026aab2076fa14a930f349666d8adfe6d6d3e3c5",
+    "record_sha256": "d9c522144fb1282a9b7877771b36aa120c32baff16cce2edd831595ad22f8b58"
+  },
+  "ia-warren-hi-data-center-cup": {
+    "sha256": "ad5c2fa183cc61f7e52d2058f6df0202843fe02cb807eabb324752453f0a0be8",
+    "record_sha256": "bb3fd8e6673653fff0e10ce1193c2191db979397fc7252e4089f053df55ea620"
+  },
+  "ia-warren-data-center-setback": {
+    "sha256": "ad5c2fa183cc61f7e52d2058f6df0202843fe02cb807eabb324752453f0a0be8",
+    "record_sha256": "1c4133ef232efe543c4d605e19b16d2fe081619b979d438177db5bc8e018479c"
+  },
+  "ia-warren-data-center-noise": {
+    "sha256": "ad5c2fa183cc61f7e52d2058f6df0202843fe02cb807eabb324752453f0a0be8",
+    "record_sha256": "9d4b687ec7dc5859069ae40446bc06ed1796ca00c5ef7b8865a40b29ec3345c6"
+  },
+  "ca-sandiego-county-data-center-major-use-permit": {
+    "sha256": "3b26bc1bcf0b74cfd2cc885fc7b823e14b0554a4ec8b521db12d0e44b4a8f8b5",
+    "record_sha256": "b6a5075fcfee90c2eeeeba98c25f87cd1514c152d874396383b5abcb588ea35a"
+  },
+  "ca-sf-dc-moratorium": {
+    "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+    "record_sha256": "30811ce9a6548986b6bc821f47f277e22b98b4d4fac9b21434ccdaf58e67f851"
+  },
+  "nc-durham-county-dc-moratorium": {
+    "sha256": "d05a419ee879b44dffcdbf3614043b660246cb7ceffcaad287d0f1ec23a51863",
+    "record_sha256": "bb82f34bacad0864700e5cbc18f297b4af0f189850650f66aa25479ed1f154ef"
+  },
+  "nm-los-lunas-dc-use-table": {
+    "sha256": "8f2fd5327ea84efa623cd822ea030f84ed9c891142e9072c1d41f422fdc3899b",
+    "record_sha256": "7f1df0b11e468a414da05b6f675da886b55b43c6271193a10f5ad455a3263b5f"
+  },
+  "nm-los-lunas-dc-separation": {
+    "sha256": "8f2fd5327ea84efa623cd822ea030f84ed9c891142e9072c1d41f422fdc3899b",
+    "record_sha256": "2335365e0330e4f11f834830a08de85b6b201ba120121d2f79b4b693b8bc89e2"
+  },
+  "nm-los-lunas-dc-definition": {
+    "sha256": "8f2fd5327ea84efa623cd822ea030f84ed9c891142e9072c1d41f422fdc3899b",
+    "record_sha256": "c0704f153747d513f79d6f42d75366daaf52aa9512ac7d9ef0df5be78a78ea8a"
+  },
+  "mn-minneapolis-dc-moratorium": {
+    "sha256": "e9a3cd1f7396cf0660f0e20d9dc153a3157a82baaa9c4159629ce425944af2ce",
+    "record_sha256": "3f1d3bdba9877900e0e9e6be36095c0363b054b1b4b46bf66c90af74bdbca0b4"
+  },
+  "tx-plano-dc-definition": {
+    "sha256": "414a85de992b723ffb23fd1112eee9bc73f8aa8eba94cf3f6545bc2a8e6e142e",
+    "record_sha256": "6f3602f07dd5fdd5b5c798aca656eb9f4a25598bbb924d2c8e346cd1956b0980"
+  },
+  "ca-sf-county-layer-dc-moratorium": {
+    "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+    "record_sha256": "9bcf3bc51204e48d845d7f733b3c07663a45aa422ba49e22e52b4fa8e3ea9b0a"
+  },
+  "tx-plano-dc-use-table": {
+    "sha256": "414a85de992b723ffb23fd1112eee9bc73f8aa8eba94cf3f6545bc2a8e6e142e",
+    "record_sha256": "b7f98b4fc2922e7529c34e7bd2272edb00ec9d2d4d455783e8933073e832b093"
+  },
+  "ca-sf-dc-ise-cu": {
+    "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+    "record_sha256": "63b659969792f6904e1ddf92c747087f29b24f9634d3ea939593ec13abeaa493"
+  },
+  "ca-sf-dc-ise-definition": {
+    "sha256": "814a8412776f4621884dcb66aa9ff7f71cc4f20be74eb38ab7925d5c188faadc",
+    "record_sha256": "4a542f38586b4b06d7eeded6cbd0e16456e7e0cd2cb9d05e4e1c53d60e727cb0"
+  },
+  "mo-stlouis-dc-use-table": {
+    "sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+    "record_sha256": "6e14f00b715820a07cab4a9f5cc774d05be5bceb40d7965e3e5f078a5c71ab90"
+  },
+  "mo-stlouis-dc-setbacks": {
+    "sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+    "record_sha256": "3e14dd3f84df783c9d2a03434db030274f8328b1e171474ff98abf8dd71bab3f"
+  },
+  "mo-stlouis-dc-noise": {
+    "sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+    "record_sha256": "db58cdf37486582f25aa1490059d2ba0ce81c00e519f8590ef2adc86df8f1e1b"
+  },
+  "mo-stlouis-dc-definitions": {
+    "sha256": "44720eb621169e103f30a3f7f833fd9cd06b86bd51a8a2ad9f8c168e6e562ef8",
+    "record_sha256": "27ac5d64b6c56995c5989e9fcc4e81ee0a50d078d2cc6928dcad03bfbfa262b5"
+  },
+  "nj-bridgewater-dc-definitions": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "2c8769fd9fbf904ec5f6b533e83fa3955fb50667ec078f9302c2549e10f41a4e"
+  },
+  "nj-bridgewater-dc-generator-setback": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "18fb11d73fa32b56a28a943cacaa08616a3a995930751a9f67443c69b07a5969"
+  },
+  "nj-bridgewater-dc-noise": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "daeec9327bab35bf97d29f5e077f959bd646ffc66a59c9bf8c84bcd3710b808a"
+  },
+  "nj-bridgewater-dc-not-permitted": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "29b96b45b341218c754cf5c7eeb0175f5c86183c8aa9f3787fed86586f4d4b67"
+  },
+  "nj-bridgewater-dc-utility-capacity": {
+    "sha256": "92bcc9607494a2681e482347a322d4f66aba3afeeef9753ded7b0dd805c02c08",
+    "record_sha256": "78c9dc853213ec7267b1721a9b4b837d2d83c5da58344ec66712bebcc9a5ed43"
+  },
+  "oh-cleveland-dc-moratorium": {
+    "sha256": "01bdb4aa67b4023a19479638255caf249e613ee885acc7a2ec52bb138aa6b8ac",
+    "record_sha256": "59aa030d6120428b140545468661a766e3b356ab8cfe941574299783fda79d8c"
+  },
+  "nc-forestcity-udo-data-centers": {
+    "sha256": "bdbadab99df75c945d8ba7357c3d00de672e7b48d9f1fc541969e27d2baa6ba6",
+    "record_sha256": "ad086769d712c417b7c040a3b1e0dd3a091a5f025215c683909c193d7411fdc4"
+  },
+  "tn-franklin-dc-arterial-setback": {
+    "sha256": "a17512fc2be8ada7c43505061e1fdb052ae4f49b035e792684056cc97a7fb609",
+    "record_sha256": "c3007c39047881747f36abb1fa61fb1497776cb3e726cacde2e8f40761a4394f"
+  },
+  "in-columbus-dc-comm-exchange-cu": {
+    "sha256": "5ed0254c60a7e349cb8244294aa7a328d440f4f66f1bcf7b96d3371fdc309fa1",
+    "record_sha256": "6c9c3e79bcd73e9bc27d36f5ffa46852ff159ba2d3ddc911d3e32126907f65f3"
+  },
+  "in-columbus-dc-comm-exchange-def": {
+    "sha256": "b18f363988711b8a0ef9cdec2b268e6b22c66aa96a14ba8f4d363cd6897127a6",
+    "record_sha256": "22fcd25bef0504da605e88e0fcdf99b2fbc5c12adc8736d60400d460b60007a1"
+  },
+  "al-birmingham-dc-hyperscale-separation": {
+    "sha256": "be3e0eb5fc48e8d29b26b280a5ffe8ef51ca9c8692d3a85472e891ef3a22acac",
+    "record_sha256": "6bbde4099e66cd0c47d34c83366165d59b1fb699420b3015e90d8c2e190a31eb"
+  },
+  "al-birmingham-dc-onsite-power": {
+    "sha256": "be3e0eb5fc48e8d29b26b280a5ffe8ef51ca9c8692d3a85472e891ef3a22acac",
+    "record_sha256": "3fa94657576fde2cf7e3950f2e9442989eaf3757f018d4d8e7cd97ef415e2fd8"
+  },
+  "tx-midlothian-pd182-data-center": {
+    "sha256": "fbff472664ca74c327b3440e3e7a6bb5d0913b2a0a6f24b1bba70b4ff4ce9623",
+    "record_sha256": "4462515c3de7cbf00403d5a61f36c43d01f3e6bd09d971946f69b912356450b3"
+  },
+  "tn-gallatin-dc-use-table": {
+    "sha256": "dc0fd45096711b5faca75cc4dcee8a192ede5ea58226bddfc718fa34b11ed1e4",
+    "record_sha256": "c7110f31b5702dc959b96f52c0abf262484fffad0aa24d6ec039c2bcf6b8321f"
+  },
+  "tn-gallatin-dc-separation": {
+    "sha256": "dc0fd45096711b5faca75cc4dcee8a192ede5ea58226bddfc718fa34b11ed1e4",
+    "record_sha256": "7766b20f4678e93301b5d6653895f616bc5e6eccacb5633a24ec7149dee60abb"
+  },
+  "pa-salem-luzerne-sdco-ord3": {
+    "sha256": "6a000c6655fca78aeb548252f4c31396e97638bc1104ea2602be6b47ea512746",
+    "record_sha256": "a2b3227fe4d865c52a03874748b6ddfe09b506e7b34eecb3fddd26864a1f482f"
+  },
+  "co-denver-dc-moratorium": {
+    "sha256": "22e2b5bbacbde44c7604851c602315c2120c589c2c13e84a543a63497c73db23",
+    "record_sha256": "dac6795c62a7d5a5b8028d3667206904c1119c581cae73c0f1e7da11838b5451"
+  },
+  "mn-rosemount-dc-moratorium": {
+    "sha256": "4782a4631844224e8c75425b5e727c13fbf9d44b1b18cd524009c2be18e0512b",
+    "record_sha256": "0a850e07be3a214e1f2a196d59f2bc52eb9a12f0dee49047aa7de282cff4bdd2"
+  },
+  "in-westlafayette-dc-use-table": {
+    "sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+    "record_sha256": "53a94f3bbdb718e756358ec2607d619fce4dfaed42501189f42f028d39eb5577"
+  },
+  "in-tippecanoe-dc-use-table": {
+    "sha256": "ed2e431da6f613177f4cde1645103a4bbb269e2c64b252a56db330f8df6edaf2",
+    "record_sha256": "aa4bf5726072b09ae5025b9dcd91c3c418ec1a8d9f9a0aaf131836c200d61a98"
+  },
+  "nj-manchester-dc-prohibition": {
+    "sha256": "f4853669bef7cb198cd415f6629eb1c57f1fb7a61ac94351bb82123bd04be2d9",
+    "record_sha256": "eef9e3cf5909a4a91b12df4f085b97a8b3380653acfd6da7730ac66597ea5330"
+  },
+  "dc-dc-eef-definition": {
+    "sha256": "faee1ba8db1b30b6a103f5edf65c061424a52d475c4b6f80cea9214a862d94e1",
+    "record_sha256": "b6b4cdab78c9a31e607b02437f79e46d306284e96d6c63ca7f6116e6cd0076fd"
+  },
+  "dc-dc-eef-mu-group-f": {
+    "sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+    "record_sha256": "ef0c0b0bb09e9fbe7b7112387bc03afc735175d24cf1bffbf331187ec2c11f17"
+  },
+  "dc-dc-eef-pdr": {
+    "sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+    "record_sha256": "7d9e151aab1dc82013e76a1de7057d9c9fb838b50db09207167c01558f70b6b8"
+  },
+  "dc-dc-eef-r-zones-prohibited": {
+    "sha256": "dc4a5d098ee3d9d25d070d6017a935703a60a33174ad50407bbe8d6ca8eafcaf",
+    "record_sha256": "07cda19af3bf2573d1784a9fc916a780f8851a200dd98bcdc0712dbfadeae748"
+  },
+  "ct-wallingford-dc-definition": {
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "record_sha256": "6a3cb1d051f0338f35ded3626e9b427f33ae9d8b734cbf683439175ec0131cbe"
+  },
+  "ct-wallingford-dc-wi-special-permit": {
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "record_sha256": "8bc993f3ce5efc19015d06832bcc9df575d8748892bcca9ed32dafb7033fe713"
+  },
+  "ct-wallingford-dc-setback-height": {
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "record_sha256": "0beb30aabba88db0ac56504f0eb297a803caa484f09395e2db30cda2e987d365"
+  },
+  "ct-wallingford-dc-noise": {
+    "sha256": "03d555986b7fb7700df01e2e4266e7fada39dd8985f1f86e8c99fc12e70037cc",
+    "record_sha256": "fc6ef9db06c0b7bdcd6fe99ca3529c5c1648f679a1bfedbeb0fc729bbdb77bc7"
+  },
+  "me-brunswick-dc-moratorium": {
+    "sha256": "98f710cba997ff5547f023ee935936551f1ec5ac70993001d8fa0ad6c67dfdfc",
+    "record_sha256": "f86eb3cdec9680868194663f866368e6867fdd03607261f4f38610a9f430f7c2"
+  },
+  "me-brunswick-dc-moratorium-definition": {
+    "sha256": "98f710cba997ff5547f023ee935936551f1ec5ac70993001d8fa0ad6c67dfdfc",
+    "record_sha256": "a508304faabf909ab7b663a0052108b34699bdab15ff14286c3688b9fe75face"
+  },
+  "wi-columbia-county-data-center-definition": {
+    "sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+    "record_sha256": "7d161746b1986c97f09a2b433049a3c6290eb5af9460541fdb35d16f26e36641"
+  },
+  "wi-columbia-county-data-center-use-table": {
+    "sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+    "record_sha256": "3455c82a564612f025c64d8f98878f8cfbdae8285316be0d3989ebb1d912a25b"
+  },
+  "wi-columbia-county-data-center-moratorium": {
+    "sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
+    "record_sha256": "263ad7beaa121d69d728a5457a6d169a6823cf7762afb86aba34375b216a9d17"
   }
 }

@@ -1,0 +1,108 @@
+{
+ "seed": 20261130,
+ "n": 30,
+ "criteria": {
+  "quote": {
+   "pass_count": 30,
+   "total": 30,
+   "pass_pct": 100.0
+  },
+  "locator": {
+   "pass_count": 29,
+   "total": 30,
+   "pass_pct": 96.7
+  },
+  "claim": {
+   "pass_count": 23,
+   "total": 30,
+   "pass_pct": 76.7
+  },
+  "scope": {
+   "pass_count": 30,
+   "total": 30,
+   "pass_pct": 100.0
+  },
+  "document_status": {
+   "pass_count": 29,
+   "total": 30,
+   "pass_pct": 96.7
+  }
+ },
+ "records_with_any_failure": 8,
+ "all_five_pass": 22,
+ "failures": [
+  {
+   "provision_id": "va-sales-tax-dc-network-equipment",
+   "criterion": "claim",
+   "field": "summary",
+   "new_value": "The data-center tax exemption covers computer equipment or enabling software, including servers, routers, connections and other enabling hardware, plus chillers and backup generators used with that equipment, for qualifying data centers that meet the statute's investment, jobs and MOU conditions. It does not specifically name fiber and does not grant a franchise, easement or ROW permit."
+  },
+  {
+   "provision_id": "va-telecom-fairfax-traffic",
+   "criterion": "claim",
+   "field": "brief",
+   "new_value": "The Utility Company Operations Permit page lists a traffic control plan, for work performed in the roadway, among items that may be required depending on project scope."
+  },
+  {
+   "provision_id": "va-telecom-alexandria-small-cell-franchise",
+   "criterion": "claim",
+   "field": "brief",
+   "new_value": "Alexandria Ordinance 5298 (final passage Oct. 17, 2020) started a bid process to grant non-exclusive Telecommunications Facility franchises for small cell facilities in the ROW; bids were due Oct. 30, 2020 and franchise grants required later Council approval."
+  },
+  {
+   "provision_id": "va-telecom-alexandria-small-cell-franchise",
+   "criterion": "claim",
+   "field": "effective",
+   "new_value": "2020-10-17"
+  },
+  {
+   "provision_id": "va-telecom-colonial-heights-franchise",
+   "criterion": "document_status",
+   "field": "document_status",
+   "new_value": "filed_proposal (and publication_status held, matching the repo's other held proposals), or keep published only with this label"
+  },
+  {
+   "provision_id": "va-telecom-colonial-heights-franchise",
+   "criterion": "claim",
+   "field": "brief",
+   "new_value": "A draft telecommunications franchise agreement with Verizon Virginia LLC in a Colonial Heights council agenda packet would cover the public ROW only, run 15 years and be nonexclusive; the copy is unsigned and adoption is not verified."
+  },
+  {
+   "provision_id": "va-telecom-danville-excavation-permit",
+   "criterion": "claim",
+   "field": "summary",
+   "new_value": "Danville requires an excavation permit for work within City ROW; the page links an application, a surety calculation form, a bond form and Miss Utility."
+  },
+  {
+   "provision_id": "va-telecom-danville-excavation-permit",
+   "criterion": "claim",
+   "field": "brief",
+   "new_value": "Danville Engineering requires an excavation permit for work in City ROW; the page links bond and surety forms."
+  },
+  {
+   "provision_id": "va-telecom-norfolk-restoration",
+   "criterion": "locator",
+   "field": "locator",
+   "new_value": "Manual POLICY statement preceding the table of contents (PDF p. 3)"
+  },
+  {
+   "provision_id": "va-telecom-bedford-ord-23-7-row-use-fee",
+   "criterion": "claim",
+   "field": "brief",
+   "new_value": "Bedford charges the state-calculated right-of-way use fee: per access line for telecom providers and per subscriber for cable operators."
+  },
+  {
+   "provision_id": "va-telecom-bedford-ord-23-7-row-use-fee",
+   "criterion": "claim",
+   "field": "summary",
+   "new_value": "Replace \"imposed per access line on telecommunications providers and on cable operators\" with \"imposed per access line on telecommunications providers and per subscriber on cable operators\", and \"$1.26 per line per month\" with \"$1.26 per connection per month\"."
+  },
+  {
+   "provision_id": "va-telecom-warrenton-subdivision-utilities-in-row-approval",
+   "criterion": "claim",
+   "field": "brief",
+   "new_value": "Warrenton's Subdivision Ordinance requires Council approval, on the Town Engineer's written recommendation, to place public utilities in streets or rights-of-way; reach beyond subdivisions is not established."
+  }
+ ],
+ "sampling_note": "State stratum counts distinct issuers (VDOT, General Assembly/Code, General Assembly/Tax) because all state records share jurisdiction \"Virginia\"; only 3 exist. Counties: 4 distinct exist (asked up to 6). Shortfall of 3 filled from cities. Strata: state 3, county 4, city 12 + 3 fill, town 8."
+}
