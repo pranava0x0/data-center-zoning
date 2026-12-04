@@ -4,6 +4,7 @@ PYTHON ?= python3
 # Every published site build goes through data checks and browser journeys.
 build:
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
+	$(PYTHON) scripts/pipeline/telecom_state_scope.py
 	$(PYTHON) scripts/ordinances/discovery/screen_local_sites.py
 	$(PYTHON) scripts/pipeline/validate_screen.py
 	$(PYTHON) scripts/ordinances/codebooks/current_editions.py
@@ -163,11 +164,21 @@ cache-pack:
 cache-restore:
 	$(PYTHON) scripts/pipeline/cache_bundle.py restore $(BUNDLE)
 
-.PHONY: telecom site
+.PHONY: telecom site telecom-scope telecom-intake
+# Per-state fiber/telecom matrix: validate and regenerate output/telecom/state_scope.* and docs/telecom-state-scope.md.
+telecom-scope:
+	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
+	$(PYTHON) scripts/pipeline/telecom_state_scope.py
+	$(PYTHON) -m unittest tests.test_telecom_state_scope
+# Merge researched findings (see docs/telecom-state-research-brief.md):  make telecom-intake FINDINGS=path.json [APPLY=1]
+telecom-intake:
+	$(PYTHON) scripts/collectors/telecom_intake.py $(FINDINGS) $(if $(APPLY),--apply,)
+	$(if $(APPLY),$(MAKE) telecom-scope,)
 telecom:
 	$(PYTHON) scripts/pipeline/jurisdiction.py telecom
 site:
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
+	$(PYTHON) scripts/pipeline/telecom_state_scope.py --check
 	$(PYTHON) scripts/pipeline/build_viewer.py --snapshot-geography
 	$(PYTHON) scripts/pipeline/publish_site.py
 	$(PYTHON) -m unittest discover -s tests -p test_publication.py

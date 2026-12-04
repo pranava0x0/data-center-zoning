@@ -166,7 +166,7 @@ def build():
     current=[r for r in telecom['provisions'] if r['publication_status']=='published']
     held=[r for r in telecom['provisions'] if r['publication_status']=='held']
     telecom_articles='<h2>Published requirements ('+str(len(current))+')</h2>'+''.join(map(telecom_article,current))+'<h2>Held research ('+str(len(held))+')</h2><p>These records are not established as current adopted requirements. Filed proffers need adoption evidence. They are excluded from the current interactive view and adopted-feature export.</p>'+''.join(map(telecom_article,held))
-    (SITE/'telecom.html').write_text(page('Fiber and telecom ROW requirements','Cited Virginia ROW requirements with separate Ohio and Texas research, data-center fiber provisions in other states, published guidance and clearly held proposals or historical law.',coverage_body+telecom_articles,'telecom.html'))
+    (SITE/'telecom.html').write_text(page('Fiber and telecom ROW requirements','Cited fiber and telecom ROW requirements for all 50 states and DC, with Virginia local detail, data-center fiber provisions, published guidance and clearly held proposals or historical law.',coverage_body+telecom_articles,'telecom.html'))
     (SITE / 'llms.txt').write_text(f'''# Data center zoning and telecom ROW atlas
 
 > Source-linked research, not parcel eligibility or legal advice. National completeness is unknown.

@@ -1,0 +1,1312 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-04",
+  "method": "One cell per state and question. A cell is found when at least one reviewed provision (jurisdiction_type state, matching state_dimension) is in data/telecom/provisions.json; that status is derived, never typed here. This file records only searches that found nothing applicable (none_found) and sources that could not be retrieved (blocked), each with the official URL checked, the date and what was found. none_found is a statement about the cited sources, not a legal negative. Local rules are counted separately and do not fill a state cell.",
+  "dimensions": [
+    {
+      "key": "dot_row_permit",
+      "label": "State DOT permit",
+      "priority": "core",
+      "question": "What does the state transportation agency require before fiber or other telecom lines are placed in state highway right-of-way (permit, accommodation rule, cover depth, agreements)?"
+    },
+    {
+      "key": "local_row_authority",
+      "label": "Local ROW authority",
+      "priority": "core",
+      "question": "What state law sets or limits city and county authority over telecom use of local streets: consent, permits, fees, franchises or decision deadlines?"
+    },
+    {
+      "key": "broadband_row_access",
+      "label": "Broadband access and dig-once",
+      "priority": "core",
+      "question": "Does state law give broadband or fiber providers special right-of-way access, or require dig-once, joint trench or conduit installation?"
+    },
+    {
+      "key": "dc_network_tax",
+      "label": "Data center network equipment tax",
+      "priority": "core",
+      "question": "Does the state data center tax incentive cover fiber, cabling, conduit or network equipment, and on what terms?"
+    },
+    {
+      "key": "dc_specific_row",
+      "label": "Data-center-specific telecom or ROW rule",
+      "priority": "core",
+      "question": "Is there a state law, rule or directive on telecom, fiber, easements or rights-of-way written specifically for data centers?"
+    },
+    {
+      "key": "small_wireless",
+      "label": "Small wireless",
+      "priority": "secondary",
+      "question": "What does the state small wireless facility law require? Tracked for completeness; it governs wireless nodes, not data center fiber."
+    }
+  ],
+  "states": {
+    "AL": {
+      "name": "Alabama",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.revenue.alabama.gov/wp-content/uploads/2021/12/810-4-3-.03.pdf",
+              "source_title": "Ala. Admin. Code r. 810-4-3-.03 and ALDOT Utility Accommodation Manual",
+              "date": "2026-12-04",
+              "result": "Searched ALDOT's utility manual, the Broadband Using Electric Easements Accessibility Act and the Department of Revenue Chapter 9B rule for data center telecom, easement or ROW provisions. The only data center rule is the tax abatement; neither the manual nor the broadband act mentions data centers."
+            }
+          ]
+        }
+      }
+    },
+    "AK": {
+      "name": "Alaska",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.akleg.gov/statutesPDF/Title-43.pdf",
+              "source_title": "Alaska Statutes Title 43, Revenue and Taxation",
+              "date": "2026-12-04",
+              "result": "Searched Alaska Statutes Title 43 for data center, data processing and sales tax provisions. Title 43 defines a sales tax as a state or local tax but contains no state sales tax and no data center exemption or abatement; sales taxes are local."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://dot.alaska.gov/stwddes/dcsrow/assets/pdf/utility/22/ch3.pdf",
+              "source_title": "Alaska Utilities Manual (DOT&PF, June 2022), ch. 3, Accommodation and Utility Permits",
+              "date": "2026-12-04",
+              "result": "Searched the DOT&PF Utilities Manual chapters 1, 3, 4, 5 and 6 and Title 43 for data center telecom, easement or ROW provisions; none mention data centers."
+            }
+          ]
+        }
+      }
+    },
+    "AZ": {
+      "name": "Arizona",
+      "cells": {
+        "dc_network_tax": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://azleg.gov/ars/41/01519.htm",
+              "source_title": "A.R.S. § 41-1519, Computer data center tax relief; definitions",
+              "date": "2026-12-04",
+              "result": "robots.txt crawl delay of 120 seconds exceeds the fetcher limit; research pass reports networking equipment, cabling, trays and conduit, unarchived."
+            }
+          ]
+        },
+        "dot_row_permit": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://azdot.gov/sites/default/files/2026-01/Encroachment-Permits-Guideline-Procedures.pdf",
+              "source_title": "ADOT Encroachment Permits Guideline and Procedures; Ariz. Admin. Code R17-3-501 to R17-3-509 and R17-3-601 to R17-3-603",
+              "date": "2026-12-04",
+              "result": "azdot.gov returns HTTP 403 to automated retrieval (also title17-03.pdf and the HB2596 broadband rules PDF); apps.azsos.gov Title 17 chapter 3 PDF also returns 403. Web search snippets (not archived) indicate Article 5 requires an encroachment permit and R17-3-603 covers telecommunication facilities."
+            }
+          ]
+        },
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.azleg.gov/ars/9/00582.htm",
+              "source_title": "A.R.S. 9-581 to 9-583 (municipal telecommunications right-of-way provisions) on azleg.gov",
+              "date": "2026-12-04",
+              "result": "azleg.gov robots.txt crawl delay of 120 seconds exceeds the fetcher limit of 30 seconds; no other official host for the Arizona Revised Statutes."
+            }
+          ]
+        },
+        "broadband_row_access": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://azdot.gov/sites/default/files/media/2022/10/AZ_HB2596_BROADBAND_FINAL-RULES.pdf",
+              "source_title": "ADOT HB 2596 broadband rules, Ariz. Admin. Code R17-3-601 to R17-3-603",
+              "date": "2026-12-04",
+              "result": "azdot.gov returns HTTP 403 to automated retrieval; the same rules at apps.azsos.gov also return 403."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.azleg.gov/ars/41/01519.htm",
+              "source_title": "A.R.S. 41-1519, Computer data center tax relief; definitions (azleg.gov)",
+              "date": "2026-12-04",
+              "result": "azleg.gov robots.txt crawl delay of 120 seconds exceeds the fetcher limit; ADOT rule sources also return 403, so no Arizona statute or rule could be searched for a data-center-specific telecom or ROW provision."
+            }
+          ]
+        }
+      }
+    },
+    "AR": {
+      "name": "Arkansas",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://arkleg.state.ar.us/assembly/2025/2025R/Bills/HB1444.pdf",
+              "source_title": "Ark. Code 26-52-456, Data centers (H.B. 1444 of 2025)",
+              "date": "2026-12-04",
+              "result": "Read the data center statute (26-52-456 as amended by HB1444) and the ARDOT permitting guidance. The data center law is a sales and use tax exemption; no data-center-specific telecom, easement or ROW rule found."
+            }
+          ]
+        }
+      }
+    },
+    "CA": {
+      "name": "California",
+      "cells": {
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://leginfo.legislature.ca.gov/",
+              "source_title": "California Public Utilities Code 7901 et seq. (telephone corporations in public roads) via leginfo.legislature.ca.gov",
+              "date": "2026-12-04",
+              "result": "leginfo.legislature.ca.gov returns HTTP 403 to automated retrieval; no other official host publishes the codes."
+            }
+          ]
+        },
+        "dc_network_tax": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://leginfo.legislature.ca.gov/",
+              "source_title": "California Revenue and Taxation Code sales and use tax exemptions; SB 58 (2025-26) via leginfo.legislature.ca.gov",
+              "date": "2026-12-04",
+              "result": "leginfo.legislature.ca.gov returns HTTP 403 to automated retrieval. Secondary reports say the proposed certified data center equipment exemption (SB 58) died in committee, so no enacted exemption is expected, but this was not verified at an official source."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://dot.ca.gov/-/media/dot-media/programs/design/documents/accommodation-of-telecommunications-and-wired-broadband-facilities-memo-jan-2026_signed--a11y.pdf",
+              "source_title": "Caltrans memo, Accommodation of Telecommunications and Wired Broadband Facilities within Access-Controlled State Highway Right of Way (Jan. 15, 2026)",
+              "date": "2026-12-04",
+              "result": "Read the Caltrans encroachment permit page and the January 2026 telecom and wired broadband accommodation memo. Neither mentions data centers; no data-center-specific telecom or ROW rule found at Caltrans."
+            }
+          ]
+        }
+      }
+    },
+    "CO": {
+      "name": "Colorado",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://leg.colorado.gov/bills/hb26-1030",
+              "source_title": "HB26-1030, Data Center & Utility Modernization (Colorado General Assembly bill page)",
+              "date": "2026-12-04",
+              "result": "Colorado has no enacted data center sales or use tax exemption found. The bill page for HB26-1030, which would have created a 100% exemption for certified data center projects, shows status Lost; no enacted exemption was located in the sources reviewed."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://leg.colorado.gov/bills/hb26-1030",
+              "source_title": "HB26-1030, Data Center & Utility Modernization (Colorado General Assembly bill page)",
+              "date": "2026-12-04",
+              "result": "Searched C.R.S. title 38 article 5.5 and CDOT utility and fiber pages for data center telecom or ROW provisions; none mention data centers. The data center bill HB26-1030 has status Lost."
+            }
+          ]
+        }
+      }
+    },
+    "CT": {
+      "name": "Connecticut",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://cga.ct.gov/Current/pub/chap_588n.htm",
+              "source_title": "Conn. Gen. Stat. 32-286, Qualified data centers. Tax exemptions",
+              "date": "2026-12-04",
+              "result": "Read Conn. Gen. Stat. 32-286 and chapter 283 telecom ROW sections. 32-286 is a tax and host municipality fee provision for data centers; no data-center-specific easement, ROW or telecom permitting rule found."
+            }
+          ]
+        }
+      }
+    },
+    "DE": {
+      "name": "Delaware",
+      "cells": {
+        "broadband_row_access": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://archive.regulations.delaware.gov/AdminCode/title2/2000/2400/2401.shtml",
+              "source_title": "2 Del. Admin. Code 2401, Utilities (DelDOT)",
+              "date": "2026-12-04",
+              "result": "Read 2 Del. Admin. Code 2401 and 26 Del. C. ch. 9 subch. I. They set permit, franchise and consent rules for utilities but contain no dig-once, joint trench or conduit-sharing mandate and no special broadband right-of-way access."
+            }
+          ]
+        },
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://delcode.delaware.gov/title30/index.html",
+              "source_title": "Delaware Code Title 30, State Taxes (table of chapters)",
+              "date": "2026-12-04",
+              "result": "The Title 30 chapter list contains income, license and gross receipts taxes but no sales or use tax chapter and no data center exemption or abatement; Delaware has no general sales tax to exempt data center equipment from."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://delcode.delaware.gov/title26/c009/sc01/index.html",
+              "source_title": "26 Del. C. ch. 9 subch. I and 2 Del. Admin. Code 2401",
+              "date": "2026-12-04",
+              "result": "Searched 26 Del. C. ch. 9 and DelDOT's utilities regulation for data center telecom or ROW provisions. Neither mentions data centers; the only data-center-related item noticed is a utility forecasting subchapter (26 Del. C. ch. 1 subch. VII-B), whose text was not read."
+            }
+          ]
+        }
+      }
+    },
+    "DC": {
+      "name": "District of Columbia",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://code.dccouncil.gov/us/dc/council/code/titles/47/chapters/20/index.full.html",
+              "source_title": "D.C. Code title 47 ch. 20, Gross sales and use tax",
+              "date": "2026-12-04",
+              "result": "Read D.C. Code title 47 chapter 20 (sales and use tax). It mentions data processing only as a charge for a service (paragraph N of the services list) and contains no data center exemption or abatement for network equipment. No District data center tax incentive was found."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://code.dccouncil.gov/us/dc/council/code/sections/34-2004",
+              "source_title": "D.C. Code 34-2004, 10-1141.03 and 34-1911.05",
+              "date": "2026-12-04",
+              "result": "Searched the District's telecom access, public space permit and conduit statutes for data center provisions; none mention data centers."
+            }
+          ]
+        }
+      }
+    },
+    "FL": {
+      "name": "Florida",
+      "cells": {
+        "broadband_row_access": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0337/Sections/0337.401.html",
+              "source_title": "Fla. Stat. 337.401, Use of right-of-way for utilities subject to regulation; permit; fees",
+              "date": "2026-12-04",
+              "result": "Read Fla. Stat. 337.401 and 337.403 (DOT and local ROW use and relocation). They set general permitting rules for communications lines and say nothing on dig-once, mandatory joint trench or conduit, or special broadband ROW access."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0212/Sections/0212.08.html",
+              "source_title": "Fla. Stat. 212.08(5)(r), Data center property",
+              "date": "2026-12-04",
+              "result": "Searched Fla. Stat. 337.401 and 212.08 for data center telecom or ROW provisions. The only data center statute found is the sales tax exemption in 212.08(5)(r); 337.401 does not mention data centers."
+            }
+          ]
+        }
+      }
+    },
+    "GA": {
+      "name": "Georgia",
+      "cells": {
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://legis.ga.gov/",
+              "source_title": "Official Code of Georgia Annotated (Georgia General Assembly), Title 36 ch. 18 and related local ROW provisions",
+              "date": "2026-12-04",
+              "result": "legis.ga.gov robots.txt disallows retrieval; no other official host publishes the O.C.G.A. text."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://rules.sos.ga.gov/gac/560-12-2",
+              "source_title": "Ga. Comp. R. & Regs. 560-12-2-.117, High-Technology Data Center Equipment",
+              "date": "2026-12-04",
+              "result": "Searched Georgia DOR rule 560-12-2-.117 and GDOT chapter 672-11 for data center telecom or ROW provisions. The only state-level data center rule is the sales tax exemption (O.C.G.A. 48-8-3(68.1)); 672-11 does not mention data centers."
+            }
+          ]
+        }
+      }
+    },
+    "HI": {
+      "name": "Hawaii",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0237/HRS_0237-0024.htm",
+              "source_title": "Haw. Rev. Stat. 237-24, General excise tax: amounts not taxable",
+              "date": "2026-12-04",
+              "result": "Read HRS 237-24, the general excise tax exemption list; it contains no data center, data processing or network equipment exemption. No Hawaii data center tax incentive was found."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://hidot.hawaii.gov/highways/?p=731",
+              "source_title": "HDOT Highways permit guide and HRS 27-45, 46-89, 206N-6",
+              "date": "2026-12-04",
+              "result": "Searched HDOT's highway permit guide and the broadband-permit and small wireless statutes for data center telecom or ROW provisions; none mention data centers."
+            }
+          ]
+        }
+      }
+    },
+    "ID": {
+      "name": "Idaho",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://legislature.idaho.gov/statutesrules/idstat/title62/t62ch7/sect62-701a/",
+              "source_title": "Idaho Code 62-701A and 40-515 to 40-520",
+              "date": "2026-12-04",
+              "result": "Read the Idaho telecom ROW statutes (62-701A, Title 40 chapter 5 dig once act). None mention data centers; the only data center statute found is the sales tax exemption in 63-3622VV."
+            }
+          ]
+        }
+      }
+    },
+    "IL": {
+      "name": "Illinois",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.ilga.gov/ftp/ILCS/Ch%200605/Act%200145/060501450K15.html",
+              "source_title": "605 ILCS 145/15; 92 Ill. Adm. Code 530",
+              "date": "2026-12-04",
+              "result": "Reviewed the Illinois Dig Once Act and IDOT Part 530 utility accommodation rules; neither names data centers. Illinois data center law found is the tax exemption only."
+            }
+          ]
+        }
+      }
+    },
+    "IN": {
+      "name": "Indiana",
+      "cells": {
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://iga.in.gov/laws/2024/ic/titles/8",
+              "source_title": "Indiana Code Title 8 (IC 8-1-2-101; IC 8-1-32.5)",
+              "date": "2026-12-04",
+              "result": "iga.in.gov, the official Indiana Code host, serves a JavaScript-only application with no retrievable statute text; IC 8-1-2-101 (municipal ROW management and compensation) could not be quoted from an official source."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://secure.in.gov/indot/doing-business-with-indot/files/INDOT-Dig-Once-Rule.pdf",
+              "source_title": "105 IAC 16 (INDOT dig once) and INDOT Utility Accommodation Policy",
+              "date": "2026-12-04",
+              "result": "Read the INDOT dig-once rule and utility accommodation policy; neither names data centers. No Indiana ROW or fiber rule written for data centers was found."
+            }
+          ]
+        },
+        "dc_network_tax": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://iga.in.gov/laws/2024/ic/titles/6",
+              "source_title": "Ind. Code 6-2.5-15 (data center equipment exemption)",
+              "date": "2026-12-04",
+              "result": "iga.in.gov, the official Indiana Code host, is JavaScript-only; the definition of qualified data center equipment could not be retrieved. IEDC's page says the exemption covers qualifying data center equipment and energy but does not list cabling or network gear."
+            }
+          ]
+        }
+      }
+    },
+    "IA": {
+      "name": "Iowa",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.legis.iowa.gov/docs/code/2026/8.86.pdf",
+              "source_title": "Iowa Code 8.86; Iowa Code ch. 480A; IAC 761-115",
+              "date": "2026-12-04",
+              "result": "Read Iowa's fiber conduit program, public-utility ROW chapter and DOT utility accommodation rules; none names data centers. Iowa's data center law found is a tax exemption only."
+            }
+          ]
+        }
+      }
+    },
+    "KS": {
+      "name": "Kansas",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.ksrevisor.gov/statutes/chapters/ch17/017_019_0002.html",
+              "source_title": "K.S.A. 17-1902; 2026 HB 2647",
+              "date": "2026-12-04",
+              "result": "Read the Kansas telecom ROW statute and the 2026 statewide broadband system law; neither names data centers. Kansas data center law found is the sales tax exemption only."
+            }
+          ]
+        }
+      }
+    },
+    "KY": {
+      "name": "Kentucky",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51326",
+              "source_title": "KRS 177.106; KRS 278.540; 603 KAR 5:150",
+              "date": "2026-12-04",
+              "result": "Read Kentucky's highway encroachment, telephone ROW and encroachment-permit regulation; none names data centers. Kentucky data center law found is a tax incentive only."
+            }
+          ]
+        }
+      }
+    },
+    "LA": {
+      "name": "Louisiana",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://legis.la.gov/legis/LawPrint.aspx?d=103177",
+              "source_title": "La. R.S. 48:381.2; R.S. 33:4401; R.S. 45:781; LAC 70:II",
+              "date": "2026-12-04",
+              "result": "Read Louisiana's fiber ROW, municipal franchise and DOTD utility rules; none names data centers. Louisiana data center law found is a tax incentive only."
+            }
+          ]
+        }
+      }
+    },
+    "ME": {
+      "name": "Maine",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://legislature.maine.gov/statutes/35-A/title35-Asec2501.html",
+              "source_title": "35-A M.R.S. ch. 25, Regulation of facilities in the public way",
+              "date": "2026-12-04",
+              "result": "Read Maine's public-way facilities chapter; it applies to all communications and utility facilities and does not name data centers. No Maine ROW rule written for data centers was found."
+            }
+          ]
+        },
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://legislature.maine.gov/statutes/36/title36sec1760.html",
+              "source_title": "36 M.R.S. 1760, Sales tax exemptions",
+              "date": "2026-12-04",
+              "result": "Searched Maine's sales and use tax exemption list (36 M.R.S. 1760); it has no data center exemption, and 36 M.R.S. 2021 is a battery storage refund."
+            }
+          ]
+        }
+      }
+    },
+    "MD": {
+      "name": "Maryland",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=8-646&enactments=false",
+              "source_title": "Md. Transp. 8-646; Md. Pub. Util. 8-103; SHA Utility Permit General Provisions",
+              "date": "2026-12-04",
+              "result": "Read Maryland's State highway opening statute, telephone ROW statute and SHA utility permit provisions; none names data centers. Maryland data center law found is a tax incentive only."
+            }
+          ]
+        }
+      }
+    },
+    "MA": {
+      "name": "Massachusetts",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter166/Section22",
+              "source_title": "M.G.L. c. 166, 21-22; c. 81, 7D",
+              "date": "2026-12-04",
+              "result": "Read Massachusetts's telecom line, local petition and state highway easement statutes; none names data centers. The Massachusetts data center law found is the c. 64H, 6(zz) sales tax exemption."
+            }
+          ]
+        }
+      }
+    },
+    "MI": {
+      "name": "Michigan",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-247-183",
+              "source_title": "MCL 247.183; MCL 484.3108 (METRO Act)",
+              "date": "2026-12-04",
+              "result": "Read Michigan's highway utility-use statute and the METRO Act; neither names data centers. Michigan data center law found is a sales and use tax exemption only."
+            }
+          ]
+        }
+      }
+    },
+    "MN": {
+      "name": "Minnesota",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.revisor.mn.gov/statutes/cite/237.163",
+              "source_title": "Minn. Stat. 237.163; Minn. Stat. 116J.391; Minn. R. 8810.3300",
+              "date": "2026-12-04",
+              "result": "Read Minnesota's telecom ROW statute, dig-once statute and MnDOT utility permit rule; none names data centers. Minnesota data center law found is a tax exemption only."
+            }
+          ]
+        }
+      }
+    },
+    "MS": {
+      "name": "Mississippi",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1644SG.htm",
+              "source_title": "2025 HB 1644 text of Miss. Code 27-65-101 (sales tax exemptions); Miss. Code 57-113-21 to 57-113-27",
+              "date": "2026-12-04",
+              "result": "Mississippi exempts sales and leases of replacement hardware, software or other necessary technology to operate a data center (27-65-101) and construction materials and equipment for certified data centers; the text names no cabling, fiber, conduit or network equipment."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://billstatus.ls.state.ms.us/documents/2025/html/SB/3100-3199/SB3168PS.htm",
+              "source_title": "2025 SB 3168 amending Miss. Code 57-113-21 to 57-113-23",
+              "date": "2026-12-04",
+              "result": "Read Mississippi's data center enterprise statute text; it defines data centers for tax exemption but contains no telecom, fiber, easement or ROW provision."
+            }
+          ]
+        }
+      }
+    },
+    "MO": {
+      "name": "Missouri",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://revisor.mo.gov/main/OneSection.aspx?section=67.1832",
+              "source_title": "RSMo 67.1832; RSMo 227.240; 7 CSR 10-3.010",
+              "date": "2026-12-04",
+              "result": "Read Missouri's public ROW consent statute, highway utility statute and MoDOT utility rule; none names data centers. Missouri data center law found is a tax exemption only."
+            }
+          ]
+        }
+      }
+    },
+    "MT": {
+      "name": "Montana",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://mca.legmt.gov/bills/mca/title_0600/chapter_0040/part_0060/section_0010/0600-0040-0060-0010.html",
+              "source_title": "Mont. Code Ann. 60-4-601, Interstate right-of-way",
+              "date": "2026-12-04",
+              "result": "Read the MCA Title 60 chapter 4 ROW-use and broadband sections and the Title 69 chapter 4 utility-line section; none mentions data centers. The only data center statute found is the Title 15 class 17 property tax classification (15-6-162), which is a tax rule, not a ROW or easement rule."
+            }
+          ]
+        }
+      }
+    },
+    "NE": {
+      "name": "Nebraska",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=77-2704.62",
+              "source_title": "Neb. Rev. Stat. 77-2704.62, Data center exemption (repealed)",
+              "date": "2026-12-04",
+              "result": "Nebraska Revised Statute 77-2704.62, the sales and use tax exemption for data center equipment, now reads \"Repealed. Laws 2026, LB901, section 43,\" operative July 1, 2026, so no state data center sales tax exemption covering network or cabling equipment remains in that section."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=86-704",
+              "source_title": "Neb. Rev. Stat. 86-704, Telecommunications companies; right-of-way",
+              "date": "2026-12-04",
+              "result": "Read the Nebraska telecom right-of-way statute (86-704) and the NDOT highway permit statute (39-1361); neither mentions data centers. The only Nebraska data center statute found, the 77-2704.62 sales tax exemption, is repealed effective July 1, 2026 and concerns taxes, not ROW."
+            }
+          ]
+        }
+      }
+    },
+    "NV": {
+      "name": "Nevada",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.leg.state.nv.us/nrs/nrs-408.html",
+              "source_title": "NRS chapter 408, Highways, roads and transportation facilities",
+              "date": "2026-12-04",
+              "result": "Read NRS chapter 408 including 408.423, 408.200 and 408.5501 to 408.55029 (telecommunications access to highway right-of-way) and NRS 268.088; none mentions data centers. The Nevada data center law found (NRS 360.754 abatements) is a tax abatement, not a ROW or fiber rule."
+            }
+          ]
+        }
+      }
+    },
+    "NH": {
+      "name": "New Hampshire",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://gc.nh.gov/rsa/html/NHTOC/NHTOC-V.htm",
+              "source_title": "N.H. RSA Title V, Taxation (table of contents)",
+              "date": "2026-12-04",
+              "result": "Read the table of contents of RSA Title V (Taxation) including chapter 72 (property liable to taxation); New Hampshire has no sales tax and no chapter or section creating a data center tax incentive or exemption, so nothing covers fiber, cabling or network equipment."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://gc.nh.gov/rsa/html/XXXIV/374/374-3-c.htm",
+              "source_title": "N.H. RSA 374:3-c, Off-Grid Electricity Provider",
+              "date": "2026-12-04",
+              "result": "The 2025 off-grid electricity provider law (RSA 374:3-c, from HB 672) never uses the words data center and excludes providers that locate within or cross any roadway or right-of-way; no New Hampshire statute or NHDOT rule on telecom, fiber or ROW written for data centers was found in RSA chapters 228, 231 or 374."
+            }
+          ]
+        }
+      }
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "cells": {
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu",
+              "source_title": "N.J. Legislative Statutes (N.J.S.A. Title 48, municipal consent for poles and conduits)",
+              "date": "2026-12-04",
+              "result": "The official New Jersey statutes search (lis.njleg.state.nj.us) returns only an uninitialized JavaScript search shell, and the pub.njleg.state.nj.us statutes folder offers only zip downloads; the text of N.J.S.A. 48:3-19 and 48:17-10 could not be retrieved as a page from an official host."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://nj.gov/transportation/about/rules/documents/16-25-Current.pdf",
+              "source_title": "N.J.A.C. 16:25, Utility Accommodation (NJDOT courtesy copy)",
+              "date": "2026-12-04",
+              "result": "Read N.J.A.C. 16:25 (utility accommodation in State highway right-of-way); it does not use the words data center and sets no ROW, easement or telecom rule specific to data centers. The New Jersey data center laws found concern a tax credit (NJEDA Next New Jersey - AI) and are not ROW rules."
+            }
+          ]
+        }
+      }
+    },
+    "NM": {
+      "name": "New Mexico",
+      "cells": {
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.nmonesource.com/nmos/nmsa/en/item/4408/index.do",
+              "source_title": "NMSA 1978, Chapter 3, Article 42 and Chapter 62 Article 1 (municipal and county authority over telephone lines in streets)",
+              "date": "2026-12-04",
+              "result": "The official NMSA 1978 compilation (nmonesource.com) is served as a JavaScript application that returns only a page shell with no statute text, and no other official host serving NMSA 3-42 or 62-1-3 was found."
+            }
+          ]
+        },
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.tax.newmexico.gov/wp-content/uploads/2023/08/July-2023_GRT-Filers-Kit.pdf",
+              "source_title": "New Mexico Taxation and Revenue Department, Gross Receipts Tax Filer's Kit (July 2023)",
+              "date": "2026-12-04",
+              "result": "Read the TRD gross receipts filer's kit, which lists the deductions available under the Gross Receipts and Compensating Tax Act; it contains no data center deduction. Data center deduction bills (for example 2021 SB 26) were proposed but no enacted New Mexico data center tax incentive naming fiber, cabling or network equipment was found."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.srca.nm.gov/wp-content/uploads/attachments/17.004.0002.pdf",
+              "source_title": "17.4.2 NMAC, Requirements for Occupancy of State Highway System ROW by Utility Facilities",
+              "date": "2026-12-04",
+              "result": "Read 17.4.2 NMAC and the 2023 HB 160 broadband ROW amendment; neither mentions data centers, and no New Mexico statute, rule or directive on fiber, telecom or ROW written for data centers was found."
+            }
+          ]
+        }
+      }
+    },
+    "NY": {
+      "name": "New York",
+      "cells": {
+        "dot_row_permit": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.dot.ny.gov/divisions/engineering/design/dqab/hdm/hdm-repository/chapter_13.pdf",
+              "source_title": "NYSDOT Highway Design Manual chapter 13 (utility accommodation under 17 NYCRR Part 131)",
+              "date": "2026-12-04",
+              "result": "robots.txt on www.dot.ny.gov and dot.ny.gov disallows retrieval; the official NYCRR host (govt.westlaw.com) returns 403 Forbidden to automated clients."
+            }
+          ]
+        },
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.nysenate.gov/legislation/laws/TNC/27",
+              "source_title": "N.Y. Transportation Corporations Law 27 and Public Service Law (local consent for telephone lines in streets)",
+              "date": "2026-12-04",
+              "result": "The official NY Senate laws site (nysenate.gov/legislation/laws) returns 403 Forbidden to automated clients; the open legislation API requires a key."
+            }
+          ]
+        },
+        "broadband_row_access": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.nysenate.gov/legislation/laws/HAY/52",
+              "source_title": "N.Y. Highway Law 52 and related broadband ROW provisions",
+              "date": "2026-12-04",
+              "result": "The official NY Senate laws site returns 403 Forbidden to automated clients and the NYSDOT site disallows retrieval in robots.txt, so no broadband ROW or dig-once provision could be read from an official host."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.governor.ny.gov/news/finger-lakes-region-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data",
+              "source_title": "Governor Hochul, statewide moratorium on new hyperscale data centers (July 29, 2026)",
+              "date": "2026-12-04",
+              "result": "Read the governor's July 2026 announcement; her executive order pauses state environmental permits for new hyperscale data centers for up to a year and plans a repeal of data center sales tax exemptions, but it does not address telecom, fiber, easements or right-of-way. No other New York provision on ROW written for data centers was found."
+            }
+          ]
+        }
+      }
+    },
+    "NC": {
+      "name": "North Carolina",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_136/GS_136-18.html",
+              "source_title": "N.C. Gen. Stat. 136-18, Powers of Department of Transportation",
+              "date": "2026-12-04",
+              "result": "Read G.S. 136-18 (NCDOT right-of-way and utility powers), G.S. 160A-296 and the NCDOT dig-once policy; none is written for data centers. The data center law found (sales tax exemption on electricity and equipment) is a tax rule, not a ROW rule."
+            }
+          ]
+        }
+      }
+    },
+    "ND": {
+      "name": "North Dakota",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://ndlegis.gov/cencode/t24c01.pdf",
+              "source_title": "N.D. Cent. Code ch. 24-01 (state highway utility ROW) and ch. 49-21",
+              "date": "2026-12-04",
+              "result": "Read NDCC 24-01 (utility use of state highway ROW) and 49-21 (telecom ROW fees); neither mentions data centers, and the only North Dakota data center statute found is the sales tax exemption in 57-39.2-04.17."
+            }
+          ]
+        }
+      }
+    },
+    "OH": {
+      "name": "Ohio",
+      "cells": {
+        "broadband_row_access": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://codes.ohio.gov/ohio-revised-code/chapter-5501",
+              "source_title": "Ohio Rev. Code Chapter 5501 (Department of Transportation)",
+              "date": "2026-12-04",
+              "result": "Read R.C. Chapter 5501 and sections 5515.10 and 5547.04; none gives broadband or fiber providers special access to ODOT right-of-way or requires dig-once or conduit installation. The only utility lease and easement authority found concerns alternative energy generating facilities. A 2024 bill (HB 979) proposed broadband right-of-way changes; its enactment was not confirmed."
+            }
+          ]
+        },
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://codes.ohio.gov/ohio-revised-code/section-122.175",
+              "source_title": "Ohio Rev. Code 122.175, Tax exemption for computer data center equipment",
+              "date": "2026-12-04",
+              "result": "R.C. 122.175 lets the tax credit authority exempt computer data center equipment from sales and use tax at eligible data centers (at least $100 million investment), defining equipment generally as property used to conduct a data center business, to cool it, to manage its electricity, or as building materials; it never names network, cabling, conduit or fiber equipment."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://codes.ohio.gov/ohio-revised-code/section-122.175",
+              "source_title": "Ohio Rev. Code 122.175, Tax exemption for computer data center equipment",
+              "date": "2026-12-04",
+              "result": "The only Ohio data center statute found, R.C. 122.175, is a sales and use tax exemption; Chapter 5501 and the ODOT utility rules checked contain no telecom, fiber, easement or right-of-way provision written for data centers."
+            }
+          ]
+        }
+      }
+    },
+    "OK": {
+      "name": "Oklahoma",
+      "cells": {
+        "broadband_row_access": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://oksenate.gov/sites/default/files/2019-12/os69.pdf",
+              "source_title": "Okla. Stat. tit. 69, 1401 and 1403 (utility use and relocation in highway right-of-way)",
+              "date": "2026-12-04",
+              "result": "Read the Title 69 utility right-of-way sections (1401 to 1403); they give public utilities and cable systems a right to use highway ROW with consent but name no broadband-specific access, free ROW or dig-once duty. A 2023 bill (HB 1977) would have required ODOT rules for fiber conduit in new road contracts; its enrolled text could not be read and its enactment is unconfirmed."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://oksenate.gov/sites/default/files/2019-12/os69.pdf",
+              "source_title": "Okla. Stat. tit. 69, 1401 (utility use of highway ROW)",
+              "date": "2026-12-04",
+              "result": "Read Oklahoma Title 69 sections on utility and cable use of highway right-of-way and the ODOT utility permit form; none mentions data centers, and no Oklahoma statute, rule or directive on telecom, fiber or ROW written for data centers was found."
+            }
+          ]
+        }
+      }
+    },
+    "OR": {
+      "name": "Oregon",
+      "cells": {
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors759.html",
+              "source_title": "ORS chapter 759 (telecommunications) and ORS 221 (city use of streets by telecom providers)",
+              "date": "2026-12-04",
+              "result": "The official Oregon Revised Statutes host (oregonlegislature.gov/bills_laws/ors) returns only the page \"An unexpected error has occurred\" for every ORS chapter tested (759, 757, 221, 374, 184, 307), so no city telecom right-of-way statute could be read from an official host."
+            }
+          ]
+        },
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4084/Enrolled",
+              "source_title": "Enrolled House Bill 4084 (2026), amending ORS 285C enterprise zone provisions",
+              "date": "2026-12-04",
+              "result": "Read enrolled HB 4084, which bars extending enterprise zone property tax exemptions for qualified property used in operating a data center and (section 11b) bars authorizing new data center projects until 90 days after the 2027 session adjourns; it names no network, cabling, conduit or fiber equipment. Oregon has no sales tax, and the ORS chapter 285C text itself could not be read from the official ORS host."
+            }
+          ]
+        }
+      }
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/programs-and-doing-business/permits/highwayoccupancypermits/utilities-fact-sheet.pdf",
+              "source_title": "PennDOT Utility Permits fact sheet (67 Pa. Code Chapter 459)",
+              "date": "2026-12-04",
+              "result": "Read PennDOT highway occupancy permit guidance, Act 50 of 2021 and Act 98 of 2020; none mentions data centers, and no Pennsylvania statute, rule or directive on telecom, fiber or ROW written for data centers was found. The only data center program found is the Department of Revenue sales and use tax exemption."
+            }
+          ]
+        }
+      }
+    },
+    "RI": {
+      "name": "Rhode Island",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://webserver.rilegislature.gov/Statutes/TITLE44/44-18/44-18-30.htm",
+              "source_title": "R.I. Gen. Laws 44-18-30, Gross receipts exempt from sales and use taxes",
+              "date": "2026-12-04",
+              "result": "Read the full list of sales and use tax exemptions in 44-18-30; it contains no data center exemption (the only telecom item is carrier access service). 2026 data center equipment exemption bills (H 7695, S 2346) were held for study and are not law."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://rules.sos.ri.gov/Regulations/part/290-20-00-5",
+              "source_title": "290-RICR-20-00-5 and R.I. Gen. Laws 39-2.2-3, 39-32",
+              "date": "2026-12-04",
+              "result": "Reviewed RIDOT utility accommodation rule and the state utility permit and small cell statutes; none names data centers. No Rhode Island statute or rule found on ROW or fiber written for data centers."
+            }
+          ]
+        }
+      }
+    },
+    "SC": {
+      "name": "South Carolina",
+      "cells": {
+        "dc_network_tax": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.scstatehouse.gov/code/t12c036.php",
+              "source_title": "South Carolina Code of Laws, Title 12, Chapter 36",
+              "date": "2026-12-04",
+              "result": "robots.txt disallows automated retrieval; research pass reports § 12-36-2120(79)(B)(2) lists cabling and network devices, unarchived."
+            }
+          ]
+        },
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.scstatehouse.gov/code/t58c009.php",
+              "source_title": "South Carolina Code of Laws, Title 58, Chapter 9 (telephone and telecommunications, 58-9-2200 et seq.)",
+              "date": "2026-12-04",
+              "result": "robots.txt on scstatehouse.gov disallows automated retrieval; no other official host publishes the Code of Laws."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.scdot.org/content/dam/scdot-legacy/business/pdf/rightofway/Utility-Accommodation-Manua-2020a.pdf",
+              "source_title": "SCDOT, A Policy for Accommodating Utilities on Highway Rights of Way (July 2020)",
+              "date": "2026-12-04",
+              "result": "Searched the SCDOT utility accommodation manual for data center references; none. The only data center law found is the 12-36-2120(79) sales tax exemption (Revenue Ruling 13-5), which grants no ROW or easement."
+            }
+          ]
+        }
+      }
+    },
+    "SD": {
+      "name": "South Dakota",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://sdlegislature.gov/api/Statutes/10-45.html?all=true",
+              "source_title": "SDCL chapter 10-45, Retail sales tax (full chapter)",
+              "date": "2026-12-04",
+              "result": "Read the full text of SDCL chapter 10-45 (retail sales tax and its exemptions); the phrase data center does not appear. Bills for a data center exemption or refund (e.g. SB 177) were drafts; none is codified."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://sdlegislature.gov/api/Statutes/49-32.html?all=true",
+              "source_title": "SDCL chapter 49-32, Telecommunications facilities rights-of-way (full chapter)",
+              "date": "2026-12-04",
+              "result": "Read SDCL 49-32 and 31-26-22; they grant telecom ROW rights and utility permits generally and none names data centers."
+            }
+          ]
+        }
+      }
+    },
+    "TN": {
+      "name": "Tennessee",
+      "cells": {
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://publications.tnsosfiles.com/acts/110/pub/pc0819.pdf",
+              "source_title": "Tennessee Public Chapter 819 (2018) small wireless and Tenn. Code Title 65 ch. 21, Title 7",
+              "date": "2026-12-04",
+              "result": "Official hosts refused retrieval: publications.tnsosfiles.com returns HTTP 403, capitol.tn.gov robots.txt disallows bill and chapter PDFs, and the Tennessee Code on Lexis is JavaScript-only. Research reported (TACIR report): localities keep ROW permit and fee authority and small cell application fees are capped at $110."
+            }
+          ]
+        },
+        "broadband_row_access": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://publications.tnsosfiles.com/rules/1680/1680-06/1680-06-01.pdf",
+              "source_title": "Tenn. Comp. R. & Regs. 1680-06-01-.09, Fiber optic cable facilities on freeways",
+              "date": "2026-12-04",
+              "result": "publications.tnsosfiles.com returns HTTP 403 to automated retrieval. Research reported: Rule .09 under Tenn. Code 54-16-112 allows longitudinal fiber in freeway ROW by Use and Occupancy permit (TDOT form 2020-01(FO)); only Cornell LII and a mirror carry the text."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.tn.gov/content/dam/tn/revenue/documents/forms/sales/f1325001.pdf",
+              "source_title": "TN Revenue RV-F1325001 and TDOT utility permit pages",
+              "date": "2026-12-04",
+              "result": "Reviewed the data center exemption form and TDOT utilities permit documents; the only data center rule found is the sales and use tax exemption, and no TDOT or statute text on ROW written for data centers was found."
+            }
+          ]
+        }
+      }
+    },
+    "TX": {
+      "name": "Texas",
+      "cells": {
+        "dc_network_tax": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://statutes.capitol.texas.gov/Docs/TX/htm/TX.151.htm",
+              "source_title": "Texas Tax Code chapter 151",
+              "date": "2026-12-04",
+              "result": "Statutes site serves a JavaScript application, not the statute text; the 2013 enrolled bill (H.B. 1223) lists network connectivity equipment, but § 151.359 has been amended since."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://comptroller.texas.gov/taxes/data-centers/",
+              "source_title": "Texas Comptroller data center exemption page and Texas telecom ROW law",
+              "date": "2026-12-04",
+              "result": "Read the Comptroller's data center page: it addresses only the sales tax exemption. No Texas statute or rule was found that sets telecom, fiber or easement/ROW terms specifically for data centers."
+            }
+          ]
+        }
+      }
+    },
+    "UT": {
+      "name": "Utah",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://le.utah.gov/xcode/Title59/Chapter12/C59-12_1800010118000101.pdf",
+              "source_title": "Utah Code Title 59, Chapter 12, Sales and Use Tax Act",
+              "date": "2026-12-04",
+              "result": "59-12-104(84) exempts machinery, equipment and repair parts bought by a qualifying data center (150,000 sq ft, new after July 1, 2016) with an economic life of one year or more, but names no network equipment, cabling, conduit or fiber."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://le.utah.gov/xcode/Title72/Chapter7/C72-7-P1_1800010118000101.pdf",
+              "source_title": "Utah Code Title 72, Chapter 7, Part 1, Protection of Rights-of-Way",
+              "date": "2026-12-04",
+              "result": "Read Utah Code 72-7 Part 1 (ROW protection, 72-7-102 and 72-7-108); it covers all utilities and telecom providers and does not mention data centers. The only Utah data center statute found is the sales tax exemption in 59-12-104(84)."
+            }
+          ]
+        }
+      }
+    },
+    "VT": {
+      "name": "Vermont",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://legislature.vermont.gov/statutes/fullchapter/32/233",
+              "source_title": "32 V.S.A. chapter 233, Sales and Use Tax",
+              "date": "2026-12-04",
+              "result": "Read the full sales and use tax chapter including the 9741 exemptions; it has no data center exemption (server references appear only in nexus definitions)."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://legislature.vermont.gov/statutes/fullchapter/30/071",
+              "source_title": "30 V.S.A. chapter 71, Telecommunications and electric wires along highways",
+              "date": "2026-12-04",
+              "result": "Read chapter 71 and 19 V.S.A. 1111; they apply to all telecom, broadband and electric lines and do not mention data centers."
+            }
+          ]
+        }
+      }
+    },
+    "VA": {
+      "name": "Virginia",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://law.lis.virginia.gov/vacodefull/title56/chapter15/",
+              "source_title": "Va. Code Title 56 ch. 15 and 24VAC30-151 (VDOT land use permit regulations)",
+              "date": "2026-12-04",
+              "result": "Read the full text of Va. Code Title 56 chapter 15 (telecom ROW and small cell) and 24VAC30-151; neither contains the words data center. The only Virginia data center statute found for this question is the sales tax exemption in 58.1-609.3(18)."
+            }
+          ]
+        }
+      }
+    },
+    "WA": {
+      "name": "Washington",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.986&full=true",
+              "source_title": "RCW 82.08.986, Sales tax exemption for server equipment in eligible computer data centers",
+              "date": "2026-12-04",
+              "result": "The rural-county exemption covers eligible server equipment (computer hardware that stores and manages data, plus related software) and eligible power infrastructure (generators, wiring, switches, batteries) in eligible computer data centers, but names no network equipment, cabling, conduit or fiber."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=47.44.010&full=true",
+              "source_title": "RCW 47.44.010 and chapter 35.99 RCW",
+              "date": "2026-12-04",
+              "result": "Read the WSDOT franchise statute and the city telecom ROW chapter; both apply to all service providers and none names data centers. The only data center statute found is the RCW 82.08.986 sales tax exemption."
+            }
+          ]
+        }
+      }
+    },
+    "WV": {
+      "name": "West Virginia",
+      "cells": {
+        "dc_network_tax": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://code.wvlegislature.gov/pdf/11-6N/",
+              "source_title": "W. Va. Code 11-6N, High Impact Data Center property tax treatment",
+              "date": "2026-12-04",
+              "result": "11-6N (high impact data centers, ad valorem property tax revenue sharing) defines data center property as construction materials, machinery, equipment, computers, servers, installations and software but names no network equipment, cabling, conduit or fiber; no data center sales tax exemption was found (SB 623 of 2026 was only introduced)."
+            }
+          ]
+        },
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://code.wvlegislature.gov/17-2E-3/",
+              "source_title": "W. Va. Code 17-2E (Division of Highways ROW) and 31H-2 (local authority)",
+              "date": "2026-12-04",
+              "result": "Read both chapters; they apply to all telecommunications carriers and communications providers and do not mention data centers. West Virginia's data center law (11-6N) is a property tax measure."
+            }
+          ]
+        }
+      }
+    },
+    "WI": {
+      "name": "Wisconsin",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://docs.legis.wisconsin.gov/statutes/statutes/86/16",
+              "source_title": "Wis. Stat. 86.16, 182.017 and WisDOT utility and broadband permit pages",
+              "date": "2026-12-04",
+              "result": "Read the Wisconsin highway utility statute, the telecom right-of-way statute and WisDOT's broadband page; none names data centers. The only Wisconsin data center rule found is the 2023 Act 19 sales tax exemption."
+            }
+          ]
+        }
+      }
+    },
+    "WY": {
+      "name": "Wyoming",
+      "cells": {
+        "dc_specific_row": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://wyoleg.gov/statutes/compress/title01.pdf",
+              "source_title": "W.S. 1-26-813, W.S. 15-1-131 and WYDOT utilities pages",
+              "date": "2026-12-04",
+              "result": "Read the Wyoming ROW and franchise statutes and WYDOT's utilities page; none names data centers. The only data center statute found is the 39-15-105(a)(viii)(S) sales tax exemption."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

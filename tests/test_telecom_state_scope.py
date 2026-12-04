@@ -1,0 +1,135 @@
+import copy
+import importlib.util
+import json
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from lib import telecom_state_scope as tss  # noqa: E402
+
+spec = importlib.util.spec_from_file_location('telecom_intake', ROOT / 'scripts/collectors/telecom_intake.py')
+intake = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(intake)
+
+
+def provision(**kw):
+    row = dict(id='xx-row', state='VA', jurisdiction='Virginia', jurisdiction_type='state', state_dimension='dot_row_permit', source_id='src',
+               scope_class='general', publication_status='published', brief='b')
+    row.update(kw)
+    return row
+
+
+class StateScope(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.registry, cls.provisions, cls.sources = tss.load()
+
+    def test_committed_matrix_is_valid(self):
+        self.assertEqual(tss.problems(self.registry, self.provisions, self.sources), [])
+
+    def test_every_state_row_has_a_known_dimension(self):
+        dims = {d['key'] for d in self.registry['dimensions']}
+        for p in self.provisions:
+            if p['jurisdiction_type'] == 'state':
+                self.assertIn(p.get('state_dimension'), dims, p['id'])
+            else:
+                self.assertNotIn('state_dimension', p, p['id'])
+
+    def test_found_is_derived_not_typed(self):
+        reg = copy.deepcopy(self.registry)
+        reg['states']['WY']['cells']['dot_row_permit'] = dict(status='found', searched=[dict(url='https://x.gov', source_title='t', date='2026-12-04', result='r')])
+        self.assertTrue(any('found is derived' in e for e in tss.problems(reg, self.provisions, self.sources)))
+
+    def test_none_found_needs_a_dated_official_url_and_result(self):
+        reg = copy.deepcopy(self.registry)
+        reg['states']['WY']['cells']['dot_row_permit'] = dict(status='none_found', searched=[dict(url='wyoming dot', source_title='', date='soon', result='')])
+        errs = tss.problems(reg, self.provisions, self.sources)
+        for text in ('http(s) URL', 'title and a result', 'ISO date'):
+            self.assertTrue(any(text in e for e in errs), text)
+
+    def test_none_found_cannot_contradict_a_provision(self):
+        reg = copy.deepcopy(self.registry)
+        reg['states']['VA']['cells']['dot_row_permit'] = dict(status='none_found', searched=[dict(url='https://x.gov', source_title='t', date='2026-12-04', result='r')])
+        self.assertTrue(any('contradicts' in e for e in tss.problems(reg, self.provisions, self.sources)))
+
+    def test_state_rows_need_dimension_and_local_rows_must_not_have_one(self):
+        rows = [provision(state_dimension=None), provision(id='local', jurisdiction_type='county', state_dimension='dot_row_permit')]
+        errs = tss.problems(self.registry, rows, {'src': {}})
+        self.assertTrue(any('without a known state_dimension' in e for e in errs))
+        self.assertTrue(any('local row carries' in e for e in errs))
+
+    def test_progress_counts_core_cells_only(self):
+        rows, _ = tss.matrix(self.registry, [provision()])
+        prog = tss.progress(rows)
+        core = sum(d['priority'] == 'core' for d in self.registry['dimensions'])
+        self.assertEqual(prog['core_cells'], 51 * core)
+        self.assertEqual(prog['by_status']['found'], 1)
+        held, _ = tss.matrix(self.registry, [provision(publication_status='held')])
+        cell = next(r for r in held if r['state'] == 'VA' and r['dimension'] == 'dot_row_permit')
+        self.assertEqual((cell['status'], cell['published'], cell['held'], cell['briefs']), ('found', 0, 1, []))
+
+
+class Intake(unittest.TestCase):
+    item = dict(kind='provision', state='WY', dimension='dot_row_permit', url='https://example.gov/rule', source_title='Rule', format='html',
+                quote='A permit is required before any utility work in the right-of-way.', jurisdiction='Wyoming', jurisdiction_type='state', geoid='56',
+                record_type='regulation', title='Permit required', brief='b', summary='s', locator='l', category='ROW occupancy', issuer='WYDOT',
+                scope_class='general', scope_basis='x', status_reported='x', document_status='adopted')
+
+    def run_with(self, items, text='Intro. A permit is required before any utility work in the right-of-way. End.', error=None):
+        def fake(url, fmt):
+            if error:
+                raise error
+            return dict(format='html', text=text), b'<html></html>'
+        with mock.patch.object(intake, 'fetch', fake):
+            return intake.run(items)
+
+    def test_accepts_verbatim_quote_and_builds_a_state_row(self):
+        [r] = self.run_with([self.item])
+        self.assertEqual(r['outcome'], 'accepted')
+        self.assertEqual((r['row']['state_dimension'], r['row']['publication_status'], r['row']['jurisdiction_type']), ('dot_row_permit', 'published', 'state'))
+
+    def test_rejects_a_quote_missing_from_the_source(self):
+        [r] = self.run_with([self.item], text='Different text entirely.')
+        self.assertEqual((r['outcome'], r['reasons']), ('rejected', ['quote not found in the retrieved text']))
+
+    def test_refused_fetch_becomes_a_blocked_cell(self):
+        [r] = self.run_with([self.item], error=intake.net.Refused('robots.txt disallows'))
+        self.assertEqual((r['outcome'], r['cell']), ('blocked', ('WY', 'dot_row_permit')))
+        self.assertIn('robots.txt', r['entry']['result'])
+
+    def test_shape_rules(self):
+        bad = dict(self.item, quote=' '.join(['word'] * 26), scope_class='maybe', document_status='filed_proposal')
+        errs = intake.shape(bad, ['dot_row_permit'])
+        for text in ('longer than 25 words', 'unknown scope_class', 'needs hold_reason'):
+            self.assertTrue(any(text in e for e in errs), text)
+        local = dict(self.item, jurisdiction_type='county')
+        self.assertIn('local provision must not carry a state dimension', intake.shape(local, ['dot_row_permit']))
+        self.assertTrue(intake.shape(dict(kind='none_found', state='WY', url='https://x.gov', source_title='t'), ['dot_row_permit']))
+
+    def test_two_items_from_one_new_source_share_one_archive(self):
+        second = dict(self.item, quote='A permit is required', title='Second')
+        a, b = self.run_with([self.item, second])
+        self.assertEqual((a['outcome'], b['outcome']), ('accepted', 'accepted'))
+        self.assertEqual(a['row']['source_id'], b['row']['source_id'])
+        self.assertIsNotNone(a['source'][2])
+        self.assertIsNone(b['source'][2])
+
+    def test_scope_rule_matches_the_collector(self):
+        dc = dict(self.item, scope_class='data_center_specific')
+        [r] = self.run_with([dc])
+        self.assertEqual(r['outcome'], 'rejected')
+        [r] = self.run_with([dc], text='Data center rules. A permit is required before any utility work in the right-of-way.')
+        self.assertEqual(r['outcome'], 'accepted')
+        [r] = self.run_with([dict(self.item, quote='A permit is required for each data center.')], text='A permit is required for each data center.')
+        self.assertEqual(r['outcome'], 'rejected')
+
+    def test_filed_proposal_is_held(self):
+        [r] = self.run_with([dict(self.item, document_status='filed_proposal', hold_reason='Draft')])
+        self.assertEqual(r['row']['publication_status'], 'held')
+
+
+if __name__ == '__main__':
+    unittest.main()
