@@ -1780,5 +1780,215 @@
     "history_review": "not searched",
     "source_id": null,
     "limitation": "The Town's official website was not confirmed (bridgewater-va.gov and bridgewaterva.gov did not connect; search returned only Massachusetts Bridgewater and unrelated eCode360 pages). No ROW source read. No fiber/ROW rule naming data centers found in the pages read; web searches for the town's ROW/excavation rules returned only other localities and VDOT material."
+  },
+  {
+    "id": "ga-habersham-county",
+    "state": "GA",
+    "jurisdiction": "Habersham County",
+    "authority": "Habersham County Board of Commissioners",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "habersham-udo-2026",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "pa-summit-township",
+    "state": "PA",
+    "jurisdiction": "Summit Township",
+    "authority": "Summit Township Board of Supervisors",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "summit-twp-zo-2026",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "mo-st-louis",
+    "state": "MO",
+    "jurisdiction": "St. Louis",
+    "authority": "St. Louis Board of Aldermen (Ordinance 72181)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "stlouis-ord-72181",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "il-illinois",
+    "state": "IL",
+    "jurisdiction": "Illinois",
+    "authority": "Illinois General Assembly; administered by the Illinois Department of Commerce and Economic Opportunity",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "il-20ilcs605-1025",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "mn-minnesota",
+    "state": "MN",
+    "jurisdiction": "Minnesota",
+    "authority": "Minnesota Legislature; administered by the Minnesota Department of Revenue",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "mn-297a68",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "ia-iowa",
+    "state": "IA",
+    "jurisdiction": "Iowa",
+    "authority": "Iowa General Assembly; administered by the Iowa Department of Revenue",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "ia-code-423-3",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "ks-kansas",
+    "state": "KS",
+    "jurisdiction": "Kansas",
+    "authority": "Kansas Legislature; administered by the Kansas Department of Commerce and Department of Revenue",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "ks-74-50-331",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "mo-missouri",
+    "state": "MO",
+    "jurisdiction": "Missouri",
+    "authority": "Missouri General Assembly; administered by the Missouri Department of Economic Development and Department of Revenue",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "mo-144-810",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "mi-michigan",
+    "state": "MI",
+    "jurisdiction": "Michigan",
+    "authority": "Michigan Legislature (2024 PA 207); administered by the Michigan Department of Treasury",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "mi-mcl-205-54ee",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "in-franklin-county",
+    "state": "IN",
+    "jurisdiction": "Franklin County",
+    "authority": "Franklin County Area Plan Commission (draft; County Commissioners decide)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "franklin-in-dc-draft-v6",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "in-posey-county",
+    "state": "IN",
+    "jurisdiction": "Posey County",
+    "authority": "Posey County Area Plan Commission (draft; County Commissioners decide)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "posey-in-dc-draft-v3",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "la-louisiana",
+    "state": "LA",
+    "jurisdiction": "Louisiana",
+    "authority": "Louisiana Legislature; administered by Louisiana Economic Development and the Louisiana Department of Revenue",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "la-rs-47-305-73",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "ky-kentucky",
+    "state": "KY",
+    "jurisdiction": "Kentucky",
+    "authority": "Kentucky General Assembly; administered by the Cabinet for Economic Development and Department of Revenue",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "ky-krs-154-20-220",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "nc-north-carolina",
+    "state": "NC",
+    "jurisdiction": "North Carolina",
+    "authority": "North Carolina General Assembly; administered by the North Carolina Department of Revenue",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "nc-gs-105-164-13",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "pa-susquehanna-county",
+    "state": "PA",
+    "jurisdiction": "Susquehanna County",
+    "authority": "Susquehanna County Board of Commissioners (Ordinance 2026-03)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "susquehanna-ord-2026-03",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "al-birmingham",
+    "state": "AL",
+    "jurisdiction": "Birmingham",
+    "authority": "City of Birmingham (zoning amendment ZAC2026-00001; City Council decides)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "birmingham-zac2026-00001",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "ga-south-fulton",
+    "state": "GA",
+    "jurisdiction": "South Fulton",
+    "authority": "City of South Fulton (draft text amendment; City Council decides)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "south-fulton-dc-ta-draft",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "nv-nevada",
+    "state": "NV",
+    "jurisdiction": "Nevada",
+    "authority": "Nevada Legislature; administered by the Governor’s Office of Economic Development",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "nv-nrs-360",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "id-idaho",
+    "state": "ID",
+    "jurisdiction": "Idaho",
+    "authority": "Idaho Legislature; administered by the Idaho State Tax Commission",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "id-63-3622vv",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "ut-nephi",
+    "state": "UT",
+    "jurisdiction": "Nephi",
+    "authority": "Nephi City Council (Ordinance 12-02-2025)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "nephi-ord-12-02-2025",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
+  },
+  {
+    "id": "az-page",
+    "state": "AZ",
+    "jurisdiction": "Page",
+    "authority": "City of Page (proposed text amendment; City Council decides)",
+    "source_review": "verified",
+    "history_review": "not searched",
+    "source_id": "page-az-dc-ta-2026",
+    "limitation": "Data-center-specific fiber/telecom provision checked against the archived source. General street-opening, franchise and ROW permit rules for this authority were not reviewed."
   }
 ]
