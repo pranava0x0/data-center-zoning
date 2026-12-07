@@ -24,6 +24,17 @@ def load(root=R):
             json.loads((d / 'sources.json').read_text()))
 
 
+REFUSAL = re.compile(r'robots\.txt|\b40[13]\b|forbidden|crawl delay|refus|javascript', re.I)
+
+
+def answer(cell):
+    """The searched entry that states a typed cell's current answer: the newest entry recorded with the cell's status
+    (`kind`, written by intake), else the newest entry (entries are appended in order)."""
+    searched = cell.get('searched') or []
+    same = [s for s in searched if s.get('kind') == cell.get('status')]
+    return (same or searched or [None])[-1]
+
+
 def row_problems(p, url):
     """Publication rules one row must meet; the site build enforces the same rules much later (tests/test_publication.py)."""
     out, rid = [], p.get('id', '?')

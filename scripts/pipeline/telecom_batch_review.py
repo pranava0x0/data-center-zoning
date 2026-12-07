@@ -23,7 +23,7 @@ from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from lib.telecom_state_scope import load
 
-OFFICIAL = re.compile(r'(\.gov|\.us|\.mil)$|(^|\.)[a-z]*dot\.org$|(^|\.)(state\.[a-z]{2}\.us|legislature\.[a-z.]+|legis\.[a-z.]+|capitol\.[a-z.]+|'
+OFFICIAL = re.compile(r'(\.gov|\.us|\.mil)$|(^|\.)[a-z]*dot\.org$|(^|\.)(cityof|townof|villageof)[a-z-]+\.(org|com|net)$|(^|\.)(state\.[a-z]{2}\.us|legislature\.[a-z.]+|legis\.[a-z.]+|capitol\.[a-z.]+|'
                       r'nmonesource\.com|tnsosfiles\.com|azleg\.gov|ilga\.gov|njleg\.gov|malegislature\.gov|lrc\.ky\.gov|'
                       r'mgaleg\.maryland\.gov|revisor\.mn\.gov|codes\.ohio\.gov|law\.lis\.virginia\.gov|oregonlegislature\.gov|'
                       r'akleg\.gov|flsenate\.gov|leg\.state\.fl\.us|cga\.ct\.gov|delcode\.delaware\.gov|nysenate\.gov|'

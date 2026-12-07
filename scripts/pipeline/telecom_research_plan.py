@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from lib.telecom_state_scope import R, load, matrix
+from lib.telecom_state_scope import R, REFUSAL, answer, load, matrix
 
 ORDER = """Repo: {root} (run every command from there). Read docs/telecom-state-research-brief.md first: it defines the questions,
 sourcing rules and the JSON item format. Do not edit repo files and do not run telecom_intake.py with --apply.
@@ -59,7 +59,7 @@ def main():
     open_cells = [r for r in rows if r['dimension'] in wanted and r['status'] in statuses]
     # Refused hosts recorded so far, so every agent knows them before it starts.
     refused = sorted({urlparse(s['url']).netloc for st in registry['states'].values() for c in st.get('cells', {}).values()
-                      if c['status'] == 'blocked' for s in c['searched']})
+                      if c['status'] == 'blocked' for s in c['searched'] if REFUSAL.search(s['result'])})
     states = sorted({r['state'] for r in open_cells})
     if not states:
         print('No open cells for', ', '.join(wanted), 'with status', ', '.join(statuses))
@@ -72,7 +72,7 @@ def main():
         cells = [r for r in open_cells if r['state'] in group]
         lines = []
         for r in cells:
-            note = f" (previously {r['status']}: {r['searched'][0]['result']})" if r['searched'] else ''
+            note = f" (previously {r['status']}: {answer(r)['result']})" if r['searched'] else ''
             lines.append(f"- {r['state']} `{r['dimension']}`: {dims[r['dimension']]['question']}{note}")
         findings, report = a.out / f'batch-{i}.json', a.out / f'batch-{i}-report.json'
         hosts = ('- Hosts already recorded as refusing retrieval: ' + ', '.join(refused) + '. Look for another official host.\n') if refused else ''

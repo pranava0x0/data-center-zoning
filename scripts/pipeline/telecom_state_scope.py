@@ -12,7 +12,7 @@ import json
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from lib.telecom_state_scope import R, load, problems, matrix, progress
+from lib.telecom_state_scope import R, answer, load, problems, matrix, progress
 
 O = R / 'output/telecom'
 DOC = R / 'docs/telecom-state-scope.md'
@@ -56,7 +56,7 @@ def report(registry, rows, states, prog):
                 text = ' '.join(r['briefs']) or 'Held research only; see held.csv.'
                 lines.append(f"- **{r['label']}**: {text}")
             else:
-                s = r['searched'][0]
+                s = answer(r)
                 lines.append(f"- **{r['label']}**: {MARK[r['status']]}. {s['result']} ([{s['source_title']}]({s['url']}), checked {s['date']})")
         lines.append('')
     return '\n'.join(lines).rstrip() + '\n'
@@ -88,8 +88,8 @@ def main():
     # One flat row per cell for dashboards and spreadsheets: what the cell says in plain words.
     flat = [dict(state=r['state'], state_name=r['state_name'], dimension=r['dimension'], label=r['label'], priority=r['priority'], status=r['status'],
                  published=r['published'], held=r['held'],
-                 summary=' '.join(r['briefs']) if r['status'] == 'found' else (r['searched'][0]['result'] if r['searched'] else ''),
-                 source_url=(r['searched'][0]['url'] if r['searched'] and r['status'] != 'found' else ''),
+                 summary=' '.join(r['briefs']) if r['status'] == 'found' else (answer(r)['result'] if r['searched'] else ''),
+                 source_url=(answer(r)['url'] if r['searched'] and r['status'] != 'found' else ''),
                  local_dc_specific=states[r['state']]['local_dc_specific'], local_general=states[r['state']]['local_general'])
             for r in rows]
     (O / 'state_scope_rows.json').write_text(json.dumps(flat, indent=1, ensure_ascii=False) + '\n')

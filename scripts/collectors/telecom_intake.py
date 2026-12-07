@@ -130,6 +130,8 @@ def run(items, apply=False, today=None):
     dims = [d['key'] for d in registry['dimensions']]
     by_url = {s['url']: k for k, s in sources.items()}
     ids = {p['id'] for p in provisions}
+    url_of = {k: s['url'] for k, s in sources.items() if s}
+    seen = {(url_of.get(p['source_id']), norm(p['evidence'])) for p in provisions}  # applying a file twice must not duplicate rows
     fetched, results = {}, []
     for n, item in enumerate(items):
         label = f"#{n} {item.get('state')} {item.get('dimension') or item.get('jurisdiction', '')}: {item.get('title') or item.get('source_title', '')}"[:120]
@@ -139,7 +141,10 @@ def run(items, apply=False, today=None):
             continue
         if item['kind'] != 'provision':
             results.append(dict(item=label, outcome=item['kind'], cell=(item['state'], item['dimension']),
-                                entry=dict(url=item['url'], source_title=item['source_title'], date=item.get('date', today), result=item['result'])))
+                                entry=dict(url=item['url'], source_title=item['source_title'], date=item.get('date', today), result=item['result'], kind=item['kind'])))
+            continue
+        if (item['url'], norm(item['quote'])) in seen:
+            results.append(dict(item=label, outcome='rejected', reasons=['this quote from this source is already in the collection or earlier in this file']))
             continue
         key = by_url.get(item['url'])
         try:
@@ -159,7 +164,7 @@ def run(items, apply=False, today=None):
             out = dict(item=label, outcome='blocked' if item['jurisdiction_type'] == 'state' else 'rejected', reasons=[reason])
             if item['jurisdiction_type'] == 'state':
                 out.update(cell=(item['state'], item['dimension']), entry=dict(url=item['url'], source_title=item['source_title'], date=today,
-                                                                                result='Retrieval failed (' + reason + '). Research reported: ' + item['summary']))
+                                                                                result='Retrieval failed (' + reason + '); nothing could be verified or archived.', kind='blocked'))
             results.append(out)
             continue
         if not pages:
@@ -174,6 +179,7 @@ def run(items, apply=False, today=None):
         while pid in ids:
             pid += '-2'
         ids.add(pid)
+        seen.add((item['url'], norm(item['quote'])))
         if not key:
             key = slug(item['state'] + ' ' + item['source_title'], 40)
             while key in sources:

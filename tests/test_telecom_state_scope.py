@@ -1,6 +1,7 @@
 import copy
 import importlib.util
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -120,6 +121,32 @@ class Tools(unittest.TestCase):
             self.assertEqual(outs[0], outs[1])
             self.assertIn('VA `dot_row_permit`', outs[0])
 
+    def test_validation_sample_survives_flags_among_new_rows(self):
+        import subprocess
+        import tempfile
+        base = subprocess.run(['git', 'rev-list', '--max-parents=0', 'HEAD'], capture_output=True, text=True, cwd=ROOT).stdout.split()[0]
+        _, provisions, _ = tss.load()
+        rows = [p for p in provisions if p['jurisdiction_type'] == 'state' and p['publication_status'] == 'published']
+        flag = f"{rows[-1]['state']}:{rows[-1]['state_dimension']}"  # a recent row, so it is new since the first commit
+        with tempfile.TemporaryDirectory() as d:
+            r = self.run_script(ROOT / 'scripts/pipeline/telecom_validation_sample.py', '--out', Path(d) / 'a.md', '--since', base,
+                                '--rows', str(len(rows)), '--answers', '0', '--flag', flag)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            ids = re.findall(r'^### (\S+)$', (Path(d) / 'a.md').read_text(), re.M)
+            self.assertEqual(sorted(ids), sorted(p['id'] for p in rows))
+
+    def test_newest_search_entry_is_the_answer(self):
+        cell = dict(status='none_found', searched=[dict(result='old blocked note'), dict(result='newer none found')])
+        self.assertEqual(tss.answer(cell)['result'], 'newer none found')
+        later_block = dict(status='none_found', searched=[dict(result='read it', kind='none_found'), dict(result='403 later', kind='blocked')])
+        self.assertEqual(tss.answer(later_block)['result'], 'read it')
+        self.assertIsNone(tss.answer(dict(searched=[])))
+
+    def test_plan_lists_only_hosts_that_refused(self):
+        self.assertTrue(tss.REFUSAL.search('robots.txt disallows retrieval'))
+        self.assertTrue(tss.REFUSAL.search('returns HTTP 403 to automated clients'))
+        self.assertFalse(tss.REFUSAL.search('Read the tax expenditure report; nothing applicable.'))
+
 
 class Intake(unittest.TestCase):
     item = dict(kind='provision', state='WY', dimension='dot_row_permit', url='https://example.gov/rule', source_title='Rule', format='html',
@@ -176,6 +203,19 @@ class Intake(unittest.TestCase):
         self.assertEqual(r['outcome'], 'accepted')
         [r] = self.run_with([dict(self.item, quote='A permit is required for each data center.')], text='A permit is required for each data center.')
         self.assertEqual(r['outcome'], 'rejected')
+
+    def test_applying_twice_does_not_duplicate_rows(self):
+        _, provisions, sources = tss.load()
+        p = next(p for p in provisions if sources.get(p['source_id']))
+        again = dict(self.item, url=sources[p['source_id']]['url'], quote=p['evidence'])
+        dup = dict(self.item, title='Same quote twice')
+        a, b, c = self.run_with([again, self.item, dup])
+        self.assertEqual([r['outcome'] for r in (a, b, c)], ['rejected', 'accepted', 'rejected'])
+        self.assertIn('already in the collection', a['reasons'][0])
+
+    def test_blocked_entry_does_not_repeat_unverified_research(self):
+        [r] = self.run_with([dict(self.item, summary='UNVERIFIED CLAIM')], error=intake.net.Refused('HTTP 403'))
+        self.assertNotIn('UNVERIFIED CLAIM', r['entry']['result'])
 
     def test_filed_proposal_is_held(self):
         [r] = self.run_with([dict(self.item, document_status='filed_proposal', hold_reason='Draft')])

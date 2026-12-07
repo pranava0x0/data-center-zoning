@@ -20,6 +20,11 @@ from lib.telecom_state_scope import R, load, matrix
 
 
 def ids_at(ref):
+    """Provision ids committed at ref; none when the collection did not exist yet. A ref git cannot resolve is an error."""
+    if subprocess.run(['git', 'rev-parse', '--verify', '--quiet', f'{ref}^{{commit}}'], capture_output=True, cwd=R).returncode:
+        sys.exit(f'unknown git ref: {ref}')
+    if subprocess.run(['git', 'cat-file', '-e', f'{ref}:data/telecom/provisions.json'], capture_output=True, cwd=R).returncode:
+        return set()
     out = subprocess.run(['git', 'show', f'{ref}:data/telecom/provisions.json'], capture_output=True, text=True, cwd=R)
     if out.returncode:
         sys.exit(f'cannot read provisions.json at {ref}: {out.stderr.strip()}')
@@ -43,8 +48,12 @@ def main():
     fresh = [p for p in rows if new is not None and p['id'] not in new]
     old = [p for p in rows if p not in fresh]
     flagged = [p for p in rows if (p['state'], p['state_dimension']) in flags]
-    pick = flagged + rng.sample([p for p in fresh if p not in flagged], min(a.rows, len(fresh)))
-    pick += rng.sample([p for p in old if p not in pick], max(0, min(a.rows - len(pick), len(old))))
+    # Flagged rows are extra; --rows counts the random draw, new rows first.
+    pool = [p for p in fresh if p not in flagged]
+    drawn = rng.sample(pool, min(a.rows, len(pool)))
+    rest = [p for p in old if p not in flagged]
+    drawn += rng.sample(rest, min(a.rows - len(drawn), len(rest)))
+    pick = flagged + drawn
     cells, _ = matrix(registry, provisions)
     answers = [c for c in cells if c['status'] in ('none_found', 'blocked')]
     chosen = [c for c in answers if (c['state'], c['dimension']) in flags]
