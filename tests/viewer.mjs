@@ -166,7 +166,7 @@ try{
  assert(classColumn>=0 && historyRows.length-1===await ev('visible.length') && exportedClasses.size===2 && exportedClasses.has('land_use') && exportedClasses.has('other'),'filtered history CSV uses the same workflow labels as the bulk dataset');
  await ev("setMode('telecom')");
  await ev("$('telecomScope').value='';$('telecomKind').value='requirement';choose('');update()");
- assert(await ev("visible.length===483 && visible.every(r=>r.publication_status==='published') && !visible.some(r=>r.record_type==='rezoning_proffer'||r.document_status==='filed_proposal')"),'published telecom requirements exclude held proposals');
+ assert(await ev("visible.length===499 && visible.every(r=>r.publication_status==='published') && !visible.some(r=>r.record_type==='rezoning_proffer'||r.document_status==='filed_proposal')"),'published telecom requirements exclude held proposals');
  await ev("choose('VA','51107')");
  assert(await ev("visible.length===7 && visible.every(r=>r.jurisdiction_type==='county' && r.applies_to.toLowerCase().includes('cable'))"),'Loudoun cable requirements retain county authority and limited provider class');
  await ev("choose('VA','5144984')");

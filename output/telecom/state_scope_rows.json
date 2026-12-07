@@ -263,7 +263,7 @@
   "summary": "azdot.gov returns HTTP 403 to automated retrieval (also title17-03.pdf and the HB2596 broadband rules PDF); apps.azsos.gov Title 17 chapter 3 PDF also returns 403. Web search snippets (not archived) indicate Article 5 requires an encroachment permit and R17-3-603 covers telecommunication facilities.",
   "source_url": "https://azdot.gov/sites/default/files/2026-01/Encroachment-Permits-Guideline-Procedures.pdf",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 8
  },
  {
   "state": "AZ",
@@ -277,7 +277,7 @@
   "summary": "azleg.gov robots.txt crawl delay of 120 seconds exceeds the fetcher limit of 30 seconds; no other official host for the Arizona Revised Statutes.",
   "source_url": "https://www.azleg.gov/ars/9/00582.htm",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 8
  },
  {
   "state": "AZ",
@@ -291,7 +291,7 @@
   "summary": "azdot.gov returns HTTP 403 to automated retrieval; the same rules at apps.azsos.gov also return 403.",
   "source_url": "https://azdot.gov/sites/default/files/media/2022/10/AZ_HB2596_BROADBAND_FINAL-RULES.pdf",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 8
  },
  {
   "state": "AZ",
@@ -302,10 +302,10 @@
   "status": "blocked",
   "published": 0,
   "held": 0,
-  "summary": "robots.txt crawl delay of 120 seconds exceeds the fetcher limit; research pass reports networking equipment, cabling, trays and conduit, unarchived.",
-  "source_url": "https://azleg.gov/ars/41/01519.htm",
+  "summary": "azcommerce.com returns HTTP 403 to automated retrieval for the program page and the program rules PDFs. Other Arizona sources read (ADOR Form 5000, ADOR Model City Tax Code, FY26 tax expenditure report, JLBC Tax Handbook) name computer data center equipment under A.R.S. 41-1519 but defer the definition to the statute and say nothing on cabling or network equipment.",
+  "source_url": "https://azcommerce.com/incentives/computer-data-center-program/",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 8
  },
  {
   "state": "AZ",
@@ -319,7 +319,7 @@
   "summary": "azleg.gov robots.txt crawl delay of 120 seconds exceeds the fetcher limit; ADOT rule sources also return 403, so no Arizona statute or rule could be searched for a data-center-specific telecom or ROW provision.",
   "source_url": "https://www.azleg.gov/ars/41/01519.htm",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 8
  },
  {
   "state": "AZ",
@@ -333,7 +333,7 @@
   "summary": "azleg.gov robots.txt sets a 120-second crawl delay, which exceeds the collector's 30-second limit; no other official host publishing the text was found",
   "source_url": "https://www.azleg.gov/ars/9/00592.htm",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 8
  },
  {
   "state": "CA",
@@ -383,11 +383,11 @@
   "dimension": "dc_network_tax",
   "label": "Data center network equipment tax",
   "priority": "core",
-  "status": "blocked",
+  "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "leginfo.legislature.ca.gov returns HTTP 403 to automated retrieval. Secondary reports say the proposed certified data center equipment exemption (SB 58) died in committee, so no enacted exemption is expected, but this was not verified at an official source.",
-  "source_url": "https://leginfo.legislature.ca.gov/",
+  "summary": "Read the Department of Finance 2026-27 Tax Expenditure Report, which lists California's sales and use tax exemptions with their statutory authority; none is for data centers, servers, cabling or network equipment. The nearest is the partial manufacturing and research-and-development equipment exemption (Rev. & Tax. Code 6377.1), which does not mention data centers.",
+  "source_url": "https://dof.ca.gov/media/docs/forecasting/revenue-and-taxation/tax-expenditure-reports/2026-27-Tax-Expenditure-Report.pdf",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -851,7 +851,7 @@
   "summary": "Fiber and other communications lines need a GDOT permit and fees before going into Georgia public right-of-way. A communications utility with a GDOT permit pays a $300 annual permit fee.",
   "source_url": "",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "GA",
@@ -865,7 +865,7 @@
   "summary": "A county may charge a telephone company only a cost-recovery permit fee, capped at its direct, actual permitting costs. For telephone companies with no retail customers in a city that provide broadband there, 5 cents per linear foot per year is treated as due compensation.",
   "source_url": "",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "GA",
@@ -879,7 +879,7 @@
   "summary": "Communications companies that lay cable in the same trench at the same time each get a 25 percent cut in GDOT's annual permit fee.",
   "source_url": "",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "GA",
@@ -893,7 +893,7 @@
   "summary": "Georgia's exemption for high-technology data center equipment covers network gear, wiring, cabling and conduit used in a qualifying data center.",
   "source_url": "",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "GA",
@@ -907,7 +907,7 @@
   "summary": "Searched Georgia DOR rule 560-12-2-.117 and GDOT chapter 672-11 for data center telecom or ROW provisions. The only state-level data center rule is the sales tax exemption (O.C.G.A. 48-8-3(68.1)); 672-11 does not mention data centers.",
   "source_url": "https://rules.sos.ga.gov/gac/560-12-2",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "GA",
@@ -921,7 +921,7 @@
   "summary": "legis.ga.gov serves only a JavaScript loading page to automated clients and its API returns HTTP 500; no other official host publishing the Code text was found",
   "source_url": "https://www.legis.ga.gov/",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "HI",
@@ -3371,7 +3371,7 @@
   "summary": "Get SCDOT approval, by encroachment permit or written agreement, before building or moving any utility in SCDOT right-of-way. Plan longitudinal fiber near the outside ROW line with at least 36 inches of cover; shoulder installs need 42 inches.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "SC",
@@ -3385,7 +3385,7 @@
   "summary": "robots.txt on scstatehouse.gov disallows automated retrieval; no other official host publishes the Code of Laws.",
   "source_url": "https://www.scstatehouse.gov/code/t58c009.php",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "SC",
@@ -3399,7 +3399,7 @@
   "summary": "One FOB permit covers long fiber runs across several counties in one SCDOT district instead of a permit per location.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "SC",
@@ -3413,7 +3413,7 @@
   "summary": "Network devices and cabling bought for a qualifying SC datacenter are within the sales and use tax exemption (12-36-2120(79)).",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "SC",
@@ -3427,7 +3427,7 @@
   "summary": "Searched the SCDOT utility accommodation manual for data center references; none. The only data center law found is the 12-36-2120(79) sales tax exemption (Revenue Ruling 13-5), which grants no ROW or easement.",
   "source_url": "https://www.scdot.org/content/dam/scdot-legacy/business/pdf/rightofway/Utility-Accommodation-Manua-2020a.pdf",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "SC",
@@ -3441,7 +3441,7 @@
   "summary": "scstatehouse.gov robots.txt disallows retrieval of the code and bill pages; no other official host for the Act was found. Search leads indicate the Act is codified at 58-11-800 et seq.",
   "source_url": "https://www.scstatehouse.gov/code/t58c011.php",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "SD",
@@ -3550,8 +3550,8 @@
   "status": "blocked",
   "published": 0,
   "held": 0,
-  "summary": "Official hosts refused retrieval: publications.tnsosfiles.com returns HTTP 403, capitol.tn.gov robots.txt disallows bill and chapter PDFs, and the Tennessee Code on Lexis is JavaScript-only. Research reported (TACIR report): localities keep ROW permit and fee authority and small cell application fees are capped at $110.",
-  "source_url": "https://publications.tnsosfiles.com/acts/110/pub/pc0819.pdf",
+  "summary": "TACIR report on www.tn.gov is refused by the pipeline: robots.txt disallows /content/dam PDFs, so its statements on cost-based local right-of-way fees cannot be verified or published.",
+  "source_url": "https://www.tn.gov/content/dam/tn/tacir/2020publications/2020_SmallCell.pdf",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -3564,8 +3564,8 @@
   "status": "blocked",
   "published": 0,
   "held": 0,
-  "summary": "publications.tnsosfiles.com returns HTTP 403 to automated retrieval. Research reported: Rule .09 under Tenn. Code 54-16-112 allows longitudinal fiber in freeway ROW by Use and Occupancy permit (TDOT form 2020-01(FO)); only Cornell LII and a mirror carry the text.",
-  "source_url": "https://publications.tnsosfiles.com/rules/1680/1680-06/1680-06-01.pdf",
+  "summary": "TDOT's copy of Rule 1680-6-1 on www.tn.gov is refused: robots.txt on www.tn.gov disallows /content/dam PDFs, so nothing can be verified or published from it.",
+  "source_url": "https://www.tn.gov/content/dam/tn/tdot/utilities-section-hq/1680-06-01.pdf",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -3623,7 +3623,7 @@
   "summary": "TxDOT needs a utility permit for every installation, repair or maintenance in its right-of-way. A private (non-public-utility) facility, such as a private fiber line, can only cross TxDOT right-of-way. TxDOT can require communication lines to use its duct bank.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 13
+  "local_general": 18
  },
  {
   "state": "TX",
@@ -3637,7 +3637,7 @@
   "summary": "Texas cities may charge certificated telecom providers only the PUC-set access-line fee. Cities cannot add permit or inspection fees for certificated telecom providers under ch. 283. Cities may require a free construction permit from certificated telecom providers. Certificated telecom providers need no city franchise if they follow ch. 283. The PUC points to its subchapter R rules for municipal right-of-way management.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 13
+  "local_general": 18
  },
  {
   "state": "TX",
@@ -3651,7 +3651,7 @@
   "summary": "Broadband providers use TxDOT right-of-way free by permit under S.B. 507.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 13
+  "local_general": 18
  },
  {
   "state": "TX",
@@ -3665,7 +3665,7 @@
   "summary": "Network connectivity equipment bought for a qualifying Texas data center is exempt from the 6.25 percent state sales and use tax.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 13
+  "local_general": 18
  },
  {
   "state": "TX",
@@ -3679,7 +3679,7 @@
   "summary": "Read the Comptroller's data center page: it addresses only the sales tax exemption. No Texas statute or rule was found that sets telecom, fiber or easement/ROW terms specifically for data centers.",
   "source_url": "https://comptroller.texas.gov/taxes/data-centers/",
   "local_dc_specific": 2,
-  "local_general": 13
+  "local_general": 18
  },
  {
   "state": "TX",
@@ -3693,7 +3693,7 @@
   "summary": "2017 enacted text; current law unverified. Network providers may build network nodes in a city right-of-way as a permitted use, without special use permit or zoning review. 2017 enacted text; current law unverified. A city may require a right-of-way permit for network nodes and transport facilities if it applies to all right-of-way users. 2017 enacted text; current law unverified. A city must tell the applicant within 30 days whether a node permit application is complete (10 days for transport facilities). 2017 enacted text; current law unverified. A city may charge no more than $250 per network node per year for right-of-way use. Texas cities cannot add charges beyond chapter 284 for network nodes. Network nodes must obey cities' nondiscriminatory undergrounding rules. Cities cannot require permits for routine network node maintenance. Network node relocation is at the provider's cost.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 13
+  "local_general": 18
  },
  {
   "state": "UT",

@@ -4985,5 +4985,83 @@
     "content_type": "text/html",
     "retrieved_at": "2026-12-07T07:11:56+00:00",
     "status": "retrieved"
+  },
+  "ga-douglas-county-unified-development-co": {
+    "url": "https://douglascountyga.gov/DocumentCenter/View/10283/Douglas-County-Unified-Development-Code_Updates-through-October-2023?bidId=",
+    "title": "Douglas County Unified Development Code (updates through October 2023)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/ga-douglas-county-unified-development-co.json",
+    "text_sha256": "4d7492e800270f31f087854cd9dec88c48fb520d49fa11c9d7ef4e01fca739cb",
+    "sha256": "5a1077afb4beaa4c1ae534eba442834d3a0047403cb51e69b6874a33f833b60d",
+    "bytes": 8996859,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-07T09:59:23+00:00",
+    "status": "retrieved"
+  },
+  "sc-berkeley-county-code-of-ordinances-ch": {
+    "url": "https://berkeleycountysc.gov/wp-content/uploads/docs/25-01-06-FOR-DISTRIBUTION-1.pdf",
+    "title": "Berkeley County Code of Ordinances, Chapter 59 Subdivision and Land Development Regulations (Bill No. 24-83, adopted version)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/sc-berkeley-county-code-of-ordinances-ch.json",
+    "text_sha256": "84ca38de567d49aaaf0d76c14d37acefbdcb4cfb8a14a85fb16636a54d748492",
+    "sha256": "bdc025913add0e570c1c76ee9019bc62f94ad7c0366ae127668afc84acaeaae3",
+    "bytes": 990547,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-07T09:59:27+00:00",
+    "status": "retrieved"
+  },
+  "az-maricopa-county-ordinance-p-15-cable": {
+    "url": "https://www.maricopa.gov/6529/ORDINANCE-P-15",
+    "title": "Maricopa County Ordinance P-15, Cable Communications",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/az-maricopa-county-ordinance-p-15-cable.json",
+    "text_sha256": "7d3e1b31ce69b870458b5e5b9ba4befaf771b0a73d3b1f877042ce8646d21762",
+    "sha256": "206354a5a4ade295087c3a0b9381c99fdc03816a2113c74b8462e0a865f4a9e2",
+    "bytes": 276747,
+    "format": "html",
+    "content_type": "text/html",
+    "retrieved_at": "2026-12-07T09:59:27+00:00",
+    "status": "retrieved"
+  },
+  "az-maricopa-county-right-of-way-ordinanc": {
+    "url": "https://www.maricopa.gov/DocumentCenter/View/94056/Requirements-to-Work-in-ROW-P-36",
+    "title": "Maricopa County Right-of-Way Ordinance (P-36)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/az-maricopa-county-right-of-way-ordinanc.json",
+    "text_sha256": "5043257e009a9ce0e7541d8bcc4fa4e07cf0c5e50003c108a7072a88a32aebc9",
+    "sha256": "5f7dcf7cc9b7f156dfa5548a3bb5e79c0652e37800f03022cd9f2ea76f29d7fe",
+    "bytes": 577995,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-07T09:59:27+00:00",
+    "status": "retrieved"
+  },
+  "az-phoenix-ordinance-g-6407-small-wirele": {
+    "url": "https://apps-secure.phoenix.gov/PublicRecordsSearch/Home/RenderPDF?id=ZZTNh4JvdefA2NpbAGu7oekCVB30vJLimr3LoAj9LzE%3D",
+    "title": "Phoenix Ordinance G-6407, Small Wireless Facilities (Chapter 5C)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/az-phoenix-ordinance-g-6407-small-wirele.json",
+    "text_sha256": "ff211c203c9d36bc6b19cb0e1993adb39ca3e74eeebb743f3a6ef2e5d0f38cb6",
+    "sha256": "65326956b73511cbb1a36e24fa181ec55e84c5d52448004c867c4c9a91e48f75",
+    "bytes": 1418587,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-07T09:59:28+00:00",
+    "status": "retrieved"
+  },
+  "tx-allen-ordinance-3506-8-17-management": {
+    "url": "https://www.cityofallen.org/Images/Documents/Departments/Engineering and Traffic/Right of Way Management/COA_ROW_Mgmnt_201709070939283751.pdf?t=202504081830380",
+    "title": "Allen Ordinance 3506-8-17, Management of Public Rights-of-Way (Code ch. 13, art. III)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/tx-allen-ordinance-3506-8-17-management.json",
+    "text_sha256": "a9a3e42eaf3411a6959ed6990b3f1aaee54c51d11df57dec26e86194c4e9d3c5",
+    "sha256": "9a47cf719cf4e44ee8e754a9ca403cf7bb5e89653038dfc1043037f96d19fcce",
+    "bytes": 89867,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-07T09:59:28+00:00",
+    "status": "retrieved"
   }
 }

@@ -101,7 +101,7 @@ class Publication(unittest.TestCase):
         held={r['id'] for r in self.csv('telecom-held.csv')}
         self.assertFalse(published & held)
         self.assertEqual(published | held,set(all_rows))
-        self.assertEqual(len(published),483)
+        self.assertEqual(len(published),499)
         self.assertEqual(len(held),14)
         self.assertTrue(all(all_rows[i]['document_status']!='adopted' and all_rows[i].get('hold_reason') for i in held))
         features=json.loads((self.d/'features.json').read_text())

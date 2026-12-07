@@ -116,7 +116,13 @@
               "url": "https://azleg.gov/ars/41/01519.htm",
               "source_title": "A.R.S. § 41-1519, Computer data center tax relief; definitions",
               "date": "2026-12-04",
-              "result": "robots.txt crawl delay of 120 seconds exceeds the fetcher limit; research pass reports networking equipment, cabling, trays and conduit, unarchived."
+              "result": "robots.txt crawl delay of 120 seconds exceeds the fetcher limit, so the statute text could not be archived or verified."
+            },
+            {
+              "url": "https://azcommerce.com/incentives/computer-data-center-program/",
+              "source_title": "Arizona Commerce Authority, Computer Data Center Program",
+              "date": "2026-12-07",
+              "result": "azcommerce.com returns HTTP 403 to automated retrieval for the program page and the program rules PDFs. Other Arizona sources read (ADOR Form 5000, ADOR Model City Tax Code, FY26 tax expenditure report, JLBC Tax Handbook) name computer data center equipment under A.R.S. 41-1519 but defer the definition to the statute and say nothing on cabling or network equipment."
             }
           ]
         },
@@ -208,13 +214,19 @@
           ]
         },
         "dc_network_tax": {
-          "status": "blocked",
+          "status": "none_found",
           "searched": [
             {
               "url": "https://leginfo.legislature.ca.gov/",
               "source_title": "California Revenue and Taxation Code sales and use tax exemptions; SB 58 (2025-26) via leginfo.legislature.ca.gov",
               "date": "2026-12-04",
-              "result": "leginfo.legislature.ca.gov returns HTTP 403 to automated retrieval. Secondary reports say the proposed certified data center equipment exemption (SB 58) died in committee, so no enacted exemption is expected, but this was not verified at an official source."
+              "result": "leginfo.legislature.ca.gov returns HTTP 403 to automated retrieval."
+            },
+            {
+              "url": "https://dof.ca.gov/media/docs/forecasting/revenue-and-taxation/tax-expenditure-reports/2026-27-Tax-Expenditure-Report.pdf",
+              "source_title": "California Department of Finance, 2026-27 Tax Expenditure Report",
+              "date": "2026-12-07",
+              "result": "Read the Department of Finance 2026-27 Tax Expenditure Report, which lists California's sales and use tax exemptions with their statutory authority; none is for data centers, servers, cabling or network equipment. The nearest is the partial manufacturing and research-and-development equipment exemption (Rev. & Tax. Code 6377.1), which does not mention data centers."
             }
           ]
         },
@@ -1219,7 +1231,7 @@
               "url": "https://www.scstatehouse.gov/code/t12c036.php",
               "source_title": "South Carolina Code of Laws, Title 12, Chapter 36",
               "date": "2026-12-04",
-              "result": "robots.txt disallows automated retrieval; research pass reports § 12-36-2120(79)(B)(2) lists cabling and network devices, unarchived."
+              "result": "robots.txt disallows automated retrieval, so the statute text could not be archived or verified."
             }
           ]
         },
@@ -1306,7 +1318,13 @@
               "url": "https://publications.tnsosfiles.com/acts/110/pub/pc0819.pdf",
               "source_title": "Tennessee Public Chapter 819 (2018) small wireless and Tenn. Code Title 65 ch. 21, Title 7",
               "date": "2026-12-04",
-              "result": "Official hosts refused retrieval: publications.tnsosfiles.com returns HTTP 403, capitol.tn.gov robots.txt disallows bill and chapter PDFs, and the Tennessee Code on Lexis is JavaScript-only. Research reported (TACIR report): localities keep ROW permit and fee authority and small cell application fees are capped at $110."
+              "result": "Official hosts refused retrieval: publications.tnsosfiles.com returns HTTP 403, capitol.tn.gov robots.txt disallows bill and chapter PDFs, and the Tennessee Code on Lexis is JavaScript-only."
+            },
+            {
+              "url": "https://www.tn.gov/content/dam/tn/tacir/2020publications/2020_SmallCell.pdf",
+              "source_title": "TACIR, Small Cell Wireless Facilities and Public Rights-of-Way (2020)",
+              "date": "2026-12-07",
+              "result": "TACIR report on www.tn.gov is refused by the pipeline: robots.txt disallows /content/dam PDFs, so its statements on cost-based local right-of-way fees cannot be verified or published."
             }
           ]
         },
@@ -1317,7 +1335,13 @@
               "url": "https://publications.tnsosfiles.com/rules/1680/1680-06/1680-06-01.pdf",
               "source_title": "Tenn. Comp. R. & Regs. 1680-06-01-.09, Fiber optic cable facilities on freeways",
               "date": "2026-12-04",
-              "result": "publications.tnsosfiles.com returns HTTP 403 to automated retrieval. Research reported: Rule .09 under Tenn. Code 54-16-112 allows longitudinal fiber in freeway ROW by Use and Occupancy permit (TDOT form 2020-01(FO)); only Cornell LII and a mirror carry the text."
+              "result": "publications.tnsosfiles.com returns HTTP 403 to automated retrieval."
+            },
+            {
+              "url": "https://www.tn.gov/content/dam/tn/tdot/utilities-section-hq/1680-06-01.pdf",
+              "source_title": "Tenn. Dept. of Transportation Rules, Chapter 1680-6-1 (Rule .09, fiber optic cable facilities on freeways)",
+              "date": "2026-12-07",
+              "result": "TDOT's copy of Rule 1680-6-1 on www.tn.gov is refused: robots.txt on www.tn.gov disallows /content/dam PDFs, so nothing can be verified or published from it."
             }
           ]
         },

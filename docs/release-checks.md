@@ -10,7 +10,7 @@
 | Distinct permit keys | 5,654 (245 active, 1,895 historical, 3,514 current status unconfirmed) |
 | Federal records already included in history | 2,034 |
 | Distinct federal permit keys already included above | 45 |
-| Published fiber/telecom requirements (separate collection) | 483 |
+| Published fiber/telecom requirements (separate collection) | 499 |
 | Held fiber/telecom research | 14 |
 | Telecom instruments / applications | 35 |
 | Telecom dated actions | 60 |
@@ -22,14 +22,14 @@ The [COMPASS cross-check](../output/compass_crosscheck.json) reconciles 34,466 f
 
 **Geographic limits.** The first pass reconciled 72,418 geographic entries and 91,811 government units across 50 states, DC and the five inhabited territories. Some are overlapping geographies, statistical places or special districts. 102 leading county, city or township entries have no matched action in our reviewed local registers. [State-by-state counts](national-progress.md) distinguish local provisions, statewide requirements and federal records.
 
-**Browser results.** 5,700 passing assertions. Cold-open measurements are from local Chrome on the test machine, not cellular or production-network benchmarks. The single-file download was 2.96 MB. Tests also opened an isolated copy without its neighboring files.
+**Browser results.** 5,700 passing assertions. Cold-open measurements are from local Chrome on the test machine, not cellular or production-network benchmarks. The single-file download was 2.97 MB. Tests also opened an isolated copy without its neighboring files.
 
 | Viewport | Cold open | Filter change | Local history |
 |---|---:|---:|---:|
-| desktop | 251 ms | 19 ms | 495 ms |
-| tablet | 194 ms | 9 ms | 467 ms |
-| phone | 195 ms | 6 ms | 518 ms |
-| small-phone | 224 ms | 9 ms | 498 ms |
+| desktop | 272 ms | 15 ms | 483 ms |
+| tablet | 191 ms | 7 ms | 442 ms |
+| phone | 240 ms | 6 ms | 442 ms |
+| small-phone | 224 ms | 6 ms | 443 ms |
 
 | Task | Maximum actions / swipes / navigations across measured viewports |
 |---|---:|
