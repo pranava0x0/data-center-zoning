@@ -72,6 +72,43 @@ class StateScope(unittest.TestCase):
         self.assertEqual((cell['status'], cell['published'], cell['held'], cell['briefs']), ('found', 0, 1, []))
 
 
+    def test_row_rules_match_the_publication_tests(self):
+        sources = {'src': {'url': 'http://example.gov/x'}}
+        rows = [provision(id='guidance', record_type='agency_guidance', document_status='adopted', source_id='src'),
+                provision(id='heldpub', publication_status='held', document_status='adopted', hold_reason='x')]
+        errs = tss.problems(self.registry, rows, sources)
+        for text in ('agency guidance cannot be document_status adopted: guidance', 'only held rows, are filed proposals: heldpub',
+                     'adopted row needs an https source URL: guidance'):
+            self.assertTrue(any(text in e for e in errs), text)
+
+
+class Tools(unittest.TestCase):
+    def run_script(self, *args):
+        import subprocess
+        return subprocess.run([sys.executable, *map(str, args)], capture_output=True, text=True, cwd=ROOT)
+
+    def test_plan_then_review_flags_unresolved_and_rejected_cells(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            r = self.run_script(ROOT / 'scripts/pipeline/telecom_research_plan.py', '--out', d, '--dimension', 'small_wireless', '--batches', '2')
+            self.assertEqual(r.returncode, 0, r.stderr)
+            plan = json.loads((d / 'plan.json').read_text())
+            self.assertEqual(len(plan), 2)
+            first = plan[0]['cells'][0]
+            self.assertIn('Never work around a block', (d / 'batch-1.md').read_text())
+            items = [dict(kind='none_found', state=first[0], dimension=first[1], url='https://legislature.example.gov/code', source_title='Code',
+                          result='Read the chapter; no small wireless act.'),
+                     dict(kind='provision', state=first[0], dimension=first[1], url='https://blog.example.com/x', source_title='Blog')]
+            (d / 'f.json').write_text(json.dumps(items))
+            (d / 'f-report.json').write_text(json.dumps([dict(item=f'#0 {first[0]} x', outcome='none_found'),
+                                                         dict(item=f'#1 {first[0]} x', outcome='rejected', reasons=['quote not found'])]))
+            r = self.run_script(ROOT / 'scripts/pipeline/telecom_batch_review.py', d / 'f.json', '--report', d / 'f-report.json', '--plan', d / 'plan.json', '--batch', '1')
+            self.assertEqual(r.returncode, 1)
+            self.assertIn('quote not found', r.stdout)
+            self.assertIn(f"## Unresolved planned cells ({len(plan[0]['cells']) - 1})", r.stdout)
+
+
 class Intake(unittest.TestCase):
     item = dict(kind='provision', state='WY', dimension='dot_row_permit', url='https://example.gov/rule', source_title='Rule', format='html',
                 quote='A permit is required before any utility work in the right-of-way.', jurisdiction='Wyoming', jurisdiction_type='state', geoid='56',
@@ -105,6 +142,8 @@ class Intake(unittest.TestCase):
         errs = intake.shape(bad, ['dot_row_permit'])
         for text in ('longer than 25 words', 'unknown scope_class', 'needs hold_reason'):
             self.assertTrue(any(text in e for e in errs), text)
+        self.assertIn('agency guidance cannot be document_status adopted (use agency_guidance)', intake.shape(dict(self.item, record_type='agency_guidance'), ['dot_row_permit']))
+        self.assertIn('adopted provision needs an https URL', intake.shape(dict(self.item, url='http://example.gov/rule'), ['dot_row_permit']))
         local = dict(self.item, jurisdiction_type='county')
         self.assertIn('local provision must not carry a state dimension', intake.shape(local, ['dot_row_permit']))
         self.assertTrue(intake.shape(dict(kind='none_found', state='WY', url='https://x.gov', source_title='t'), ['dot_row_permit']))

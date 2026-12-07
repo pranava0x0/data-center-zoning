@@ -40,3 +40,13 @@ Use this brief for every batch of the per-state matrix (`data/telecom/state_scop
 ```
 
 `record_type`: statute, regulation, agency_guidance, executive_directive, ordinance. `document_status`: adopted, agency_guidance, official_announcement, filed_proposal (held; add `hold_reason`). Categories in use: ROW occupancy, Excavation, Fees and compensation, Restoration, Franchise, Small cell and wireless, Pole and conduit access, Traffic control, Bonds and insurance, Utility capacity, Easements and agreements, Data center network equipment, Data center fiber infrastructure.
+
+## Running a research round
+
+Every step is a script, so a round can be repeated by a person or by agents:
+
+1. **Plan.** `make telecom-plan OUT=dir [DIM=small_wireless] [STATUS=blocked] [BATCHES=4]` writes `dir/batch-N.md`, a self-contained work order per batch (the open cells, the hosts already known to refuse retrieval, where to write findings), and `dir/plan.json`.
+2. **Research.** One researcher per work order writes `dir/batch-N.json` and dry-runs it with `telecom_intake.py --report dir/batch-N-report.json` until nothing is rejected. Researchers never apply.
+3. **Review.** `make telecom-review FINDINGS=dir/batch-N.json PLAN=dir/plan.json BATCH=N` prints a review sheet: unresolved planned cells, rejected items, and items to read closely (no-match or blocked answers that lean on search leads, hosts that are not plainly official, duplicates of existing rows, cells answered two ways). It exits 1 while cells are unresolved or items are rejected. The reviewer reads the flagged items against the source, edits or drops them, and reruns the dry run.
+4. **Apply.** `make telecom-intake FINDINGS=dir/batch-N.json APPLY=1` archives sources, adds rows, updates the registry, and rebuilds the matrix and report.
+5. **Validate.** `make telecom-scope` runs the matrix and row checks (the same publication rules the site build enforces) and the unit tests. `make build` runs the full build, the publication tests and the browser checks before a commit.

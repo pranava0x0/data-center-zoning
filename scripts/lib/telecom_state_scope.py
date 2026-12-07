@@ -24,6 +24,21 @@ def load(root=R):
             json.loads((d / 'sources.json').read_text()))
 
 
+def row_problems(p, url):
+    """Publication rules one row must meet; the site build enforces the same rules much later (tests/test_publication.py)."""
+    out, rid = [], p.get('id', '?')
+    held = p.get('publication_status') == 'held'
+    if p.get('record_type') == 'agency_guidance' and p.get('document_status') == 'adopted':
+        out.append('agency guidance cannot be document_status adopted: ' + rid)
+    if held != (p.get('document_status') == 'filed_proposal'):
+        out.append('held rows, and only held rows, are filed proposals: ' + rid)
+    if held and not p.get('hold_reason'):
+        out.append('held row needs hold_reason: ' + rid)
+    if p.get('document_status') == 'adopted' and url and not url.startswith('https://'):
+        out.append('adopted row needs an https source URL: ' + rid)
+    return out
+
+
 def problems(registry, provisions, sources):
     """Every reason the registry and provisions disagree. An empty list means the matrix can be published."""
     out = []
@@ -41,6 +56,7 @@ def problems(registry, provisions, sources):
         out.append('duplicate provision ids')
     found = Counter()
     for p in provisions:
+        out += row_problems(p, sources.get(p['source_id'], {}).get('url', ''))
         if p['jurisdiction_type'] != 'state':
             if p.get('state_dimension'):
                 out.append('local row carries a state_dimension: ' + p['id'])

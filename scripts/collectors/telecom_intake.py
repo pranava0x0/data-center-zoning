@@ -102,6 +102,10 @@ def shape(item, dims):
         out.append('local provision must not carry a state dimension')
     if item.get('document_status') == 'filed_proposal' and not item.get('hold_reason'):
         out.append('filed_proposal needs hold_reason')
+    if item.get('record_type') == 'agency_guidance' and item.get('document_status') == 'adopted':
+        out.append('agency guidance cannot be document_status adopted (use agency_guidance)')
+    if item.get('document_status') == 'adopted' and not item.get('url', '').startswith('https://'):
+        out.append('adopted provision needs an https URL')
     if len(norm(item.get('quote', '')).split()) > 25:
         out.append('quote longer than 25 words')
     return out
