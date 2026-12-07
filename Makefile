@@ -164,7 +164,7 @@ cache-pack:
 cache-restore:
 	$(PYTHON) scripts/pipeline/cache_bundle.py restore $(BUNDLE)
 
-.PHONY: telecom site telecom-scope telecom-intake telecom-plan telecom-review
+.PHONY: telecom site telecom-scope telecom-intake telecom-plan telecom-review telecom-sample
 # Per-state fiber/telecom matrix: validate and regenerate output/telecom/state_scope.* and docs/telecom-state-scope.md.
 telecom-scope:
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
@@ -180,6 +180,9 @@ telecom-plan:
 # Review sheet for one batch before applying it:  make telecom-review FINDINGS=dir/batch-1.json [PLAN=dir/plan.json BATCH=1]
 telecom-review:
 	$(PYTHON) scripts/pipeline/telecom_batch_review.py $(FINDINGS) --report $(basename $(FINDINGS))-report.json $(if $(PLAN),--plan $(PLAN) --batch $(BATCH),)
+# Reproducible sample for an independent validation pass:  make telecom-sample OUT=sample.md [SINCE=ref] [ROWS=20] [SEED=1]
+telecom-sample:
+	$(PYTHON) scripts/pipeline/telecom_validation_sample.py --out $(OUT) $(if $(SINCE),--since $(SINCE),) --rows $(or $(ROWS),20) --seed $(or $(SEED),1)
 telecom:
 	$(PYTHON) scripts/pipeline/jurisdiction.py telecom
 site:

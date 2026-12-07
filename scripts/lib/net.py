@@ -65,7 +65,7 @@ def _rules(origin, transport='urllib'):
         if transport == 'curl':
             code, text = _curl_robots(origin)
             if code == 200:
-                rp.parse(text.splitlines())
+                rp.parse(text.lstrip('\ufeff').splitlines())
             elif 400 <= code < 500:
                 rp.parse([])
             else:
@@ -73,7 +73,7 @@ def _rules(origin, transport='urllib'):
         else:
             try:
                 with urlopen(Request(origin + '/robots.txt', headers={'User-Agent': AGENT}), timeout=20) as r:
-                    rp.parse(r.read(512000).decode('utf8', 'replace').splitlines())
+                    rp.parse(r.read(512000).decode('utf-8-sig', 'replace').splitlines())  # -sig: a leading BOM would hide the first User-agent line
             except HTTPError as e:
                 if 400 <= e.code < 500:
                     rp.parse([])

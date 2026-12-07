@@ -91,7 +91,7 @@ class Tools(unittest.TestCase):
         import tempfile
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)
-            r = self.run_script(ROOT / 'scripts/pipeline/telecom_research_plan.py', '--out', d, '--dimension', 'small_wireless', '--batches', '2')
+            r = self.run_script(ROOT / 'scripts/pipeline/telecom_research_plan.py', '--out', d, '--dimension', 'small_wireless', '--status', 'none_found', '--batches', '2')
             self.assertEqual(r.returncode, 0, r.stderr)
             plan = json.loads((d / 'plan.json').read_text())
             self.assertEqual(len(plan), 2)
@@ -107,6 +107,18 @@ class Tools(unittest.TestCase):
             self.assertEqual(r.returncode, 1)
             self.assertIn('quote not found', r.stdout)
             self.assertIn(f"## Unresolved planned cells ({len(plan[0]['cells']) - 1})", r.stdout)
+
+
+    def test_validation_sample_is_reproducible_and_keeps_flags(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            outs = []
+            for name in ('a.md', 'b.md'):
+                r = self.run_script(ROOT / 'scripts/pipeline/telecom_validation_sample.py', '--out', Path(d) / name, '--rows', '4', '--answers', '2', '--flag', 'VA:dot_row_permit')
+                self.assertEqual(r.returncode, 0, r.stderr)
+                outs.append((Path(d) / name).read_text())
+            self.assertEqual(outs[0], outs[1])
+            self.assertIn('VA `dot_row_permit`', outs[0])
 
 
 class Intake(unittest.TestCase):
