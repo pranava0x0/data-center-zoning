@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "method": "One cell per state and question. A cell is found when at least one reviewed provision (jurisdiction_type state, matching state_dimension) is in data/telecom/provisions.json; that status is derived, never typed here. This file records only searches that found nothing applicable (none_found) and sources that could not be retrieved (blocked), each with the official URL checked, the date and what was found. none_found is a statement about the cited sources, not a legal negative. Local rules are counted separately and do not fill a state cell.",
   "dimensions": [
     {
@@ -54,6 +54,17 @@
               "result": "Searched ALDOT's utility manual, the Broadband Using Electric Easements Accessibility Act and the Department of Revenue Chapter 9B rule for data center telecom, easement or ROW provisions. The only data center rule is the tax abatement; neither the manual nor the broadband act mentions data centers."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2021RS/PrintFiles/SB76-Enr.pdf",
+              "source_title": "Alabama small wireless facilities act (Ala. Code Title 37, ch. 17), enrolled act and code text",
+              "date": "2026-12-07",
+              "result": "robots.txt on alison.legislature.state.al.us and legislature.state.al.us disallows automated retrieval; no other official host publishing the enacted text was found"
+            }
+          ]
         }
       }
     },
@@ -79,6 +90,17 @@
               "source_title": "Alaska Utilities Manual (DOT&PF, June 2022), ch. 3, Accommodation and Utility Permits",
               "date": "2026-12-04",
               "result": "Searched the DOT&PF Utilities Manual chapters 1, 3, 4, 5 and 6 and Title 43 for data center telecom, easement or ROW provisions; none mention data centers."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=42.05.010&secEnd=42.05.900",
+              "source_title": "Alaska Statutes AS 42.05 (public utilities) and AS 29.35.141",
+              "date": "2026-12-07",
+              "result": "Read AS 42.05 and AS 29.35.141. Neither has a small wireless facility or small cell section; AS 29.35.141 only limits municipal regulation of amateur radio antennas. No state small wireless deployment act found."
             }
           ]
         }
@@ -141,6 +163,17 @@
               "result": "azleg.gov robots.txt crawl delay of 120 seconds exceeds the fetcher limit; ADOT rule sources also return 403, so no Arizona statute or rule could be searched for a data-center-specific telecom or ROW provision."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.azleg.gov/ars/9/00592.htm",
+              "source_title": "A.R.S. 9-591 to 9-599 (wireless facilities in rights-of-way)",
+              "date": "2026-12-07",
+              "result": "azleg.gov robots.txt sets a 120-second crawl delay, which exceeds the collector's 30-second limit; no other official host publishing the text was found"
+            }
+          ]
         }
       }
     },
@@ -195,6 +228,17 @@
               "result": "Read the Caltrans encroachment permit page and the January 2026 telecom and wired broadband accommodation memo. Neither mentions data centers; no data-center-specific telecom or ROW rule found at Caltrans."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=50030",
+              "source_title": "Cal. Gov. Code 50030 (permit fees for telecommunications facilities in the public right-of-way)",
+              "date": "2026-12-07",
+              "result": "leginfo.legislature.ca.gov returned HTTP 403 Forbidden; no other official host publishing the code text was found"
+            }
+          ]
         }
       }
     },
@@ -236,6 +280,17 @@
               "source_title": "Conn. Gen. Stat. 32-286, Qualified data centers. Tax exemptions",
               "date": "2026-12-04",
               "result": "Read Conn. Gen. Stat. 32-286 and chapter 283 telecom ROW sections. 32-286 is a tax and host municipality fee provision for data centers; no data-center-specific easement, ROW or telecom permitting rule found."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.cga.ct.gov/current/pub/chap_277a.htm",
+              "source_title": "Conn. Gen. Stat. ch. 277a (Connecticut Siting Council) and ch. 283 (telephone companies)",
+              "date": "2026-12-07",
+              "result": "Read ch. 277a (Siting Council tower and facility siting) and the ch. 283 section list. Neither contains a small wireless or small cell deployment provision; ch. 277a covers towers and tower sharing. No state small wireless facility act found."
             }
           ]
         }
@@ -357,6 +412,17 @@
               "result": "Searched Georgia DOR rule 560-12-2-.117 and GDOT chapter 672-11 for data center telecom or ROW provisions. The only state-level data center rule is the sales tax exemption (O.C.G.A. 48-8-3(68.1)); 672-11 does not mention data centers."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.legis.ga.gov/",
+              "source_title": "O.C.G.A. 36-66C (Streamlining Wireless Facilities and Antennas Act)",
+              "date": "2026-12-07",
+              "result": "legis.ga.gov serves only a JavaScript loading page to automated clients and its API returns HTTP 500; no other official host publishing the Code text was found"
+            }
+          ]
         }
       }
     },
@@ -454,6 +520,17 @@
               "result": "iga.in.gov, the official Indiana Code host, is JavaScript-only; the definition of qualified data center equipment could not be retrieved. IEDC's page says the exemption covers qualifying data center equipment and energy but does not list cabling or network gear."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0213/SB0213.05.ENRS.pdf",
+              "source_title": "Ind. Code 8-1-32.3 (small cell facilities) and Senate Enrolled Act 213 (2017)",
+              "date": "2026-12-07",
+              "result": "iga.in.gov serves only a JavaScript application shell, so the enrolled act and Code text could not be extracted; no other official host publishing the text was found"
+            }
+          ]
         }
       }
     },
@@ -500,6 +577,17 @@
               "source_title": "KRS 177.106; KRS 278.540; 603 KAR 5:150",
               "date": "2026-12-04",
               "result": "Read Kentucky's highway encroachment, telephone ROW and encroachment-permit regulation; none names data centers. Kentucky data center law found is a tax incentive only."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://apps.legislature.ky.gov/law/acts/16RS/documents/0074.pdf",
+              "source_title": "Kentucky Acts 2016, ch. 74 (amending KRS 100.987) and KRS 100.985 to 100.987",
+              "date": "2026-12-07",
+              "result": "Read the 2016 act amending KRS 100.987 ; KRS 100.987 concerns cellular antenna tower siting, not small wireless facilities. The act has no small wireless or small cell provision, and no Kentucky small wireless deployment act was found; the KRS chapter index could not be retrieved by chapter."
             }
           ]
         }
@@ -561,6 +649,17 @@
               "result": "Read Maryland's State highway opening statute, telephone ROW statute and SHA utility permit provisions; none names data centers. Maryland data center law found is a tax incentive only."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://mgaleg.maryland.gov/2027RS/Statute_Web/gpu/gpu.html",
+              "source_title": "Maryland Code, Public Utilities Article (also Local Government, Land Use and Transportation Articles)",
+              "date": "2026-12-07",
+              "result": "Searched the full text of the Public Utilities, Local Government, Land Use and Transportation Articles for 'small wireless', 'small cell' and 'wireless facility'; none appears. The 2018 SB 1188/HB 1767 and 2019 HB 654 small wireless bills are not in the Code."
+            }
+          ]
         }
       }
     },
@@ -575,6 +674,17 @@
               "source_title": "M.G.L. c. 166, 21-22; c. 81, 7D",
               "date": "2026-12-04",
               "result": "Read Massachusetts's telecom line, local petition and state highway easement statutes; none names data centers. The Massachusetts data center law found is the c. 64H, 6(zz) sales tax exemption."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter166",
+              "source_title": "M.G.L. c. 166 (telegraph, telephone and cable lines)",
+              "date": "2026-12-07",
+              "result": "Read the chapter 166 section list; it covers pole and conduit locations and has no small wireless or small cell section. No Massachusetts small wireless deployment act found."
             }
           ]
         }
@@ -636,6 +746,17 @@
               "result": "Read Mississippi's data center enterprise statute text; it defines data centers for tax exemption but contains no telecom, fiber, easement or ROW provision."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://billstatus.ls.state.ms.us/2019/pdf/history/SB/SB2003.xml",
+              "source_title": "Mississippi Legislature bill status, 2019 SB 2003 (Small Wireless Facilities Deployment Act)",
+              "date": "2026-12-07",
+              "result": "The only Mississippi small wireless facilities bill found, 2019 SB 2003, died in committee on 2019-02-05. No enacted state small wireless deployment act was found; the Mississippi Code itself was not retrievable from an official host, so this rests on bill history."
+            }
+          ]
         }
       }
     },
@@ -666,6 +787,17 @@
               "source_title": "Mont. Code Ann. 60-4-601, Interstate right-of-way",
               "date": "2026-12-04",
               "result": "Read the MCA Title 60 chapter 4 ROW-use and broadband sections and the Title 69 chapter 4 utility-line section; none mentions data centers. The only data center statute found is the Title 15 class 17 property tax classification (15-6-162), which is a tax rule, not a ROW or easement rule."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://archive.legmt.gov/bills/MCA/title_0690/chapter_0040/part_0010/section_0010/0690-0040-0010-0010.html",
+              "source_title": "MCA 69-4-101, Use of public right-of-way for utility lines and facilities (and MCA 15-6-243)",
+              "date": "2026-12-07",
+              "result": "Read MCA 69-4-101 (the general statute authorizing telephone and utility lines in public roads and streets) and 15-6-243 (property tax abatement for wireless infrastructure). Neither is a small wireless facility deployment act: no collocation right, application deadline, fee cap or height limit. No small wireless act was found in MCA Title 69; this is a targeted read, not a full-code search. MCA text was read on archive.legmt.gov because mca.legislature.mt.gov disallows retrieval in robots.txt."
             }
           ]
         }
@@ -709,6 +841,17 @@
               "source_title": "NRS chapter 408, Highways, roads and transportation facilities",
               "date": "2026-12-04",
               "result": "Read NRS chapter 408 including 408.423, 408.200 and 408.5501 to 408.55029 (telecommunications access to highway right-of-way) and NRS 268.088; none mentions data centers. The Nevada data center law found (NRS 360.754 abatements) is a tax abatement, not a ROW or fiber rule."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.leg.state.nv.us/nrs/nrs-707.html",
+              "source_title": "Nevada Revised Statutes chapter 707 (Telecommunications), NRS 707.550-707.585 and chapter 278",
+              "date": "2026-12-07",
+              "result": "Read NRS chapter 707 and chapter 278. Nevada has no small wireless facilities deployment act: no fee caps, shot clock for small cells, or pole height limits. NRS 707.550-707.585 (2003) is only a general personal wireless facility siting law, requiring local administrative review procedures and barring denial of an application solely for using public right-of-way when state and local ROW requirements are met (707.575). NRS 278 has no wireless provisions beyond amateur radio antennas."
             }
           ]
         }
@@ -765,6 +908,17 @@
               "result": "Read N.J.A.C. 16:25 (utility accommodation in State highway right-of-way); it does not use the words data center and sets no ROW, easement or telecom rule specific to data centers. The New Jersey data center laws found concern a tax credit (NJEDA Next New Jersey - AI) and are not ROW rules."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu",
+              "source_title": "New Jersey Statutes (Titles 40 and 48)",
+              "date": "2026-12-07",
+              "result": "New Jersey statute text is not retrievable from an official host (lis.njleg.state.nj.us serves no text to automated clients). Research lead only: a small wireless bill (A1116, 2020 session, pub.njleg.gov) was reprinted but no enacted state small wireless act was confirmed."
+            }
+          ]
         }
       }
     },
@@ -786,10 +940,10 @@
           "status": "none_found",
           "searched": [
             {
-              "url": "https://www.tax.newmexico.gov/wp-content/uploads/2023/08/July-2023_GRT-Filers-Kit.pdf",
-              "source_title": "New Mexico Taxation and Revenue Department, Gross Receipts Tax Filer's Kit (July 2023)",
-              "date": "2026-12-04",
-              "result": "Read the TRD gross receipts filer's kit, which lists the deductions available under the Gross Receipts and Compensating Tax Act; it contains no data center deduction. Data center deduction bills (for example 2021 SB 26) were proposed but no enacted New Mexico data center tax incentive naming fiber, cabling or network equipment was found."
+              "url": "https://www.nmlegis.gov/handouts/RSTP%20121922%20Item%203%20Tax%20&%20Rev%202022%20Tax%20Expenditure%20Report.pdf",
+              "source_title": "New Mexico Taxation and Revenue Department, 2022 Tax Expenditure Report, Hosting World Wide Web Sites GRT deduction (NMSA 7-9-56.2)",
+              "date": "2026-12-07",
+              "result": "Read the 2022 Tax Expenditure Report entry (p. 117) for NMSA 7-9-56.2, a gross receipts deduction for receipts from hosting world wide web sites, enacted 1998; it deducts the operator's receipts from storing information on internet-connected computers and does not exempt purchases of network equipment, cabling or fiber. Data center equipment deduction bills (2018 HB 324, 2021 SB 26) did not pass, and 2026 HB 160 is an unrelated cities and counties fund bill that died."
             }
           ]
         },
@@ -852,6 +1006,17 @@
               "result": "Read the governor's July 2026 announcement; her executive order pauses state environmental permits for new hyperscale data centers for up to a year and plans a repeal of data center sales tax exemptions, but it does not address telecom, fiber, easements or right-of-way. No other New York provision on ROW written for data centers was found."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.nysenate.gov/legislation/laws/GMU",
+              "source_title": "New York General Municipal Law and Public Service Law",
+              "date": "2026-12-07",
+              "result": "nysenate.gov/legislation returns HTTP 403 to automated clients and no other official host for the consolidated laws was found. Research lead only: small wireless bills (e.g. S4600 of 2023) were introduced; no enacted state small wireless act was confirmed."
+            }
+          ]
         }
       }
     },
@@ -882,6 +1047,17 @@
               "source_title": "N.D. Cent. Code ch. 24-01 (state highway utility ROW) and ch. 49-21",
               "date": "2026-12-04",
               "result": "Read NDCC 24-01 (utility use of state highway ROW) and 49-21 (telecom ROW fees); neither mentions data centers, and the only North Dakota data center statute found is the sales tax exemption in 57-39.2-04.17."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://ndlegis.gov/cencode/t49c21.pdf",
+              "source_title": "North Dakota Century Code chapter 49-21, Telecommunications companies",
+              "date": "2026-12-07",
+              "result": "Read NDCC chapter 49-21 (telecommunications companies). It has no small wireless facility, collocation or pole-height provisions and only one passing use of the word wireless. No state small wireless deployment act was found; the search was of the telecommunications chapter, not the whole code."
             }
           ]
         }
@@ -976,6 +1152,17 @@
               "result": "Read enrolled HB 4084, which bars extending enterprise zone property tax exemptions for qualified property used in operating a data center and (section 11b) bars authorizing new data center projects until 90 days after the 2027 session adjourns; it names no network, cabling, conduit or fiber equipment. Oregon has no sales tax, and the ORS chapter 285C text itself could not be read from the official ORS host."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors221.html",
+              "source_title": "ORS chapter 221 (city organization; telecommunications carriers); ORS chapters 758, 759",
+              "date": "2026-12-07",
+              "result": "Read ORS chapter 221 (including the telecommunications carrier street-use provisions at 221.505 to 221.515) and searched ORS chapters 758, 759, 197 and 215 for small cell or small wireless facility provisions; none of these chapters contains a state small wireless facilities deployment act."
+            }
+          ]
         }
       }
     },
@@ -1057,6 +1244,17 @@
               "result": "Searched the SCDOT utility accommodation manual for data center references; none. The only data center law found is the 12-36-2120(79) sales tax exemption (Revenue Ruling 13-5), which grants no ROW or easement."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.scstatehouse.gov/code/t58c011.php",
+              "source_title": "S.C. Code Title 58, Chapter 11 (Small Wireless Facilities Deployment Act, Act 179 of 2020)",
+              "date": "2026-12-07",
+              "result": "scstatehouse.gov robots.txt disallows retrieval of the code and bill pages; no other official host for the Act was found. Search leads indicate the Act is codified at 58-11-800 et seq."
+            }
+          ]
         }
       }
     },
@@ -1082,6 +1280,17 @@
               "source_title": "SDCL chapter 49-32, Telecommunications facilities rights-of-way (full chapter)",
               "date": "2026-12-04",
               "result": "Read SDCL 49-32 and 31-26-22; they grant telecom ROW rights and utility permits generally and none names data centers."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://sdlegislature.gov/api/Statutes/49-32.html?all=true",
+              "source_title": "S.D. Codified Laws Title 49 (chapters 49-31 and 49-32, telecommunications facilities and rights-of-way)",
+              "date": "2026-12-07",
+              "result": "Read SDCL chapter 49-32 (telecommunications facility right-of-way, with municipal location regulation) and searched the text of all of Title 49 for the word wireless; it does not appear, and no small wireless facilities deployment act was found."
             }
           ]
         }
@@ -1120,6 +1329,17 @@
               "source_title": "TN Revenue RV-F1325001 and TDOT utility permit pages",
               "date": "2026-12-04",
               "result": "Reviewed the data center exemption form and TDOT utilities permit documents; the only data center rule found is the sales and use tax exemption, and no TDOT or statute text on ROW written for data centers was found."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.capitol.tn.gov/Bills/110/Bill/SB2504.pdf",
+              "source_title": "Tenn. Code 13-24-401 et seq. (Public Chapter 819 of 2018, as amended by Public Chapter 799 of 2022)",
+              "date": "2026-12-07",
+              "result": "capitol.tn.gov robots.txt disallows retrieval of bill texts; the Tennessee Code on LexisNexis and the Secretary of State acts host also refuse automated retrieval. Search leads indicate Tenn. Code 13-24-401 et seq. contains the small wireless facilities act."
             }
           ]
         }
@@ -1203,6 +1423,17 @@
               "result": "Read chapter 71 and 19 V.S.A. 1111; they apply to all telecom, broadband and electric lines and do not mention data centers."
             }
           ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://legislature.vermont.gov/statutes/section/30/005/00248a",
+              "source_title": "30 V.S.A. 248a, Certificate of public good for communications facilities; 30 V.S.A. chapter 5 table of sections",
+              "date": "2026-12-07",
+              "result": "Read the chapter 5 section list and 30 V.S.A. 248a; communications facility siting runs through a certificate of public good with a de minimis modification notice path, and neither contains a small wireless facilities deployment act with collocation rights, deadlines or fee caps."
+            }
+          ]
         }
       }
     },
@@ -1244,6 +1475,50 @@
               "source_title": "RCW 47.44.010 and chapter 35.99 RCW",
               "date": "2026-12-04",
               "result": "Read the WSDOT franchise statute and the city telecom ROW chapter; both apply to all service providers and none names data centers. The only data center statute found is the RCW 82.08.986 sales tax exemption."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=35.99",
+              "source_title": "RCW chapter 35.99 (Washington Legislature)",
+              "date": "2026-12-07",
+              "result": "robots.txt on app.leg.wa.gov disallows all automated retrieval, and lawfilesext.leg.wa.gov publishes only the chapter table of contents, so the section text could not be read. Not a finding that Washington has no small wireless law."
+            }
+          ]
+        },
+        "dot_row_permit": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=47.44.010",
+              "source_title": "RCW 47.44.010 (Washington Legislature)",
+              "date": "2026-12-07",
+              "result": "robots.txt on app.leg.wa.gov disallows all automated retrieval (an earlier capture was withdrawn after a fetcher bug ignored that rule); lawfilesext.leg.wa.gov publishes only the chapter table of contents."
+            }
+          ]
+        },
+        "broadband_row_access": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=47.44.010",
+              "source_title": "RCW 47.44.010 (Washington Legislature)",
+              "date": "2026-12-07",
+              "result": "robots.txt on app.leg.wa.gov disallows all automated retrieval (an earlier capture was withdrawn after a fetcher bug ignored that rule); lawfilesext.leg.wa.gov publishes only the chapter table of contents."
+            }
+          ]
+        },
+        "local_row_authority": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=35.99",
+              "source_title": "RCW 35.99 (Washington Legislature)",
+              "date": "2026-12-07",
+              "result": "robots.txt on app.leg.wa.gov disallows all automated retrieval (an earlier capture was withdrawn after a fetcher bug ignored that rule); lawfilesext.leg.wa.gov publishes only the chapter table of contents."
             }
           ]
         }
@@ -1303,6 +1578,17 @@
               "source_title": "W.S. 1-26-813, W.S. 15-1-131 and WYDOT utilities pages",
               "date": "2026-12-04",
               "result": "Read the Wyoming ROW and franchise statutes and WYDOT's utilities page; none names data centers. The only data center statute found is the 39-15-105(a)(viii)(S) sales tax exemption."
+            }
+          ]
+        },
+        "small_wireless": {
+          "status": "none_found",
+          "searched": [
+            {
+              "url": "https://wyoleg.gov/statutes/compress/title37.pdf",
+              "source_title": "Wyoming Statutes Title 37 (Public Utilities); Titles 15 and 16 searched",
+              "date": "2026-12-07",
+              "result": "Searched Wyoming Statutes Titles 15, 16 and 37 for small cell, small wireless and wireless facility provisions; none contain a small wireless facilities deployment act."
             }
           ]
         }
