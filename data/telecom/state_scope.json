@@ -294,17 +294,6 @@
               "result": "Read Conn. Gen. Stat. 32-286 and chapter 283 telecom ROW sections. 32-286 is a tax and host municipality fee provision for data centers; no data-center-specific easement, ROW or telecom permitting rule found."
             }
           ]
-        },
-        "small_wireless": {
-          "status": "none_found",
-          "searched": [
-            {
-              "url": "https://www.cga.ct.gov/current/pub/chap_277a.htm",
-              "source_title": "Conn. Gen. Stat. ch. 277a (Connecticut Siting Council) and ch. 283 (telephone companies)",
-              "date": "2026-12-07",
-              "result": "Read ch. 277a (Siting Council tower and facility siting) and the ch. 283 section list. Neither contains a small wireless or small cell deployment provision; ch. 277a covers towers and tower sharing. No state small wireless facility act found."
-            }
-          ]
         }
       }
     },
@@ -596,10 +585,11 @@
           "status": "none_found",
           "searched": [
             {
-              "url": "https://apps.legislature.ky.gov/law/acts/16RS/documents/0074.pdf",
-              "source_title": "Kentucky Acts 2016, ch. 74 (amending KRS 100.987) and KRS 100.985 to 100.987",
+              "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37543",
+              "source_title": "KRS chapter 100 (Planning and Zoning) and chapter 278 (Public Service Commission) section lists",
               "date": "2026-12-07",
-              "result": "Read the 2016 act amending KRS 100.987 ; KRS 100.987 concerns cellular antenna tower siting, not small wireless facilities. The act has no small wireless or small cell provision, and no Kentucky small wireless deployment act was found; the KRS chapter index could not be retrieved by chapter."
+              "result": "Read the section lists of KRS chapters 100 and 278. Kentucky regulates cellular antenna tower siting (KRS 100.985 to 100.987, 278.54611, 278.650, 278.665) but neither chapter has a small wireless or small cell deployment provision; no Kentucky small wireless act was found. Section lists were read, not every section body.",
+              "kind": "none_found"
             }
           ]
         }
@@ -760,13 +750,14 @@
           ]
         },
         "small_wireless": {
-          "status": "none_found",
+          "status": "blocked",
           "searched": [
             {
               "url": "https://billstatus.ls.state.ms.us/2019/pdf/history/SB/SB2003.xml",
               "source_title": "Mississippi Legislature bill status, 2019 SB 2003 (Small Wireless Facilities Deployment Act)",
               "date": "2026-12-07",
-              "result": "The only Mississippi small wireless facilities bill found, 2019 SB 2003, died in committee on 2019-02-05. No enacted state small wireless deployment act was found; the Mississippi Code itself was not retrievable from an official host, so this rests on bill history."
+              "result": "The Mississippi Code is not retrievable from an official host (the official unannotated code is published through a JavaScript-only vendor site). The one small wireless bill located, 2019 SB 2003, died in committee; later sessions were not searched.",
+              "kind": "blocked"
             }
           ]
         }
@@ -853,17 +844,6 @@
               "source_title": "NRS chapter 408, Highways, roads and transportation facilities",
               "date": "2026-12-04",
               "result": "Read NRS chapter 408 including 408.423, 408.200 and 408.5501 to 408.55029 (telecommunications access to highway right-of-way) and NRS 268.088; none mentions data centers. The Nevada data center law found (NRS 360.754 abatements) is a tax abatement, not a ROW or fiber rule."
-            }
-          ]
-        },
-        "small_wireless": {
-          "status": "none_found",
-          "searched": [
-            {
-              "url": "https://www.leg.state.nv.us/nrs/nrs-707.html",
-              "source_title": "Nevada Revised Statutes chapter 707 (Telecommunications), NRS 707.550-707.585 and chapter 278",
-              "date": "2026-12-07",
-              "result": "Read NRS chapter 707 and chapter 278. Nevada has no small wireless facilities deployment act: no fee caps, shot clock for small cells, or pole height limits. NRS 707.550-707.585 (2003) is only a general personal wireless facility siting law, requiring local administrative review procedures and barring denial of an application solely for using public right-of-way when state and local ROW requirements are met (707.575). NRS 278 has no wireless provisions beyond amateur radio antennas."
             }
           ]
         }
@@ -1078,17 +1058,6 @@
     "OH": {
       "name": "Ohio",
       "cells": {
-        "broadband_row_access": {
-          "status": "none_found",
-          "searched": [
-            {
-              "url": "https://codes.ohio.gov/ohio-revised-code/chapter-5501",
-              "source_title": "Ohio Rev. Code Chapter 5501 (Department of Transportation)",
-              "date": "2026-12-04",
-              "result": "Read R.C. Chapter 5501 and sections 5515.10 and 5547.04; none gives broadband or fiber providers special access to ODOT right-of-way or requires dig-once or conduit installation. The only utility lease and easement authority found concerns alternative energy generating facilities. A 2024 bill (HB 979) proposed broadband right-of-way changes; its enactment was not confirmed."
-            }
-          ]
-        },
         "dc_network_tax": {
           "status": "none_found",
           "searched": [
@@ -1484,21 +1453,23 @@
           "status": "none_found",
           "searched": [
             {
-              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=82.08.986&full=true",
-              "source_title": "RCW 82.08.986, Sales tax exemption for server equipment in eligible computer data centers",
-              "date": "2026-12-04",
-              "result": "The rural-county exemption covers eligible server equipment (computer hardware that stores and manages data, plus related software) and eligible power infrastructure (generators, wiring, switches, batteries) in eligible computer data centers, but names no network equipment, cabling, conduit or fiber."
+              "url": "https://dor.wa.gov/taxes-rates/tax-incentives/incentive-programs",
+              "source_title": "Washington Department of Revenue, Incentive programs (data center exemptions)",
+              "date": "2026-12-07",
+              "result": "The Department of Revenue describes both data center sales and use tax exemptions, rural (RCW 82.08.986 and 82.12.986) and King, Pierce and Snohomish counties (RCW 82.08.9861 and 82.12.9861), as covering eligible server equipment and eligible power infrastructure; neither names network equipment, cabling, conduit or fiber. The RCW text was not read because app.leg.wa.gov disallows automated retrieval.",
+              "kind": "none_found"
             }
           ]
         },
         "dc_specific_row": {
-          "status": "none_found",
+          "status": "blocked",
           "searched": [
             {
               "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=47.44.010&full=true",
               "source_title": "RCW 47.44.010 and chapter 35.99 RCW",
-              "date": "2026-12-04",
-              "result": "Read the WSDOT franchise statute and the city telecom ROW chapter; both apply to all service providers and none names data centers. The only data center statute found is the RCW 82.08.986 sales tax exemption."
+              "date": "2026-12-07",
+              "result": "robots.txt disallows retrieval",
+              "kind": "blocked"
             }
           ]
         },

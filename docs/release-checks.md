@@ -10,7 +10,7 @@
 | Distinct permit keys | 5,654 (245 active, 1,895 historical, 3,514 current status unconfirmed) |
 | Federal records already included in history | 2,034 |
 | Distinct federal permit keys already included above | 45 |
-| Published fiber/telecom requirements (separate collection) | 499 |
+| Published fiber/telecom requirements (separate collection) | 503 |
 | Held fiber/telecom research | 14 |
 | Telecom instruments / applications | 35 |
 | Telecom dated actions | 60 |
@@ -26,10 +26,10 @@ The [COMPASS cross-check](../output/compass_crosscheck.json) reconciles 34,466 f
 
 | Viewport | Cold open | Filter change | Local history |
 |---|---:|---:|---:|
-| desktop | 272 ms | 15 ms | 483 ms |
-| tablet | 191 ms | 7 ms | 442 ms |
-| phone | 240 ms | 6 ms | 442 ms |
-| small-phone | 224 ms | 6 ms | 443 ms |
+| desktop | 256 ms | 16 ms | 484 ms |
+| tablet | 198 ms | 5 ms | 449 ms |
+| phone | 311 ms | 6 ms | 499 ms |
+| small-phone | 225 ms | 5 ms | 499 ms |
 
 | Task | Maximum actions / swipes / navigations across measured viewports |
 |---|---:|

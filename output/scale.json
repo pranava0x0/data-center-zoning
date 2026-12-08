@@ -8,15 +8,15 @@
     "va_directory_entries": 324,
     "va_successes": 249,
     "bytes_per_rule_export": 2430.3253012048194,
-    "standalone_viewer_bytes": 2969845,
-    "viewer_asset_bytes": 28499705,
+    "standalone_viewer_bytes": 2972445,
+    "viewer_asset_bytes": 28511788,
     "national_geographies": 72418,
     "government_entries": 91811,
     "history_events": 14479,
     "history_csv_bytes": 21825375,
     "directory_bytes": 3067202,
-    "cache_logical_bytes": 12291590681,
-    "cache_file_count": 74306,
+    "cache_logical_bytes": 12291796789,
+    "cache_file_count": 74309,
     "cache_bytes_by_collection": {
       "codebooks": 4114431915,
       "history": 3092172798,
@@ -24,7 +24,7 @@
       "local-screen": 1219310384,
       "sources": 573339330,
       "chrome-test-tWUUSz": 236224875,
-      "telecom": 211129244,
+      "telecom": 211335352,
       "chrome-test-oLqkna": 163396644,
       "chrome-test-7JiGd4": 161043919,
       "chrome-test-O5Fd6q": 160267810,
@@ -71,7 +71,7 @@
       "va-corps-10795.txt": 0,
       "va-corps-10724.txt": 0
     },
-    "cache_measurement_utc": "2026-12-07T17:36:40+00:00"
+    "cache_measurement_utc": "2026-12-07T23:59:22+00:00"
   },
   "scenarios": [
     {

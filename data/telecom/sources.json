@@ -3012,7 +3012,7 @@
   },
   "mn-minn-stat-237-163-subd-2-local-author": {
     "url": "https://www.revisor.mn.gov/statutes/cite/237.163",
-    "title": "Minn. Stat. 237.163 subd. 2, Local authority",
+    "title": "Minn. Stat. 237.163, subds. 2 to 3c (local authority; small wireless facility permits)",
     "capture_method": "HTTP response",
     "text_path": "data/telecom/text/mn-minn-stat-237-163-subd-2-local-author.json",
     "text_sha256": "199e07e4a30ee70001f1700d7b31c4c8d232a444bd977e553d354a90eef663ae",
@@ -4689,7 +4689,7 @@
   },
   "nj-n-j-a-c-19-31cc-1-2-next-new-jersey-a": {
     "url": "https://www.njeda.gov/wp-content/uploads/2025/07/NEXT-NJ-PROGRAM-AI-Rules.pdf",
-    "title": "N.J.A.C. 19:31CC-1.2, Next New Jersey (AI) Program definitions (57 N.J.R. 930 special adoption, Mar. 27, 2025)",
+    "title": "N.J.A.C. 19:31CC-1.2, Next New Jersey (AI) Program definitions (57 N.J.R. 930(a) special adoption; adopted without change at 57 N.J.R. 1884(b), eff. July 23, 2025)",
     "capture_method": "HTTP response",
     "text_path": "data/telecom/text/nj-n-j-a-c-19-31cc-1-2-next-new-jersey-a.json",
     "text_sha256": "715d9b32398db22057a64964346751ec404ab4ffcdb4eb9cefc7a35468438e54",
@@ -5062,6 +5062,45 @@
     "format": "pdf",
     "content_type": "application/pdf",
     "retrieved_at": "2026-12-07T09:59:28+00:00",
+    "status": "retrieved"
+  },
+  "ct-conn-gen-stat-ch-277b-wireless-facili": {
+    "url": "https://www.cga.ct.gov/current/pub/chap_277b.htm",
+    "title": "Conn. Gen. Stat. ch. 277b, Wireless Facilities (16-50aaa, 16-50bbb)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/ct-conn-gen-stat-ch-277b-wireless-facili.json",
+    "text_sha256": "880e2273ee93c31d4994a7b1ccd246610c375ad02b89030098ef427f5a363f98",
+    "sha256": "b74552403dfb736a61bd4d81ae1559688f6b47d53fef0a6cd9b43ccc4b177f89",
+    "bytes": 22900,
+    "format": "html",
+    "content_type": "text/html",
+    "retrieved_at": "2026-12-07T23:56:41+00:00",
+    "status": "retrieved"
+  },
+  "nv-nrs-chapter-711-video-service-micro-w": {
+    "url": "https://www.leg.state.nv.us/nrs/nrs-711.html",
+    "title": "NRS chapter 711, Video service (micro wireless facilities, NRS 711.094, 711.645, 711.670)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/nv-nrs-chapter-711-video-service-micro-w.json",
+    "text_sha256": "a4c6668784933426ebf0d61d8253dfc06eaddcfa6b1f9431f852d20e0d3841c5",
+    "sha256": "d3065eab78a5923bd3f6b27353f70412ebc4a3e455b00bfc0b2e70aae37136ce",
+    "bytes": 159473,
+    "format": "html",
+    "content_type": "text/html",
+    "retrieved_at": "2026-12-07T23:56:41+00:00",
+    "status": "retrieved"
+  },
+  "oh-ohio-rev-code-5501-311-leases-and-gra": {
+    "url": "https://codes.ohio.gov/ohio-revised-code/section-5501.311",
+    "title": "Ohio Rev. Code 5501.311, Leases and grants for transportation facilities",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/oh-ohio-rev-code-5501-311-leases-and-gra.json",
+    "text_sha256": "cd09de21c632876bde00c4d34c454b65b3d4b20e78c3272fd36278b423b15cdb",
+    "sha256": "31f076d385832b9410024cfc947dc076f7c16266ae6ac13fbf00501af77ad784",
+    "bytes": 23735,
+    "format": "html",
+    "content_type": "text/html",
+    "retrieved_at": "2026-12-07T23:56:41+00:00",
     "status": "retrieved"
   }
 }
