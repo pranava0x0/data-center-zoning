@@ -39,6 +39,8 @@ Use this brief for every batch of the per-state matrix (`data/telecom/state_scop
 {"kind": "blocked", "state": "SC", "dimension": "dc_network_tax", "url": "https://...", "source_title": "...", "result": "robots.txt disallows retrieval"}
 ```
 
+A reviewer correcting an earlier answer adds `"replaces": true` to a `none_found` or `blocked` item; it withdraws the cell's earlier answers. Without it a `blocked` result never overrides a `none_found`.
+
 `record_type`: statute, regulation, agency_guidance, executive_directive, ordinance. `document_status`: adopted, agency_guidance, official_announcement, filed_proposal (held; add `hold_reason`). Categories in use: ROW occupancy, Excavation, Fees and compensation, Restoration, Franchise, Small cell and wireless, Pole and conduit access, Traffic control, Bonds and insurance, Utility capacity, Easements and agreements, Data center network equipment, Data center fiber infrastructure.
 
 ## Running a research round

@@ -15,6 +15,8 @@ findings.json is a JSON array. Every item has `kind`, `state`, `url` and `source
   kind "none_found" an official source was checked and has nothing applicable to `dimension`. Also: result (what was
                     checked and what it says instead), date (ISO; default today).
   kind "blocked"    an official source could not be retrieved. Also: result (why), date.
+  none_found and blocked items may set `replaces: true` to withdraw the cell's earlier answers when a reviewer found them
+  unsupported; without it a blocked result never overrides a none_found.
 
 A provision is accepted only when its source is retrieved through lib/net.py (robots.txt and crawl delay honored) and the
 quote appears in the extracted text (on the cited page for a PDF). A refused or failed fetch becomes a `blocked` cell for a
@@ -140,7 +142,7 @@ def run(items, apply=False, today=None):
             results.append(dict(item=label, outcome='rejected', reasons=errs))
             continue
         if item['kind'] != 'provision':
-            results.append(dict(item=label, outcome=item['kind'], cell=(item['state'], item['dimension']),
+            results.append(dict(item=label, outcome=item['kind'], cell=(item['state'], item['dimension']), replaces=bool(item.get('replaces')),
                                 entry=dict(url=item['url'], source_title=item['source_title'], date=item.get('date', today), result=item['result'], kind=item['kind'])))
             continue
         if (item['url'], norm(item['quote'])) in seen:
@@ -204,6 +206,23 @@ def run(items, apply=False, today=None):
     return results
 
 
+def merge_cells(results, registry):
+    """Record none_found and blocked results in the registry. A none_found settles a blocked cell; a blocked result never
+    overrides a none_found unless the item says `replaces`, which withdraws the cell's earlier answers (a reviewer found
+    them unsupported) and sets the new status."""
+    for r in results:
+        if r['outcome'] in ('none_found', 'blocked') and 'cell' in r:
+            st, dim = r['cell']
+            cells = registry['states'][st].setdefault('cells', {})
+            cell = cells.setdefault(dim, dict(status=r['outcome'], searched=[]))
+            if r.get('replaces'):
+                cell.update(status=r['outcome'], searched=[])
+            elif cell['status'] == 'blocked' and r['outcome'] == 'none_found':
+                cell['status'] = 'none_found'
+            if r['entry'] not in cell['searched']:
+                cell['searched'].append(r['entry'])
+
+
 def write(results, registry, provisions):
     sources = json.loads((D / 'sources.json').read_text())
     for r in results:
@@ -215,15 +234,7 @@ def write(results, registry, provisions):
             sources[key] = dict(url=item['url'], title=item['source_title'], capture_method='HTTP response', **receipt, content_type=CONTENT[item['format']],
                                 retrieved_at=datetime.now(timezone.utc).replace(microsecond=0).isoformat(), status='retrieved')
         provisions.append(r['row'])
-    for r in results:
-        if r['outcome'] in ('none_found', 'blocked') and 'cell' in r:
-            st, dim = r['cell']
-            cells = registry['states'][st].setdefault('cells', {})
-            cell = cells.setdefault(dim, dict(status=r['outcome'], searched=[]))
-            if cell['status'] == 'blocked' and r['outcome'] == 'none_found':
-                cell['status'] = 'none_found'
-            if r['entry'] not in cell['searched']:
-                cell['searched'].append(r['entry'])
+    merge_cells(results, registry)
     # A cell that now has reviewed provisions needs no none_found or blocked entry; keep blocked notes as history.
     found = {(p['state'], p.get('state_dimension')) for p in provisions if p['jurisdiction_type'] == 'state'}
     for st, entry in registry['states'].items():

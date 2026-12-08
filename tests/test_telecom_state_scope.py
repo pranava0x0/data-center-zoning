@@ -217,6 +217,14 @@ class Intake(unittest.TestCase):
         [r] = self.run_with([dict(self.item, summary='UNVERIFIED CLAIM')], error=intake.net.Refused('HTTP 403'))
         self.assertNotIn('UNVERIFIED CLAIM', r['entry']['result'])
 
+    def test_replaces_withdraws_earlier_answers(self):
+        registry = {'states': {'XX': {'cells': {'d': {'status': 'none_found', 'searched': [{'result': 'old', 'kind': 'none_found'}]}}}}}
+        entry = {'result': 'new', 'kind': 'blocked'}
+        intake.merge_cells([dict(outcome='blocked', cell=('XX', 'd'), entry=entry)], registry)
+        self.assertEqual(registry['states']['XX']['cells']['d']['status'], 'none_found')
+        intake.merge_cells([dict(outcome='blocked', cell=('XX', 'd'), entry=entry, replaces=True)], registry)
+        self.assertEqual(registry['states']['XX']['cells']['d'], {'status': 'blocked', 'searched': [entry]})
+
     def test_filed_proposal_is_held(self):
         [r] = self.run_with([dict(self.item, document_status='filed_proposal', hold_reason='Draft')])
         self.assertEqual(r['row']['publication_status'], 'held')
