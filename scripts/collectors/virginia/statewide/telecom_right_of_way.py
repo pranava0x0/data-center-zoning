@@ -29,9 +29,9 @@ def iso(value):
     return datetime.strptime(value, '%m/%d/%Y').date().isoformat() if value else None
 
 
-DC_WORDS = re.compile(r'data[\s_-]*cent(?:er|re)|datacent|hyperscale|colocation', re.I)
+DC_WORDS = re.compile(r'data[\s_-]*(?:storage[\s_-]*)?cent(?:er|re)|datacent|hyperscale|colocation', re.I)
 LOCALITIES = {'Loudoun County': ('VA', '51107'), 'Fairfax County': ('VA', '51059'), 'Prince William County': ('VA', '51153')}
-STATES = {'VA': 'Virginia', 'OH': 'Ohio', 'TX': 'Texas', 'OR': 'Oregon'}
+STATES = {'VA': 'Virginia', 'OH': 'Ohio', 'TX': 'Texas', 'OR': 'Oregon', 'AL': 'Alabama', 'AZ': 'Arizona', 'GA': 'Georgia', 'IA': 'Iowa', 'ID': 'Idaho', 'IL': 'Illinois', 'IN': 'Indiana', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana', 'MI': 'Michigan', 'MN': 'Minnesota', 'MO': 'Missouri', 'NC': 'North Carolina', 'NV': 'Nevada', 'PA': 'Pennsylvania', 'UT': 'Utah'}
 NO_DC_LINK = 'The archived sources do not establish that this work serves a data center.'
 SCOPES = ('data_center_specific', 'large_load_specific', 'general')
 LARGE_LOAD = re.compile(r'large[\s-]*loads?|high[\s-]*(?:energy|load)|megawatt|\bMW\b', re.I)

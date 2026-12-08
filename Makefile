@@ -4,6 +4,7 @@ PYTHON ?= python3
 # Every published site build goes through data checks and browser journeys.
 build:
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
+	$(PYTHON) scripts/pipeline/telecom_state_scope.py
 	$(PYTHON) scripts/ordinances/discovery/screen_local_sites.py
 	$(PYTHON) scripts/pipeline/validate_screen.py
 	$(PYTHON) scripts/ordinances/codebooks/current_editions.py
@@ -163,11 +164,31 @@ cache-pack:
 cache-restore:
 	$(PYTHON) scripts/pipeline/cache_bundle.py restore $(BUNDLE)
 
-.PHONY: telecom site
+.PHONY: telecom site telecom-scope telecom-intake telecom-plan telecom-review telecom-sample
+# Per-state fiber/telecom matrix: validate and regenerate output/telecom/state_scope.* and docs/telecom-state-scope.md.
+telecom-scope:
+	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
+	$(PYTHON) scripts/pipeline/telecom_state_scope.py
+	$(PYTHON) -m unittest tests.test_telecom_state_scope
+# Merge researched findings (see docs/telecom-state-research-brief.md):  make telecom-intake FINDINGS=path.json [APPLY=1]
+telecom-intake:
+	$(PYTHON) scripts/collectors/telecom_intake.py "$(FINDINGS)" $(if $(APPLY),--apply,)
+	$(if $(APPLY),$(MAKE) telecom-scope,)
+# Split open matrix cells into research work orders:  make telecom-plan OUT=dir [DIM=small_wireless] [STATUS=blocked] [BATCHES=4]
+telecom-plan:
+	$(PYTHON) scripts/pipeline/telecom_research_plan.py --out "$(OUT)" $(if $(DIM),--dimension $(DIM),) $(if $(STATUS),--status $(STATUS),) --batches $(or $(BATCHES),4)
+# Review sheet for one batch before applying it:  make telecom-review FINDINGS=dir/batch-1.json [PLAN=dir/plan.json BATCH=1]
+telecom-review:
+	$(PYTHON) scripts/pipeline/telecom_batch_review.py "$(FINDINGS)" --report "$(patsubst %.json,%,$(FINDINGS))-report.json" $(if $(PLAN),--plan "$(PLAN)",) $(if $(BATCH),--batch $(BATCH),)
+# Reproducible sample for an independent validation pass:
+#   make telecom-sample OUT=sample.md [SINCE=ref] [ROWS=20] [ANSWERS=10] [SEED=1] [FLAGS="KY:small_wireless GA:local_row_authority"]
+telecom-sample:
+	$(PYTHON) scripts/pipeline/telecom_validation_sample.py --out "$(OUT)" $(if $(SINCE),--since $(SINCE),) --rows $(or $(ROWS),20) --answers $(or $(ANSWERS),10) --seed $(or $(SEED),1) $(foreach f,$(FLAGS),--flag $(f))
 telecom:
 	$(PYTHON) scripts/pipeline/jurisdiction.py telecom
 site:
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
+	$(PYTHON) scripts/pipeline/telecom_state_scope.py --check
 	$(PYTHON) scripts/pipeline/build_viewer.py --snapshot-geography
 	$(PYTHON) scripts/pipeline/publish_site.py
 	$(PYTHON) -m unittest discover -s tests -p test_publication.py
