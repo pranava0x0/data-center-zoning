@@ -512,7 +512,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "A telecom or broadband provider digging in a Connecticut state highway right-of-way must go through the DOT encroachment permit process and pay its fees. A telephone company that wants to excavate a public highway applies to the authority that maintains the road and works under the permit terms.",
+  "summary": "A telecom or broadband provider digging in a Connecticut state highway right-of-way must go through the DOT encroachment permit process and pay its fees. A telephone company that wants to excavate a public highway must apply to the authority that maintains the road if that authority requires it; the authority may grant a permit on reasonable terms.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -750,7 +750,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "DelDOT must decide a small wireless permit application within 60 days or it is deemed approved. DelDOT may charge only its actual processing costs, capped at $100 per small cell facility on a permit application.",
+  "summary": "DelDOT must decide a small wireless permit application within 60 days or it is deemed approved. DelDOT may charge wireless providers its actual processing costs, with permit fees capped at $100 per small cell facility on an application; extra inspection costs can be added.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -1352,7 +1352,7 @@
   "status": "found",
   "published": 1,
   "held": 0,
-  "summary": "Anyone installing equipment in, or using, KDOT's statewide fiber conduit system must hold a highway right-of-way use permit.",
+  "summary": "KDOT may require anyone installing equipment in, or using, its statewide fiber conduit system to hold a highway right-of-way use permit.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -1380,7 +1380,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "KDOT announced fiber providers may install along state highway corridors, not interstates, under a permitting relationship. Providers installing in or using the KDOT conduit system pay fees set to recover KDOT's incremental costs.",
+  "summary": "A 2022 Commerce and KDOT request for information said the state intends to allow non-exclusive fiber installation along state highway corridors, not interstates, under a KDOT permitting relationship. Providers installing in or using the KDOT conduit system pay fees set to recover KDOT's incremental costs.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -2948,7 +2948,7 @@
   "status": "found",
   "published": 4,
   "held": 0,
-  "summary": "State highway occupancy needs an ODOT permit on formal application. ODOT cannot charge money for the permit privilege itself. State highway telecom permits require a lease, easement or license first. State highway permittees pay to restore the road.",
+  "summary": "The ODOT director may grant a permit, on formal application, to use or occupy state highway right-of-way; telephone lines need a permit only for the location of poles, wires and conduits. ODOT cannot charge money for the permit privilege itself. State highway telecom permits require a lease, easement or license first. State highway permittees pay to restore the road.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 18
@@ -2962,7 +2962,7 @@
   "status": "found",
   "published": 9,
   "held": 0,
-  "summary": "No one may occupy a municipal public way without the city’s consent, which must be granted or denied within 60 days. A municipality must grant or deny consent within 60 days of a completed request and give written reasons for any denial. Ohio cities cannot charge free service or taxes for public way use; fees only under R.C. 4939.05. Ohio public way fees must track actual, demonstrable municipal cost. Ohio policy keeps local management of public ways, bounded by chapter 4939. County roads: get county commissioner approval before placing obstructions. County consent to relocate utility lines is not a franchise. Townships can require excavation permits on township roads. Township permits cannot be required to replace existing telecom or electric poles.",
+  "summary": "No one may occupy a municipal public way without first obtaining any consent the city requires, which must be granted or denied within 60 days of a completed request. A municipality must grant or deny consent within 60 days of a completed request and give written reasons for any denial. Ohio cities cannot charge free service or taxes for public way use; fees only under R.C. 4939.05. Ohio public way fees must track actual, demonstrable municipal cost. Ohio policy keeps local management of public ways, bounded by chapter 4939. County roads: get county commissioner approval before placing obstructions. County consent to relocate utility lines is not a franchise. Townships can require excavation permits on township roads. Township permits cannot be required to replace existing telecom or electric poles.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 18
@@ -3032,7 +3032,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "Oklahoma DOT issues a utility permit (Form M4) and no utility work, including fiber or telecom lines, may start in highway right-of-way until the Division Engineer approves. Public utilities and cable systems in Oklahoma may place conduits and wires in highway right-of-way, but only after obtaining consent under ODOT rules on the state highway system.",
+  "summary": "Oklahoma DOT issues a utility permit (Form M4) for federal or state highways, and no utility work may start in highway right-of-way until the Division Engineer approves. Public utilities and cable systems in Oklahoma may place conduits and wires in highway right-of-way, but only after obtaining consent under ODOT rules on the state highway system.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -3214,7 +3214,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "A municipality may charge an annual right-of-way fee for small wireless facilities of no more than $270 per facility or new pole unless it shows the fee reasonably approximates its right-of-way management costs. A municipality must act on a complete small wireless collocation application within 60 days, or 90 days for a new or replacement pole, or it is deemed approved.",
+  "summary": "A municipality may charge an annual right-of-way fee for small wireless facilities of no more than $270 per facility or new pole unless it demonstrates that the fee reasonably approximates its right-of-way management costs, those costs are reasonable and the fee is nondiscriminatory. A municipality must act on a complete small wireless collocation application within 60 days, or 90 days for a new or replacement pole, or it is deemed approved.",
   "source_url": "",
   "local_dc_specific": 2,
   "local_general": 0
@@ -3368,7 +3368,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "Get SCDOT approval, by encroachment permit or written agreement, before building or moving any utility in SCDOT right-of-way. Plan longitudinal fiber near the outside ROW line with at least 36 inches of cover; shoulder installs need 42 inches.",
+  "summary": "On active SCDOT projects, get SCDOT written approval, by encroachment permit or written agreement, before building, moving or adjusting utility facilities in existing or proposed SCDOT right-of-way. Plan longitudinal fiber near the outside ROW line with at least 36 inches of cover; shoulder installs need 42 inches.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 1
@@ -3620,7 +3620,7 @@
   "status": "found",
   "published": 3,
   "held": 0,
-  "summary": "TxDOT needs a utility permit for every installation, repair or maintenance in its right-of-way. A private (non-public-utility) facility, such as a private fiber line, can only cross TxDOT right-of-way. TxDOT can require communication lines to use its duct bank.",
+  "summary": "TxDOT needs a utility permit for every installation, repair or maintenance in its right-of-way. Under TxDOT's summary of 43 TAC 21.36, private utility owners may only cross TxDOT right-of-way; public utility owners may also run longitudinally. TxDOT can require communication lines to use its duct bank.",
   "source_url": "",
   "local_dc_specific": 2,
   "local_general": 21
@@ -3690,7 +3690,7 @@
   "status": "found",
   "published": 8,
   "held": 0,
-  "summary": "2017 enacted text; current law unverified. Network providers may build network nodes in a city right-of-way as a permitted use, without special use permit or zoning review. 2017 enacted text; current law unverified. A city may require a right-of-way permit for network nodes and transport facilities if it applies to all right-of-way users. 2017 enacted text; current law unverified. A city must tell the applicant within 30 days whether a node permit application is complete (10 days for transport facilities). 2017 enacted text; current law unverified. A city may charge no more than $250 per network node per year for right-of-way use. Texas cities cannot add charges beyond chapter 284 for network nodes. Network nodes must obey cities' nondiscriminatory undergrounding rules. Cities cannot require permits for routine network node maintenance. Network node relocation is at the provider's cost.",
+  "summary": "Network providers may build network nodes in a city right-of-way as a permitted use, without special use permit or zoning review. A city may require a right-of-way permit for network nodes and transport facilities if it applies to all right-of-way users. A city must tell the applicant within 30 days whether a node permit application is complete (10 days for transport facilities). A city may charge no more than $250 per network node per year for right-of-way use. Texas cities cannot add charges beyond chapter 284 for network nodes. Network nodes must obey cities' nondiscriminatory undergrounding rules. Cities cannot require permits for routine network node maintenance. Network node relocation is at the provider's cost.",
   "source_url": "",
   "local_dc_specific": 2,
   "local_general": 21
@@ -3704,7 +3704,7 @@
   "status": "found",
   "published": 1,
   "held": 0,
-  "summary": "Excavating or installing utilities in any state highway, even inside a city, needs prior written approval of UDOT plus the highway authority's permit.",
+  "summary": "Excavating or installing utilities in any state highway, even inside a city, needs prior written approval of UDOT (unless waived by written agreement with a municipality); the highway authority's rules may also require a permit.",
   "source_url": "",
   "local_dc_specific": 1,
   "local_general": 2
@@ -3791,7 +3791,7 @@
   "summary": "Get written VDOT permission before working on or using state highways or other VDOT-controlled property. A VDOT permit does not clear other owners; the permittee must also secure other permissions and meet other laws. VDOT district staff issue single-use permits for specific work at a specific location. Stopping or impeding highway traffic for more than 15 minutes needs a single-use permit, even with districtwide authority. Cutting or disturbing pavement, shoulders or ditches needs a single-use permit rather than districtwide authority. Telecom installations above the 100-pair copper cable capacity need a single-use permit. VDOT central office issues districtwide permits that cover repeated eligible activities without a permit for each job. Longitudinal service connections under a districtwide permit are limited to 500 feet. Telecom service connections under a districtwide permit need at least 18 inches of cover, with conditions. A districtwide permit allows overlashing of existing telecommunication lines. A new longitudinal occupancy of limited-access right-of-way requires a separate agreement with VDOT. Bored, pushed or jacked installations under pavement must keep at least 36 inches of cover.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3805,7 +3805,7 @@
   "summary": "Localities and VDOT may not impose unfair or unreasonable ROW requirements on certificated telecom providers, or heavier ones than other utilities face.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3819,7 +3819,7 @@
   "summary": "Virginia law confirms VDOT may permit broadband providers to place underground lines, systems and facilities in public highway right-of-way.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3833,7 +3833,7 @@
   "summary": "Virginia’s data-center tax exemption names routers and connections; it does not specifically name fiber or authorize ROW work.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3847,7 +3847,7 @@
   "summary": "Read the full text of Va. Code Title 56 chapter 15 (telecom ROW and small cell) and 24VAC30-151; neither contains the words data center. The only Virginia data center statute found for this question is the sales tax exemption in 58.1-609.3(18).",
   "source_url": "https://law.lis.virginia.gov/vacodefull/title56/chapter15/",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3861,7 +3861,7 @@
   "summary": "Small cells on existing structures avoid special-exception review when the provider has the owner’s permission and notifies the locality. Covered small-cell zoning applications have a 60-day decision deadline, with a written extension up to 30 days; untimely decisions mean approval. VDOT’s existing-structure small-cell districtwide process has a 30-day deadline; deemed grant requires a complete application and does not waive separate work permits. Localities and VDOT may not adopt a moratorium on considering wireless providers’ requests for right-of-way access.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VT",

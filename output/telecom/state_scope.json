@@ -358,8 +358,8 @@
   "VA": {
    "name": "Virginia",
    "local_dc_specific": 0,
-   "local_general": 113,
-   "local_held": 7
+   "local_general": 110,
+   "local_held": 9
   },
   "VT": {
    "name": "Vermont",
@@ -1107,7 +1107,7 @@
    ],
    "briefs": [
     "A telecom or broadband provider digging in a Connecticut state highway right-of-way must go through the DOT encroachment permit process and pay its fees.",
-    "A telephone company that wants to excavate a public highway applies to the authority that maintains the road and works under the permit terms."
+    "A telephone company that wants to excavate a public highway must apply to the authority that maintains the road if that authority requires it; the authority may grant a permit on reasonable terms."
    ],
    "searched": []
   },
@@ -1430,7 +1430,7 @@
    ],
    "briefs": [
     "DelDOT must decide a small wireless permit application within 60 days or it is deemed approved.",
-    "DelDOT may charge only its actual processing costs, capped at $100 per small cell facility on a permit application."
+    "DelDOT may charge wireless providers its actual processing costs, with permit fees capped at $100 per small cell facility on an application; extra inspection costs can be added."
    ],
    "searched": []
   },
@@ -2247,7 +2247,7 @@
     "ks-dot-row-permit-kansas-requires-a-highway-row-use-permit"
    ],
    "briefs": [
-    "Anyone installing equipment in, or using, KDOT's statewide fiber conduit system must hold a highway right-of-way use permit."
+    "KDOT may require anyone installing equipment in, or using, its statewide fiber conduit system to hold a highway right-of-way use permit."
    ],
    "searched": []
   },
@@ -2284,7 +2284,7 @@
     "ks-broadband-row-access-kdot-must-set-cost-recovery-fees-for-its"
    ],
    "briefs": [
-    "KDOT announced fiber providers may install along state highway corridors, not interstates, under a permitting relationship.",
+    "A 2022 Commerce and KDOT request for information said the state intends to allow non-exclusive fiber installation along state highway corridors, not interstates, under a KDOT permitting relationship.",
     "Providers installing in or using the KDOT conduit system pay fees set to recover KDOT's incremental costs."
    ],
    "searched": []
@@ -4373,7 +4373,7 @@
     "oh-5515-01-restoration"
    ],
    "briefs": [
-    "State highway occupancy needs an ODOT permit on formal application.",
+    "The ODOT director may grant a permit, on formal application, to use or occupy state highway right-of-way; telephone lines need a permit only for the location of poles, wires and conduits.",
     "ODOT cannot charge money for the permit privilege itself.",
     "State highway telecom permits require a lease, easement or license first.",
     "State highway permittees pay to restore the road."
@@ -4401,7 +4401,7 @@
     "oh-5571-16-pole-exception"
    ],
    "briefs": [
-    "No one may occupy a municipal public way without the city’s consent, which must be granted or denied within 60 days.",
+    "No one may occupy a municipal public way without first obtaining any consent the city requires, which must be granted or denied within 60 days of a completed request.",
     "A municipality must grant or deny consent within 60 days of a completed request and give written reasons for any denial.",
     "Ohio cities cannot charge free service or taxes for public way use; fees only under R.C. 4939.05.",
     "Ohio public way fees must track actual, demonstrable municipal cost.",
@@ -4504,7 +4504,7 @@
     "ok-dot-row-permit-utility-poles-wires-and-conduits-on-stat"
    ],
    "briefs": [
-    "Oklahoma DOT issues a utility permit (Form M4) and no utility work, including fiber or telecom lines, may start in highway right-of-way until the Division Engineer approves.",
+    "Oklahoma DOT issues a utility permit (Form M4) for federal or state highways, and no utility work may start in highway right-of-way until the Division Engineer approves.",
     "Public utilities and cable systems in Oklahoma may place conduits and wires in highway right-of-way, but only after obtaining consent under ODOT rules on the state highway system."
    ],
    "searched": []
@@ -4754,7 +4754,7 @@
     "pa-local-row-authority-small-wireless-applications-are-deemed-a"
    ],
    "briefs": [
-    "A municipality may charge an annual right-of-way fee for small wireless facilities of no more than $270 per facility or new pole unless it shows the fee reasonably approximates its right-of-way management costs.",
+    "A municipality may charge an annual right-of-way fee for small wireless facilities of no more than $270 per facility or new pole unless it demonstrates that the fee reasonably approximates its right-of-way management costs, those costs are reasonable and the fee is nondiscriminatory.",
     "A municipality must act on a complete small wireless collocation application within 60 days, or 90 days for a new or replacement pole, or it is deemed approved."
    ],
    "searched": []
@@ -4960,7 +4960,7 @@
     "sc-dot-row-permit-longitudinal-utilities-go-at-the-row-lin"
    ],
    "briefs": [
-    "Get SCDOT approval, by encroachment permit or written agreement, before building or moving any utility in SCDOT right-of-way.",
+    "On active SCDOT projects, get SCDOT written approval, by encroachment permit or written agreement, before building, moving or adjusting utility facilities in existing or proposed SCDOT right-of-way.",
     "Plan longitudinal fiber near the outside ROW line with at least 36 inches of cover; shoulder installs need 42 inches."
    ],
    "searched": []
@@ -5322,7 +5322,7 @@
    ],
    "briefs": [
     "TxDOT needs a utility permit for every installation, repair or maintenance in its right-of-way.",
-    "A private (non-public-utility) facility, such as a private fiber line, can only cross TxDOT right-of-way.",
+    "Under TxDOT's summary of 43 TAC 21.36, private utility owners may only cross TxDOT right-of-way; public utility owners may also run longitudinally.",
     "TxDOT can require communication lines to use its duct bank."
    ],
    "searched": []
@@ -5433,10 +5433,10 @@
     "tx-sb1004-relocation"
    ],
    "briefs": [
-    "2017 enacted text; current law unverified. Network providers may build network nodes in a city right-of-way as a permitted use, without special use permit or zoning review.",
-    "2017 enacted text; current law unverified. A city may require a right-of-way permit for network nodes and transport facilities if it applies to all right-of-way users.",
-    "2017 enacted text; current law unverified. A city must tell the applicant within 30 days whether a node permit application is complete (10 days for transport facilities).",
-    "2017 enacted text; current law unverified. A city may charge no more than $250 per network node per year for right-of-way use.",
+    "Network providers may build network nodes in a city right-of-way as a permitted use, without special use permit or zoning review.",
+    "A city may require a right-of-way permit for network nodes and transport facilities if it applies to all right-of-way users.",
+    "A city must tell the applicant within 30 days whether a node permit application is complete (10 days for transport facilities).",
+    "A city may charge no more than $250 per network node per year for right-of-way use.",
     "Texas cities cannot add charges beyond chapter 284 for network nodes.",
     "Network nodes must obey cities' nondiscriminatory undergrounding rules.",
     "Cities cannot require permits for routine network node maintenance.",
@@ -5457,7 +5457,7 @@
     "ut-dot-row-permit-utah-state-highway-digging-needs-udot-wr"
    ],
    "briefs": [
-    "Excavating or installing utilities in any state highway, even inside a city, needs prior written approval of UDOT plus the highway authority's permit."
+    "Excavating or installing utilities in any state highway, even inside a city, needs prior written approval of UDOT (unless waived by written agreement with a municipality); the highway authority's rules may also require a permit."
    ],
    "searched": []
   },

@@ -2048,19 +2048,6 @@
     "retrieved_at": "2026-11-30T06:52:11Z",
     "status": "retrieved"
   },
-  "martinsville-general-permit": {
-    "url": "https://martinsville-va.gov/DocumentCenter/View/1928",
-    "title": "City of Martinsville Community Development, General Permit Application (rev. March 2020)",
-    "capture_method": "HTTP response",
-    "sha256": "085e6bc6c283b772406bd4678e529eb5e16a3244da7712ca0048419bcd086659",
-    "text_path": "data/telecom/text/martinsville-general-permit.json",
-    "text_sha256": "9dd53c0176c813d0f36604997076fd7f8fabb09189f3e96625271f96f9544c40",
-    "format": "pdf",
-    "bytes": 692087,
-    "content_type": "application/pdf",
-    "retrieved_at": "2026-11-30T06:53:34Z",
-    "status": "retrieved"
-  },
   "martinsville-engineering": {
     "url": "https://www.martinsville-va.gov/166/Engineering",
     "title": "City of Martinsville, Engineering",
@@ -3805,7 +3792,7 @@
   },
   "nv-nrs-408-423-permit-required-to-excava": {
     "url": "https://www.leg.state.nv.us/nrs/nrs-408.html",
-    "title": "NRS 408.423, Permit required to excavate state highway",
+    "title": "NRS chapter 408 (Highways): 408.200, 408.423 and 408.5502, telecommunications facilities in highway rights-of-way",
     "capture_method": "HTTP response",
     "text_path": "data/telecom/text/nv-nrs-408-423-permit-required-to-excava.json",
     "text_sha256": "c06cab7f8db67c028abf9174f5325a6b7e6ce9bfd03f0c99c26bc14dc4cfcd91",
