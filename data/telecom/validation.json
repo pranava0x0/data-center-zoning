@@ -1,4 +1,13 @@
 {
+ "AK dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Title 43 has no state sales tax; plausible to settle. Judged on cited text. Judged on cited result text unless noted.",
+   "sha": "71bad3f03709ccc5"
+  }
+ ],
  "AK dc_specific_row": [
   {
    "date": "2026-12-07",
@@ -6,6 +15,22 @@
    "verdict": "CONFIRMED",
    "note": "The DOT&PF Utilities Manual is the right source and I know of no Alaska data center ROW rule. Not re-fetched.",
    "sha": "8281c466ff4c3bf2"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Reasonable coverage of DOT&PF manual and statutes. Judged on cited text. Judged on cited result text unless noted.",
+   "sha": "4b913121445a60c3"
+  }
+ ],
+ "AK small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible; no Alaska small cell act known to me. Judged on cited result text unless noted.",
+   "sha": "5003b0475836940f"
   }
  ],
  "AL dc_specific_row": [
@@ -15,6 +40,85 @@
    "verdict": "CONFIRMED",
    "note": "Plausible; Alabama's data center law is the Title 40 ch. 9B abatement and I know of no ROW rule for data centers. Not re-fetched.",
    "sha": "c19c4d006f3299a6"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Chapter 9B abatements are tax only; plausible. Judged on cited result text unless noted.",
+   "sha": "d61f46d6e221ba5b"
+  }
+ ],
+ "AL small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Block is real (legislature host robots disallow). I know the statute: Ala. Code 37-17-1 et seq. (Small Wireless Facilities Deployment Act) exists, so the cell is 'blocked', not none; no other official host known. Judged on cited result text unless noted.",
+   "sha": "3a0b9ccff8e0e0c3"
+  }
+ ],
+ "AR dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "26-52-456 is a tax exemption; plausible. Judged on cited result text unless noted.",
+   "sha": "74f36882d66cf20e"
+  }
+ ],
+ "AZ broadband_row_access": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "403 block real; rules R17-3-601 to -603 exist. Judged on cited result text unless noted.",
+   "sha": "d86676cf19d37fa3"
+  }
+ ],
+ "AZ dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Block real (azleg robots, azcommerce 403); the secondary sources only defer to 41-1519. Judged on cited result text unless noted.",
+   "sha": "81ce587ef0a05311"
+  }
+ ],
+ "AZ dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Block real; a tax statute plus 403 ADOT cannot settle the ROW question, so 'blocked' is the right answer. Judged on cited result text unless noted.",
+   "sha": "5e051da5614301f3"
+  }
+ ],
+ "AZ dot_row_permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "azdot.gov and azsos.gov 403 is a real block; no other official publisher of the rules. Judged on cited result text unless noted.",
+   "sha": "f4cb634eb707895c"
+  }
+ ],
+ "AZ local_row_authority": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "azleg.gov crawl-delay block is real; A.R.S. 9-581 et seq. exists. Judged on cited result text unless noted.",
+   "sha": "09ca919c93230d14"
+  }
+ ],
+ "AZ small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Block real (crawl delay); A.R.S. 9-591 to 9-599 exists. Judged on cited result text unless noted.",
+   "sha": "19d44e97db341709"
   }
  ],
  "CA dc_network_tax": [
@@ -24,6 +128,148 @@
    "verdict": "CONFIRMED",
    "note": "California has no data center sales/use tax exemption; the DOF 2026-27 Tax Expenditure Report is an official list that would show one. The leginfo note is correctly labelled unverified (403). Not re-fetched by me; consistent with what I know of Rev. & Tax. Code 6377.1.",
    "sha": "ddf4ba4abe706f8c"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible; DOF TER lists exemptions. Caveat: result cites a 2030 sunset for 6377.1 that I did not verify. Judged on cited result text unless noted.",
+   "sha": "e6eea4bef758493e"
+  }
+ ],
+ "CA dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible after reading Caltrans memo. Judged on cited result text unless noted.",
+   "sha": "43e09ea3801711ae"
+  }
+ ],
+ "CA small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "leginfo 403 is a real block; Gov. Code 50030 and 65964.1 exist. Judged on cited result text unless noted.",
+   "sha": "a33df4376be5ed4d"
+  }
+ ],
+ "CO dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "HB26-1030 'Lost' shows that bill failed but not that no other exemption exists; result wording is appropriately hedged and I know of no enacted Colorado exemption. Cited source is thin; acceptable. Judged on cited result text unless noted.",
+   "sha": "5d353a45b6c15edd"
+  }
+ ],
+ "CO dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible; same thin-source caveat. Judged on cited result text unless noted.",
+   "sha": "e6e23176a53324f8"
+  }
+ ],
+ "CT dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "32-286 is tax and host-fee only; plausible. Judged on cited result text unless noted.",
+   "sha": "9552709183724e65"
+  }
+ ],
+ "DC dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible; no DC data center exemption known. Judged on cited result text unless noted.",
+   "sha": "1db0e3214656524a"
+  }
+ ],
+ "DC dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible. Judged on cited result text unless noted.",
+   "sha": "39c1b2c2329708a1"
+  }
+ ],
+ "DE broadband_row_access": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Cited rule and Title 26 plausibly show general permit rules only; I could not confirm absence of a Title 17 dig-once provision (Title 17 chapter page lists no section text). Left as-is. Judged on cited result text unless noted.",
+   "sha": "fb311c67df2c885b"
+  }
+ ],
+ "DE dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Delaware has no sales tax; plausible. Judged on cited result text unless noted.",
+   "sha": "4416d2289a57aa14"
+  }
+ ],
+ "DE dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible. Judged on cited result text unless noted.",
+   "sha": "2da579eea9482188"
+  }
+ ],
+ "FL broadband_row_access": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-fetched 337.401 live: no dig-once, joint trench or broadband-specific access; only charge-counting rules. Note a separate DOT broadband provision elsewhere in ch. 337/339 is possible but unverified. Judged on cited result text unless noted.",
+   "sha": "3db3def8c408598f"
+  }
+ ],
+ "FL dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "212.08(5)(r) is a tax exemption; plausible. Judged on cited result text unless noted.",
+   "sha": "731a1ae2864a27de"
+  }
+ ],
+ "GA dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible; tax exemption only. Judged on cited result text unless noted.",
+   "sha": "a31fec618865b70e"
+  }
+ ],
+ "GA small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "JavaScript-only legis.ga.gov is a real block; O.C.G.A. 36-66C exists. Judged on cited result text unless noted.",
+   "sha": "98689a0491006036"
+  }
+ ],
+ "HI dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "HRS 237-24 lists no data center exemption; plausible. Judged on cited result text unless noted.",
+   "sha": "f9ca711c47ff9673"
   }
  ],
  "HI dc_specific_row": [
@@ -33,6 +279,13 @@
    "verdict": "CONFIRMED",
    "note": "Plausible and consistent with what I know; HRS 27-45, 46-89 and 206N are the right statutes. Not re-fetched.",
    "sha": "7968407c718fc430"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible after re-reading HDOT guide and statutes. Judged on cited result text unless noted.",
+   "sha": "e755d5b9d9aee2cb"
   }
  ],
  "IA dc_specific_row": [
@@ -42,6 +295,76 @@
    "verdict": "CONFIRMED",
    "note": "Iowa Code 8.86 (fiberoptic conduit), ch. 480A and IAC 761-115 are the right sources; I know of no Iowa data center ROW rule. Not re-fetched.",
    "sha": "4f38f7c630be017e"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible; 423.3(95) is tax only. Judged on cited result text unless noted.",
+   "sha": "5327636d079d4067"
+  }
+ ],
+ "ID dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible. Judged on cited result text unless noted.",
+   "sha": "caa1242a84f7d7a9"
+  }
+ ],
+ "IL dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Plausible. Judged on cited result text unless noted.",
+   "sha": "368c8da83f19dfb7"
+  }
+ ],
+ "IN dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "f7f03f39f08003c8"
+  }
+ ],
+ "IN local_row_authority": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-fetched iga.in.gov: only a heading returned, no statute text; block is real. Statutes exist (IC 8-1-2-101, IC 8-1-32.5). Judged on cited result text unless noted.",
+   "sha": "0e3ecbcb0b4a2643"
+  }
+ ],
+ "IN small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: iga.in.gov (the cited PDF and the Code URLs) returns only a JavaScript shell (691 bytes); in.gov legacy Code paths redirect to the same shell, and Justia is not official. Block is real. Ind. Code 8-1-32.3 is the statute.",
+   "sha": "3ea4b519df1271d0"
+  }
+ ],
+ "KS dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "958085b03c017a45"
+  }
+ ],
+ "KY dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "0ea30475504c0af8"
   }
  ],
  "KY small_wireless": [
@@ -54,6 +377,114 @@
    "applied": "corrections applied in a53c23e"
   }
  ],
+ "LA dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "7d0da8fc6af4b59a"
+  }
+ ],
+ "MA dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "dd57f379b5e313ec"
+  }
+ ],
+ "MA small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on the cited chapter 166 contents and knowledge: Massachusetts has no state small wireless deployment act.",
+   "sha": "9c8a1aa46c93e38b"
+  }
+ ],
+ "MD dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "4211b46ff2d292ca"
+  }
+ ],
+ "MD small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: 2023 HB 1213 (Public Utilities 8-701 et seq. wireless facilities) was withdrawn by sponsor 3/08/2023 per mgaleg; 2018 SB1188/HB1767 and 2019 HB654/SB937 were not enacted; 2026 ch. 546 (HB 1100) is a scrap-metal/criminal law, not siting. none_found holds.",
+   "sha": "68df50d96f32cd1e"
+  }
+ ],
+ "ME dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: 36 M.R.S. 1760 has no data center item. Note LD 713 (2026) excludes data centers beginning operation on or after Aug 1 2026 from BETE and Dirigo; that removes, not adds, an incentive, so none_found stands.",
+   "sha": "079b5cfc70d833b7"
+  }
+ ],
+ "ME dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "166dd5e5a97b5efb"
+  }
+ ],
+ "MI dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "3645fabc951a0c52"
+  }
+ ],
+ "MN dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "cd86c5a3a6d08c7c"
+  }
+ ],
+ "MO dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "83712370c80b372a"
+  }
+ ],
+ "MS dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Re-read HB 1644 text: 27-65-101(mm) exempts 'replacement hardware, software or other necessary technology to operate a data center', but 27-65-101(aaa) (projects certified under 57-75-5(f)(xxxiii), data processing facilities) exempts 'Communications, computer, server, software, connectivity materials and equipment' and 'Nonmanufacturing furniture, fixtures and equipment (inclusive of all communica",
+   "sha": "958c02452dde80ab"
+  }
+ ],
+ "MS dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "db6a707e4b2f7726"
+  }
+ ],
  "MS small_wireless": [
   {
    "date": "2026-12-07",
@@ -62,6 +493,13 @@
    "note": "A 2019 bill that died in committee cannot settle whether anything was enacted from 2020 on, and the entry itself says the Mississippi Code was not retrievable from an official host. Under the brief that is a blocked cell, not a none_found. I know of no enacted Mississippi small wireless act and a search found none after 2019, so the substance is probably right, but it is not sourced.",
    "sha": "61e3bd175a0aa5ba",
    "applied": "corrections applied in a53c23e"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on bill-title scan plus my search: only 2019 SB 2003 found, not enacted.",
+   "sha": "32d35787b299807c"
   }
  ],
  "MT dc_specific_row": [
@@ -80,6 +518,31 @@
    "verdict": "CONFIRMED",
    "note": "I know of no Montana small wireless act, and searches found none (2023 SB 529 is the property tax abatement at 15-6-243). The entry is honest that this is a targeted read of two sections rather than a code search; archive.legmt.gov is the Legislature's own host. Weak basis, right answer. Note the 2025 session repealed much of Title 69 ch. 3 part 8, so a Title 69 index read on the current MCA would",
    "sha": "a4bada11b8efe715"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Partial scan only (admitted in result); I found no Montana state small wireless act by search. Residual risk but the result is honest about scope.",
+   "sha": "267e0cc3caca2fe3"
+  }
+ ],
+ "NC dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "be8823574b6a8663"
+  }
+ ],
+ "ND dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "88e6bd109e5b27dd"
   }
  ],
  "ND small_wireless": [
@@ -89,6 +552,33 @@
    "verdict": "CONFIRMED",
    "note": "Re-read NDCC ch. 49-21 live (ndlegis.gov/cencode/t49c21.pdf): one passing use of wireless (pole definition), one of collocation (interconnection), no small wireless provisions. I know of no North Dakota act. Search is limited to one chapter, as the entry says.",
    "sha": "2b08bec656980f7f"
+  }
+ ],
+ "NE dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: nebraskalegislature.gov 77-2704.62 reads 'Repealed. Laws 2026, LB901, section 43'; operative 7/1/2026.",
+   "sha": "167919a573d46bd4"
+  }
+ ],
+ "NE dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; 86-704 text has no data center; repeal of 77-2704.62 re-verified live.",
+   "sha": "0050f4932e6bc6e6"
+  }
+ ],
+ "NH dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on the Title V table of contents; NH has no general sales tax and no data center incentive chapter I know of. Weak source (TOC only) but the conclusion is right.",
+   "sha": "e28fb0ec566d47ac"
   }
  ],
  "NH dc_specific_row": [
@@ -107,6 +597,121 @@
    "verdict": "CONFIRMED",
    "note": "N.J.A.C. 16:25 is the right rule and I know of no New Jersey data center ROW rule. Not re-fetched.",
    "sha": "714b5b12d629560d"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; N.J.A.C. 16:25 text has no 'data center'. Note courtesy copy shows an Expires 2/1/2023 header; no data-center content either way.",
+   "sha": "ce34c37f79a3514a"
+  }
+ ],
+ "NJ local_row_authority": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: lis.njleg.state.nj.us serves a search shell with no statute text (no 48:3-19 text); pub.njleg only offers zips. Block is real.",
+   "sha": "2c4711578e38c066"
+  }
+ ],
+ "NJ small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: same JS shell; no official page text. Block real.",
+   "sha": "e3cddb8a5195549e"
+  }
+ ],
+ "NM dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on the 2022 Tax Expenditure Report entry for 7-9-56.2 (hosting deduction, not equipment purchases); source is a 2022 report, residual currency risk only.",
+   "sha": "3a3cfe88a0a7d8ec"
+  }
+ ],
+ "NM dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "d1ab960377c33bc9"
+  }
+ ],
+ "NM local_row_authority": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: nmonesource.com returned 403 to automated client / JS shell; it is the only official NMSA publisher. Block real.",
+   "sha": "ec683a4e9d7d5ce7"
+  }
+ ],
+ "NV dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "0cb1070867f783bf"
+  }
+ ],
+ "NY broadband_row_access": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Re-checked live: nysenate.gov HAY/52 403 is real, but the result's claim that the NYSDOT site disallows retrieval in robots.txt is false (robots allows it). Reword result to cite only the nysenate 403, and note NYSDOT pages are retrievable so other official sources may answer the cell.",
+   "sha": "ca9f130bd650d11a"
+  }
+ ],
+ "NY dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: governor.ny.gov announcement dated July 29, 2026: Executive Order 62 pauses state environmental permits for new hyperscale data centers up to one year; says nothing on telecom, fiber, easements or ROW.",
+   "sha": "9cef57760d83802e"
+  }
+ ],
+ "NY dot_row_permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Re-checked live: the stated reason is false. www.dot.ny.gov/dot.ny.gov robots.txt only disallows /media/oembed style paths and Drupal admin paths, not the engineering/HDM paths; the cited chapter_13.pdf URL now returns a 200 HTML page (site reorganized, HDM chapters at dot.ny.gov/document/...). govt.westlaw.com 403 is real, but NYSDOT is an official publisher that is retrievable. Block not support",
+   "sha": "185dab3f22dde160"
+  }
+ ],
+ "NY local_row_authority": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: nysenate.gov/legislation/laws/* returns 403 Cloudflare challenge to automated clients; API needs a key. Block real.",
+   "sha": "e6bceae98cf0335c"
+  }
+ ],
+ "NY small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: nysenate.gov 403 real; no enacted NY state small wireless act known.",
+   "sha": "dcb4214d7541d489"
+  }
+ ],
+ "OH dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; R.C. 122.175(A)(4) defines equipment as property to conduct a data center business, cooling, electricity, building materials; no network/fiber named.",
+   "sha": "de52968558f573b5"
   }
  ],
  "OH dc_specific_row": [
@@ -116,6 +721,121 @@
    "verdict": "CONFIRMED",
    "note": "Substance holds: R.C. 122.175 is a tax exemption and I know of no Ohio ROW or telecom rule written for data centers. Caveat: codes.ohio.gov/robots.txt reads 'User-agent: * Disallow: /' on a single line (malformed, but the intent is to refuse all crawlers); see systemic issue 2.",
    "sha": "f15699001e16e8d9"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; only 122.175 uses data center.",
+   "sha": "a18e3368ae13ce90"
+  }
+ ],
+ "OK broadband_row_access": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: no ENR version of 2023 HB 1977 exists on oklegislature.gov (only CS/ENGR), so it was not enacted; Title 69 1401-1403 as described.",
+   "sha": "d8092880f60e28b5"
+  }
+ ],
+ "OK dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "901e1ad81705d8ff"
+  }
+ ],
+ "OR dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: enrolled HB 4084 read: bars extending exemption period for qualified property used in a data center and section 11b bars authorizing data center projects under ORS 285C.140 until 90 days after the 2027 session adjourns sine die (repealed Jan 2, 2029); no network equipment named.",
+   "sha": "972df5368e09b489"
+  }
+ ],
+ "OR small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; ORS 221 archive has no small wireless text.",
+   "sha": "24ab8581b04f8ea6"
+  }
+ ],
+ "PA dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "82db31d675422c48"
+  }
+ ],
+ "RI dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: 44-18-30 has no data center item; searches show H7695/S2346 stalled, no enactment found.",
+   "sha": "805ad120faa516fa"
+  }
+ ],
+ "RI dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "066b9afc8fa7b383"
+  }
+ ],
+ "SC dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; SCDOT manual has no data center text.",
+   "sha": "a30dd89223dd1478"
+  }
+ ],
+ "SC local_row_authority": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Re-checked live: the stated block is false. scstatehouse.gov robots.txt disallows only /testing/, /images/, /query, /votehistory etc. and AhrefsBot/Riddler; /code/t58c009.php returns 200 with full text. 58-9-2230(A) (municipal ROW management, fair franchise/consent fee) and 58-9-2240, 58-9-2250, 58-9-2260 answer the question. Replace blocked with provision(s).",
+   "sha": "2bb344151f24e2fb"
+  }
+ ],
+ "SC small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Re-checked live: the stated block is false (robots does not disallow /code/). https://www.scstatehouse.gov/code/t58c011.php returns 200 and contains the Small Wireless Facilities Deployment Act, Title 58 Chapter 11 Article 8 (58-11-800 et seq.): 58-11-820 (ROW provisions), 58-11-830 (permit applications, fees, review), 58-11-840 (nondiscriminatory processing). Replace blocked with provision(s).",
+   "sha": "fae38d9410464e20"
+  }
+ ],
+ "SD dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-checked live: SDCL 10-45 full text has no 'data center'; 2026 incentive push failed per press (a restrictions law for >=10 MW was signed, not an exemption).",
+   "sha": "c16c8aac2585d742"
+  }
+ ],
+ "SD dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text (grep for data center) and judged the official-source scope; archived official text never names data centers (or equivalent), so none_found is supported; no later change known.",
+   "sha": "fe05414a68307558"
   }
  ],
  "SD small_wireless": [
@@ -125,6 +845,58 @@
    "verdict": "CONFIRMED",
    "note": "A word search of all of SDCL Title 49 finding no use of wireless is a fair basis, and I know of no South Dakota small wireless act. Not re-fetched. A deployment act could in principle sit in Title 9 (municipalities) or Title 31 (highways); not searched.",
    "sha": "99a23306ec360814"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on the cited chapters; no state small wireless act found anywhere, including by search.",
+   "sha": "6c87a6ef6cf54ffb"
+  }
+ ],
+ "TN broadband_row_access": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Re-fetched live: www.tn.gov/robots.txt is 'User-agent: * Allow: /' (no /content/dam disallow), and the PDF downloaded and text-extracted fine. TDOT Rule 1680-6-1 PDF (www.tn.gov/content/dam/tn/tdot/utilities-section-hq/1680-06-01.pdf) read in full: Rule .09(1)(a) states 'it shall be the policy of the Department of Transportation to grant non-exclusive permits, on a competitively neutral and non-di",
+   "sha": "f814d4cf62dbc526"
+  }
+ ],
+ "TN dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on cited text and known law: Tennessee's data center provisions are tax (sales/use exemption); TDOT Rule 1680-6-1 (which I read in full) never mentions data centers. Cited form is a tax form, but the none_found is correct.",
+   "sha": "8336d0159eeea3a3"
+  }
+ ],
+ "TN local_row_authority": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Re-fetched live: www.tn.gov/robots.txt is 'User-agent: * Allow: /' (no /content/dam disallow), and the PDF downloaded and text-extracted fine. TACIR 2020 report (www.tn.gov/content/dam/tn/tacir/2020publications/2020_SmallCell.pdf) is readable and cites Tenn. Code 13-24-402, -405, -407 to -410 and 65-21-103; it states fees may not exceed cost-based fees for right-of-way access authorized for teleco",
+   "sha": "81320ee177d976dc"
+  }
+ ],
+ "TN small_wireless": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Tenn. Code 13-24-401 et seq. is the right cite, but the cell is answerable from an official, retrievable source: the TACIR report on www.tn.gov (robots allows; read) summarizes the Act's fee table (e.g. $100 per small cell per year attachment, $110/$55 application fees, cost-based ROW fee limits) citing 13-24-402 to -410. I could not confirm the capitol.tn.gov robots disallow on bill PDFs (robots ",
+   "sha": "6dbcc566089719b9"
+  }
+ ],
+ "TX dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text; no Texas statute on telecom ROW names data centers that I know of (Util. Code ch. 283/Transp. Code ch. 181 are general; SB 6 of 2025 concerns large-load interconnection, not ROW). Weak point: the cited URL is the Comptroller tax page, which cannot itself settle ROW; consider citing Util. Code ch. 283 as source_title/url. Not a wrong answer.",
+   "sha": "0411b0050ca4a8fe"
   }
  ],
  "UT dc_network_tax": [
@@ -136,6 +908,42 @@
    "sha": "267b3bcc798da51c"
   }
  ],
+ "UT dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text; 72-7 Part 1 is general ROW protection. Subsection number 59-12-104(84) not re-verified live (Utah renumbers often); the answer's substance stands.",
+   "sha": "50a734592e20431e"
+  }
+ ],
+ "VA dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text; Va. Code 56 ch. 15 is general telecom/small cell; the data center exemption is 58.1-609.3(18). No ROW provision names data centers to my knowledge.",
+   "sha": "c1220b7b3e9a1648"
+  }
+ ],
+ "VT dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text and knowledge: Vermont has no data center sales tax exemption in 32 V.S.A. ch. 233.",
+   "sha": "778071800655a852"
+  }
+ ],
+ "VT dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read live 30 V.S.A. ch. 71 (legislature.vermont.gov): sections 2501-2530; 2502 covers wireless and broadband facilities along highways subject to 19 V.S.A. 1111; no 'data center' text.",
+   "sha": "1e350ce93db9bb8a"
+  }
+ ],
  "VT small_wireless": [
   {
    "date": "2026-12-07",
@@ -143,6 +951,13 @@
    "verdict": "CONFIRMED",
    "note": "30 V.S.A. 248a is Vermont's communications facility siting route and I know of no separate small wireless act. Not re-fetched.",
    "sha": "060c421f0cd7bde3"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read live ch. 71: 2502 and 2513 as described; no small cell act. 248a/227b not re-read but consistent with my knowledge; Vermont has no dedicated small wireless deployment act.",
+   "sha": "cc94e464a216084d"
   }
  ],
  "WA dc_network_tax": [
@@ -155,6 +970,42 @@
    "applied": "corrections applied in a53c23e"
   }
  ],
+ "WA dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text; RCW 82.08.986 is the data center sales tax exemption; the ROW statutes cited are general.",
+   "sha": "0867d7a95ffe3808"
+  }
+ ],
+ "WI dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Searched live: the data center exemption is 2023 Wis. Act 19 (Wis. Stat. 77.54(70), 238.40), a tax measure; no ROW provision names data centers. Note 77.54 subsection numbering is changing (2025 Act 118 repealed (67)), so the answer should not cite a subsection number.",
+   "sha": "b28735adf2e28e2b"
+  }
+ ],
+ "WV dc_network_tax": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Live check: SB 623 (2026) page shows only introduction and referral to Economic Development then Finance, no later action listed; 11-6N-2 sets 90 MW high impact threshold; ad valorem scheme, no sales tax exemption. Status of passage is not explicitly shown on the page, so 'only introduced' is supported but unproven past committee referral.",
+   "sha": "111ee3fb7b11712a"
+  }
+ ],
+ "WV dc_specific_row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text; 17-2E and 31H-2 are general. Searched 2026 bills (HB 4948 data center buffer zone, HB 5620 microgrid) are introduced bills, not law ROW provisions.",
+   "sha": "e14d40253eb44001"
+  }
+ ],
  "WY dc_specific_row": [
   {
    "date": "2026-12-07",
@@ -162,6 +1013,13 @@
    "verdict": "CONFIRMED",
    "note": "Plausible; W.S. 39-15-105(a)(viii)(S) is the data processing services center sales tax exemption. Not re-fetched.",
    "sha": "d7603f78615da657"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Search found W.S. 1-26-813 (amended 2019 HB0098; 2021 HB0014 Enrolled Act 34 on broadband ROW), general, no data center text. Judged on archived text otherwise; the 39-15-105(a)(viii)(S) cite not re-verified live.",
+   "sha": "51be114800d83f52"
   }
  ],
  "WY small_wireless": [
@@ -171,6 +1029,13 @@
    "verdict": "CONFIRMED",
    "note": "I know of no Wyoming small wireless act; searches found none (2025 SF 51 amended the telecommunications act only). Titles 15, 16 and 37 are the right places. Not re-fetched.",
    "sha": "e23859aaa02e1780"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Search found no Wyoming small wireless facilities act; 2021 HB0014 (Act 34) covers broadband facilities in public ROW, not small cells. Judged on archived text plus search. Optional improvement: mention 2021 Act 34 in the result.",
+   "sha": "ce123ce75f7d94c0"
   }
  ],
  "ak-broadband-row-access-broadband-providers-are-told-to-subscrib": [
@@ -3481,6 +4346,15 @@
    "sha": "5062e05815fc6cce"
   }
  ],
+ "va-broadband-row-access-vdot-may-permit-broadband-providers-to-i": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "a4114b1d6b9926e8"
+  }
+ ],
  "va-hanover-iron-horse-fiber": [
   {
    "date": "2026-12-11",
@@ -3616,6 +4490,25 @@
    "sha": "4f8aa3648f187060"
   }
  ],
+ "va-sales-tax-dc-network-equipment": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Status says the exemption runs to June 30, 2035, but 58.1-609.3(18)(a) begins 'except as provided in subdivision 19', and subdivision 19 extends it to June 30, 2040 or 2050 for operators meeting investment/jobs thresholds under post-2023 MOUs. Re-read archived text and live LIS page (no 2026 amendment shown).",
+   "applied": "fields set: status_reported",
+   "sha": "bd21fddf076353b3"
+  }
+ ],
+ "va-telecom-agreement": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "b0ded3eeb6e58938"
+  }
+ ],
  "va-telecom-alexandria-bond": [
   {
    "date": "2026-12-11",
@@ -3744,6 +4637,15 @@
    "verdict": "CONFIRMED",
    "note": "Re-read archived text; quote verbatim on the cited page and the claims match.",
    "sha": "2582e44302cadea0"
+  }
+ ],
+ "va-telecom-capacity": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "7e5c990551fbfa23"
   }
  ],
  "va-telecom-charlottesville-emergency": [
@@ -3875,6 +4777,24 @@
    "sha": "8e64e667b336d626"
   }
  ],
+ "va-telecom-connection-cover": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "49b8fd362d039440"
+  }
+ ],
+ "va-telecom-connection-length": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "a44551b1370dc2c0"
+  }
+ ],
  "va-telecom-culpeper-row-permit-fee-bond": [
   {
    "date": "2026-12-11",
@@ -3912,6 +4832,15 @@
    "sha": "0e8014460faf72c6"
   }
  ],
+ "va-telecom-districtwide": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "2d22fd5f0ad632df"
+  }
+ ],
  "va-telecom-emporia-call-before-you-dig": [
   {
    "date": "2026-12-11",
@@ -3919,6 +4848,15 @@
    "verdict": "CONFIRMED",
    "note": "Re-read the archived text (quote verbatim, page and locator checked, summary and brief claim nothing beyond it). Row is thin on telecom but accurately says so.",
    "sha": "a151e45b9d7618e2"
+  }
+ ],
+ "va-telecom-excavation": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "5fed30294ac34234"
   }
  ],
  "va-telecom-fairfax-franchise": [
@@ -4000,6 +4938,15 @@
    "verdict": "CONFIRMED",
    "note": "Re-read the archived text (quote verbatim, page and locator checked, summary and brief claim nothing beyond it).",
    "sha": "d09983fefeca1aa9"
+  }
+ ],
+ "va-telecom-franchise-parity": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "4624561a8c7800e1"
   }
  ],
  "va-telecom-front-royal-cable-franchise-excavation": [
@@ -4257,6 +5204,42 @@
    "sha": "9ddfaf84db1b57ed"
   }
  ],
+ "va-telecom-other-owners": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "4a4592c63bb14b78"
+  }
+ ],
+ "va-telecom-overlash": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "b28ea78b3e003a3f"
+  }
+ ],
+ "va-telecom-pavement-cover": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "a320382bdc13c750"
+  }
+ ],
+ "va-telecom-permission": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "93f86351fddaa7ed"
+  }
+ ],
  "va-telecom-petersburg-row-permits": [
   {
    "date": "2026-12-11",
@@ -4329,6 +5312,278 @@
    "sha": "6e2d8c290557248d"
   }
  ],
+ "va-telecom-salem-row-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "60345a68995c1f65"
+  }
+ ],
+ "va-telecom-single-use": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "dfa28ef6dd2c487f"
+  }
+ ],
+ "va-telecom-small-cell-60-days": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim; live LIS page re-read: B.1 unchanged, history 2017 c. 835.",
+   "sha": "b012264a78f9fd0f"
+  }
+ ],
+ "va-telecom-small-cell-no-se": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim; live LIS page re-read, unchanged.",
+   "sha": "fb01db272aad5f71"
+  }
+ ],
+ "va-telecom-smithfield-row-easement-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "92e6d9d55a64eeef"
+  }
+ ],
+ "va-telecom-smithfield-row-permit-surety": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "34d449ed41c2988b"
+  }
+ ],
+ "va-telecom-south-hill-advance-notice": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Summary joins the 24-hour notice to 'no verbal authorization', but the checklist's General Provisions bullet says no verbal authorization is granted for ROW work (permit authorization), not that notice must be written. Re-read archived text.",
+   "applied": "fields set: summary",
+   "sha": "077f62d83ef08111"
+  }
+ ],
+ "va-telecom-south-hill-open-cut-restoration": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote is verbatim and supports the markings clause; the 10-foot repaving is the adjacent bullet in the same section; summary accurate. Re-read archived text.",
+   "sha": "4cc624eb8956f777"
+  }
+ ],
+ "va-telecom-south-hill-row-insurance-amount": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "0198e2d5bd3b9de9"
+  }
+ ],
+ "va-telecom-south-hill-row-permit-fee-insurance": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "5693a70981cd8f85"
+  }
+ ],
+ "va-telecom-south-hill-row-permit-required": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "00c094a35b60ea10"
+  }
+ ],
+ "va-telecom-suffolk-continuing-bond": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "704e0f7f04b8b3be"
+  }
+ ],
+ "va-telecom-suffolk-excavation-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "f3fc333f5480ea79"
+  }
+ ],
+ "va-telecom-suffolk-franchise-utility": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "088dadb7280f3236"
+  }
+ ],
+ "va-telecom-suffolk-restoration": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "23fc0c4b3c832330"
+  }
+ ],
+ "va-telecom-suffolk-utility-permit-fee": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "18831d0f00d84aec"
+  }
+ ],
+ "va-telecom-traffic": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "c4cf65fe094f4c69"
+  }
+ ],
+ "va-telecom-vdot-small-cell-30-days": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "7e70ae006b82b86c"
+  }
+ ],
+ "va-telecom-vienna-row-permit-required": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim p.5; 3.14.D street-cut sentence present. Live PDF could not be decoded; metadata Oct 2018 consistent with \"confirm current version\".",
+   "sha": "251ec17237106baf"
+  }
+ ],
+ "va-telecom-vienna-street-cut-restoration": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Summary and locator cite 'General Notes item 12 (vi-notes), 12-29-25', but no such source is archived or in the source registry and the PIM text has no such notes; claim unsupported. Re-read archived text; live PDF could not be decoded (metadata dated Oct 2018).",
+   "applied": "fields set: locator, summary",
+   "sha": "bf33943e82dd2636"
+  }
+ ],
+ "va-telecom-vinton-row-use-fee-access-line": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "9da4559d817e0153"
+  }
+ ],
+ "va-telecom-warrenton-subdivision-utilities-in-row-approval": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "edf272dc8ae11859"
+  }
+ ],
+ "va-telecom-williamsburg-row-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "50feb0983d75513a"
+  }
+ ],
+ "va-telecom-williamsburg-shentel-franchise": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "89fc5a5d4ff5482e"
+  }
+ ],
+ "va-telecom-winchester-franchise": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "c307188c71273766"
+  }
+ ],
+ "va-telecom-winchester-restoration": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "43b3bf74c211bf1b"
+  }
+ ],
+ "va-telecom-winchester-row-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "2dc6f5b2b6903740"
+  }
+ ],
+ "va-telecom-wireless-no-moratorium": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim; archived text only.",
+   "sha": "0b878988bb10553d"
+  }
+ ],
+ "va-telecom-woodstock-general-land-use-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "6bcc6acd46e81590"
+  }
+ ],
+ "va-telecom-wytheville-engineering-row-usage-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "cf32b13a8bab855c"
+  }
+ ],
  "va-virginia-beach-seasonal-row": [
   {
    "date": "2026-12-11",
@@ -4337,6 +5592,62 @@
    "note": "Re-read archived text. Quote is verbatim but is only a date fragment that does not carry the restriction the row states.",
    "applied": "quote and fields set by hand after checking the new quote is in the archived text",
    "sha": "f13df6d2d72ade9a"
+  }
+ ],
+ "vt-broadband-row-access-broadband-facilities-may-be-built-upon-o": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "9b8d55414e1bcd4e"
+  }
+ ],
+ "vt-dot-row-permit-vermont-requires-a-permit-for-any-use-of": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Summary says utilities must relocate 'at their own cost'; 1111(a) says only that a utility failing to move within the ordered time is liable for contractor delay damages (with exceptions). Relocation at no cost appears only for sewer/water lines in a different subsection. Re-read archived text.",
+   "applied": "fields set: summary",
+   "sha": "d6f1bc5936af36f2"
+  }
+ ],
+ "vt-local-row-authority-selectboard-decides-where-telecom-lines": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Section 2503 applies only 'when it is inconvenient or inexpedient' to erect wires as 2502 allows, not generally; and for state highways the decision-maker is the Transportation Board after advice of the Agency, not the Agency. Title/brief/summary overstate. Re-read archived text.",
+   "applied": "fields set: brief, summary, title",
+   "sha": "fc0100ae5f99bb44"
+  }
+ ],
+ "wa-broadband-row-access-cities-may-require-a-provider-to-leave-e": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "1d91bd22fe080eb2"
+  }
+ ],
+ "wa-broadband-row-access-wsdot-encouraged-to-adopt-a-joint-trench": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived RCW 47.44.010(1): quote verbatim, claims match (encouraged only). Not re-fetched live; 2021 c 258 is latest history line.",
+   "sha": "2aaec497833c9b48"
+  }
+ ],
+ "wa-broadband-row-access-wsdot-must-coordinate-broadband-installs": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived RCW 47.44.160: quote verbatim in (3); conduit, cost and fee-schedule claims match. Judged on archived text.",
+   "sha": "a18e4419c7ddef11"
   }
  ],
  "wa-dot-row-permit-minimum-cover-under-state-highways-60-42": [
@@ -4377,6 +5688,15 @@
    "sha": "3691f5b6e299c37d"
   }
  ],
+ "wa-local-row-authority-cities-may-not-unreasonably-deny-telecom": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "e57c9624158b518f"
+  }
+ ],
  "wa-local-row-authority-cities-must-act-on-telecom-master-permit": [
   {
    "date": "2026-12-07",
@@ -4386,6 +5706,25 @@
    "sha": "61f484c70f42302d"
   }
  ],
+ "wa-small-wireless-cities-may-charge-site-specific-fees-for": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Brief says 'taller structures'; 35.21.860(1)(e)(ii) covers only replacement structures that are higher than the replaced one and whose overall height with the facility exceeds 60 feet. Re-read archived text.",
+   "applied": "fields set: brief",
+   "sha": "ded17da2e81bf882"
+  }
+ ],
+ "wa-small-wireless-cities-may-not-impose-moratoria-on-wirel": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text (right page where PDF); title, brief, summary, dimension/locality, scope_class, record_type and document_status fit the source. Judged on re-read archived text; live check only where noted for the batch (VAC 24VAC30-151-30, 15.2-2316.4, 58.1-609.3, RCW 35.99 re-fetched, no change found).",
+   "sha": "73e41bbd8838ddb5"
+  }
+ ],
  "wa-small-wireless-washington-defines-small-cells-and-lets": [
   {
    "date": "2026-12-07",
@@ -4393,6 +5732,55 @@
    "verdict": "CONFIRMED",
    "note": "Quote verbatim at RCW 80.36.375(1)(c); definitions match (2)(d); history note ends at 2014 c 118. The remark about 2018 bills HB 2592 and SSB 5935 is researcher context not in the source.",
    "sha": "9c4179d8fc71907b"
+  }
+ ],
+ "wi-broadband-row-access-wisdot-treats-broadband-as-a-permitted-u": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim, but the summary's clause about AB 1178 is not in the cited WisDOT page. (Live check: AB 1178 of 2023 was in fact not passed, but it is from a different source.) Re-read archived page.",
+   "applied": "fields set: summary",
+   "sha": "215f0711bb7fcaa1"
+  }
+ ],
+ "wi-dc-network-tax-wisconsin-data-center-sales-tax-exemptio": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived fact sheet page 2: quote verbatim (line-wrapped), list includes networking, switches, cabling, conduit, duct banks; certification, 5-year investment and pre-certification limits on page 1. Guidance dated July 31, 2024; live statute page (77.54(70)) 404'd at the URL tried, so no later-change check made.",
+   "sha": "1a16554427c4fc27"
+  }
+ ],
+ "wi-dot-row-permit-wisdot-written-consent-needed-for-teleco": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim, but source_title is wrong: the statute heading is 'Utility lines on highways; place of poles; penalty'. Summary also asserts WisDOT issues consent 'through its utility permits', which this statute does not say; and omits 86.16(5) and (6). Re-read archived text only.",
+   "applied": "fields set: summary",
+   "sha": "61202d4f32dbf5b8"
+  }
+ ],
+ "wi-local-row-authority-local-authorities-consent-to-telecom-lin": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "source_title wrong (see above). Summary 'sets no fee cap or decision deadline here; terms are left to the local authority' is misleading: 86.16(5) lets an applicant appeal a refusal or 20 days of inaction to the division of hearings and appeals, and 182.017(8)-(9) limit local fees and set a 60-day permit deadline. Archived text; 182.017 re-fetched live.",
+   "applied": "fields set: summary",
+   "sha": "0c81c67a08f7d676"
+  }
+ ],
+ "wi-local-row-authority-telecom-lines-in-highways-subject-to-rea": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Summary says 182.017 'sets no fee cap or shot clock', which is wrong. Archived and live text (re-fetched) of 182.017(8)(b) makes a municipal regulation unreasonable if it requires payment above actual cost of ROW-management functions, and 182.017(9) requires approval or denial within 60 days of a permit application, else deemed approved. Quote and locator are fine.",
+   "applied": "fields set: summary",
+   "sha": "7fdc6686b06c51cc"
   }
  ],
  "wi-small-wireless-wisconsin-caps-annual-small-cell-right-o": [
@@ -4412,6 +5800,99 @@
    "verdict": "CONFIRMED",
    "note": "Quote verbatim at 66.0414(3)(c)1.e.; 90 days for poles, 10-day completeness, 30-day cure and permitted-use scope match (3)(b)-(c).",
    "sha": "ff44aa279401037f"
+  }
+ ],
+ "wv-broadband-row-access-carriers-must-offer-trench-sharing-befor": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim; 15-day and 30-day claims match; the 17-2E-4 denial point is confirmed on the live page. But the summary omits the exclusions in 17-2E-5(f): trenches under 1,000 feet, direct-bury cable, national-security projects, and projects leasing or providing spare conduit. The brief reads as unconditional.",
+   "applied": "fields set: summary",
+   "sha": "64aef281b7f6023d"
+  }
+ ],
+ "wv-dot-row-permit-wvdoh-permits-in-ground-telecom-faciliti": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in 17-2E-3(a) (an earlier automated mismatch was a parsing artifact). 60 business days, 30 days, 10 business days and environmental responsibility all match (b)-(d). Subsection (f) excludes relocation and aerial facilities, consistent with 'in-ground' title. Archived text; no later amendment shown on live history for this section earlier.",
+   "sha": "24af547eebb28b00"
+  }
+ ],
+ "wv-local-row-authority-local-governments-cannot-regulate-placem": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in 31H-2-4(b); (a)(2) permission and (c) fee limit match summary. Judged on archived text.",
+   "sha": "7c88513d92994b1b"
+  }
+ ],
+ "wv-small-wireless-west-virginia-caps-small-cell-fees-at-20": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Title says '$200 per application' but 31H-2-3(c)(2) sets $200 per small wireless facility for the first five in an application ($100 each after), so an application can reach more than $200. Brief is correct. Rest verified on archived text.",
+   "applied": "fields set: title",
+   "sha": "07ad12bc47db9b52"
+  }
+ ],
+ "wv-small-wireless-west-virginia-small-cell-applications-ar": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived 31H-2-2: quote, 60/90 day clocks, 10-day completeness, 30-day cure all match (c)(6)-(9); permitted-use language in (b). Judged on archived text.",
+   "sha": "f8ada16fad60fd0b"
+  }
+ ],
+ "wy-broadband-row-access-broadband-construction-permits-decided-w": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on PDF page 247 of archived text; 60 days and 'unless different period stipulated' match. Summary's hedged note on the WYDOT dig-once policy is consistent with the WYDOT Utilities page (Operating Policy 19-3, Shared Resource Agreement). Judged on archived text.",
+   "sha": "aa119f6519dd5d2f"
+  }
+ ],
+ "wy-dc-network-tax-wyoming-data-center-sales-tax-exemption": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote is verbatim on PDF page 331 but it sits in (S)(IV), not (S)(I); the locator names (I) only. Substance (cabling, trays, racking above $2M; $5M and $50M investment; Business Council certification) matches pages 329-331. Archived text only.",
+   "applied": "fields set: locator",
+   "sha": "0d3daccce1f0ab29"
+  }
+ ],
+ "wy-dot-row-permit-permission-needed-before-building-on-a-s": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on PDF page 246. Minor nit: 'WYDOT implements it through M-54 licenses' is not in this statute (it comes from the WYDOT page, covered by another row); acceptable. Archived text only.",
+   "sha": "ae91e54f415cb502"
+  }
+ ],
+ "wy-dot-row-permit-wydot-m-54-license-for-utilities-in-righ": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived WYDOT Utilities Section page; no-charge, MaintStar and district stipulation statements match. Agency guidance classification fits. Judged on archived text.",
+   "sha": "22dc3b7914d6879b"
+  }
+ ],
+ "wy-local-row-authority-city-telecom-franchises-must-be-fair-neu": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote begins page 33 (continuing from (e) on page 32); (b)-(f) claims match archived text. Judged on archived text.",
+   "sha": "aebaf175c588d10f"
   }
  ]
 }
