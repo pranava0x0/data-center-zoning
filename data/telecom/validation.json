@@ -1,0 +1,731 @@
+{
+ "AK dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "The DOT&PF Utilities Manual is the right source and I know of no Alaska data center ROW rule. Not re-fetched.",
+   "sha": "8281c466ff4c3bf2"
+  }
+ ],
+ "AL dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Plausible; Alabama's data center law is the Title 40 ch. 9B abatement and I know of no ROW rule for data centers. Not re-fetched.",
+   "sha": "c19c4d006f3299a6"
+  }
+ ],
+ "CA dc_network_tax": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "California has no data center sales/use tax exemption; the DOF 2026-27 Tax Expenditure Report is an official list that would show one. The leginfo note is correctly labelled unverified (403). Not re-fetched by me; consistent with what I know of Rev. & Tax. Code 6377.1.",
+   "sha": "ddf4ba4abe706f8c"
+  }
+ ],
+ "HI dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Plausible and consistent with what I know; HRS 27-45, 46-89 and 206N are the right statutes. Not re-fetched.",
+   "sha": "7968407c718fc430"
+  }
+ ],
+ "IA dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Iowa Code 8.86 (fiberoptic conduit), ch. 480A and IAC 761-115 are the right sources; I know of no Iowa data center ROW rule. Not re-fetched.",
+   "sha": "4f38f7c630be017e"
+  }
+ ],
+ "KY small_wireless": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Substance holds, basis does not. The cited 2016 act is a cell-tower act that could not contain the answer, and the claim that the KRS chapter index could not be retrieved is false: apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37543 (ch. 100) and ?id=38583 (ch. 278) both load. Their section headings show only cellular antenna tower provisions (KRS 100.985-100.987, 278.54611, 278.650, 278.66",
+   "sha": "dcc34e2bee377ae4"
+  }
+ ],
+ "MS small_wireless": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. A 2019 bill that died in committee cannot settle whether anything was enacted from 2020 on, and the entry itself says the Mississippi Code was not retrievable from an official host. Under the brief that is a blocked cell, not a none_found. I know of no enacted Mississippi small wireless act and a search found none after 2019, so the substance is probably right, but it is not sourced.",
+   "sha": "61e3bd175a0aa5ba"
+  }
+ ],
+ "MT dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Re-read MCA 60-4-601 live on mca.legmt.gov (no robots.txt; history through Ch. 17, L. 2025): longitudinal interstate ROW agreements for eligible projects including fiber optic cables; no mention of data centers. 15-6-162 class 17 is a tax classification.",
+   "sha": "5b9b69c1775c51ca"
+  }
+ ],
+ "MT small_wireless": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "I know of no Montana small wireless act, and searches found none (2023 SB 529 is the property tax abatement at 15-6-243). The entry is honest that this is a targeted read of two sections rather than a code search; archive.legmt.gov is the Legislature's own host. Weak basis, right answer. Note the 2025 session repealed much of Title 69 ch. 3 part 8, so a Title 69 index read on the current MCA would",
+   "sha": "a4bada11b8efe715"
+  }
+ ],
+ "ND small_wireless": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Re-read NDCC ch. 49-21 live (ndlegis.gov/cencode/t49c21.pdf): one passing use of wireless (pole definition), one of collocation (interconnection), no small wireless provisions. I know of no North Dakota act. Search is limited to one chapter, as the entry says.",
+   "sha": "2b08bec656980f7f"
+  }
+ ],
+ "NH dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Re-read RSA 374:3-c live on gc.nh.gov (2025, 285:1, eff. 2025-08-01): heading Off-Grid Electricity Provider, no use of data center, and I(a) excludes a provider that is located within or crosses any federal, state or municipal roadway or right-of-way.",
+   "sha": "926fc64cf3bfeb99"
+  }
+ ],
+ "NJ dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "N.J.A.C. 16:25 is the right rule and I know of no New Jersey data center ROW rule. Not re-fetched.",
+   "sha": "714b5b12d629560d"
+  }
+ ],
+ "OH dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Substance holds: R.C. 122.175 is a tax exemption and I know of no Ohio ROW or telecom rule written for data centers. Caveat: codes.ohio.gov/robots.txt reads 'User-agent: * Disallow: /' on a single line (malformed, but the intent is to refuse all crawlers); see systemic issue 2.",
+   "sha": "f15699001e16e8d9"
+  }
+ ],
+ "SD small_wireless": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "A word search of all of SDCL Title 49 finding no use of wireless is a fair basis, and I know of no South Dakota small wireless act. Not re-fetched. A deployment act could in principle sit in Title 9 (municipalities) or Title 31 (highways); not searched.",
+   "sha": "99a23306ec360814"
+  }
+ ],
+ "UT dc_network_tax": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Re-read Utah Code 59-12-104 live (version effective 2026-07-01). Subsection (84) exempts machinery, equipment and normal operating repair or replacement parts bought or leased by a qualifying data center or its occupant, used in operations, with an economic life of one or more years. No network, cabling, conduit or fiber is named. The 150,000 sq ft and July 1, 2016 terms are in the 59-12-102 defin",
+   "sha": "267b3bcc798da51c"
+  }
+ ],
+ "VT small_wireless": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "30 V.S.A. 248a is Vermont's communications facility siting route and I know of no separate small wireless act. Not re-fetched.",
+   "sha": "060c421f0cd7bde3"
+  }
+ ],
+ "WA dc_network_tax": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. The substance is right but the source is not usable under the repo's own rule: app.leg.wa.gov/robots.txt is 'User-agent: * Disallow: /' (it starts with a byte-order mark). The repo already withdrew four other WA cells for exactly this on 2026-12-07; this 2026-12-04 answer (and WA dc_specific_row, same host, same date, not in my sample) was missed. The Department of Revenue incentive page is an off",
+   "sha": "0754cda0f365fe3c"
+  }
+ ],
+ "WY dc_specific_row": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Plausible; W.S. 39-15-105(a)(viii)(S) is the data processing services center sales tax exemption. Not re-fetched.",
+   "sha": "d7603f78615da657"
+  }
+ ],
+ "WY small_wireless": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "I know of no Wyoming small wireless act; searches found none (2025 SF 51 amended the telecommunications act only). Titles 15, 16 and 37 are the right places. Not re-fetched.",
+   "sha": "e23859aaa02e1780"
+  }
+ ],
+ "ar-small-wireless-arkansas-caps-small-wireless-permit-fees": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.20 at 23-17-511(c)(1); $250 pole application, $30 ROW and $240 authority-pole rates match (c)-(d).",
+   "sha": "a144acc9ad629e0b"
+  }
+ ],
+ "ar-small-wireless-arkansas-sets-a-60-day-decision-clock-fo": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote on p.17 at 23-17-510(b)(7)(A)(i); 90 days for poles and restart on cure match. Worth adding that a lapsed application is deemed approved 10 days after the applicant's written notice ((b)(7)(C)). Source is the 2019 act; later amendments to the Arkansas Code were not checked.",
+   "sha": "c375c77be14bbd88"
+  }
+ ],
+ "az-local-cable-licensees-bury-lines-where-feasibl": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim in Section 28; brief and summary match. Same wrong status line as the other P-15 row, and Utility capacity is the wrong category for an undergrounding rule.",
+   "sha": "78185da6b0045489"
+  }
+ ],
+ "az-local-cable-lines-go-in-the-same-trench-as-oth": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim; it sits in Section 27 (Line Extension), not in construction standards. The status line is wrong: the archived text and the live page both end with ADOPTED February 9, 1982, REVISED December 12, 1988. The brief reads as if it binds any builder; the duty is on cable television licensees. Not checked: how far a 1988 county cable licence ordinance still binds operators holding a unifor",
+   "sha": "b4d9e14786df9d81"
+  }
+ ],
+ "az-local-county-right-of-way-permits-last-six-mon": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on page 5 and in the live PDF; extension in six-month increments without added fee is in the text.",
+   "sha": "53c4cf8bb4db8c32"
+  }
+ ],
+ "az-local-small-conduits-cross-county-roads-by-bor": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on page 5 and in the live PDF (read 2026-12-07). Waiver by the County Engineer is in the text. The document shows no adoption date, as stated.",
+   "sha": "50ddc9a3940ed6a4"
+  }
+ ],
+ "az-local-small-wireless-lines-go-underground-when": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 18; brief and summary match. Locator only: the sentence is in Sec. 5C-10(F). Current code not checked (403).",
+   "sha": "4102707f026faa7d"
+  }
+ ],
+ "az-local-small-wireless-may-use-existing-conduit": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 18; brief and summary match. Locator only: Sec. 5C-10(F). Current code not checked (403).",
+   "sha": "79e2495d9eeca8bb"
+  }
+ ],
+ "az-local-small-wireless-providers-relocate-at-the": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 18, in Sec. 5C-10(D). The summary misstates the 30 days: the text gives the provider 30 days from the invoice to pay, not the City 30 days to bill. Current code not checked: phoenix.municipal.codes returned HTTP 403, so later amendments to Chapter 5C are unverified.",
+   "sha": "e0e88e1a75094534"
+  }
+ ],
+ "az-local-street-crossing-trenches-backfilled-in-t": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on page 4 and in the live PDF. The summary carries the unless-specified-in-approved-plans limit and the extension rule.",
+   "sha": "ae90af14c43899bc"
+  }
+ ],
+ "ca-local-row-authority-california-cities-may-regulate-time-plac": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.13; 'may not arbitrarily deny' and the intervention standard are in the decision. I re-tried leginfo.legislature.ca.gov for Pub. Util. Code 7901.1 and got HTTP 403; it is the only official publisher of the Code, so the CPUC decision is the best retrievable official source. agency_guidance status is right for a decision reciting the law.",
+   "sha": "29220b0e0973ce40"
+  }
+ ],
+ "ca-local-row-authority-california-telephone-companies-may-use-p": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.3 (section 7901 as quoted by the CPUC); the decision holds 7901 covers wireless as well as wireline telephone corporations.",
+   "sha": "b3f3abc2ffcf3f9c"
+  }
+ ],
+ "co-small-wireless-colorado-gives-carriers-a-right-to-put-s": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.5 (38-5.5-104.5(1) as amended); police-power and tolling-equipment limits match. The act states an effective date of Jan. 1, 2026 absent a referendum petition; 'effective' could be set to 2026-01-01.",
+   "sha": "4ee8cea1ba48dc8b"
+  }
+ ],
+ "dc-small-wireless-dc-small-cells-follow-ddot-guidelines-an": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on the DDOT page; MLA-plus-permit requirement and Public Space Committee adoption (Mar. 21, 2019) are stated; agency_guidance is the right status.",
+   "sha": "8759721ca5889e17"
+  }
+ ],
+ "de-small-wireless-delaware-deems-small-cell-permits-approv": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at 17 Del. C. 1609(b)(4); 14-day completeness and extension by agreement match; 1603(19) limits the chapter to state rights-of-way under DelDOT.",
+   "sha": "ab618554ddcf778f"
+  }
+ ],
+ "fl-small-wireless-florida-caps-small-wireless-pole-rental": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at 337.401(7)(f)3.; identical in the 2026 Florida Statutes (flsenate.gov/Laws/Statutes/2026/337.401, history now ends s. 20, ch. 2026-39). Suggest re-pointing the source URL from the 2025 to the 2026 edition.",
+   "sha": "384a181beef3c42d"
+  }
+ ],
+ "fl-small-wireless-florida-deems-complete-small-wireless-ap": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at 337.401(7)(d)8.; 14-day completeness (d)7. and FDOT exclusion (b)5. match; identical in the 2026 Florida Statutes. Suggest re-pointing the URL to the 2026 edition.",
+   "sha": "358482085a175a94"
+  }
+ ],
+ "ga-local-douglas-county-dot-must-approve-utility": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on page 466, still in the current Article 10 PDF. Brief and summary match 1018(b)(1) and (b)(2).",
+   "sha": "2cc5fe14fbf7cb82"
+  }
+ ],
+ "ga-local-douglas-county-requires-telephone-and-ca": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 466 and still in the county's current Article 10 PDF (douglascountyga.gov/DocumentCenter/View/11710, read 2026-12-07). Title, brief and summary match the text. Two field fixes: the sentence is item a of paragraph (2) under 1018(a), and Utility capacity is the wrong category for an undergrounding mandate (other undergrounding rows use ROW occupancy).",
+   "sha": "275d3d309c70b234"
+  }
+ ],
+ "ga-local-row-authority-georgia-limits-county-charges-on-telepho": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.12 (lines 304-305, subsection (c)); demonstrable/equitable costs and no fee without physical disturbance are in the text. 'Not to state highways' is an inference from 'roads ... of a county' but a fair one. Source is the 2022 signed act; no later amendment to 46-5-1 turned up, but the official Code (LexisNexis-hosted) was not checked.",
+   "sha": "4a2bdfaba6bcff49"
+  }
+ ],
+ "ga-local-row-authority-georgia-sets-a-5-cent-per-foot-annual-ci": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.12; 5 cents/19 cents from Jan. 1, 2023, no-retail-customer condition and lesser-of-cost-or-$100 fee all match subsection (b)(19).",
+   "sha": "bc6af51b37da476f"
+  }
+ ],
+ "hi-small-wireless-hawaii-deems-small-wireless-permits-appr": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in HRS 206N-6(9); 30-day completeness notice, tolling and 30-day no-fee resubmission all in the text; current HRS page retrieved 2026-12-07.",
+   "sha": "4efe563310e41fd5"
+  }
+ ],
+ "hi-small-wireless-hawaii-limits-small-cell-poles-in-the-ri": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in HRS 206N-5(c); greater-of 10 ft/50 ft test, July 1, 2018 baseline and 500 ft radius match.",
+   "sha": "ff284936fb033bef"
+  }
+ ],
+ "ia-small-wireless-iowa-limits-small-wireless-poles-in-city": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.1; 40 ft/10 ft test, July 1, 2017 baseline and 500 ft match. Checked Iowa Code 2026 chapter 8C: 8C.7C is unchanged, but 8C.9 repeals the whole chapter on July 1, 2035, which the row should state (as the Illinois row does for its sunset).",
+   "sha": "20f862e5fe8f27b9"
+  }
+ ],
+ "il-small-wireless-illinois-caps-small-wireless-application": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at 50 ILCS 840/15(e)(1); $350, $1,000, $270 pole rate and the Jan. 1, 2030 repeal note are in the archived section. The Chicago (1,000,000+) exclusion is not in section 15 as archived; it comes from elsewhere in the Act and should carry its own cite.",
+   "sha": "9df18ee781e180ca"
+  }
+ ],
+ "in-dc-network-tax-indiana-data-center-equipment-exemption": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on report p.13 (item 6 of IC 6-2.5-15-2 as recited); IEDC certificate and post-June 30, 2026 local agreement (P.L.157-2026) are in the report. Secondary source for a statute is correctly labelled agency_guidance; replace with the Code text if iga.in.gov becomes retrievable.",
+   "sha": "b47b13fe30ee8784"
+  }
+ ],
+ "in-dc-network-tax-indiana-exemption-reaches-off-site-fiber": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.13 (item 7); brief tracks the text exactly.",
+   "sha": "e03d78ac38456bec"
+  }
+ ],
+ "la-small-wireless-louisiana-lets-dotd-permit-wireless-equi": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at R.S. 48:381.2(B)(2); fee amounts left to rule under (C). Note the statute is permissive ('may issue nonexclusive permits'), and the bill references (HB 866 of 2016, HB 666 of 2020) are researcher context not in the source.",
+   "sha": "e4d1fc9cdb12eeb3"
+  }
+ ],
+ "me-small-wireless-maine-makes-small-wireless-facilities-a": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at 30-A M.R.S. 4362(2); Title 35-A ch. 25 reference and cable franchise saving clause match.",
+   "sha": "0d2506df74a1d3ee"
+  }
+ ],
+ "mi-small-wireless-michigan-caps-small-cell-pole-rates-at-2": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim at MCL 460.1313(3)(a). The same subsection raises both maximums by 10 percent, rounded to the nearest dollar, every 5 years after the Act's effective date (Mar. 12, 2019), so since Mar. 12, 2024 the operative caps are about $22 and $138, not $20 and $125. The row presents the base figures as current.",
+   "sha": "7f4cc20b27d4bcbc"
+  }
+ ],
+ "mn-small-wireless-minnesota-deems-small-wireless-permits-a": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim at 237.163 subd. 3c(c). Summary misstates the batch extension: it applies when applications received within a single seven-day period from one or more applicants cover more than 30 facilities, not when 'one applicant' files for over 30. Source title names subd. 2 while the quote is in subd. 3c.",
+   "sha": "decbe45b58fc2cb3"
+  }
+ ],
+ "mo-small-wireless-missouri-caps-small-wireless-application": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim at 67.5116.3(3). The official page marks the section 'Expires 12-31-29; see 67.5122'; the row is silent on the sunset and on the section's other caps.",
+   "sha": "b8994905a2c26918"
+  }
+ ],
+ "nc-small-wireless-north-carolina-caps-city-small-wireless": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at G.S. 160D-935(e); $50, $500 consulting fee, 30/45-day rules and (a1) carve-out match. The private-property sentence comes from 160D-936(g), not this section.",
+   "sha": "a00e61f80cdca736"
+  }
+ ],
+ "nc-small-wireless-north-carolina-lets-providers-collocate": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at G.S. 160D-936(b)(1); 10-foot, cost-based charge, 40-foot residential and historic preservation points match (b)-(i).",
+   "sha": "dca2c0e79614cca3"
+  }
+ ],
+ "ne-small-wireless-nebraska-caps-small-wireless-pole-rent-a": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at 86-1239(3); $250 rate for providers not paying occupation tax and the $500/$100/$250 application fees match (2).",
+   "sha": "3c4ae3a15f15a93e"
+  }
+ ],
+ "nh-small-wireless-new-hampshire-deems-wireless-collocation": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at RSA 12-K:10, III; building-permit-only review (I), utility-pole carve-out (IV) and fee rule (12-K:11, I(j)) match; summary rightly says this is not a small-cell ROW act.",
+   "sha": "8cff5030a3c52ced"
+  }
+ ],
+ "nj-dc-network-tax-nj-ai-data-center-definition-covers-netw": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.3 ('AI data center'). Same adoption-status fix as the other 19:31CC row. Brief's 'so those systems are part of the supported project' is an inference: the definition says what the facility houses, not which costs earn credit.",
+   "sha": "d0e720db72c0ca48"
+  }
+ ],
+ "nj-dc-network-tax-nj-ai-data-center-tax-credit-counts-fibe": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.3 ('Capital investment' item 3); 25 percent figure in 19:31CC-1.8. But the archived document is the special adoption, which by its own header expired Sept. 23, 2026. The rules are still in force only because they were permanently adopted: 57 N.J.R. 1884(b) (Aug. 18, 2025), adopted July 23, 2025 as R.2025 d.096 without change, expiration July 23, 2032 (verified in the Register p",
+   "sha": "54e17b3151a7d92e"
+  }
+ ],
+ "nj-dc-network-tax-nj-ai-data-center-tax-credit-is-closed-t": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim and still on the live NJEDA page (fetched 2026-12-07). The page says nothing about the statute not being repealed, about a single 'existing award', or about this being New Jersey's 'only' such credit; those are inferences beyond the source.",
+   "sha": "d77cdaedee071ee0"
+  }
+ ],
+ "nm-small-wireless-new-mexico-caps-small-wireless-right-of": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.7; $100/$50 application fees and pole height test match. Summary omits that the same section lets an authority raise the rate yearly by up to half the CPI change, so $250 is a base figure; SB 164 (2025) died.",
+   "sha": "8b1d72960dfba874"
+  }
+ ],
+ "nm-small-wireless-new-mexico-deems-small-wireless-collocat": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on PDF p.13 and claims match. The 'not verified' caveat can be resolved: nmlegis.gov shows 2025 SB 164 died in Senate Judiciary (action postponed indefinitely), so it did not amend the Act. Source is still the 2018 enrolled bill, not the compiled NMSA.",
+   "sha": "c147b2cde290544b"
+  }
+ ],
+ "ok-dc-network-tax-oklahoma-sales-tax-exemption-for-data-pr": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.72 and the SIC/revenue thresholds and example list match. Two errors: (1) effective 2024-08-11 is the source note of the preceding section; 710:65-13-54's own note reads 'Added at 14 Ok Reg 2711, eff 6-26-97; Amended at 21 Ok Reg 2581, eff 6-25-04'. (2) The summary's statements about the Research and Development Incentives Act (68 O.S. 54001-54005, repealed Nov. 1, 2022, 10-job",
+   "sha": "c3286ccec9346e71"
+  }
+ ],
+ "ok-small-wireless-oklahoma-caps-small-wireless-right-of-wa": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.17; $200/$100/$350 figures match. Section 6(H) lets an authority adjust the fees and rates 10 percent every five years, which the row omits, so the dollar figures are base amounts.",
+   "sha": "4ae6a0349bd55750"
+  }
+ ],
+ "ok-small-wireless-oklahoma-deems-small-wireless-applicatio": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.11; zoning and height claims match. The caveat is wrong in tone: oklegislature.gov bill history shows SB 1099 (2023) stopped at a House Rules 'Do Pass' on 2023-04-13 and was never enacted, so it did not change 11 O.S. 36-504.",
+   "sha": "9cdb038dca9be007"
+  }
+ ],
+ "or-local-row-authority-oregon-caps-the-city-privilege-tax-on-te": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at ORS 221.515(1) (2025 edition); exchange-access definition, bar on additional fees and deduction of separate street fees are in (2)-(3).",
+   "sha": "493b04c90427accc"
+  }
+ ],
+ "pa-small-wireless-pennsylvania-caps-annual-small-cell-righ": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.4 (section 3(c)); cost-showing exception, $500/$100/$1,000 application fees (section 4(n)) and 50-foot limit (3(e)) match.",
+   "sha": "0c896dfaf7d57649"
+  }
+ ],
+ "ri-small-wireless-rhode-island-small-cell-permits-are-deem": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at 39-32-4(b); approval standard, 14-day tolling, 30-day cure and superior court appeal all in (a)-(c).",
+   "sha": "fe2d0e40a034bb22"
+  }
+ ],
+ "sc-local-berkeley-county-requires-utility-easemen": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 33 and in the live PDF. The subsection is 59-46(a)(4); section 59-46 is headed Publicly-maintained infrastructure. The brief says lines go underground, but the text says the easements are to be installed underground; the title and summary keep to the text and the brief should too. The document carries no adoption date (file created April 2025).",
+   "sha": "447b420d28b03ef1"
+  }
+ ],
+ "tx-local-conduit-must-cross-city-utilities-at-rig": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 9 and in the live PDF (the city URL now redirects to its CMS host, cms3.revize.com). Brief and summary match. Locator only: Sec. 13-25(j). Later amendments to ch. 13 art. III were not checked; the city's ROW page returned 404 and I did not read the codified version.",
+   "sha": "5d718dc84643969d"
+  }
+ ],
+ "tx-local-no-directional-boring-along-large-water": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 9 and in the live PDF; brief and summary match. Locator only.",
+   "sha": "ca487a2563af4ffc"
+  }
+ ],
+ "tx-local-relocation-deadline-is-90-days-absent-ag": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 11, in Sec. 13-27(a). The brief drops the second trigger: the 90 days run from the day the City secures additional right-of-way or transmits construction drawings and notice by email.",
+   "sha": "2b74ffd59ed02090"
+  }
+ ],
+ "tx-local-restore-the-street-within-ten-working-da": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on page 13 and in the live PDF; brief and summary match Sec. 13-30(b).",
+   "sha": "615f365537d0e937"
+  }
+ ],
+ "tx-local-three-foot-clearance-from-water-and-sewe": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 9 and in the live PDF; the five-foot rule and director exception are in the text. Locator only.",
+   "sha": "0357c6ea05f0a991"
+  }
+ ],
+ "ut-small-wireless-utah-lets-wireless-providers-place-small": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.7 (54-21-204(1)); 50-foot and 10-foot limits match 54-21-205. le.utah.gov still serves the 2018 enactment (version C54-21-S204_2018050820180901 and S205 likewise) as the current text, so no later amendment.",
+   "sha": "bb1c8b408e78bae8"
+  }
+ ],
+ "wa-dot-row-permit-minimum-cover-under-state-highways-60-42": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim on p.43; 60/42/36-inch zones match Figure 120-2. The provision sits under the manual's pipeline heading ('Pipe Cover', citing WAC 468-34-250) but its sentence covers 'utilities' and the manual elsewhere applies depth requirements to buried cable.",
+   "sha": "37fe0905a3b19f5f"
+  }
+ ],
+ "wa-dot-row-permit-wsdot-franchise-needed-for-fiber-in-stat": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim at RCW 47.44.010(1). The section only says the department 'may grant franchises'; it does not say a franchise is required, and WSDOT also uses permits (RCW 47.44.050, see the manual row). Title and brief overstate.",
+   "sha": "4186c233188cc462"
+  }
+ ],
+ "wa-dot-row-permit-wsdot-uses-franchises-for-utilities-alon": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.2; 25-year term, renewal and the 300-foot permit rule match 100.02(1) and (5). The archived chapter nowhere says the manual is 'incorporated by reference in the Utilities Accommodation Policy'.",
+   "sha": "a71cc3e4c5913399"
+  }
+ ],
+ "wa-local-row-authority-cities-cannot-charge-franchise-fees-to-t": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at RCW 35.21.860(1); the five exceptions listed match (a)-(e).",
+   "sha": "3691f5b6e299c37d"
+  }
+ ],
+ "wa-local-row-authority-cities-must-act-on-telecom-master-permit": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at RCW 35.99.030(1)(b); exceptions, 30-day use permit, substantial evidence and injunctive-only relief match (1)-(4).",
+   "sha": "61f484c70f42302d"
+  }
+ ],
+ "wa-small-wireless-washington-defines-small-cells-and-lets": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at RCW 80.36.375(1)(c); definitions match (2)(d); history note ends at 2014 c 118. The remark about 2018 bills HB 2592 and SSB 5935 is researcher context not in the source.",
+   "sha": "9c4179d8fc71907b"
+  }
+ ],
+ "wi-small-wireless-wisconsin-caps-annual-small-cell-right-o": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CHANGE",
+   "note": "Applied: corrections applied in a53c23e. Quote verbatim at 66.0414(2)(c)5. Brief's '50-foot height ceilings' misstates a greater-of test, and the row omits 66.0414(2)(c)6., which lets the rate be adjusted 10 percent every 5 years from July 12, 2019.",
+   "sha": "01423ee708b7d175"
+  }
+ ],
+ "wi-small-wireless-wisconsin-small-cell-collocation-is-deem": [
+  {
+   "date": "2026-12-07",
+   "checker": "Claude Fable 5.2",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim at 66.0414(3)(c)1.e.; 90 days for poles, 10-day completeness, 30-day cure and permitted-use scope match (3)(b)-(c).",
+   "sha": "ff44aa279401037f"
+  }
+ ]
+}

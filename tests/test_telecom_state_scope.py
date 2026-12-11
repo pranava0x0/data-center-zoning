@@ -15,6 +15,16 @@ spec = importlib.util.spec_from_file_location('telecom_intake', ROOT / 'scripts/
 intake = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(intake)
 
+def module(name, rel):
+    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+ledger = module('telecom_validation_ledger', 'scripts/pipeline/telecom_validation_ledger.py')
+live = module('telecom_live_check', 'scripts/pipeline/telecom_live_check.py')
+
 
 def provision(**kw):
     row = dict(id='xx-row', state='VA', jurisdiction='Virginia', jurisdiction_type='state', state_dimension='dot_row_permit', source_id='src',
@@ -228,6 +238,33 @@ class Intake(unittest.TestCase):
     def test_filed_proposal_is_held(self):
         [r] = self.run_with([dict(self.item, document_status='filed_proposal', hold_reason='Draft')])
         self.assertEqual(r['row']['publication_status'], 'held')
+
+
+class Validation(unittest.TestCase):
+    def test_an_edit_puts_a_checked_row_back_in_the_queue(self):
+        row = provision(summary='Old.')
+        book = {row['id']: [dict(date='2026-12-07', checker='x', verdict='CONFIRMED', note='', sha=ledger.fingerprint(row))]}
+        self.assertTrue(ledger.checked(book, row['id'], row))
+        self.assertFalse(ledger.checked(book, row['id'], dict(row, summary='New.')))
+        self.assertFalse(ledger.checked({}, row['id'], row))
+        answer = dict(status='none_found', searched=[dict(date='2026-12-07', result='r')])
+        book = {'XX d': [dict(sha=ledger.fingerprint(answer))]}
+        self.assertTrue(ledger.checked(book, 'XX d', answer))
+        self.assertFalse(ledger.checked(book, 'XX d', dict(answer, status='blocked')))
+
+    def test_live_check_tells_a_changed_text_from_a_relayout(self):
+        rows = [dict(id='a', evidence='shall obtain a permit'), dict(id='b', evidence='fee of $20 per year')]
+        page = lambda text: (lambda url, fmt: dict(format='html', text=text))
+        src = dict(url='https://x.gov', format='html')
+        self.assertEqual(live.check(src, rows, page('You shall  obtain a permit. A fee of $20 per year.'))['status'], 'ok')
+        r = live.check(src, rows, page('You shall obtain a permit. A fee of $20 per-year.'))
+        self.assertEqual((r['status'], r['relaid']), ('relaid', ['b']))
+        r = live.check(src, rows, page('You shall obtain a permit. A fee of $25 per year.'))
+        self.assertEqual((r['status'], r['missing']), ('changed', ['b']))
+
+        def refuse(url, fmt):
+            raise live.net.Refused('robots.txt disallows')
+        self.assertEqual(live.check(src, rows, refuse)['status'], 'refused')
 
 
 if __name__ == '__main__':
