@@ -475,11 +475,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 256,
-      "coldAssetBytes": 2972445,
-      "portableByteBudget": 3135800,
-      "localHistoryMs": 484,
-      "filterMs": 16
+      "coldReadyMs": 151,
+      "coldAssetBytes": 2985697,
+      "portableByteBudget": 3156050,
+      "localHistoryMs": 232,
+      "filterMs": 7
     },
     "tablet": {
       "journeys": {
@@ -954,11 +954,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 198,
-      "coldAssetBytes": 2972445,
-      "portableByteBudget": 3135800,
-      "localHistoryMs": 449,
-      "filterMs": 5
+      "coldReadyMs": 112,
+      "coldAssetBytes": 2985697,
+      "portableByteBudget": 3156050,
+      "localHistoryMs": 200,
+      "filterMs": 3
     },
     "phone": {
       "journeys": {
@@ -1433,11 +1433,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 311,
-      "coldAssetBytes": 2972445,
-      "portableByteBudget": 3135800,
-      "localHistoryMs": 499,
-      "filterMs": 6
+      "coldReadyMs": 108,
+      "coldAssetBytes": 2985697,
+      "portableByteBudget": 3156050,
+      "localHistoryMs": 206,
+      "filterMs": 3
     },
     "small-phone": {
       "journeys": {
@@ -1912,11 +1912,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 225,
-      "coldAssetBytes": 2972445,
-      "portableByteBudget": 3135800,
-      "localHistoryMs": 499,
-      "filterMs": 5
+      "coldReadyMs": 109,
+      "coldAssetBytes": 2985697,
+      "portableByteBudget": 3156050,
+      "localHistoryMs": 207,
+      "filterMs": 3
     }
   },
   "checks": [

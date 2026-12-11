@@ -24,6 +24,7 @@ state-level item. Nothing is published from a search snippet. After --apply, run
 scripts/collectors/virginia/statewide/telecom_right_of_way.py and scripts/pipeline/telecom_state_scope.py.
 """
 import argparse
+from urllib.error import HTTPError
 import json
 import re
 import sys
@@ -120,6 +121,8 @@ def fetch(url, fmt):
     try:
         body = net.get(url)
     except (net.Refused, OSError) as first:
+        if isinstance(first, HTTPError):  # the server answered and refused: a 403 is a block, never retried another way
+            raise
         try:
             body = net.get(url, transport='curl')
         except Exception:

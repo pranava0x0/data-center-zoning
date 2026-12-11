@@ -1073,6 +1073,14 @@
    "verdict": "CHANGE",
    "note": "Quote verbatim p. 40, filed_proposal fit the May 2026 redline. But web search (AL Reporter, WBHM, Yellowhammer, June 9-10, 2026) reports the council adopted a data center ordinance June 9, 2026; final fiber hut text not archived and not verified from an official source. brief should not say only \"adoption unverified\".",
    "sha": "416c9c3124a02782"
+  },
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim on PDF p.40 (re-read archived text). Live check: birminghamal.gov/datacenters says the city adopted updated zoning rules (Ordinance No. 15-133) and links this same ZAC2026-00001 additions/strikethroughs PDF as the ordinance document; news reports (not cited) give a 6-3 adoption on 9 June 2026. So 'filed proposal / adoption unverified' is out of date. Caveat: the page gives no date a",
+   "applied": "fields set: hold_reason",
+   "sha": "416c9c3124a02782"
   }
  ],
  "al-broadband-row-access-electric-providers-may-run-broadband-in": [
@@ -2667,6 +2675,15 @@
    "sha": "15b3a0c3a00445cc"
   }
  ],
+ "ms-dc-network-tax-sales-tax-exemption-for-replacement-tech": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim in 27-65-101(mm); (aaa)(ii)1 text matches summary (communications, computer, server, software, connectivity equipment). Live check of billstatus: HB 1644 approved by Governor 28 Mar 2025 (Ch. 443), so not merely enrolled; Section 3 (27-65-101) effective 1 July 2025. Later 2026 amendments not checked.",
+   "sha": "2e745605c41cfbe4"
+  }
+ ],
  "ms-dot-row-permit-mdot-generally-bars-new-longitudinal-uti": [
   {
    "date": "2026-12-11",
@@ -3184,6 +3201,16 @@
    "sha": "daec852ba702cd54"
   }
  ],
+ "ny-broadband-row-access-nysdot-has-a-set-process-for-communicati": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim on PDF p.9 (re-read archived text). Summary says access is 'not ... free of charge', but 13.2.2 says nothing about charges or compensation for communications facilities (searched the whole chapter); the permit text only says the permittee bears relocation cost. 'Not as of right' is supported by the RFP/evaluation description. Remove the unsupported claim.",
+   "applied": "fields set: summary",
+   "sha": "7daf4e77aa757861"
+  }
+ ],
  "ny-dc-network-tax-new-york-exempts-interior-fiber-and-copp": [
   {
    "date": "2026-12-11",
@@ -3192,6 +3219,33 @@
    "note": "Summary sentence on the governor's July 2026 repeal announcement is not in ST-405 or any cited official source (news reports only). Re-read archived text.",
    "applied": "fields set: summary",
    "sha": "0fa7d23e60e82018"
+  }
+ ],
+ "ny-dot-row-permit-longitudinal-utility-use-of-freeway-row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on p.8 under 13.2.2; summary matches the study contents and the 'any use that adversely affects safety will not be permitted' bullet. Live revision currency not confirmable (fetched PDF shows no revision stamp); judged on archived text.",
+   "sha": "0cf22196f6bf579b"
+  }
+ ],
+ "ny-dot-row-permit-nysdot-accommodation-rules-cover-telepho": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on p.6 (13.2.1); public and private ownership and pointer to Appendix 13A/Part 131 are in the text. Currency judged on archived text only.",
+   "sha": "523e73fe5f6e28de"
+  }
+ ],
+ "ny-dot-row-permit-nysdot-requires-permits-and-agreements-f": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on p.7; Use and Occupancy Permit temporary, renewed monthly unless cancelled, is stated. Currency judged on archived text only.",
+   "sha": "f104ee7be3883376"
   }
  ],
  "oh-4939-02-local-management": [
@@ -3819,6 +3873,52 @@
    "applied": "corrections applied in a53c23e"
   }
  ],
+ "sc-local-row-authority-cities-cannot-use-street-authority-to-re": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text and live page: 58-9-2240 verbatim; last amended 2006 Act 318; cable 47 USC 542 exception correct.",
+   "sha": "86e29ce5624288bb"
+  }
+ ],
+ "sc-local-row-authority-cities-may-charge-only-a-capped-franchis": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim and tiers ($100-$1,000) correct (re-read archived and live text; no amendment after 2005). But summary says 'companies with existing rights are excluded', which implies they pay nothing: 58-9-2230(B) lets a municipality charge those companies an administrative fee on the same population schedule, also in lieu of permit fees. Correct the summary.",
+   "applied": "fields set: summary",
+   "sha": "1fee6c981bdb5b35"
+  }
+ ],
+ "sc-small-wireless-local-governments-cannot-grant-exclusive": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text and live scstatehouse.gov Title 58 Ch.11: 58-11-820(B) verbatim; (C)(1) supports the fee sentence; history shows only 2020 Act 179, no later amendment.",
+   "sha": "e54e7e287349ad2c"
+  }
+ ],
+ "sc-small-wireless-small-wireless-application-fees-are-limi": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text and live page: quote verbatim in 58-11-850(D)(3); history only 2020 Act 179. Brief omits the dollar caps (100/50, 1,000, 250) but claims nothing unsupported.",
+   "sha": "0aab5bc2a1ff5a1f"
+  }
+ ],
+ "sc-small-wireless-small-wireless-permit-decisions-are-due": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text and live page: 58-11-830(E)(9) gives 60 days (90 for pole install/modify/replace), (E)(8) 10-day completeness, 20-day notice then deemed approved. Locator 830(E) is the parent subsection, acceptable; no amendment after 2020.",
+   "sha": "8d62034af8918183"
+  }
+ ],
  "sd-broadband-row-access-telecom-owners-hold-a-statutory-right-of": [
   {
    "date": "2026-12-11",
@@ -3855,6 +3955,24 @@
    "sha": "8c3a890286457b04"
   }
  ],
+ "tn-broadband-row-access-tdot-charges-for-freeway-fiber-use-in-mo": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim in 1680-6-1-.09(1)(b), p.26; compensation per Advisory Board rate under 54-16-112 stated. Rule text dated 2003 revision; later amendment not checkable live (SOS host 403).",
+   "sha": "c1723d695c7f134f"
+  }
+ ],
+ "tn-broadband-row-access-tdot-grants-fiber-permits-along-freeways": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim in .09(1)(a), p.26; crossings remain under other rules, as summarized. Live amendment status not checkable (403).",
+   "sha": "bf6a9d15386194f4"
+  }
+ ],
  "tn-dc-network-tax-tn-data-center-exemption-covers-computer": [
   {
    "date": "2026-12-11",
@@ -3871,6 +3989,44 @@
    "verdict": "CONFIRMED",
    "note": "Re-read archived text; quote verbatim on cited page; claims supported.",
    "sha": "ed579489d93f9697"
+  }
+ ],
+ "tn-local-row-authority-tennessee-limits-local-row-fees-for-tele": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim in the Appendix E table (PDF p.94, archived page 102); cites 13-24-405(3) and 65-21-103 as stated. Status already flags 2022 amendments unchecked; I could not check them (publications.tnsosfiles.com returned 403).",
+   "sha": "86b5a21fe7d7c754"
+  }
+ ],
+ "tn-small-wireless-tennessee-caps-small-cell-application-fe": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim on archived page 36 (re-read). But the report states the maximums rise 10% every five years from 1 Jan 2020, so the $110/$55 figures in the title and brief are 2020 values and likely stale by Dec 2026 (first step due 2025). The row presents them as current. Could not verify the live code (TN sites returned 403/404).",
+   "applied": "fields set: brief, title",
+   "sha": "7d563b8dfaab7c36"
+  }
+ ],
+ "tn-small-wireless-tennessee-caps-small-cell-pole-attachmen": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on page 36; municipal electric exclusion on p.102. Status flags later amendments as unchecked; not verifiable live (403).",
+   "sha": "8c8fbd4e1fd31a88"
+  }
+ ],
+ "tn-small-wireless-tennessee-sets-60-day-shot-clock-for-sma": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim on page 36; 121+ cells = 120 days and $100 expedite are in the Appendix E table (p.102). But the summary says applications are not deemed approved if the limit passes; the report says the opposite for state law ('applications are automatically deemed approved when the state time limits are exceeded', p.36; p.99 table: state Yes, FCC No). The 'No' on p.102 is the FCC column.",
+   "applied": "fields set: summary",
+   "sha": "3493e11f5764e248"
   }
  ],
  "tx-arlington-5-01-permit": [

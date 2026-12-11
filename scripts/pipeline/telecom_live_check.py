@@ -10,6 +10,7 @@ in the collection changes: a missing quote is a lead for review (the law may hav
 not proof the row is wrong. Network use: one request per source; with crawl delays a full run takes tens of minutes.
 """
 import argparse
+from urllib.error import HTTPError
 import json
 import re
 import sys
@@ -39,7 +40,9 @@ def fetch_live(url, fmt):
     """Extracted live text. A source archived as plain text that now comes back as a web page is read as HTML."""
     try:
         body = net.get(url)
-    except (net.Refused, OSError) as first:  # TLS urllib cannot negotiate: robots.txt and page again over curl
+    except (net.Refused, OSError) as first:
+        if isinstance(first, HTTPError):  # the server answered and refused: a 403 is a block, never retried another way
+            raise  # TLS urllib cannot negotiate: robots.txt and page again over curl
         try:
             body = net.get(url, transport='curl')
         except Exception:

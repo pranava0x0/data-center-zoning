@@ -252,6 +252,14 @@ class Intake(unittest.TestCase):
             raise intake.net.Refused(f'robots.txt disallows ({transport})')
         with mock.patch.object(intake.net, 'get', refuse), self.assertRaisesRegex(intake.net.Refused, 'urllib'):
             intake.fetch('https://x.gov/a', 'html')
+        calls.clear()
+
+        def forbidden(url, transport='urllib'):
+            calls.append(transport)
+            raise intake.HTTPError(url, 403, 'Forbidden', None, None)
+        with mock.patch.object(intake.net, 'get', forbidden), self.assertRaises(intake.HTTPError):
+            intake.fetch('https://x.gov/a', 'html')
+        self.assertEqual(calls, ['urllib'])
 
     def test_filed_proposal_is_held(self):
         [r] = self.run_with([dict(self.item, document_status='filed_proposal', hold_reason='Draft')])
