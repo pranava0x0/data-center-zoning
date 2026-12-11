@@ -10,7 +10,7 @@
 | Distinct permit keys | 5,654 (245 active, 1,895 historical, 3,514 current status unconfirmed) |
 | Federal records already included in history | 2,034 |
 | Distinct federal permit keys already included above | 45 |
-| Published fiber/telecom requirements (separate collection) | 503 |
+| Published fiber/telecom requirements (separate collection) | 514 |
 | Held fiber/telecom research | 14 |
 | Telecom instruments / applications | 35 |
 | Telecom dated actions | 60 |

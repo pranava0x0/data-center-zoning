@@ -262,6 +262,8 @@ class Validation(unittest.TestCase):
         r = live.check(src, rows, page('You shall obtain a permit. A fee of $25 per year.'))
         self.assertEqual((r['status'], r['missing']), ('changed', ['b']))
 
+        self.assertEqual(live.check(src, rows, page('Loading...'), archived_chars=5000)['status'], 'unreadable')
+
         def refuse(url, fmt):
             raise live.net.Refused('robots.txt disallows')
         self.assertEqual(live.check(src, rows, refuse)['status'], 'refused')

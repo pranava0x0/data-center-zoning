@@ -9,7 +9,7 @@ AL,Alabama,dot_row_permit,State DOT permit,core,found,2,0,al-dot-row-permit-aldo
 AL,Alabama,local_row_authority,Local ROW authority,core,found,1,0,al-local-row-authority-state-broadband-easement-law-leaves-muni,
 AL,Alabama,broadband_row_access,Broadband access and dig-once,core,found,1,0,al-broadband-row-access-electric-providers-may-run-broadband-in,
 AL,Alabama,dc_network_tax,Data center network equipment tax,core,found,1,0,al-dc-network-tax-data-processing-center-abatement-covers,
-AL,Alabama,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://www.revenue.alabama.gov/wp-content/uploads/2021/12/810-4-3-.03.pdf
+AL,Alabama,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://www.revenue.alabama.gov/tax-incentives/chapter-9b-abatements/
 AL,Alabama,small_wireless,Small wireless,secondary,blocked,0,0,,https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2021RS/PrintFiles/SB76-Enr.pdf
 AR,Arkansas,dot_row_permit,State DOT permit,core,found,2,0,ar-dot-row-permit-ardot-issues-major-work-and-minor-work-u ar-dot-row-permit-utility-runs-over-a-quarter-mile-or-in-c,
 AR,Arkansas,local_row_authority,Local ROW authority,core,found,1,0,ar-local-row-authority-arkansas-isps-need-no-municipal-franchis,
@@ -26,7 +26,7 @@ AZ,Arizona,small_wireless,Small wireless,secondary,blocked,0,0,,https://www.azle
 CA,California,dot_row_permit,State DOT permit,core,found,2,0,ca-dot-row-permit-caltrans-requires-an-encroachment-permit ca-dot-row-permit-longitudinal-telecom-lines-on-freeways-m,
 CA,California,local_row_authority,Local ROW authority,core,found,2,0,ca-local-row-authority-california-cities-may-regulate-time-plac ca-local-row-authority-california-telephone-companies-may-use-p,https://leginfo.legislature.ca.gov/
 CA,California,broadband_row_access,Broadband access and dig-once,core,found,1,0,ca-broadband-row-access-caltrans-policy-accommodates-wired-broad,
-CA,California,dc_network_tax,Data center network equipment tax,core,none_found,0,0,,https://leginfo.legislature.ca.gov/ https://dof.ca.gov/media/docs/forecasting/revenue-and-taxation/tax-expenditure-reports/2026-27-Tax-Expenditure-Report.pdf
+CA,California,dc_network_tax,Data center network equipment tax,core,none_found,0,0,,https://dof.ca.gov/media/docs/forecasting/revenue-and-taxation/tax-expenditure-reports/2026-27-Tax-Expenditure-Report.pdf
 CA,California,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://dot.ca.gov/-/media/dot-media/programs/design/documents/accommodation-of-telecommunications-and-wired-broadband-facilities-memo-jan-2026_signed--a11y.pdf
 CA,California,small_wireless,Small wireless,secondary,blocked,0,0,,https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=50030
 CO,Colorado,dot_row_permit,State DOT permit,core,found,2,0,co-dot-row-permit-cdot-permits-utilities-in-state-highway co-dot-row-permit-longitudinal-fiber-in-cdot-right-of-way,
@@ -154,13 +154,13 @@ MS,Mississippi,local_row_authority,Local ROW authority,core,found,1,0,ms-local-r
 MS,Mississippi,broadband_row_access,Broadband access and dig-once,core,found,1,0,ms-broadband-row-access-mississippi-lets-broadband-use-electric,
 MS,Mississippi,dc_network_tax,Data center network equipment tax,core,none_found,0,0,,https://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1644SG.htm
 MS,Mississippi,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://billstatus.ls.state.ms.us/documents/2025/html/SB/3100-3199/SB3168PS.htm
-MS,Mississippi,small_wireless,Small wireless,secondary,blocked,0,0,,https://billstatus.ls.state.ms.us/2019/pdf/history/SB/SB2003.xml
+MS,Mississippi,small_wireless,Small wireless,secondary,none_found,0,0,,https://billstatus.ls.state.ms.us/2026/pdf/all_measures/allmsrs.xml
 MT,Montana,dot_row_permit,State DOT permit,core,found,1,0,mt-dot-row-permit-montana-dot-must-set-utility-occupancy-r,
 MT,Montana,local_row_authority,Local ROW authority,core,found,1,0,mt-local-row-authority-telephone-lines-may-use-public-roads-but,
 MT,Montana,broadband_row_access,Broadband access and dig-once,core,found,2,0,mt-broadband-row-access-montana-lets-fiber-projects-use-intersta mt-broadband-row-access-montana-dot-must-notify-broadband-provid,
 MT,Montana,dc_network_tax,Data center network equipment tax,core,found,1,0,mt-dc-network-tax-montana-taxes-data-center-dedicated-fibe,
 MT,Montana,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://mca.legmt.gov/bills/mca/title_0600/chapter_0040/part_0060/section_0010/0600-0040-0060-0010.html
-MT,Montana,small_wireless,Small wireless,secondary,none_found,0,0,,https://archive.legmt.gov/bills/MCA/title_0690/chapter_0040/part_0010/section_0010/0690-0040-0010-0010.html
+MT,Montana,small_wireless,Small wireless,secondary,none_found,0,0,,https://mca.legmt.gov/bills/mca/title_0690/chapter_0040/parts_index.html
 NC,North Carolina,dot_row_permit,State DOT permit,core,found,2,0,nc-dot-row-permit-ncdot-requires-an-encroachment-agreement nc-dot-row-permit-ncdot-may-accommodate-non-utility-commun,
 NC,North Carolina,local_row_authority,Local ROW authority,core,found,1,0,nc-local-row-authority-north-carolina-cities-generally-may-not,
 NC,North Carolina,broadband_row_access,Broadband access and dig-once,core,found,1,0,nc-broadband-row-access-ncdot-dig-once-policy-requires-joint-tre,
@@ -250,7 +250,7 @@ SD,South Dakota,local_row_authority,Local ROW authority,core,found,2,0,sd-local-
 SD,South Dakota,broadband_row_access,Broadband access and dig-once,core,found,1,0,sd-broadband-row-access-telecom-owners-hold-a-statutory-right-of,
 SD,South Dakota,dc_network_tax,Data center network equipment tax,core,none_found,0,0,,https://sdlegislature.gov/api/Statutes/10-45.html?all=true
 SD,South Dakota,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://sdlegislature.gov/api/Statutes/49-32.html?all=true
-SD,South Dakota,small_wireless,Small wireless,secondary,none_found,0,0,,https://sdlegislature.gov/api/Statutes/49-32.html?all=true
+SD,South Dakota,small_wireless,Small wireless,secondary,none_found,0,0,,https://sdlegislature.gov/api/Statutes/49-31.html?all=true
 TN,Tennessee,dot_row_permit,State DOT permit,core,found,1,0,tn-dot-row-permit-tdot-use-and-occupancy-agreement-require,
 TN,Tennessee,local_row_authority,Local ROW authority,core,blocked,0,0,,https://publications.tnsosfiles.com/acts/110/pub/pc0819.pdf https://www.tn.gov/content/dam/tn/tacir/2020publications/2020_SmallCell.pdf
 TN,Tennessee,broadband_row_access,Broadband access and dig-once,core,blocked,0,0,,https://publications.tnsosfiles.com/rules/1680/1680-06/1680-06-01.pdf https://www.tn.gov/content/dam/tn/tdot/utilities-section-hq/1680-06-01.pdf
@@ -285,7 +285,7 @@ WA,Washington,dot_row_permit,State DOT permit,core,found,3,0,wa-dot-row-permit-w
 WA,Washington,local_row_authority,Local ROW authority,core,found,3,0,wa-local-row-authority-cities-must-act-on-telecom-master-permit wa-local-row-authority-cities-may-not-unreasonably-deny-telecom wa-local-row-authority-cities-cannot-charge-franchise-fees-to-t,https://app.leg.wa.gov/RCW/default.aspx?cite=35.99
 WA,Washington,broadband_row_access,Broadband access and dig-once,core,found,3,0,wa-broadband-row-access-wsdot-encouraged-to-adopt-a-joint-trench wa-broadband-row-access-wsdot-must-coordinate-broadband-installs wa-broadband-row-access-cities-may-require-a-provider-to-leave-e,https://app.leg.wa.gov/RCW/default.aspx?cite=47.44.010
 WA,Washington,dc_network_tax,Data center network equipment tax,core,none_found,0,0,,https://dor.wa.gov/taxes-rates/tax-incentives/incentive-programs
-WA,Washington,dc_specific_row,Data-center-specific telecom or ROW rule,core,blocked,0,0,,https://app.leg.wa.gov/RCW/default.aspx?cite=47.44.010&full=true
+WA,Washington,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://lawfilesext.leg.wa.gov/Law/RCW/RCW%20%2082%20%20TITLE/RCW%20%2082%20.%2008%20%20CHAPTER/RCW%20%2082%20.%2008%20.986.htm
 WA,Washington,small_wireless,Small wireless,secondary,found,3,0,wa-small-wireless-washington-defines-small-cells-and-lets wa-small-wireless-cities-may-charge-site-specific-fees-for wa-small-wireless-cities-may-not-impose-moratoria-on-wirel,https://app.leg.wa.gov/RCW/default.aspx?cite=35.99
 WI,Wisconsin,dot_row_permit,State DOT permit,core,found,1,0,wi-dot-row-permit-wisdot-written-consent-needed-for-teleco,
 WI,Wisconsin,local_row_authority,Local ROW authority,core,found,2,0,wi-local-row-authority-local-authorities-consent-to-telecom-lin wi-local-row-authority-telecom-lines-in-highways-subject-to-rea,
