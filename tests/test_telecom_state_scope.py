@@ -272,6 +272,11 @@ class Validation(unittest.TestCase):
         book = {row['id']: [dict(date='2026-12-07', checker='x', verdict='CONFIRMED', note='', sha=ledger.fingerprint(row))]}
         self.assertTrue(ledger.checked(book, row['id'], row))
         self.assertFalse(ledger.checked(book, row['id'], dict(row, summary='New.')))
+        src = dict(url='https://x.gov/a', title='T', text_sha256='abc')
+        book_src = {row['id']: [dict(verdict='CONFIRMED', sha=ledger.fingerprint(row, src))]}
+        self.assertTrue(ledger.checked(book_src, row['id'], row, src))
+        for k in ('url', 'title', 'text_sha256'):
+            self.assertFalse(ledger.checked(book_src, row['id'], row, dict(src, **{k: 'changed'})))
         for field in ('scope_basis', 'geoid', 'hold_reason'):
             self.assertFalse(ledger.checked(book, row['id'], dict(row, **{field: 'changed'})))
         self.assertFalse(ledger.checked({}, row['id'], row))

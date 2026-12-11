@@ -44,16 +44,25 @@ FIELDS = ('state', 'jurisdiction', 'jurisdiction_type', 'geoid', 'issuer', 'titl
           'hold_reason', 'status_reported', 'effective', 'category', 'record_type')
 
 
-def fingerprint(obj):
-    """Hash of what a checker judges: a provision's claim fields, or an answer's status and searched entries."""
-    body = {k: obj.get(k) for k in FIELDS} if 'searched' not in obj else dict(status=obj['status'], searched=obj['searched'])
+SOURCE_FIELDS = ('url', 'title', 'text_sha256')
+
+
+def fingerprint(obj, source=None):
+    """Hash of what a checker judges: a provision's claim fields and its cited source (URL, title and archived-text
+    receipt, so a corrected or refreshed source re-queues every row citing it), or an answer's status and searched entries."""
+    if 'searched' in obj:
+        body = dict(status=obj['status'], searched=obj['searched'])
+    else:
+        body = {k: obj.get(k) for k in FIELDS}
+        if source:
+            body['source'] = {k: source.get(k) for k in SOURCE_FIELDS}
     return hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
 
 
-def checked(ledger, key, obj):
+def checked(ledger, key, obj, source=None):
     """Current when the newest check saw the entry as it is now, and either confirmed it or had its corrections applied."""
     checks = ledger.get(key)
-    if not checks or checks[-1].get('sha') != fingerprint(obj):
+    if not checks or checks[-1].get('sha') != fingerprint(obj, source):
         return False
     return checks[-1]['verdict'] == 'CONFIRMED' or bool(checks[-1].get('applied'))
 
@@ -73,7 +82,7 @@ def main():
     registry, provisions, sources = load()
     ledger = read()
     rows, answers = entries(registry, provisions)
-    todo_rows = [p for k, p in rows if not checked(ledger, k, p)]
+    todo_rows = [p for k, p in rows if not checked(ledger, k, p, sources.get(p['source_id']))]
     todo_answers = [c for k, c in answers if not checked(ledger, k, c)]
     if a.cmd == 'status':
         print(f'{len(rows) - len(todo_rows)}/{len(rows)} provisions and {len(answers) - len(todo_answers)}/{len(answers)} '
@@ -108,7 +117,7 @@ def main():
         if v['verdict'] != 'CONFIRMED' and v.get('applied'):
             check['applied'] = v['applied'][:200]
         if v['entry'] in objs:
-            check['sha'] = fingerprint(objs[v['entry']])
+            check['sha'] = fingerprint(objs[v['entry']], sources.get(objs[v['entry']].get('source_id')))
         ledger.setdefault(v['entry'], []).append(check)
     LEDGER.write_text(json.dumps(dict(sorted(ledger.items())), indent=1, ensure_ascii=False) + '\n')
     print(f'recorded {len(verdicts)} checks by {a.checker} on {a.date}')
