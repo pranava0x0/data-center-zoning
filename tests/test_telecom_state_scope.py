@@ -22,6 +22,7 @@ def module(name, rel):
     return m
 
 
+apply_verdicts = module('telecom_apply_verdicts', 'scripts/pipeline/telecom_apply_verdicts.py')
 ledger = module('telecom_validation_ledger', 'scripts/pipeline/telecom_validation_ledger.py')
 live = module('telecom_live_check', 'scripts/pipeline/telecom_live_check.py')
 
@@ -255,6 +256,16 @@ class Validation(unittest.TestCase):
         book = {'XX d': [dict(verdict='CONFIRMED', sha=ledger.fingerprint(answer))]}
         self.assertTrue(ledger.checked(book, 'XX d', answer))
         self.assertFalse(ledger.checked(book, 'XX d', dict(answer, status='blocked')))
+
+    def test_apply_plan_edits_removes_and_leaves_answers_to_intake(self):
+        rows = [provision(id='a', summary='Old.'), provision(id='b')]
+        verdicts = [dict(entry='a', verdict='CHANGE', changes=dict(summary='New.')), dict(entry='b', verdict='REMOVE'),
+                    dict(entry='XX d', verdict='CHANGE', changes=dict(result='r')), dict(entry='a', verdict='CHANGE', changes=dict(evidence='q')),
+                    dict(entry='b', verdict='REMOVE', skip='reviewer disagrees')]
+        edits, removals, left = apply_verdicts.plan(verdicts, rows, {})
+        self.assertEqual([(p['id'], k, new) for p, k, _, new in edits], [('a', 'summary', 'New.')])
+        self.assertEqual([p['id'] for p in removals], ['b'])
+        self.assertEqual([e for e, _ in left], ['XX d', 'a'])
 
     def test_live_check_tells_a_changed_text_from_a_relayout(self):
         rows = [dict(id='a', evidence='shall obtain a permit'), dict(id='b', evidence='fee of $20 per year')]
