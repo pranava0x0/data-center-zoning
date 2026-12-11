@@ -173,6 +173,143 @@
    "sha": "e23859aaa02e1780"
   }
  ],
+ "ak-broadband-row-access-broadband-providers-are-told-to-subscrib": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "32ef505457d593fd"
+  }
+ ],
+ "ak-dot-row-permit-dot-pf-requires-a-major-utility-permit-f": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Archived ch. 3 text never cites AS 19.25.010 (it cites 17 AAC 15 for permits and fees, and AS 19.25.020 only for relocation rights). Judged on archived text.",
+   "applied": "fields set: summary",
+   "sha": "7a9ef8c7406dbea2"
+  }
+ ],
+ "ak-local-row-authority-municipalities-control-use-of-their-righ": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "31300362d2c38216"
+  }
+ ],
+ "al-birmingham-fiber-hut-not-data-center": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim p. 40, filed_proposal fit the May 2026 redline. But web search (AL Reporter, WBHM, Yellowhammer, June 9-10, 2026) reports the council adopted a data center ordinance June 9, 2026; final fiber hut text not archived and not verified from an official source. brief should not say only \"adoption unverified\".",
+   "sha": "416c9c3124a02782"
+  }
+ ],
+ "al-broadband-row-access-electric-providers-may-run-broadband-in": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "8a9ffe32485de6a6"
+  }
+ ],
+ "al-dc-network-tax-data-processing-center-abatement-covers": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim p. 1. Act 2026-573 note is not in the archived text but ADOR's Chapter 9B page (live) confirms it updates requirements for abatements granted on or after Jan 1, 2027.",
+   "sha": "d385cc8f3134b3fe"
+  }
+ ],
+ "al-dot-row-permit-aldot-requires-a-permit-for-new-utilitie": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "3f1b0f41f881d35e"
+  }
+ ],
+ "al-dot-row-permit-underground-communication-lines-need-3-f": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote is verbatim on PDF p. 62, but it sits in section 2.26.1 (Underground electric power and communication lines), not 2.17 (Permits). Judged on archived text.",
+   "applied": "fields set: locator",
+   "sha": "862c57f6be0934df"
+  }
+ ],
+ "al-local-row-authority-state-broadband-easement-law-leaves-muni": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "697329b4a7a63d58"
+  }
+ ],
+ "ar-broadband-row-access-ardot-mobile-now-broadband-registration": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "52cf19b059d2ae1e"
+  }
+ ],
+ "ar-dc-network-tax-data-center-equipment-exemption-names-ne": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim p. 2 of engrossed HB1444. Could not re-read the enrolled Act 548 (PDF unreadable via fetch), so enrolled text unverified.",
+   "sha": "f3463230cd1d8297"
+  }
+ ],
+ "ar-dc-network-tax-off-site-fiber-and-conduit-linking-data": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "49d31da0cc658c60"
+  }
+ ],
+ "ar-dot-row-permit-ardot-issues-major-work-and-minor-work-u": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "dd9f13a38efa9ebb"
+  }
+ ],
+ "ar-dot-row-permit-utility-runs-over-a-quarter-mile-or-in-c": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "a1dbf21b68c9ed0a"
+  }
+ ],
+ "ar-local-row-authority-arkansas-isps-need-no-municipal-franchis": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "891daafd103baacf"
+  }
+ ],
  "ar-small-wireless-arkansas-caps-small-wireless-permit-fees": [
   {
    "date": "2026-12-07",
@@ -268,6 +405,42 @@
    "sha": "ae90af14c43899bc"
   }
  ],
+ "az-page-dc-fiber-accessory-use": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim p. 8. Live search shows the amendment still in hearings (P&Z Nov 17, 2026), so filed_proposal remains correct.",
+   "sha": "2f136a6e4baa8d0d"
+  }
+ ],
+ "ca-broadband-row-access-caltrans-policy-accommodates-wired-broad": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "555e83f96c716133"
+  }
+ ],
+ "ca-dot-row-permit-caltrans-requires-an-encroachment-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "aea9e1622b84bb32"
+  }
+ ],
+ "ca-dot-row-permit-longitudinal-telecom-lines-on-freeways-m": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "504f877e60b0fbab"
+  }
+ ],
  "ca-local-row-authority-california-cities-may-regulate-time-plac": [
   {
    "date": "2026-12-07",
@@ -286,6 +459,80 @@
    "sha": "b3f3abc2ffcf3f9c"
   }
  ],
+ "co-broadband-row-access-government-trenching-projects-require-no": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Statute text has no \"Dig Once program\"; CDOT only keeps the notification list. Also omits that 38-5.5-109(4) limits \"trenching\" to highway ROW projects over one mile. Re-read archived text.",
+   "applied": "fields set: summary",
+   "sha": "d36b56dea5087e58"
+  }
+ ],
+ "co-broadband-row-access-state-and-local-trenching-projects-must": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote is on PDF p. 45 but locator says p. 44; summary omits that \"trenching\" means highway ROW projects over one mile (109(4)). Re-read archived text.",
+   "applied": "fields set: locator, summary",
+   "sha": "740ed1bd539718e6"
+  }
+ ],
+ "co-dot-row-permit-cdot-permits-utilities-in-state-highway": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "987e2225e49c2db6"
+  }
+ ],
+ "co-dot-row-permit-longitudinal-fiber-in-cdot-right-of-way": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "d505b9d665345cb7"
+  }
+ ],
+ "co-local-aurora-builds-fiber-conduit-into-new-art": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "8857bf775da194f5"
+  }
+ ],
+ "co-local-row-authority-local-governments-may-not-charge-for-hig": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "6b91a8a7ca737c54"
+  }
+ ],
+ "co-local-row-authority-local-permit-fees-must-track-direct-cost": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "c7fb4eba437eb7eb"
+  }
+ ],
+ "co-small-wireless-colorado-deems-wireless-and-small-cell-a": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "79fbe2b7026a5135"
+  }
+ ],
  "co-small-wireless-colorado-gives-carriers-a-right-to-put-s": [
   {
    "date": "2026-12-07",
@@ -293,6 +540,133 @@
    "verdict": "CONFIRMED",
    "note": "Quote verbatim on p.5 (38-5.5-104.5(1) as amended); police-power and tolling-equipment limits match. The act states an effective date of Jan. 1, 2026 absent a referendum petition; 'effective' could be set to 2026-01-01.",
    "sha": "4ee8cea1ba48dc8b"
+  }
+ ],
+ "ct-broadband-row-access-advance-notice-before-long-underground-t": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "c941a073958c975c"
+  }
+ ],
+ "ct-broadband-row-access-towns-and-ct-dot-get-free-space-in-utili": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "9373da9cd542f8c2"
+  }
+ ],
+ "ct-dc-network-tax-off-site-fiber-and-conduit-linking-data": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "6991bd2f23e4a369"
+  }
+ ],
+ "ct-dc-network-tax-qualified-data-center-equipment-includes": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "ec0fd004ec772d0e"
+  }
+ ],
+ "ct-dot-row-permit-telecom-and-broadband-excavations-in-sta": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "b2296bdeeda24a6f"
+  }
+ ],
+ "ct-dot-row-permit-telephone-companies-need-a-permit-from-t": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "16-229 says a company must apply \"if required by the authority having jurisdiction\", which \"may\" grant a permit on reasonable terms; title and brief state an unconditional permit requirement and imply DOT-only scope (it covers any road authority). Re-read archived text.",
+   "applied": "fields set: brief, title",
+   "sha": "09534ae873886e35"
+  }
+ ],
+ "ct-local-row-authority-local-orders-on-utility-wires-are-due-wi": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "34d096ad9162daa7"
+  }
+ ],
+ "ct-local-row-authority-towns-and-cities-direct-where-telecom-wi": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "ceee81dbd698efda"
+  }
+ ],
+ "ct-small-wireless-connecticut-decides-small-wireless-reque": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "b0b94848da554648"
+  }
+ ],
+ "ct-small-wireless-connecticut-opens-state-highway-right-of": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "3c01531360fb5e04"
+  }
+ ],
+ "dc-broadband-row-access-telecom-providers-have-a-right-to-use-di": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim. The 34-1911.05 claim is not in the archived text but I re-read it live on code.dccouncil.gov: space furnished free to the District, at most 2 ducts per conduit. Confirmed.",
+   "sha": "e1e60866d44ef910"
+  }
+ ],
+ "dc-dot-row-permit-telecom-providers-must-get-construction": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "9056e40df4d55846"
+  }
+ ],
+ "dc-dot-row-permit-the-district-permits-conduits-and-other": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "751870068108f879"
+  }
+ ],
+ "dc-local-row-authority-district-keeps-authority-to-manage-publi": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "946f27a13a93fd07"
   }
  ],
  "dc-small-wireless-dc-small-cells-follow-ddot-guidelines-an": [
@@ -304,6 +678,52 @@
    "sha": "8759721ca5889e17"
   }
  ],
+ "de-dot-row-permit-deldot-requires-a-utility-construction-p": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim; archived text references the 2024 utilities manual and Dec 31, 2024 franchise dates, so it looks current. Live regulations.delaware.gov fetch returned only a title, so current text could not be re-read.",
+   "sha": "0f7f149069f32f86"
+  }
+ ],
+ "de-dot-row-permit-minimum-cover-under-deldot-roadways-is-4": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "6a7850ed67c258e6"
+  }
+ ],
+ "de-local-row-authority-streets-disturbed-for-telecom-cable-must": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "263dc6e5f62d9c79"
+  }
+ ],
+ "de-local-row-authority-telephone-companies-need-local-consent-b": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "fef94084c549b771"
+  }
+ ],
+ "de-small-wireless-delaware-caps-small-cell-permit-fees-at": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "1605 lets providers also pay actual reasonable inspection costs above the permit fee; brief says DelDOT may charge only processing costs capped at $100. Re-read archived text.",
+   "applied": "fields set: brief",
+   "sha": "190acfab79e64af3"
+  }
+ ],
  "de-small-wireless-delaware-deems-small-cell-permits-approv": [
   {
    "date": "2026-12-07",
@@ -311,6 +731,51 @@
    "verdict": "CONFIRMED",
    "note": "Quote verbatim at 17 Del. C. 1609(b)(4); 14-day completeness and extension by agreement match; 1603(19) limits the chapter to state rights-of-way under DelDOT.",
    "sha": "ab618554ddcf778f"
+  }
+ ],
+ "fl-dc-network-tax-exempt-data-center-property-is-defined-b": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "a5715a899ca2c49d"
+  }
+ ],
+ "fl-dc-network-tax-sales-tax-exemption-for-qualifying-data": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "40a070ecc666ec2b"
+  }
+ ],
+ "fl-dot-row-permit-florida-dot-may-make-rules-and-require-p": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "4b011227a9791090"
+  }
+ ],
+ "fl-local-row-authority-cities-and-counties-may-regulate-communi": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text: quote verbatim on the cited page; title, brief, summary, dimension, scope and status fit the source. Judged on archived text only unless noted.",
+   "sha": "f2a5248322d29546"
+  }
+ ],
+ "fl-local-row-authority-state-preempts-local-franchise-fees-on-c": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "11153ade1571b5ec"
   }
  ],
  "fl-small-wireless-florida-caps-small-wireless-pole-rental": [
@@ -329,6 +794,53 @@
    "verdict": "CONFIRMED",
    "note": "Quote verbatim at 337.401(7)(d)8.; 14-day completeness (d)7. and FDOT exclusion (b)5. match; identical in the 2026 Florida Statutes. Suggest re-pointing the URL to the 2026 edition.",
    "sha": "358482085a175a94"
+  }
+ ],
+ "ga-broadband-row-access-gdot-cuts-permit-fees-25-percent-for-sha": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim (re-read archived text). Locator wrong: the shared-trench reduction is in 672-11-.04(2)(b)iii.; (1)(b) is the crossing exemption.",
+   "applied": "fields set: locator",
+   "sha": "4c17f61321365cd6"
+  }
+ ],
+ "ga-dc-network-tax-data-center-sales-tax-exemption-names-sw": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "ce30394d06a509e8"
+  }
+ ],
+ "ga-dot-row-permit-gdot-annual-permit-fee-for-communication": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim. Locator wrong: the $300 fee is at 672-11-.04(2)(b)i.",
+   "applied": "fields set: locator",
+   "sha": "6a0e95d4b1d752ec"
+  }
+ ],
+ "ga-dot-row-permit-gdot-requires-a-permit-and-fees-for-util": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "c68da9ba53fc28ae"
+  }
+ ],
+ "ga-habersham-dc-digital-infrastructure-fiber": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text only: quote on PDF p.95, locator fits. Live UDO not re-fetched.",
+   "sha": "52273c66533da04c"
   }
  ],
  "ga-local-douglas-county-dot-must-approve-utility": [
@@ -368,6 +880,42 @@
    "sha": "bc6af51b37da476f"
   }
  ],
+ "ga-south-fulton-dc-fiber-capacity": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Archived text only: quote on p.4, correctly framed as draft. Live PDF fetched but unreadable by the fetcher (metadata dated July 2026); adoption not confirmed either way.",
+   "sha": "5dd2c45f6581a271"
+  }
+ ],
+ "hi-broadband-row-access-state-broadband-permits-are-deemed-appro": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "4fea8ec1ed6d3ce8"
+  }
+ ],
+ "hi-dot-row-permit-hdot-requires-a-permit-for-ground-distur": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "287ab47260b12b88"
+  }
+ ],
+ "hi-local-row-authority-counties-must-decide-broadband-permits-w": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "7acab81d3c6908ea"
+  }
+ ],
  "hi-small-wireless-hawaii-deems-small-wireless-permits-appr": [
   {
    "date": "2026-12-07",
@@ -386,6 +934,79 @@
    "sha": "ff284936fb033bef"
   }
  ],
+ "ia-broadband-row-access-iowa-law-lets-any-person-build-telephone": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "8980b8f5f6caef36"
+  }
+ ],
+ "ia-broadband-row-access-iowa-runs-a-dig-once-fiber-conduit-progr": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim. Summary claims the program 'does not require private providers to use the conduit'; 8.86 says no such thing. It says it does not require coordination for projects not using public funding, and the contracting is contingent on legislative funding.",
+   "applied": "fields set: summary",
+   "sha": "f76b363a85e1ed3d"
+  }
+ ],
+ "ia-dc-tax-cabling": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "726b335021a654ac"
+  }
+ ],
+ "ia-dot-row-permit-iowa-dot-decides-each-primary-road-utili": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "0e253bd9854c4757"
+  }
+ ],
+ "ia-dot-row-permit-iowa-dot-requires-48-inches-of-cover-und": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "d38e35c5254366b3"
+  }
+ ],
+ "ia-local-row-authority-iowa-bars-cities-from-extra-franchise-de": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "4537929c93a69ec5"
+  }
+ ],
+ "ia-local-row-authority-iowa-limits-local-row-charges-on-utiliti": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "bbfccd52f158005e"
+  }
+ ],
+ "ia-small-wireless-iowa-deems-small-wireless-permits-approv": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "54ab78c1a25a5785"
+  }
+ ],
  "ia-small-wireless-iowa-limits-small-wireless-poles-in-city": [
   {
    "date": "2026-12-07",
@@ -396,6 +1017,126 @@
    "applied": "corrections applied in a53c23e"
   }
  ],
+ "id-broadband-row-access-itd-keeps-a-dig-once-registry-and-notifi": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "600ca1a7ef17a56a"
+  }
+ ],
+ "id-broadband-row-access-itd-must-allow-longitudinal-broadband-ac": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim. Summary says ITD may deny installations that hinder highway safety or construction; that wording is 40-518(6). 40-520(5) says ITD may not grant access that significantly compromises safe, efficient and convenient use of the highway.",
+   "applied": "fields set: summary",
+   "sha": "8888b35f6df2401b"
+  }
+ ],
+ "id-dc-tax-fiber-cabling": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim. Live idaho legislature page (re-read) shows History only '2020, ch. 335'; no 2026 amendment, so the H0609 gap is resolved as of fetch.",
+   "applied": "fields set: status_reported",
+   "sha": "2c530fbc45107e44"
+  }
+ ],
+ "id-dot-row-permit-itd-needs-a-license-agreement-and-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "d2fb32ff39bf0e28"
+  }
+ ],
+ "id-local-row-authority-local-permits-reasonable-fees-and-constr": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "28e89826c5e04544"
+  }
+ ],
+ "id-local-row-authority-telecom-providers-remain-subject-to-city": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "b4fc08c75ef3ec42"
+  }
+ ],
+ "id-small-wireless-idaho-sets-60-and-90-day-decision-clocks": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "4cfdee77dfc6c42b"
+  }
+ ],
+ "il-broadband-row-access-illinois-dig-once-act-directs-rules-to-c": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "ed86eb2dc0338f0d"
+  }
+ ],
+ "il-dc-tax-telecom-cabling": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "447c1a2815fa5355"
+  }
+ ],
+ "il-dot-row-permit-idot-sets-30-inch-cover-for-buried-commu": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "f19f32e8025b9228"
+  }
+ ],
+ "il-dot-row-permit-idot-utility-accommodation-rule-covers-a": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "7c6fde7641a332f9"
+  }
+ ],
+ "il-local-row-authority-illinois-caps-the-local-video-service-pr": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "54fb0b29f64854d1"
+  }
+ ],
+ "il-local-row-authority-municipalities-keep-custodial-control-of": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim. This is a legislative finding in the Cable and Video Competition Law, scheduled for repeal 1 Jan 2030; summary says it 'preserves local ROW management', which a finding does not operate to do.",
+   "applied": "fields set: summary",
+   "sha": "95dd097b44a92cdd"
+  }
+ ],
  "il-small-wireless-illinois-caps-small-wireless-application": [
   {
    "date": "2026-12-07",
@@ -403,6 +1144,34 @@
    "verdict": "CONFIRMED",
    "note": "Quote verbatim at 50 ILCS 840/15(e)(1); $350, $1,000, $270 pole rate and the Jan. 1, 2030 repeal note are in the archived section. The Chicago (1,000,000+) exclusion is not in section 15 as archived; it comes from elsewhere in the Act and should carry its own cite.",
    "sha": "9df18ee781e180ca"
+  }
+ ],
+ "il-small-wireless-illinois-deems-small-wireless-collocatio": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "102b52ce85a575aa"
+  }
+ ],
+ "in-broadband-row-access-indot-charges-500-per-mile-per-year-for": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim p.12; amounts match. Same emergency-rule caveat as the sibling row: source text is an emergency rule filed Dec 16 2021; permanent adoption not verified.",
+   "applied": "fields set: status_reported",
+   "sha": "3605f20c62090f5d"
+  }
+ ],
+ "in-broadband-row-access-indot-dig-once-rule-lets-fiber-conduit-g": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "5999c64e2b6e9c55"
   }
  ],
  "in-dc-network-tax-indiana-data-center-equipment-exemption": [
@@ -423,6 +1192,225 @@
    "sha": "e03d78ac38456bec"
   }
  ],
+ "in-dot-row-permit-indot-requires-a-permit-request-to-occup": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "5924d7436b168da0"
+  }
+ ],
+ "in-franklin-dc-fiber-trunk-access": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "8f97f0e2f8b79712"
+  }
+ ],
+ "in-franklin-dc-fiber-underground": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "006da48f665312a4"
+  }
+ ],
+ "in-franklin-dc-no-open-cut": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "752af63c166883ac"
+  }
+ ],
+ "in-posey-dc-telecom-operator-consult": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Archived text only; draft framing correct; live adoption not checked.",
+   "sha": "3a518f7da404ad0b"
+  }
+ ],
+ "ks-broadband-row-access-kansas-intends-non-exclusive-fiber-use-o": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim. Source is a joint Commerce/KDOT request for information, not a KDOT announcement of access; brief says KDOT 'announced fiber providers may install'. Source says the state 'intends to allow'.",
+   "applied": "fields set: brief",
+   "sha": "3bc9ee6e3e0572f0"
+  }
+ ],
+ "ks-broadband-row-access-kdot-must-set-cost-recovery-fees-for-its": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "8dfcaad210d23b11"
+  }
+ ],
+ "ks-dc-tax-fiber-conduit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "6d6520712819948c"
+  }
+ ],
+ "ks-dot-row-permit-kansas-requires-a-highway-row-use-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim. Source says the secretary 'may' require a permit (Sec. 2(a)(2)); title and brief state a mandate. Sec. 2(c) also makes use of the system optional. KDOT 403 on ksdot.gov is a genuine block, but K.A.R. utility accommodation rules would be on the Kansas SOS KAR site.",
+   "applied": "fields set: brief, title",
+   "sha": "311e4dacb1daca5c"
+  }
+ ],
+ "ks-local-row-authority-kansas-gives-cities-30-days-to-process-t": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "e6848def6cf07820"
+  }
+ ],
+ "ks-local-row-authority-kansas-limits-city-telecom-row-fees-to-a": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "0fd1f08f49084358"
+  }
+ ],
+ "ks-small-wireless-kansas-gives-wireless-providers-a-right": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "0f5806f93b9c80ca"
+  }
+ ],
+ "ks-small-wireless-kansas-sets-a-60-day-decision-deadline-f": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "e754e1bbc780558f"
+  }
+ ],
+ "ky-broadband-row-access-kentucky-treats-broadband-providers-as-u": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "e9bc83ad71028b4f"
+  }
+ ],
+ "ky-dc-tax-fiber-network": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Re-read archived text; KRS 139.499 confirmed to exist and use the definition (search). 2026 bills (HB 593, SB 319) cross-reference it; their enactment not verified.",
+   "sha": "26b9ff70d44bd498"
+  }
+ ],
+ "ky-dot-row-permit-kentucky-dot-rules-govern-conduit-and-wi": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim (script-checked, page matches for PDFs); title, brief, summary, dimension, scope and status fit the archived text, which I re-read in full. Live source not re-fetched.",
+   "sha": "a43fe2fff556098b"
+  }
+ ],
+ "ky-dot-row-permit-kentucky-requires-an-encroachment-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "a69b668cfccb3daf"
+  }
+ ],
+ "ky-local-row-authority-kentucky-telephone-companies-statutory-r": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Summary cites the Kentucky Supreme Court ruling on KRS 136.660 as 2018; it is Kentucky CATV Ass'n v. City of Florence, 520 S.W.3d 355 (Ky. 2017), decided June 15, 2017 (checked via web search, not an official site). Quote and statute re-read in archived text.",
+   "applied": "fields set: summary",
+   "sha": "e56f67b6ddfe26f4"
+  }
+ ],
+ "la-broadband-row-access-louisiana-fiber-permits-on-controlled-ac": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "f8e40d7fffb9b504"
+  }
+ ],
+ "la-dc-tax-fiber-conduit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim; live Louisiana legislature page re-read: unchanged, same Acts history.",
+   "sha": "f25d41fac112e94b"
+  }
+ ],
+ "la-dot-row-permit-dotd-requires-a-new-permit-for-each-job": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "b63a8679189b9cc6"
+  }
+ ],
+ "la-dot-row-permit-louisiana-dotd-issues-nonexclusive-fiber": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "971c40e061c48062"
+  }
+ ],
+ "la-local-row-authority-louisiana-municipalities-may-franchise-s": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "35d087135c25da30"
+  }
+ ],
+ "la-local-row-authority-telephone-lines-in-city-streets-need-cit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "426adc5b8cea0de2"
+  }
+ ],
  "la-small-wireless-louisiana-lets-dotd-permit-wireless-equi": [
   {
    "date": "2026-12-07",
@@ -432,6 +1420,141 @@
    "sha": "e4d1fc9cdb12eeb3"
   }
  ],
+ "ma-broadband-row-access-massachusetts-lets-telephone-and-televis": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "c20c070691d07b6c"
+  }
+ ],
+ "ma-dc-network-tax-massachusetts-data-center-sales-tax-exem": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim in archived text. EOED pause claim confirmed by web search of mass.gov/news reports (applications halted June 25, 2026).",
+   "sha": "921b38dfb6603506"
+  }
+ ],
+ "ma-dot-row-permit-massdot-may-grant-utility-easements-in-s": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "390bd77a7b00fe43"
+  }
+ ],
+ "ma-local-row-authority-massachusetts-requires-a-petition-to-loc": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "093f4fd429d559e3"
+  }
+ ],
+ "md-broadband-row-access-maryland-skips-resource-sharing-review-f": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "c2ef73216266a29a"
+  }
+ ],
+ "md-dc-network-tax-maryland-data-center-sales-tax-exemption": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "08500d42a04c5179"
+  }
+ ],
+ "md-dot-row-permit-maryland-requires-an-sha-permit-to-open": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "2b56b65f88626b2e"
+  }
+ ],
+ "md-dot-row-permit-sha-requires-a-complete-utility-permit-f": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "d83ffeeef9c62487"
+  }
+ ],
+ "md-local-row-authority-maryland-counties-and-municipalities-may": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "a97fc84a974b80e4"
+  }
+ ],
+ "md-local-row-authority-maryland-telephone-companies-have-a-stat": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "b78b4b9aa7e0fce5"
+  }
+ ],
+ "me-broadband-row-access-maine-requires-connectmaine-notice-of-lo": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "338db4ed5d4445b4"
+  }
+ ],
+ "me-dot-row-permit-maine-requires-a-written-location-permit": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "9b027a782123becc"
+  }
+ ],
+ "me-dot-row-permit-mainedot-is-the-licensing-authority-for": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "7190ae03846845da"
+  }
+ ],
+ "me-local-row-authority-maine-requires-a-written-permit-to-dig-i": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "28f59245384a653f"
+  }
+ ],
+ "me-local-row-authority-municipal-officers-license-telecom-facil": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "995b99e6a4a89e42"
+  }
+ ],
  "me-small-wireless-maine-makes-small-wireless-facilities-a": [
   {
    "date": "2026-12-07",
@@ -439,6 +1562,51 @@
    "verdict": "CONFIRMED",
    "note": "Quote verbatim at 30-A M.R.S. 4362(2); Title 35-A ch. 25 reference and cable franchise saving clause match.",
    "sha": "0d2506df74a1d3ee"
+  }
+ ],
+ "mi-broadband-row-access-michigan-law-names-broadband-companies-a": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "4fc7b53a04c6133a"
+  }
+ ],
+ "mi-dc-tax-cabling": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "907ba54f812303bc"
+  }
+ ],
+ "mi-dot-row-permit-michigan-caps-the-one-time-fee-for-longi": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "767ce87adaed401d"
+  }
+ ],
+ "mi-local-row-authority-michigan-metro-act-sets-a-statewide-row": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "008b36c4e226e4cd"
+  }
+ ],
+ "mi-local-row-authority-michigan-requires-local-consent-before-u": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "d34b2b2dc0f29cea"
   }
  ],
  "mi-small-wireless-michigan-caps-small-cell-pole-rates-at-2": [
@@ -451,6 +1619,88 @@
    "applied": "corrections applied in a53c23e"
   }
  ],
+ "mi-small-wireless-michigan-sets-a-60-day-decision-deadline": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "MCL 460.1315(3) raises the $200/$300 fee caps by 10% every 5 years after the act's effective date, so the stated figures may be outdated; summary should say so. Quote and deadlines verified in archived text.",
+   "applied": "fields set: summary",
+   "sha": "c09711f16629772c"
+  }
+ ],
+ "mn-broadband-row-access-minnesota-gives-authorized-telecom-users": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "82dcba014ccdd96b"
+  }
+ ],
+ "mn-broadband-row-access-minnesota-s-broadband-office-coordinates": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "93a2fe5172e07a73"
+  }
+ ],
+ "mn-dc-tax-cabling": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "bfd2e62a6188b216"
+  }
+ ],
+ "mn-dc-tax-fiber-connected-campus": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "e816f19fc860191f"
+  }
+ ],
+ "mn-dot-row-permit-mndot-requires-a-construction-permit-bef": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "dcac9de36757d5c4"
+  }
+ ],
+ "mn-local-row-authority-minnesota-cities-may-manage-row-and-reco": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "92848ee717888fe3"
+  }
+ ],
+ "mn-local-row-authority-minnesota-lists-the-row-fees-a-city-may": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "aaf61bf220b31677"
+  }
+ ],
+ "mn-small-wireless-minnesota-caps-local-pole-rent-for-small": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "4a8f331f19fa84d2"
+  }
+ ],
  "mn-small-wireless-minnesota-deems-small-wireless-permits-a": [
   {
    "date": "2026-12-07",
@@ -461,6 +1711,60 @@
    "applied": "corrections applied in a53c23e"
   }
  ],
+ "mo-broadband-row-access-missouri-sets-a-utility-corridor-of-up-t": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "214df87e718b6a88"
+  }
+ ],
+ "mo-dc-tax-telecom-services": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "6ce720467179abb1"
+  }
+ ],
+ "mo-dot-row-permit-missouri-puts-utility-lines-in-state-hig": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "1803baddf729284c"
+  }
+ ],
+ "mo-dot-row-permit-modot-treats-unpermitted-utility-work-in": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "b2065fc70cceeaa6"
+  }
+ ],
+ "mo-local-row-authority-missouri-limits-local-row-permit-fees-to": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim; live RSMo 67.1846 confirms May 1, 2001 grandfathering.",
+   "sha": "46bcd33dc32df91c"
+  }
+ ],
+ "mo-local-row-authority-missouri-localities-must-consent-to-auth": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "2dcc3f14360d7220"
+  }
+ ],
  "mo-small-wireless-missouri-caps-small-wireless-application": [
   {
    "date": "2026-12-07",
@@ -469,6 +1773,71 @@
    "note": "Quote verbatim at 67.5116.3(3). The official page marks the section 'Expires 12-31-29; see 67.5122'; the row is silent on the sunset and on the section's other caps.",
    "sha": "b8994905a2c26918",
    "applied": "corrections applied in a53c23e"
+  }
+ ],
+ "mo-small-wireless-missouri-makes-small-wireless-collocatio": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim; archived footer shows Expires 12-31-29, supporting the sunset claim.",
+   "sha": "0ac43ed708a47bdd"
+  }
+ ],
+ "mo-stlouis-dc-nonconforming-fiber": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "1f0c5d3dbd0c38e7"
+  }
+ ],
+ "ms-broadband-row-access-mississippi-lets-broadband-use-electric": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Quote verbatim; re-checked the legislature billstatus record: SB 2798 approved April 22, 2021, Chapter 477, so it is law (archive is the as-sent text).",
+   "sha": "15b3a0c3a00445cc"
+  }
+ ],
+ "ms-dot-row-permit-mdot-generally-bars-new-longitudinal-uti": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "Quote verbatim on PDF p.156, but it is in Chapter 06001 (Accommodation of Utilities on Freeway Rights of Way), not ch. 04015 (Parallel utility lines); the archived text shows the 06001 heading on p.155 and 04015 begins later. Source title and locator are wrong.",
+   "applied": "fields set: locator, source_title",
+   "sha": "9811931d8c3ce543"
+  }
+ ],
+ "ms-dot-row-permit-mdot-requires-36-inches-of-cover-for-bur": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "2b36867598ee1ebb"
+  }
+ ],
+ "ms-local-row-authority-mississippi-municipal-row-franchises-are": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CHANGE",
+   "note": "The AG opinion quotes Miss. Code 21-27-5 (not 21-27-3); the archived page 2 text says 'pursuant to Section 21-27-5'. Section 21-27-3 does not appear. Source title and locator misname the statute.",
+   "applied": "fields set: locator, source_title",
+   "sha": "f79161c3a327c3e2"
+  }
+ ],
+ "mt-dc-network-tax-montana-taxes-data-center-dedicated-fibe": [
+  {
+   "date": "2026-12-11",
+   "checker": "Claude Sonnet 5.5",
+   "verdict": "CONFIRMED",
+   "note": "Judged on archived text only: quote verbatim (and on cited page where PDF), title, brief, summary, dimension, scope and status fit the source.",
+   "sha": "61aa364af922711d"
   }
  ],
  "nc-small-wireless-north-carolina-caps-city-small-wireless": [

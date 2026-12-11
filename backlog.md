@@ -17,12 +17,13 @@ Mark items done with a date; do not delete them.
 
 ## Medium
 
-- **Telecom state matrix follow-ups** (from the 2026-12-07 independent validation):
-  - WA `dc_specific_row` is blocked (app.leg.wa.gov disallows retrieval); find another official source.
-  - MS `small_wireless` is blocked; the official code is published only through a JavaScript vendor site.
-  - Ten none_found answers (CA, SD, VT, WY x2, AK, HI, AL, IA, NJ) were confirmed on plausibility, not re-read.
-  - CT 16-50aaa: check the 2026 Supplement. AR, GA, PA session-law rows: check against codified text.
-  - NM and OK small wireless rows cite 2018 enrolled bills, not the compiled code.
+- **Telecom state matrix follow-ups**: done 2026-12-11: WA `dc_specific_row` and MS `small_wireless` answered from
+  official text; the ten plausibility-only none_found answers re-read; CT 16-50aaa has no 2025 amendment. Still open:
+  - MS small wireless rests on bill-status titles, not the compiled Code; NM 63-9I compiled text unreadable (JavaScript host).
+  - CT 2026-session acts unchecked (cga.ct.gov act index refuses automated access); AR Act 548 rows rest on the engrossed bill.
+  - Vermont's legislature site now disallows robots; two archived VT sources can no longer be re-checked.
+  - Texas statutes site now loads by script; Local Gov't Code ch. 284 rows cannot be re-checked live.
+- **Birmingham data center ordinance**: news reports say the council adopted it on June 9, 2026; the row is held on the May 2026 redline. Find the adopted text on an official host.
 - **Telecom local rows**: Phoenix ch. 5C and Allen ch. 13 currency unverified (phoenix.municipal.codes 403). Local yield
   is limited because Municode, American Legal, eCode360 and Code Publishing refuse retrieval; prefer city-hosted PDFs.
 - **Finish telecom right-of-way** ([plan 5](docs/plans/05-telecom-right-of-way.md)): Virginia review (9 of 323 entries),

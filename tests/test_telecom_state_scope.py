@@ -266,6 +266,8 @@ class Validation(unittest.TestCase):
         self.assertEqual([(p['id'], k, new) for p, k, _, new in edits], [('a', 'summary', 'New.')])
         self.assertEqual([p['id'] for p in removals], ['b'])
         self.assertEqual([e for e, _ in left], ['XX d', 'a'])
+        _, _, left = apply_verdicts.plan([dict(entry='a', verdict='CHANGE', changes=dict(source_title='T'))], rows, {})
+        self.assertIn('other rows also cite', left[0][1])
 
     def test_live_check_tells_a_changed_text_from_a_relayout(self):
         rows = [dict(id='a', evidence='shall obtain a permit'), dict(id='b', evidence='fee of $20 per year')]

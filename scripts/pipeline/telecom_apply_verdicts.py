@@ -42,6 +42,10 @@ def plan(verdicts, provisions, sources):
             if bad or not v.get('changes'):
                 left.append((v['entry'], 'fields not editable here: ' + ', '.join(bad) if bad else 'CHANGE without changes'))
                 continue
+            shared = sum(q['source_id'] == p['source_id'] for q in provisions) > 1
+            if 'source_title' in v['changes'] and shared:
+                left.append((v['entry'], 'source_title of a source other rows also cite: retitle it by hand to cover them all'))
+                continue
             for k, new in v['changes'].items():
                 old = (sources.get(p['source_id']) or {}).get('title') if k == 'source_title' else p.get(k)
                 if old != new:
