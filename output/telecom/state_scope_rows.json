@@ -64,7 +64,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Searched the DOT&PF Utilities Manual chapters 1, 3, 4, 5 and 6 and Title 43 for data center telecom, easement or ROW provisions; none mention data centers.",
+  "summary": "Re-read DOT&PF Utilities Manual chapters 1 through 6 and the full text of AS Titles 19, 42 and 43 on akleg.gov; none contains the words data center, and none sets a telecom, easement or ROW rule written for data centers. Alaska Statutes Title 43 shows no data center tax provision.",
   "source_url": "https://dot.alaska.gov/stwddes/dcsrow/assets/pdf/utility/22/ch3.pdf",
   "local_dc_specific": 0,
   "local_general": 0
@@ -148,8 +148,8 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Searched ALDOT's utility manual, the Broadband Using Electric Easements Accessibility Act and the Department of Revenue Chapter 9B rule for data center telecom, easement or ROW provisions. The only data center rule is the tax abatement; neither the manual nor the broadband act mentions data centers.",
-  "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2021/12/810-4-3-.03.pdf",
+  "summary": "Re-read the Department of Revenue Chapter 9B page, which covers data processing center abatements (property and sales tax; up to 30 years; Act 2026-573 updates for abatements from 2027), the ALDOT Utility Accommodation Manual and the Broadband Using Electric Easements Accessibility Act. The data center rules are tax abatements only; neither the manual nor the broadband act mentions data centers. The earlier cited rule PDF at revenue.alabama.gov (810-4-3-.03) now returns 404 and admincode.legislature.state.al.us disallows robots.",
+  "source_url": "https://www.revenue.alabama.gov/tax-incentives/chapter-9b-abatements/",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -386,7 +386,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Read the Department of Finance 2026-27 Tax Expenditure Report, which lists California's sales and use tax exemptions with their statutory authority; none is for data centers, servers, cabling or network equipment. The nearest is the partial manufacturing and research-and-development equipment exemption (Rev. & Tax. Code 6377.1), which does not mention data centers.",
+  "summary": "Re-read the Department of Finance 2026-27 Tax Expenditure Report, which lists California sales and use tax exemptions with statutory authority; none is for data centers, servers, cabling or network equipment. The nearest, Rev. & Tax. Code 6377.1 (partial exemption, sunset July 1, 2030), is limited to manufacturing and research and development equipment and does not mention data centers. leginfo.legislature.ca.gov returns 403 so the Code itself was not read.",
   "source_url": "https://dof.ca.gov/media/docs/forecasting/revenue-and-taxation/tax-expenditure-reports/2026-27-Tax-Expenditure-Report.pdf",
   "local_dc_specific": 0,
   "local_general": 0
@@ -431,7 +431,7 @@
   "summary": "Fiber and other utility lines in a Colorado state highway right-of-way go through CDOT's utility and special use permit process. To run buried fiber along a Colorado state highway you must either submit a public-private initiative proposal or get a fiber communication permit.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "CO",
@@ -445,7 +445,7 @@
   "summary": "Colorado cities and counties cannot charge telecom or broadband providers for use of a public highway beyond license taxes and general construction permit fees. Fees and charges levied on telecom and broadband providers must reasonably relate to the locality's direct permit costs.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "CO",
@@ -459,7 +459,7 @@
   "summary": "When the state or a locality trenches, it must let broadband providers join on a nonexclusive, nondiscriminatory basis. The state or a political subdivision must notify broadband providers of its utility trenching projects, except emergency repairs.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "CO",
@@ -473,7 +473,7 @@
   "summary": "Colorado has no enacted data center sales or use tax exemption found. The bill page for HB26-1030, which would have created a 100% exemption for certified data center projects, shows status Lost; no enacted exemption was located in the sources reviewed.",
   "source_url": "https://leg.colorado.gov/bills/hb26-1030",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "CO",
@@ -487,7 +487,7 @@
   "summary": "Searched C.R.S. title 38 article 5.5 and CDOT utility and fiber pages for data center telecom or ROW provisions; none mention data centers. The data center bill HB26-1030 has status Lost.",
   "source_url": "https://leg.colorado.gov/bills/hb26-1030",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "CO",
@@ -501,7 +501,7 @@
   "summary": "A local government that does not approve or reject a collocation or small cell application within 90 days faces deemed approval once the applicant gives notice. Telecommunications and broadband providers may collocate small cells on local-government light poles, traffic signals and utility poles in the right-of-way.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 0
+  "local_general": 1
  },
  {
   "state": "CT",
@@ -512,7 +512,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "A telecom or broadband provider digging in a Connecticut state highway right-of-way must go through the DOT encroachment permit process and pay its fees. A telephone company that wants to excavate a public highway applies to the authority that maintains the road and works under the permit terms.",
+  "summary": "A telecom or broadband provider digging in a Connecticut state highway right-of-way must go through the DOT encroachment permit process and pay its fees. A telephone company that wants to excavate a public highway must apply to the authority that maintains the road if that authority requires it; the authority may grant a permit on reasonable terms.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -750,7 +750,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "DelDOT must decide a small wireless permit application within 60 days or it is deemed approved. DelDOT may charge only its actual processing costs, capped at $100 per small cell facility on a permit application.",
+  "summary": "DelDOT must decide a small wireless permit application within 60 days or it is deemed approved. DelDOT may charge wireless providers its actual processing costs, with permit fees capped at $100 per small cell facility on an application; extra inspection costs can be added.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -988,7 +988,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Searched HDOT's highway permit guide and the broadband-permit and small wireless statutes for data center telecom or ROW provisions; none mention data centers.",
+  "summary": "Re-read HDOT's routine construction and excavation permit guide (permit, insurance, $1,000 minimum bond, one-week typical review) and HRS 27-45, 46-89, 206N-5 and 206N-6 (broadband permit deemed approval after 60 days; small wireless permitting). None contains the words data center or sets a telecom, easement or ROW rule for data centers.",
   "source_url": "https://hidot.hawaii.gov/highways/?p=731",
   "local_dc_specific": 0,
   "local_general": 0
@@ -1072,7 +1072,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Read Iowa's fiber conduit program, public-utility ROW chapter and DOT utility accommodation rules; none names data centers. Iowa's data center law found is a tax exemption only.",
+  "summary": "Re-read Iowa Code 8.86 (fiber conduit program), 480A, 477.1 and 477A and IAC 761-115 (utility accommodation); none names data centers. The only Iowa data center provision found is the sales tax exemption in Iowa Code 423.3(95), which covers data center business equipment including cabling and racking but creates no ROW or easement rule.",
   "source_url": "https://www.legis.iowa.gov/docs/code/2026/8.86.pdf",
   "local_dc_specific": 0,
   "local_general": 0
@@ -1352,7 +1352,7 @@
   "status": "found",
   "published": 1,
   "held": 0,
-  "summary": "Anyone installing equipment in, or using, KDOT's statewide fiber conduit system must hold a highway right-of-way use permit.",
+  "summary": "KDOT may require anyone installing equipment in, or using, its statewide fiber conduit system to hold a highway right-of-way use permit.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -1380,7 +1380,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "KDOT announced fiber providers may install along state highway corridors, not interstates, under a permitting relationship. Providers installing in or using the KDOT conduit system pay fees set to recover KDOT's incremental costs.",
+  "summary": "A 2022 Commerce and KDOT request for information said the state intends to allow non-exclusive fiber installation along state highway corridors, not interstates, under a KDOT permitting relationship. Providers installing in or using the KDOT conduit system pay fees set to recover KDOT's incremental costs.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -2147,11 +2147,11 @@
   "dimension": "dc_network_tax",
   "label": "Data center network equipment tax",
   "priority": "core",
-  "status": "none_found",
-  "published": 0,
+  "status": "found",
+  "published": 1,
   "held": 0,
-  "summary": "Mississippi exempts sales and leases of replacement hardware, software or other necessary technology to operate a data center (27-65-101) and construction materials and equipment for certified data centers; the text names no cabling, fiber, conduit or network equipment.",
-  "source_url": "https://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1644SG.htm",
+  "summary": "Mississippi exempts sales and leases of replacement hardware, software and other necessary technology to operate a data center, and connectivity equipment for certified projects.",
+  "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -2175,11 +2175,11 @@
   "dimension": "small_wireless",
   "label": "Small wireless",
   "priority": "secondary",
-  "status": "blocked",
+  "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "The Mississippi Code is not retrievable from an official host (the official unannotated code is published through a JavaScript-only vendor site). The one small wireless bill located, 2019 SB 2003, died in committee; later sessions were not searched.",
-  "source_url": "https://billstatus.ls.state.ms.us/2019/pdf/history/SB/SB2003.xml",
+  "summary": "Read the Legislature's all-measures bill status reports for the 2012 through 2026 regular sessions (billstatus.ls.state.ms.us, robots.txt permits). The only small wireless bill found, 2019 SB 2003 (Small Wireless Facilities Deployment Act), is shown as died in committee, and no enacted measure about small wireless or wireless facility siting in the right-of-way appears in the titles; the enacted telecom measures are broadband grants and tax exemptions. This is a scan of bill titles and last actions, not of the compiled Code or of special sessions.",
+  "source_url": "https://billstatus.ls.state.ms.us/2026/pdf/all_measures/allmsrs.xml",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -2262,8 +2262,8 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Read MCA 69-4-101 (the general statute authorizing telephone and utility lines in public roads and streets) and 15-6-243 (property tax abatement for wireless infrastructure). Neither is a small wireless facility deployment act: no collocation right, application deadline, fee cap or height limit. No small wireless act was found in MCA Title 69; this is a targeted read, not a full-code search. MCA text was read on archive.legmt.gov because mca.legislature.mt.gov disallows retrieval in robots.txt.",
-  "source_url": "https://archive.legmt.gov/bills/MCA/title_0690/chapter_0040/part_0010/section_0010/0690-0040-0010-0010.html",
+  "summary": "Read the MCA 2025 tables of contents for Title 69 chapter 4 (utility lines and facilities, parts 1-11) and chapter 6 (communication utilities, part 1 only), and MCA 69-4-101; none is a small wireless facilities act (no collocation right, application deadline, fee cap or height limit). MCA 69-4-101 only authorizes telephone and utility lines along public roads. Other titles were not scanned.",
+  "source_url": "https://mca.legmt.gov/bills/mca/title_0690/chapter_0040/parts_index.html",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -2668,7 +2668,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Read N.J.A.C. 16:25 (utility accommodation in State highway right-of-way); it does not use the words data center and sets no ROW, easement or telecom rule specific to data centers. The New Jersey data center laws found concern a tax credit (NJEDA Next New Jersey - AI) and are not ROW rules.",
+  "summary": "Re-read N.J.A.C. 16:25 (utility accommodation in State highway right-of-way, courtesy copy that carries an Expires on February 1, 2023 header); it does not use the words data center and sets no telecom, easement or ROW rule specific to data centers.",
   "source_url": "https://nj.gov/transportation/about/rules/documents/16-25-Current.pdf",
   "local_dc_specific": 0,
   "local_general": 0
@@ -2698,8 +2698,8 @@
   "held": 0,
   "summary": "New Mexico DOT requires an approved utility accommodation permit before a utility, including fiber and communications lines, accesses or maintains facilities within freeway right-of-way. Under NMDOT utility accommodation rules, utility work must start within six months of permit issuance or the permit is void and a new application is required.",
   "source_url": "",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 2,
+  "local_general": 1
  },
  {
   "state": "NM",
@@ -2712,8 +2712,8 @@
   "held": 0,
   "summary": "The official NMSA 1978 compilation (nmonesource.com) is served as a JavaScript application that returns only a page shell with no statute text, and no other official host serving NMSA 3-42 or 62-1-3 was found.",
   "source_url": "https://www.nmonesource.com/nmos/nmsa/en/item/4408/index.do",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 2,
+  "local_general": 1
  },
  {
   "state": "NM",
@@ -2726,8 +2726,8 @@
   "held": 0,
   "summary": "The State Transportation Commission must prescribe by rule the conditions for placing fiber cable, conduit, poles and other broadband infrastructure along, across, over or under state highways. The State Transportation Commission may waive administrative and annual fees for broadband infrastructure in highway right-of-way that serves unserved or underserved locations as defined in the Connect New Mexico Act.",
   "source_url": "",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 2,
+  "local_general": 1
  },
  {
   "state": "NM",
@@ -2740,8 +2740,8 @@
   "held": 0,
   "summary": "Read the 2022 Tax Expenditure Report entry (p. 117) for NMSA 7-9-56.2, a gross receipts deduction for receipts from hosting world wide web sites, enacted 1998; it deducts the operator's receipts from storing information on internet-connected computers and does not exempt purchases of network equipment, cabling or fiber. Data center equipment deduction bills (2018 HB 324, 2021 SB 26) did not pass, and 2026 HB 160 is an unrelated cities and counties fund bill that died.",
   "source_url": "https://www.nmlegis.gov/handouts/RSTP%20121922%20Item%203%20Tax%20&%20Rev%202022%20Tax%20Expenditure%20Report.pdf",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 2,
+  "local_general": 1
  },
  {
   "state": "NM",
@@ -2754,8 +2754,8 @@
   "held": 0,
   "summary": "Read 17.4.2 NMAC and the 2023 HB 160 broadband ROW amendment; neither mentions data centers, and no New Mexico statute, rule or directive on fiber, telecom or ROW written for data centers was found.",
   "source_url": "https://www.srca.nm.gov/wp-content/uploads/attachments/17.004.0002.pdf",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 2,
+  "local_general": 1
  },
  {
   "state": "NM",
@@ -2768,8 +2768,8 @@
   "held": 0,
   "summary": "Authorities must approve or deny a completed small wireless facility collocation application within 90 days or it is deemed approved. Authorities may charge at most $250 per small wireless facility per year for right-of-way use and $100 per facility for the first five in an application.",
   "source_url": "",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 2,
+  "local_general": 1
  },
  {
   "state": "NV",
@@ -2782,8 +2782,8 @@
   "held": 0,
   "summary": "Nobody may disturb, dig up or cross a Nevada state highway or right-of-way to lay wires, poles or pipelines without the Director of NDOT's written permit and only on the conditions NDOT sets.",
   "source_url": "",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 1,
+  "local_general": 1
  },
  {
   "state": "NV",
@@ -2796,8 +2796,8 @@
   "held": 0,
   "summary": "An incorporated Nevada city may not impose terms on a telecommunication franchise other than placement and location of lines and business license or franchise fees, and cannot require a franchise for service over another company's lines.",
   "source_url": "",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 1,
+  "local_general": 1
  },
  {
   "state": "NV",
@@ -2810,8 +2810,8 @@
   "held": 0,
   "summary": "NDOT may grant telecommunications providers longitudinal or wireless access to highway right-of-way under a nonexclusive, competitively neutral agreement of up to 30 years, approved by the statewide telecommunications council. NDOT coordinates with telecom providers and may place additional conduit in non-interstate state right-of-way, granting use in exchange for a trade value.",
   "source_url": "",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 1,
+  "local_general": 1
  },
  {
   "state": "NV",
@@ -2824,8 +2824,8 @@
   "held": 0,
   "summary": "Nevada’s data center tax abatement defines a data center to include its telecommunications systems and the network linking its buildings.",
   "source_url": "",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 1,
+  "local_general": 1
  },
  {
   "state": "NV",
@@ -2838,8 +2838,8 @@
   "held": 0,
   "summary": "Read NRS chapter 408 including 408.423, 408.200 and 408.5501 to 408.55029 (telecommunications access to highway right-of-way) and NRS 268.088; none mentions data centers. The Nevada data center law found (NRS 360.754 abatements) is a tax abatement, not a ROW or fiber rule.",
   "source_url": "https://www.leg.state.nv.us/nrs/nrs-408.html",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 1,
+  "local_general": 1
  },
  {
   "state": "NV",
@@ -2852,8 +2852,8 @@
   "held": 0,
   "summary": "Nevada political subdivisions must allow video service providers to install micro wireless facilities on their existing networks.",
   "source_url": "",
-  "local_dc_specific": 0,
-  "local_general": 0
+  "local_dc_specific": 1,
+  "local_general": 1
  },
  {
   "state": "NY",
@@ -2861,11 +2861,11 @@
   "dimension": "dot_row_permit",
   "label": "State DOT permit",
   "priority": "core",
-  "status": "blocked",
-  "published": 0,
+  "status": "found",
+  "published": 3,
   "held": 0,
-  "summary": "robots.txt on www.dot.ny.gov and dot.ny.gov disallows retrieval; the official NYCRR host (govt.westlaw.com) returns 403 Forbidden to automated clients.",
-  "source_url": "https://www.dot.ny.gov/divisions/engineering/design/dqab/hdm/hdm-repository/chapter_13.pdf",
+  "summary": "Telecom and other utilities need a NYSDOT permit and agreement to install and maintain facilities in state highway right-of-way. NYSDOT's utility accommodation rules (17 NYCRR Part 131) apply to telephone, cable and other communication lines in state highway ROW. A request for longitudinal utility installation on a full-access-control highway must include a professionally sealed engineering study.",
+  "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -2889,11 +2889,11 @@
   "dimension": "broadband_row_access",
   "label": "Broadband access and dig-once",
   "priority": "core",
-  "status": "blocked",
-  "published": 0,
+  "status": "found",
+  "published": 1,
   "held": 0,
-  "summary": "The official NY Senate laws site returns 403 Forbidden to automated clients and the NYSDOT site disallows retrieval in robots.txt, so no broadband ROW or dig-once provision could be read from an official host.",
-  "source_url": "https://www.nysenate.gov/legislation/laws/HAY/52",
+  "summary": "NYSDOT grants longitudinal freeway ROW use for communications facilities through an Accommodation Plan with an expression of interest and request-for-proposal process.",
+  "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -2948,7 +2948,7 @@
   "status": "found",
   "published": 4,
   "held": 0,
-  "summary": "State highway occupancy needs an ODOT permit on formal application. ODOT cannot charge money for the permit privilege itself. State highway telecom permits require a lease, easement or license first. State highway permittees pay to restore the road.",
+  "summary": "The ODOT director may grant a permit, on formal application, to use or occupy state highway right-of-way; telephone lines need a permit only for the location of poles, wires and conduits. ODOT cannot charge money for the permit privilege itself. State highway telecom permits require a lease, easement or license first. State highway permittees pay to restore the road.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 18
@@ -2962,7 +2962,7 @@
   "status": "found",
   "published": 9,
   "held": 0,
-  "summary": "No one may occupy a municipal public way without the city’s consent, which must be granted or denied within 60 days. A municipality must grant or deny consent within 60 days of a completed request and give written reasons for any denial. Ohio cities cannot charge free service or taxes for public way use; fees only under R.C. 4939.05. Ohio public way fees must track actual, demonstrable municipal cost. Ohio policy keeps local management of public ways, bounded by chapter 4939. County roads: get county commissioner approval before placing obstructions. County consent to relocate utility lines is not a franchise. Townships can require excavation permits on township roads. Township permits cannot be required to replace existing telecom or electric poles.",
+  "summary": "No one may occupy a municipal public way without first obtaining any consent the city requires, which must be granted or denied within 60 days of a completed request. A municipality must grant or deny consent within 60 days of a completed request and give written reasons for any denial. Ohio cities cannot charge free service or taxes for public way use; fees only under R.C. 4939.05. Ohio public way fees must track actual, demonstrable municipal cost. Ohio policy keeps local management of public ways, bounded by chapter 4939. County roads: get county commissioner approval before placing obstructions. County consent to relocate utility lines is not a franchise. Townships can require excavation permits on township roads. Township permits cannot be required to replace existing telecom or electric poles.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 18
@@ -3004,7 +3004,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "The only Ohio data center statute found, R.C. 122.175, is a sales and use tax exemption; Chapter 5501 and the ODOT utility rules checked contain no telecom, fiber, easement or right-of-way provision written for data centers.",
+  "summary": "Re-read R.C. 122.175 (sales and use tax exemption for computer data center equipment, defined by cooling, power and building materials) and R.C. 5501.311, 5547.03 and 4939.03; only 122.175 uses the words data center, and none sets a telecom, easement or ROW rule for data centers.",
   "source_url": "https://codes.ohio.gov/ohio-revised-code/section-122.175",
   "local_dc_specific": 0,
   "local_general": 18
@@ -3032,7 +3032,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "Oklahoma DOT issues a utility permit (Form M4) and no utility work, including fiber or telecom lines, may start in highway right-of-way until the Division Engineer approves. Public utilities and cable systems in Oklahoma may place conduits and wires in highway right-of-way, but only after obtaining consent under ODOT rules on the state highway system.",
+  "summary": "Oklahoma DOT issues a utility permit (Form M4) for federal or state highways, and no utility work may start in highway right-of-way until the Division Engineer approves. Public utilities and cable systems in Oklahoma may place conduits and wires in highway right-of-way, but only after obtaining consent under ODOT rules on the state highway system.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -3214,7 +3214,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "A municipality may charge an annual right-of-way fee for small wireless facilities of no more than $270 per facility or new pole unless it shows the fee reasonably approximates its right-of-way management costs. A municipality must act on a complete small wireless collocation application within 60 days, or 90 days for a new or replacement pole, or it is deemed approved.",
+  "summary": "A municipality may charge an annual right-of-way fee for small wireless facilities of no more than $270 per facility or new pole unless it demonstrates that the fee reasonably approximates its right-of-way management costs, those costs are reasonable and the fee is nondiscriminatory. A municipality must act on a complete small wireless collocation application within 60 days, or 90 days for a new or replacement pole, or it is deemed approved.",
   "source_url": "",
   "local_dc_specific": 2,
   "local_general": 0
@@ -3368,7 +3368,7 @@
   "status": "found",
   "published": 2,
   "held": 0,
-  "summary": "Get SCDOT approval, by encroachment permit or written agreement, before building or moving any utility in SCDOT right-of-way. Plan longitudinal fiber near the outside ROW line with at least 36 inches of cover; shoulder installs need 42 inches.",
+  "summary": "On active SCDOT projects, get SCDOT written approval, by encroachment permit or written agreement, before building, moving or adjusting utility facilities in existing or proposed SCDOT right-of-way. Plan longitudinal fiber near the outside ROW line with at least 36 inches of cover; shoulder installs need 42 inches.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 1
@@ -3379,11 +3379,11 @@
   "dimension": "local_row_authority",
   "label": "Local ROW authority",
   "priority": "core",
-  "status": "blocked",
-  "published": 0,
+  "status": "found",
+  "published": 2,
   "held": 0,
-  "summary": "robots.txt on scstatehouse.gov disallows automated retrieval; no other official host publishes the Code of Laws.",
-  "source_url": "https://www.scstatehouse.gov/code/t58c009.php",
+  "summary": "A South Carolina municipality must manage its ROW neutrally and may charge a telecom company a franchise or consent fee capped by population tier. A municipality may not use its control of streets to regulate telecom matters within PSC, FCC or Office of Regulatory Staff jurisdiction.",
+  "source_url": "",
   "local_dc_specific": 0,
   "local_general": 1
  },
@@ -3435,11 +3435,11 @@
   "dimension": "small_wireless",
   "label": "Small wireless",
   "priority": "secondary",
-  "status": "blocked",
-  "published": 0,
+  "status": "found",
+  "published": 3,
   "held": 0,
-  "summary": "scstatehouse.gov robots.txt disallows retrieval of the code and bill pages; no other official host for the Act was found. Search leads indicate the Act is codified at 58-11-800 et seq.",
-  "source_url": "https://www.scstatehouse.gov/code/t58c011.php",
+  "summary": "A city or county must decide a complete small wireless collocation application within 60 days, or 90 days if a pole is installed or replaced. Local governments may charge small wireless application fees only if reasonable, nondiscriminatory and limited to direct costs. A county or municipality may not give any one company exclusive use of the ROW for small wireless collocation or poles.",
+  "source_url": "",
   "local_dc_specific": 0,
   "local_general": 1
  },
@@ -3522,8 +3522,8 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Read SDCL chapter 49-32 (telecommunications facility right-of-way, with municipal location regulation) and searched the text of all of Title 49 for the word wireless; it does not appear, and no small wireless facilities deployment act was found.",
-  "source_url": "https://sdlegislature.gov/api/Statutes/49-32.html?all=true",
+  "summary": "Read the full text of SDCL chapters 49-31 (telecommunications services), 49-32, 9-35 and 31-26. The word wireless appears only in 49-31 (directory assistance, definitions, traffic classification), with no small wireless facility deployment, collocation, deadline or fee provision, and 49-32, 9-35 and 31-26 do not mention wireless facilities. Corrects the earlier statement that wireless does not appear in Title 49.",
+  "source_url": "https://sdlegislature.gov/api/Statutes/49-31.html?all=true",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -3547,11 +3547,11 @@
   "dimension": "local_row_authority",
   "label": "Local ROW authority",
   "priority": "core",
-  "status": "blocked",
-  "published": 0,
+  "status": "found",
+  "published": 1,
   "held": 0,
-  "summary": "TACIR report on www.tn.gov is refused by the pipeline: robots.txt disallows /content/dam PDFs, so its statements on cost-based local right-of-way fees cannot be verified or published.",
-  "source_url": "https://www.tn.gov/content/dam/tn/tacir/2020publications/2020_SmallCell.pdf",
+  "summary": "Local governments in Tennessee may not charge telecom companies more than cost-based fees for right-of-way access.",
+  "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -3561,11 +3561,11 @@
   "dimension": "broadband_row_access",
   "label": "Broadband access and dig-once",
   "priority": "core",
-  "status": "blocked",
-  "published": 0,
+  "status": "found",
+  "published": 2,
   "held": 0,
-  "summary": "TDOT's copy of Rule 1680-6-1 on www.tn.gov is refused: robots.txt on www.tn.gov disallows /content/dam PDFs, so nothing can be verified or published from it.",
-  "source_url": "https://www.tn.gov/content/dam/tn/tdot/utilities-section-hq/1680-06-01.pdf",
+  "summary": "TDOT grants non-exclusive, competitively neutral permits for longitudinal underground fiber optic cable in freeway right-of-way. Fiber providers pay TDOT for freeway ROW use at the rate set by the Advisory Board, in money, in-kind or both.",
+  "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -3603,11 +3603,11 @@
   "dimension": "small_wireless",
   "label": "Small wireless",
   "priority": "secondary",
-  "status": "blocked",
-  "published": 0,
+  "status": "found",
+  "published": 3,
   "held": 0,
-  "summary": "capitol.tn.gov robots.txt disallows retrieval of bill texts; the Tennessee Code on LexisNexis and the Secretary of State acts host also refuse automated retrieval. Search leads indicate Tenn. Code 13-24-401 et seq. contains the small wireless facilities act.",
-  "source_url": "https://www.capitol.tn.gov/Bills/110/Bill/SB2504.pdf",
+  "summary": "As of 2020, Tennessee capped small cell application fees at $110 per cell for the first five in an application and $55 for the rest; the maximums rise 10% every five years, so current caps are higher. Tennessee caps annual fees to attach a small cell to local-government poles at $100 per cell, excluding municipal electric poles. Tennessee local governments have a 60-day time limit to act on small cell applications, extendable to 75 days.",
+  "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -3620,10 +3620,10 @@
   "status": "found",
   "published": 3,
   "held": 0,
-  "summary": "TxDOT needs a utility permit for every installation, repair or maintenance in its right-of-way. A private (non-public-utility) facility, such as a private fiber line, can only cross TxDOT right-of-way. TxDOT can require communication lines to use its duct bank.",
+  "summary": "TxDOT needs a utility permit for every installation, repair or maintenance in its right-of-way. Under TxDOT's summary of 43 TAC 21.36, private utility owners may only cross TxDOT right-of-way; public utility owners may also run longitudinally. TxDOT can require communication lines to use its duct bank.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 18
+  "local_general": 21
  },
  {
   "state": "TX",
@@ -3637,7 +3637,7 @@
   "summary": "Texas cities may charge certificated telecom providers only the PUC-set access-line fee. Cities cannot add permit or inspection fees for certificated telecom providers under ch. 283. Cities may require a free construction permit from certificated telecom providers. Certificated telecom providers need no city franchise if they follow ch. 283. The PUC points to its subchapter R rules for municipal right-of-way management.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 18
+  "local_general": 21
  },
  {
   "state": "TX",
@@ -3651,7 +3651,7 @@
   "summary": "Broadband providers use TxDOT right-of-way free by permit under S.B. 507.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 18
+  "local_general": 21
  },
  {
   "state": "TX",
@@ -3665,7 +3665,7 @@
   "summary": "Network connectivity equipment bought for a qualifying Texas data center is exempt from the 6.25 percent state sales and use tax.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 18
+  "local_general": 21
  },
  {
   "state": "TX",
@@ -3679,7 +3679,7 @@
   "summary": "Read the Comptroller's data center page: it addresses only the sales tax exemption. No Texas statute or rule was found that sets telecom, fiber or easement/ROW terms specifically for data centers.",
   "source_url": "https://comptroller.texas.gov/taxes/data-centers/",
   "local_dc_specific": 2,
-  "local_general": 18
+  "local_general": 21
  },
  {
   "state": "TX",
@@ -3690,10 +3690,10 @@
   "status": "found",
   "published": 8,
   "held": 0,
-  "summary": "2017 enacted text; current law unverified. Network providers may build network nodes in a city right-of-way as a permitted use, without special use permit or zoning review. 2017 enacted text; current law unverified. A city may require a right-of-way permit for network nodes and transport facilities if it applies to all right-of-way users. 2017 enacted text; current law unverified. A city must tell the applicant within 30 days whether a node permit application is complete (10 days for transport facilities). 2017 enacted text; current law unverified. A city may charge no more than $250 per network node per year for right-of-way use. Texas cities cannot add charges beyond chapter 284 for network nodes. Network nodes must obey cities' nondiscriminatory undergrounding rules. Cities cannot require permits for routine network node maintenance. Network node relocation is at the provider's cost.",
+  "summary": "Network providers may build network nodes in a city right-of-way as a permitted use, without special use permit or zoning review. A city may require a right-of-way permit for network nodes and transport facilities if it applies to all right-of-way users. A city must tell the applicant within 30 days whether a node permit application is complete (10 days for transport facilities). A city may charge no more than $250 per network node per year for right-of-way use. Texas cities cannot add charges beyond chapter 284 for network nodes. Network nodes must obey cities' nondiscriminatory undergrounding rules. Cities cannot require permits for routine network node maintenance. Network node relocation is at the provider's cost.",
   "source_url": "",
   "local_dc_specific": 2,
-  "local_general": 18
+  "local_general": 21
  },
  {
   "state": "UT",
@@ -3704,10 +3704,10 @@
   "status": "found",
   "published": 1,
   "held": 0,
-  "summary": "Excavating or installing utilities in any state highway, even inside a city, needs prior written approval of UDOT plus the highway authority's permit.",
+  "summary": "Excavating or installing utilities in any state highway, even inside a city, needs prior written approval of UDOT (unless waived by written agreement with a municipality); the highway authority's rules may also require a permit.",
   "source_url": "",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "UT",
@@ -3721,7 +3721,7 @@
   "summary": "Local highway authorities may recover only reasonable ROW management costs from utility providers, on a competitively neutral basis.",
   "source_url": "",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "UT",
@@ -3735,7 +3735,7 @@
   "summary": "UDOT may permit providers to run telecom lines, including fiber and conduit, lengthwise in interstate right-of-way under an agreement and permit.",
   "source_url": "",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "UT",
@@ -3749,7 +3749,7 @@
   "summary": "59-12-104(84) exempts machinery, equipment and repair parts bought by a qualifying data center (150,000 sq ft, new after July 1, 2016) with an economic life of one year or more, but names no network equipment, cabling, conduit or fiber.",
   "source_url": "https://le.utah.gov/xcode/Title59/Chapter12/C59-12_1800010118000101.pdf",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "UT",
@@ -3763,7 +3763,7 @@
   "summary": "Read Utah Code 72-7 Part 1 (ROW protection, 72-7-102 and 72-7-108); it covers all utilities and telecom providers and does not mention data centers. The only Utah data center statute found is the sales tax exemption in 59-12-104(84).",
   "source_url": "https://le.utah.gov/xcode/Title72/Chapter7/C72-7-P1_1800010118000101.pdf",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "UT",
@@ -3777,7 +3777,7 @@
   "summary": "Utah wireless providers may collocate small wireless facilities and install related poles in public right-of-way as a permitted use subject only to administrative review. Utah authorities must decide complete small wireless collocation applications within 60 days (105 days for new or replacement poles), or the application is approved.",
   "source_url": "",
   "local_dc_specific": 1,
-  "local_general": 0
+  "local_general": 2
  },
  {
   "state": "VA",
@@ -3791,7 +3791,7 @@
   "summary": "Get written VDOT permission before working on or using state highways or other VDOT-controlled property. A VDOT permit does not clear other owners; the permittee must also secure other permissions and meet other laws. VDOT district staff issue single-use permits for specific work at a specific location. Stopping or impeding highway traffic for more than 15 minutes needs a single-use permit, even with districtwide authority. Cutting or disturbing pavement, shoulders or ditches needs a single-use permit rather than districtwide authority. Telecom installations above the 100-pair copper cable capacity need a single-use permit. VDOT central office issues districtwide permits that cover repeated eligible activities without a permit for each job. Longitudinal service connections under a districtwide permit are limited to 500 feet. Telecom service connections under a districtwide permit need at least 18 inches of cover, with conditions. A districtwide permit allows overlashing of existing telecommunication lines. A new longitudinal occupancy of limited-access right-of-way requires a separate agreement with VDOT. Bored, pushed or jacked installations under pavement must keep at least 36 inches of cover.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3805,7 +3805,7 @@
   "summary": "Localities and VDOT may not impose unfair or unreasonable ROW requirements on certificated telecom providers, or heavier ones than other utilities face.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3819,7 +3819,7 @@
   "summary": "Virginia law confirms VDOT may permit broadband providers to place underground lines, systems and facilities in public highway right-of-way.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3833,7 +3833,7 @@
   "summary": "Virginia’s data-center tax exemption names routers and connections; it does not specifically name fiber or authorize ROW work.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3847,7 +3847,7 @@
   "summary": "Read the full text of Va. Code Title 56 chapter 15 (telecom ROW and small cell) and 24VAC30-151; neither contains the words data center. The only Virginia data center statute found for this question is the sales tax exemption in 58.1-609.3(18).",
   "source_url": "https://law.lis.virginia.gov/vacodefull/title56/chapter15/",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VA",
@@ -3861,7 +3861,7 @@
   "summary": "Small cells on existing structures avoid special-exception review when the provider has the owner’s permission and notifies the locality. Covered small-cell zoning applications have a 60-day decision deadline, with a written extension up to 30 days; untimely decisions mean approval. VDOT’s existing-structure small-cell districtwide process has a 30-day deadline; deemed grant requires a complete application and does not waive separate work permits. Localities and VDOT may not adopt a moratorium on considering wireless providers’ requests for right-of-way access.",
   "source_url": "",
   "local_dc_specific": 0,
-  "local_general": 113
+  "local_general": 110
  },
  {
   "state": "VT",
@@ -3886,7 +3886,7 @@
   "status": "found",
   "published": 1,
   "held": 0,
-  "summary": "Towns decide, on application and after notice, where and how telecom wires are placed in town highways.",
+  "summary": "When placing wires as 30 V.S.A. 2502 allows is inconvenient or inexpedient, the town selectboard decides on application, after notice, where and how they go in town highways.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -3942,7 +3942,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Read the chapter 5 section list and 30 V.S.A. 248a; communications facility siting runs through a certificate of public good with a de minimis modification notice path, and neither contains a small wireless facilities deployment act with collocation rights, deadlines or fee caps.",
+  "summary": "Read 30 V.S.A. 248a (certificate of public good for communications facilities, with a de minimis modification notice path), 227b (State leases of State-owned land for wireless facilities) and chapter 71 (2502: wireless and broadband facilities may be built along highways subject to 19 V.S.A. 1111). None is a small wireless facilities deployment act with collocation rights, decision deadlines or fee caps.",
   "source_url": "https://legislature.vermont.gov/statutes/section/30/005/00248a",
   "local_dc_specific": 0,
   "local_general": 0
@@ -4009,11 +4009,11 @@
   "dimension": "dc_specific_row",
   "label": "Data-center-specific telecom or ROW rule",
   "priority": "core",
-  "status": "blocked",
+  "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "robots.txt disallows retrieval",
-  "source_url": "https://app.leg.wa.gov/RCW/default.aspx?cite=47.44.010&full=true",
+  "summary": "Read RCW 82.08.986, the only Washington data center statute found (a sales tax exemption for eligible server equipment and power infrastructure in computer data centers), and the WA ROW statutes RCW 47.44.010, 47.44.160 and 35.99.030 plus WSDOT Utilities Manual ch. 1 on the official hosts lawfilesext.leg.wa.gov and wsdot.wa.gov (app.leg.wa.gov disallows robots). The tax exemption sets no ROW, easement or telecom rule; none of the ROW texts names data centers.",
+  "source_url": "https://lawfilesext.leg.wa.gov/Law/RCW/RCW%20%2082%20%20TITLE/RCW%20%2082%20.%2008%20%20CHAPTER/RCW%20%2082%20.%2008%20.986.htm",
   "local_dc_specific": 0,
   "local_general": 0
  },
@@ -4026,7 +4026,7 @@
   "status": "found",
   "published": 3,
   "held": 0,
-  "summary": "State law defines small cell facilities and networks and lets cities allow one consolidated application and permit for a network; most streamlining is only encouraged. Cities may charge personal wireless providers a site-specific charge under agreement for new or taller structures and city-owned structures, with binding arbitration if no agreement. A city or town may not place or extend a moratorium on processing or permitting personal wireless facilities, except consistent with the 1998 siting guidelines.",
+  "summary": "State law defines small cell facilities and networks and lets cities allow one consolidated application and permit for a network; most streamlining is only encouraged. Cities may charge personal wireless providers a site-specific charge under agreement for new structures, replacement structures that are taller and over 60 feet overall, and city-owned structures, with binding arbitration if no agreement. A city or town may not place or extend a moratorium on processing or permitting personal wireless facilities, except consistent with the 1998 siting guidelines.",
   "source_url": "",
   "local_dc_specific": 0,
   "local_general": 0
@@ -4264,7 +4264,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Read the Wyoming ROW and franchise statutes and WYDOT's utilities page; none names data centers. The only data center statute found is the 39-15-105(a)(viii)(S) sales tax exemption.",
+  "summary": "Re-read W.S. Title 1 (including 1-26-813), Title 15 (including 15-1-131) and the WYDOT utilities page; none uses the words data center. The only data center provision found is the sales tax exemption in W.S. 39-15-105(a)(viii)(S), which sets no ROW or telecom rule.",
   "source_url": "https://wyoleg.gov/statutes/compress/title01.pdf",
   "local_dc_specific": 0,
   "local_general": 0
@@ -4278,7 +4278,7 @@
   "status": "none_found",
   "published": 0,
   "held": 0,
-  "summary": "Searched Wyoming Statutes Titles 15, 16 and 37 for small cell, small wireless and wireless facility provisions; none contain a small wireless facilities deployment act.",
+  "summary": "Searched the full text of W.S. Titles 15, 16, 18, 31 and 37 for small cell, small wireless and wireless facility provisions. Wireless appears only in 911 funding (16-9) and telecommunications regulatory exemptions (Title 37); none is a small wireless facilities deployment act.",
   "source_url": "https://wyoleg.gov/statutes/compress/title37.pdf",
   "local_dc_specific": 0,
   "local_general": 0

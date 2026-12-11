@@ -101,8 +101,8 @@ class Publication(unittest.TestCase):
         held={r['id'] for r in self.csv('telecom-held.csv')}
         self.assertFalse(published & held)
         self.assertEqual(published | held,set(all_rows))
-        self.assertEqual(len(published),503)
-        self.assertEqual(len(held),14)
+        self.assertEqual(len(published),527)
+        self.assertEqual(len(held),17)
         self.assertTrue(all(all_rows[i]['document_status']!='adopted' and all_rows[i].get('hold_reason') for i in held))
         features=json.loads((self.d/'features.json').read_text())
         feature_ids={r['rule_id'] for r in features if r['technology']=='fiber_telecom'}
@@ -118,8 +118,10 @@ class Publication(unittest.TestCase):
         town=next(r for r in features if r['rule_id']=='va-leesburg-utility-easement-exchange')
         self.assertIn('adjacent or approximately adjacent',town['condition'])
         self.assertIn('devoted to public use',town['condition'])
+        # A local zoning definition that names network equipment is a local rule, never a state tax incentive.
+        self.assertFalse([r['id'] for r in self.t['provisions'] if r['framework_role']=='state_tax_incentive' and r['jurisdiction_type']!='state'])
         html=(self.site/'telecom.html').read_text()
-        self.assertIn('Held research (14)',html)
+        self.assertIn('Held research (17)',html)
         self.assertIn('not established as current adopted requirements',html)
         for instrument in self.t['instruments']:
             if instrument['status']!='APPROVED' and instrument['instrument_type']!='easement_authorization':
