@@ -289,6 +289,23 @@ class Validation(unittest.TestCase):
         self.assertTrue(ledger.checked(book, 'XX d', answer))
         self.assertFalse(ledger.checked(book, 'XX d', dict(answer, status='blocked')))
 
+    def test_removal_keeps_a_source_other_telecom_data_cites(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp); d = root / 'data/telecom'; (d / 'text').mkdir(parents=True)
+            for sid in ('shared', 'alone'):
+                (d / f'text/{sid}.json').write_text('{}')
+            (d / 'sources.json').write_text(json.dumps({sid: dict(title=sid, text_path=f'data/telecom/text/{sid}.json') for sid in ('shared', 'alone')}))
+            (d / 'provisions.json').write_text(json.dumps([dict(id='a', source_id='shared'), dict(id='b', source_id='alone')]))
+            (d / 'coverage.json').write_text(json.dumps([dict(id='county', source_id='shared')]))
+            v = root / 'v.json'
+            v.write_text(json.dumps([dict(entry='a', verdict='REMOVE'), dict(entry='b', verdict='REMOVE')]))
+            with mock.patch.object(apply_verdicts, 'D', d), mock.patch.object(apply_verdicts, 'R', root), \
+                    mock.patch('sys.argv', ['x', str(v), '--apply']), mock.patch('builtins.print'):
+                apply_verdicts.main()
+            self.assertEqual(list(json.loads((d / 'sources.json').read_text())), ['shared'])
+            self.assertEqual(((d / 'text/shared.json').exists(), (d / 'text/alone.json').exists()), (True, False))
+
     def test_apply_plan_edits_removes_and_leaves_answers_to_intake(self):
         rows = [provision(id='a', summary='Old.'), provision(id='b')]
         verdicts = [dict(entry='a', verdict='CHANGE', changes=dict(summary='New.')), dict(entry='b', verdict='REMOVE'),

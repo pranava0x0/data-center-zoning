@@ -53,6 +53,26 @@ def plan(verdicts, provisions, sources):
     return edits, removals, left
 
 
+def referenced_elsewhere():
+    """Every string in the other telecom data files (coverage, instruments, ...), so a source they cite is never
+    deleted with the last provision that cited it."""
+    seen = set()
+
+    def walk(x):
+        if isinstance(x, str):
+            seen.add(x)
+        elif isinstance(x, dict):
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+    for f in sorted(D.glob('*.json')):
+        if f.name not in ('provisions.json', 'sources.json', 'validation.json'):
+            walk(json.loads(f.read_text()))
+    return seen
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('verdicts', type=Path)
@@ -80,7 +100,7 @@ def main():
             p[k] = new
     gone = {p['id'] for p in removals}
     provisions = [p for p in provisions if p['id'] not in gone]
-    cited = {p['source_id'] for p in provisions}
+    cited = {p['source_id'] for p in provisions} | referenced_elsewhere()
     for p in removals:
         s = p['source_id']
         if s not in cited and s in sources:
