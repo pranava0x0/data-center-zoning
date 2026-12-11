@@ -37,7 +37,13 @@ def live_text(rec):
 
 def fetch_live(url, fmt):
     """Extracted live text. A source archived as plain text that now comes back as a web page is read as HTML."""
-    body = net.get(url)
+    try:
+        body = net.get(url)
+    except (net.Refused, OSError) as first:  # TLS urllib cannot negotiate: robots.txt and page again over curl
+        try:
+            body = net.get(url, transport='curl')
+        except Exception:
+            raise first
     if fmt == 'txt' and body.lstrip()[:1] == b'<':
         fmt = 'html'
     return extract('live', body, fmt)

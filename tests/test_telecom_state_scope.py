@@ -236,6 +236,23 @@ class Intake(unittest.TestCase):
         intake.merge_cells([dict(outcome='blocked', cell=('XX', 'd'), entry=entry, replaces=True)], registry)
         self.assertEqual(registry['states']['XX']['cells']['d'], {'status': 'blocked', 'searched': [entry]})
 
+    def test_fetch_retries_over_curl_and_keeps_a_real_refusal(self):
+        calls = []
+
+        def get(url, transport='urllib'):
+            calls.append(transport)
+            if transport == 'urllib':
+                raise intake.net.Refused('robots.txt unreachable over urllib')
+            return b'<p>Text</p>'
+        with mock.patch.object(intake.net, 'get', get):
+            rec, _ = intake.fetch('https://x.gov/a', 'html')
+        self.assertEqual((calls, rec['text']), (['urllib', 'curl'], 'Text'))
+
+        def refuse(url, transport='urllib'):
+            raise intake.net.Refused(f'robots.txt disallows ({transport})')
+        with mock.patch.object(intake.net, 'get', refuse), self.assertRaisesRegex(intake.net.Refused, 'urllib'):
+            intake.fetch('https://x.gov/a', 'html')
+
     def test_filed_proposal_is_held(self):
         [r] = self.run_with([dict(self.item, document_status='filed_proposal', hold_reason='Draft')])
         self.assertEqual(r['row']['publication_status'], 'held')

@@ -5180,5 +5180,57 @@
     "content_type": "application/pdf",
     "retrieved_at": "2026-12-11T19:12:13+00:00",
     "status": "retrieved"
+  },
+  "ms-miss-code-27-65-101-as-set-out-in-202": {
+    "url": "https://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1644SG.htm",
+    "title": "Miss. Code 27-65-101 as set out in 2025 HB 1644 (sales tax exemptions)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/ms-miss-code-27-65-101-as-set-out-in-202.json",
+    "text_sha256": "50976dbe38dc1445a0ca7aad4151cc5bcdbf8fb1c149560ca1e922da7c97faf2",
+    "sha256": "c6c4b0a583dc9600a0da9792b39acb5fdd5391c6e22d76ac671580b0ce079892",
+    "bytes": 59060,
+    "format": "html",
+    "content_type": "text/html",
+    "retrieved_at": "2026-12-11T19:45:36+00:00",
+    "status": "retrieved"
+  },
+  "ny-nysdot-highway-design-manual-chapter": {
+    "url": "https://dot.ny.gov/document/chapter-13-utilities",
+    "title": "NYSDOT Highway Design Manual, Chapter 13 Utilities (Rev. 101, May 15, 2023)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/ny-nysdot-highway-design-manual-chapter.json",
+    "text_sha256": "e55ddfe4f9d9ba2ade51b3a5a3e7f10390a578fa7bb2f89a5efa5937fdf2e858",
+    "sha256": "6cceb298c57decff05ed18b8e22da9dde4d3759c88ecef870a92268b44a48c99",
+    "bytes": 503597,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-11T19:45:36+00:00",
+    "status": "retrieved"
+  },
+  "sc-s-c-code-title-58-chapter-9-article-2": {
+    "url": "https://www.scstatehouse.gov/code/t58c009.php",
+    "title": "S.C. Code Title 58, Chapter 9, Article 20 (telecommunications ROW)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/sc-s-c-code-title-58-chapter-9-article-2.json",
+    "text_sha256": "016877d1ed418508b2fb8aecdff467ddee64d02e998dd23ce3611d16f549a334",
+    "sha256": "658361cc777ae95321a97d722932cf2e9626d8ebf45f87db21403c7fd321d525",
+    "bytes": 279627,
+    "format": "html",
+    "content_type": "text/html",
+    "retrieved_at": "2026-12-11T19:45:36+00:00",
+    "status": "retrieved"
+  },
+  "sc-s-c-code-title-58-chapter-11-article": {
+    "url": "https://www.scstatehouse.gov/code/t58c011.php",
+    "title": "S.C. Code Title 58, Chapter 11, Article 8 (Small Wireless Facilities Deployment Act)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/sc-s-c-code-title-58-chapter-11-article.json",
+    "text_sha256": "de84ab25beafc55722420d08feca23c0823303bf5b6dc5524edaff5b390f6e81",
+    "sha256": "8fa9da76759ea7e96e8473c993d0a4df7069a821c9990113102f851f2fb5a3ce",
+    "bytes": 147767,
+    "format": "html",
+    "content_type": "text/html",
+    "retrieved_at": "2026-12-11T19:45:36+00:00",
+    "status": "retrieved"
   }
 }

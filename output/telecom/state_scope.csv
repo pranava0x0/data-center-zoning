@@ -152,7 +152,7 @@ MO,Missouri,small_wireless,Small wireless,secondary,found,2,0,mo-small-wireless-
 MS,Mississippi,dot_row_permit,State DOT permit,core,found,2,0,ms-dot-row-permit-mdot-requires-36-inches-of-cover-for-bur ms-dot-row-permit-mdot-generally-bars-new-longitudinal-uti,
 MS,Mississippi,local_row_authority,Local ROW authority,core,found,1,0,ms-local-row-authority-mississippi-municipal-row-franchises-are,
 MS,Mississippi,broadband_row_access,Broadband access and dig-once,core,found,1,0,ms-broadband-row-access-mississippi-lets-broadband-use-electric,
-MS,Mississippi,dc_network_tax,Data center network equipment tax,core,none_found,0,0,,https://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1644SG.htm
+MS,Mississippi,dc_network_tax,Data center network equipment tax,core,found,1,0,ms-dc-network-tax-sales-tax-exemption-for-replacement-tech,
 MS,Mississippi,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://billstatus.ls.state.ms.us/documents/2025/html/SB/3100-3199/SB3168PS.htm
 MS,Mississippi,small_wireless,Small wireless,secondary,none_found,0,0,,https://billstatus.ls.state.ms.us/2026/pdf/all_measures/allmsrs.xml
 MT,Montana,dot_row_permit,State DOT permit,core,found,1,0,mt-dot-row-permit-montana-dot-must-set-utility-occupancy-r,
@@ -203,9 +203,9 @@ NV,Nevada,broadband_row_access,Broadband access and dig-once,core,found,2,0,nv-b
 NV,Nevada,dc_network_tax,Data center network equipment tax,core,found,1,0,nv-dc-abatement-telecom-systems,
 NV,Nevada,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://www.leg.state.nv.us/nrs/nrs-408.html
 NV,Nevada,small_wireless,Small wireless,secondary,found,1,0,nv-small-wireless-nevada-lets-video-service-providers-add,
-NY,New York,dot_row_permit,State DOT permit,core,blocked,0,0,,https://www.dot.ny.gov/divisions/engineering/design/dqab/hdm/hdm-repository/chapter_13.pdf
+NY,New York,dot_row_permit,State DOT permit,core,found,3,0,ny-dot-row-permit-nysdot-requires-permits-and-agreements-f ny-dot-row-permit-nysdot-accommodation-rules-cover-telepho ny-dot-row-permit-longitudinal-utility-use-of-freeway-row,https://www.dot.ny.gov/divisions/engineering/design/dqab/hdm/hdm-repository/chapter_13.pdf
 NY,New York,local_row_authority,Local ROW authority,core,blocked,0,0,,https://www.nysenate.gov/legislation/laws/TNC/27
-NY,New York,broadband_row_access,Broadband access and dig-once,core,blocked,0,0,,https://www.nysenate.gov/legislation/laws/HAY/52
+NY,New York,broadband_row_access,Broadband access and dig-once,core,found,1,0,ny-broadband-row-access-nysdot-has-a-set-process-for-communicati,https://www.nysenate.gov/legislation/laws/HAY/52
 NY,New York,dc_network_tax,Data center network equipment tax,core,found,1,0,ny-dc-network-tax-new-york-exempts-interior-fiber-and-copp,
 NY,New York,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://www.governor.ny.gov/news/finger-lakes-region-governor-hochul-highlights-first-statewide-moratorium-new-hyperscale-data
 NY,New York,small_wireless,Small wireless,secondary,blocked,0,0,,https://www.nysenate.gov/legislation/laws/GMU
@@ -240,11 +240,11 @@ RI,Rhode Island,dc_network_tax,Data center network equipment tax,core,none_found
 RI,Rhode Island,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://rules.sos.ri.gov/Regulations/part/290-20-00-5
 RI,Rhode Island,small_wireless,Small wireless,secondary,found,2,0,ri-small-wireless-rhode-island-small-cell-permits-are-deem ri-small-wireless-rhode-island-caps-annual-small-cell-pole,
 SC,South Carolina,dot_row_permit,State DOT permit,core,found,2,0,sc-dot-row-permit-scdot-written-approval-or-encroachment-p sc-dot-row-permit-longitudinal-utilities-go-at-the-row-lin,
-SC,South Carolina,local_row_authority,Local ROW authority,core,blocked,0,0,,https://www.scstatehouse.gov/code/t58c009.php
+SC,South Carolina,local_row_authority,Local ROW authority,core,found,2,0,sc-local-row-authority-cities-may-charge-only-a-capped-franchis sc-local-row-authority-cities-cannot-use-street-authority-to-re,https://www.scstatehouse.gov/code/t58c009.php
 SC,South Carolina,broadband_row_access,Broadband access and dig-once,core,found,1,0,sc-broadband-row-access-scdot-multi-county-fiber-broadband-permi,
 SC,South Carolina,dc_network_tax,Data center network equipment tax,core,found,1,0,sc-dc-network-tax-sc-datacenter-sales-tax-exemption-covers,https://www.scstatehouse.gov/code/t12c036.php
 SC,South Carolina,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://www.scdot.org/content/dam/scdot-legacy/business/pdf/rightofway/Utility-Accommodation-Manua-2020a.pdf
-SC,South Carolina,small_wireless,Small wireless,secondary,blocked,0,0,,https://www.scstatehouse.gov/code/t58c011.php
+SC,South Carolina,small_wireless,Small wireless,secondary,found,3,0,sc-small-wireless-small-wireless-permit-decisions-are-due sc-small-wireless-small-wireless-application-fees-are-limi sc-small-wireless-local-governments-cannot-grant-exclusive,https://www.scstatehouse.gov/code/t58c011.php
 SD,South Dakota,dot_row_permit,State DOT permit,core,found,1,0,sd-dot-row-permit-sddot-permits-communication-lines-in-hig,
 SD,South Dakota,local_row_authority,Local ROW authority,core,found,2,0,sd-local-row-authority-cities-regulate-location-of-telecom-faci sd-local-row-authority-municipal-utility-street-franchises-need,
 SD,South Dakota,broadband_row_access,Broadband access and dig-once,core,found,1,0,sd-broadband-row-access-telecom-owners-hold-a-statutory-right-of,

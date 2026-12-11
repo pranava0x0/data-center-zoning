@@ -44,33 +44,33 @@
   "resolved": 255,
   "percent": 100.0,
   "by_status": {
-   "found": 170,
-   "none_found": 71,
-   "blocked": 14,
+   "found": 174,
+   "none_found": 70,
+   "blocked": 11,
    "not_searched": 0
   },
   "by_dimension": {
    "dot_row_permit": {
-    "found": 49,
+    "found": 50,
     "none_found": 0,
-    "blocked": 2,
+    "blocked": 1,
     "not_searched": 0
    },
    "local_row_authority": {
-    "found": 44,
+    "found": 45,
     "none_found": 0,
-    "blocked": 7,
+    "blocked": 6,
     "not_searched": 0
    },
    "broadband_row_access": {
-    "found": 45,
+    "found": 46,
     "none_found": 3,
-    "blocked": 3,
+    "blocked": 2,
     "not_searched": 0
    },
    "dc_network_tax": {
-    "found": 31,
-    "none_found": 19,
+    "found": 32,
+    "none_found": 18,
     "blocked": 1,
     "not_searched": 0
    },
@@ -3289,19 +3289,16 @@
    "dimension": "dc_network_tax",
    "label": "Data center network equipment tax",
    "priority": "core",
-   "status": "none_found",
-   "published": 0,
+   "status": "found",
+   "published": 1,
    "held": 0,
-   "provision_ids": [],
-   "briefs": [],
-   "searched": [
-    {
-     "url": "https://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1644SG.htm",
-     "source_title": "2025 HB 1644 text of Miss. Code 27-65-101 (sales tax exemptions); Miss. Code 57-113-21 to 57-113-27",
-     "date": "2026-12-04",
-     "result": "Mississippi exempts sales and leases of replacement hardware, software or other necessary technology to operate a data center (27-65-101) and construction materials and equipment for certified data centers; the text names no cabling, fiber, conduit or network equipment."
-    }
-   ]
+   "provision_ids": [
+    "ms-dc-network-tax-sales-tax-exemption-for-replacement-tech"
+   ],
+   "briefs": [
+    "Mississippi exempts sales and leases of replacement hardware, software and other necessary technology to operate a data center, and connectivity equipment for certified projects."
+   ],
+   "searched": []
   },
   {
    "state": "MS",
@@ -4246,11 +4243,19 @@
    "dimension": "dot_row_permit",
    "label": "State DOT permit",
    "priority": "core",
-   "status": "blocked",
-   "published": 0,
+   "status": "found",
+   "published": 3,
    "held": 0,
-   "provision_ids": [],
-   "briefs": [],
+   "provision_ids": [
+    "ny-dot-row-permit-nysdot-requires-permits-and-agreements-f",
+    "ny-dot-row-permit-nysdot-accommodation-rules-cover-telepho",
+    "ny-dot-row-permit-longitudinal-utility-use-of-freeway-row"
+   ],
+   "briefs": [
+    "Telecom and other utilities need a NYSDOT permit and agreement to install and maintain facilities in state highway right-of-way.",
+    "NYSDOT's utility accommodation rules (17 NYCRR Part 131) apply to telephone, cable and other communication lines in state highway ROW.",
+    "A request for longitudinal utility installation on a full-access-control highway must include a professionally sealed engineering study."
+   ],
    "searched": [
     {
      "url": "https://www.dot.ny.gov/divisions/engineering/design/dqab/hdm/hdm-repository/chapter_13.pdf",
@@ -4286,11 +4291,15 @@
    "dimension": "broadband_row_access",
    "label": "Broadband access and dig-once",
    "priority": "core",
-   "status": "blocked",
-   "published": 0,
+   "status": "found",
+   "published": 1,
    "held": 0,
-   "provision_ids": [],
-   "briefs": [],
+   "provision_ids": [
+    "ny-broadband-row-access-nysdot-has-a-set-process-for-communicati"
+   ],
+   "briefs": [
+    "NYSDOT grants longitudinal freeway ROW use for communications facilities through an Accommodation Plan with an expression of interest and request-for-proposal process."
+   ],
    "searched": [
     {
      "url": "https://www.nysenate.gov/legislation/laws/HAY/52",
@@ -4971,11 +4980,17 @@
    "dimension": "local_row_authority",
    "label": "Local ROW authority",
    "priority": "core",
-   "status": "blocked",
-   "published": 0,
+   "status": "found",
+   "published": 2,
    "held": 0,
-   "provision_ids": [],
-   "briefs": [],
+   "provision_ids": [
+    "sc-local-row-authority-cities-may-charge-only-a-capped-franchis",
+    "sc-local-row-authority-cities-cannot-use-street-authority-to-re"
+   ],
+   "briefs": [
+    "A South Carolina municipality must manage its ROW neutrally and may charge a telecom company a franchise or consent fee capped by population tier.",
+    "A municipality may not use its control of streets to regulate telecom matters within PSC, FCC or Office of Regulatory Staff jurisdiction."
+   ],
    "searched": [
     {
      "url": "https://www.scstatehouse.gov/code/t58c009.php",
@@ -5052,11 +5067,19 @@
    "dimension": "small_wireless",
    "label": "Small wireless",
    "priority": "secondary",
-   "status": "blocked",
-   "published": 0,
+   "status": "found",
+   "published": 3,
    "held": 0,
-   "provision_ids": [],
-   "briefs": [],
+   "provision_ids": [
+    "sc-small-wireless-small-wireless-permit-decisions-are-due",
+    "sc-small-wireless-small-wireless-application-fees-are-limi",
+    "sc-small-wireless-local-governments-cannot-grant-exclusive"
+   ],
+   "briefs": [
+    "A city or county must decide a complete small wireless collocation application within 60 days, or 90 days if a pole is installed or replaced.",
+    "Local governments may charge small wireless application fees only if reasonable, nondiscriminatory and limited to direct costs.",
+    "A county or municipality may not give any one company exclusive use of the ROW for small wireless collocation or poles."
+   ],
    "searched": [
     {
      "url": "https://www.scstatehouse.gov/code/t58c011.php",
@@ -5717,7 +5740,7 @@
     "vt-local-row-authority-selectboard-decides-where-telecom-lines"
    ],
    "briefs": [
-    "Towns decide, on application and after notice, where and how telecom wires are placed in town highways."
+    "When placing wires as 30 V.S.A. 2502 allows is inconvenient or inexpedient, the town selectboard decides on application, after notice, where and how they go in town highways."
    ],
    "searched": []
   },
@@ -5941,7 +5964,7 @@
    ],
    "briefs": [
     "State law defines small cell facilities and networks and lets cities allow one consolidated application and permit for a network; most streamlining is only encouraged.",
-    "Cities may charge personal wireless providers a site-specific charge under agreement for new or taller structures and city-owned structures, with binding arbitration if no agreement.",
+    "Cities may charge personal wireless providers a site-specific charge under agreement for new structures, replacement structures that are taller and over 60 feet overall, and city-owned structures, with binding arbitration if no agreement.",
     "A city or town may not place or extend a moratorium on processing or permitting personal wireless facilities, except consistent with the 1998 siting guidelines."
    ],
    "searched": [

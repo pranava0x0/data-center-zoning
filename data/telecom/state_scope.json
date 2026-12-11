@@ -726,17 +726,6 @@
     "MS": {
       "name": "Mississippi",
       "cells": {
-        "dc_network_tax": {
-          "status": "none_found",
-          "searched": [
-            {
-              "url": "https://billstatus.ls.state.ms.us/documents/2025/html/HB/1600-1699/HB1644SG.htm",
-              "source_title": "2025 HB 1644 text of Miss. Code 27-65-101 (sales tax exemptions); Miss. Code 57-113-21 to 57-113-27",
-              "date": "2026-12-04",
-              "result": "Mississippi exempts sales and leases of replacement hardware, software or other necessary technology to operate a data center (27-65-101) and construction materials and equipment for certified data centers; the text names no cabling, fiber, conduit or network equipment."
-            }
-          ]
-        },
         "dc_specific_row": {
           "status": "none_found",
           "searched": [
