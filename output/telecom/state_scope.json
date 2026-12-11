@@ -44,9 +44,9 @@
   "resolved": 255,
   "percent": 100.0,
   "by_status": {
-   "found": 174,
+   "found": 176,
    "none_found": 70,
-   "blocked": 11,
+   "blocked": 9,
    "not_searched": 0
   },
   "by_dimension": {
@@ -57,15 +57,15 @@
     "not_searched": 0
    },
    "local_row_authority": {
-    "found": 45,
+    "found": 46,
     "none_found": 0,
-    "blocked": 6,
+    "blocked": 5,
     "not_searched": 0
    },
    "broadband_row_access": {
-    "found": 46,
+    "found": 47,
     "none_found": 3,
-    "blocked": 2,
+    "blocked": 1,
     "not_searched": 0
    },
    "dc_network_tax": {
@@ -5226,11 +5226,15 @@
    "dimension": "local_row_authority",
    "label": "Local ROW authority",
    "priority": "core",
-   "status": "blocked",
-   "published": 0,
+   "status": "found",
+   "published": 1,
    "held": 0,
-   "provision_ids": [],
-   "briefs": [],
+   "provision_ids": [
+    "tn-local-row-authority-tennessee-limits-local-row-fees-for-tele"
+   ],
+   "briefs": [
+    "Local governments in Tennessee may not charge telecom companies more than cost-based fees for right-of-way access."
+   ],
    "searched": [
     {
      "url": "https://publications.tnsosfiles.com/acts/110/pub/pc0819.pdf",
@@ -5252,11 +5256,17 @@
    "dimension": "broadband_row_access",
    "label": "Broadband access and dig-once",
    "priority": "core",
-   "status": "blocked",
-   "published": 0,
+   "status": "found",
+   "published": 2,
    "held": 0,
-   "provision_ids": [],
-   "briefs": [],
+   "provision_ids": [
+    "tn-broadband-row-access-tdot-grants-fiber-permits-along-freeways",
+    "tn-broadband-row-access-tdot-charges-for-freeway-fiber-use-in-mo"
+   ],
+   "briefs": [
+    "TDOT grants non-exclusive, competitively neutral permits for longitudinal underground fiber optic cable in freeway right-of-way.",
+    "Fiber providers pay TDOT for freeway ROW use at the rate set by the Advisory Board, in money, in-kind or both."
+   ],
    "searched": [
     {
      "url": "https://publications.tnsosfiles.com/rules/1680/1680-06/1680-06-01.pdf",
@@ -5315,11 +5325,19 @@
    "dimension": "small_wireless",
    "label": "Small wireless",
    "priority": "secondary",
-   "status": "blocked",
-   "published": 0,
+   "status": "found",
+   "published": 3,
    "held": 0,
-   "provision_ids": [],
-   "briefs": [],
+   "provision_ids": [
+    "tn-small-wireless-tennessee-caps-small-cell-application-fe",
+    "tn-small-wireless-tennessee-caps-small-cell-pole-attachmen",
+    "tn-small-wireless-tennessee-sets-60-day-shot-clock-for-sma"
+   ],
+   "briefs": [
+    "Tennessee caps small cell application fees at $110 per cell for the first five in an application, and $55 for the rest.",
+    "Tennessee caps annual fees to attach a small cell to local-government poles at $100 per cell, excluding municipal electric poles.",
+    "Tennessee local governments have a 60-day time limit to act on small cell applications, extendable to 75 days."
+   ],
    "searched": [
     {
      "url": "https://www.capitol.tn.gov/Bills/110/Bill/SB2504.pdf",

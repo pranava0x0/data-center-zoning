@@ -252,11 +252,11 @@ SD,South Dakota,dc_network_tax,Data center network equipment tax,core,none_found
 SD,South Dakota,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://sdlegislature.gov/api/Statutes/49-32.html?all=true
 SD,South Dakota,small_wireless,Small wireless,secondary,none_found,0,0,,https://sdlegislature.gov/api/Statutes/49-31.html?all=true
 TN,Tennessee,dot_row_permit,State DOT permit,core,found,1,0,tn-dot-row-permit-tdot-use-and-occupancy-agreement-require,
-TN,Tennessee,local_row_authority,Local ROW authority,core,blocked,0,0,,https://publications.tnsosfiles.com/acts/110/pub/pc0819.pdf https://www.tn.gov/content/dam/tn/tacir/2020publications/2020_SmallCell.pdf
-TN,Tennessee,broadband_row_access,Broadband access and dig-once,core,blocked,0,0,,https://publications.tnsosfiles.com/rules/1680/1680-06/1680-06-01.pdf https://www.tn.gov/content/dam/tn/tdot/utilities-section-hq/1680-06-01.pdf
+TN,Tennessee,local_row_authority,Local ROW authority,core,found,1,0,tn-local-row-authority-tennessee-limits-local-row-fees-for-tele,https://publications.tnsosfiles.com/acts/110/pub/pc0819.pdf https://www.tn.gov/content/dam/tn/tacir/2020publications/2020_SmallCell.pdf
+TN,Tennessee,broadband_row_access,Broadband access and dig-once,core,found,2,0,tn-broadband-row-access-tdot-grants-fiber-permits-along-freeways tn-broadband-row-access-tdot-charges-for-freeway-fiber-use-in-mo,https://publications.tnsosfiles.com/rules/1680/1680-06/1680-06-01.pdf https://www.tn.gov/content/dam/tn/tdot/utilities-section-hq/1680-06-01.pdf
 TN,Tennessee,dc_network_tax,Data center network equipment tax,core,found,1,0,tn-dc-network-tax-tn-data-center-exemption-covers-computer,
 TN,Tennessee,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://www.tn.gov/content/dam/tn/revenue/documents/forms/sales/f1325001.pdf
-TN,Tennessee,small_wireless,Small wireless,secondary,blocked,0,0,,https://www.capitol.tn.gov/Bills/110/Bill/SB2504.pdf
+TN,Tennessee,small_wireless,Small wireless,secondary,found,3,0,tn-small-wireless-tennessee-caps-small-cell-application-fe tn-small-wireless-tennessee-caps-small-cell-pole-attachmen tn-small-wireless-tennessee-sets-60-day-shot-clock-for-sma,https://www.capitol.tn.gov/Bills/110/Bill/SB2504.pdf
 TX,Texas,dot_row_permit,State DOT permit,core,found,3,0,tx-txdot-permit-required tx-txdot-public-vs-private tx-txdot-duct-bank,
 TX,Texas,local_row_authority,Local ROW authority,core,found,5,0,tx-lg283-fee tx-lg283-no-other-fees tx-lg283-free-construction-permit tx-lg283-no-franchise tx-puc-283-rules,
 TX,Texas,broadband_row_access,Broadband access and dig-once,core,found,1,0,tx-txdot-broadband-permit,

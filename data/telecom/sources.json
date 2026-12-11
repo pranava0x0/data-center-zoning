@@ -5232,5 +5232,31 @@
     "content_type": "text/html",
     "retrieved_at": "2026-12-11T19:45:36+00:00",
     "status": "retrieved"
+  },
+  "tn-tacir-small-cell-wireless-facilities": {
+    "url": "https://www.tn.gov/content/dam/tn/tacir/2020publications/2020_SmallCell.pdf",
+    "title": "TACIR, Small Cell Wireless Facilities and Public Rights-of-Way: Assessing the Effects of Public Chapter 819, Acts of 2018 (2020)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/tn-tacir-small-cell-wireless-facilities.json",
+    "text_sha256": "d77968517f65325366abea636cf5a97eca1dff655f5bbcd10274053b6998c321",
+    "sha256": "eec1af60af84af7fbd18ce31f08a1d83cc1717617c1972fca43307ff5287e2ec",
+    "bytes": 3263192,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-11T19:50:04+00:00",
+    "status": "retrieved"
+  },
+  "tn-tenn-comp-r-regs-1680-06-01-09-fiber": {
+    "url": "https://www.tn.gov/content/dam/tn/tdot/utilities-section-hq/1680-06-01.pdf",
+    "title": "Tenn. Comp. R. & Regs. 1680-06-01-.09, Fiber optic cable facilities on freeways (TDOT)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/tn-tenn-comp-r-regs-1680-06-01-09-fiber.json",
+    "text_sha256": "e110d8344c85598f073213daeb9be1eae68639d98db50da49e9471c118b3344f",
+    "sha256": "fb89dc6ff85f047673273cfb4be6ca814f10d089fc265dc5ed4a569a98fffda6",
+    "bytes": 380513,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-11T19:50:05+00:00",
+    "status": "retrieved"
   }
 }
