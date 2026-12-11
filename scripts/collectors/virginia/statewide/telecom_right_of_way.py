@@ -108,7 +108,7 @@ def feature_for(p):
 
 def framework_role(p):
     """State law that caps fees, sets shot clocks or limits local authority is kept apart from the local rule it bounds."""
-    if p['category'] == 'Data center network equipment':
+    if p['category'] == 'Data center network equipment' and p['jurisdiction_type'] == 'state':
         return 'state_tax_incentive'
     if p['record_type'] == 'rezoning_proffer':
         return 'project_condition'

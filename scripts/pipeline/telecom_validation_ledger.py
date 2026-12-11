@@ -39,8 +39,9 @@ def entries(registry, provisions):
     return rows, answers
 
 
-FIELDS = ('state', 'jurisdiction', 'title', 'brief', 'summary', 'locator', 'evidence', 'source_id', 'page', 'state_dimension',
-          'scope_class', 'document_status', 'publication_status', 'status_reported', 'effective', 'category', 'record_type')
+FIELDS = ('state', 'jurisdiction', 'jurisdiction_type', 'geoid', 'issuer', 'title', 'brief', 'summary', 'locator', 'evidence',
+          'source_id', 'page', 'state_dimension', 'scope_class', 'scope_basis', 'document_status', 'publication_status',
+          'hold_reason', 'status_reported', 'effective', 'category', 'record_type')
 
 
 def fingerprint(obj):

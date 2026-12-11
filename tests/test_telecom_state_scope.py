@@ -272,6 +272,8 @@ class Validation(unittest.TestCase):
         book = {row['id']: [dict(date='2026-12-07', checker='x', verdict='CONFIRMED', note='', sha=ledger.fingerprint(row))]}
         self.assertTrue(ledger.checked(book, row['id'], row))
         self.assertFalse(ledger.checked(book, row['id'], dict(row, summary='New.')))
+        for field in ('scope_basis', 'geoid', 'hold_reason'):
+            self.assertFalse(ledger.checked(book, row['id'], dict(row, **{field: 'changed'})))
         self.assertFalse(ledger.checked({}, row['id'], row))
         unapplied = {row['id']: [dict(verdict='CHANGE', sha=ledger.fingerprint(row))]}
         self.assertFalse(ledger.checked(unapplied, row['id'], row))
