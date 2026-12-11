@@ -5,12 +5,13 @@
     python3 scripts/pipeline/telecom_validation_ledger.py record VERDICTS.json --checker "Model or person" [--date YYYY-MM-DD]
 
 data/telecom/validation.json maps an entry (a provision id, or "ST dimension" for a none_found or blocked cell) to its
-checks, newest last: {"date", "checker", "verdict", "note", "sha"}. `sha` fingerprints the row or answer as it stood when
+checks, newest last: {"date", "checker", "verdict", "note", "applied", "sha"}. `sha` fingerprints the row or answer as it stood when
 the check was recorded; an entry counts as checked only while its newest check's fingerprint matches, so any later edit
 puts it back in the queue. Record a check after applying its corrections, so the fingerprint is of the corrected entry. `batches` writes DIR/batch-N.md for
 checkers (same format as telecom_validation_sample.py) and DIR/batches.json. `record` reads the checker's verdict file, a
-JSON array of {"entry", "verdict": CONFIRMED|CHANGE|REMOVE, "reason", "changes"}; apply CHANGE and REMOVE verdicts
-separately, through telecom_intake.py or a reviewed data edit, and record them with a note saying what was applied.
+JSON array of {"entry", "verdict": CONFIRMED|CHANGE|REMOVE, "reason", "changes", "applied"}. Apply CHANGE and REMOVE
+verdicts first, through telecom_intake.py or a reviewed data edit, and set `applied` to what was done; a CHANGE or REMOVE
+without `applied` is recorded but leaves the entry in the queue.
 """
 import argparse
 import hashlib
@@ -49,8 +50,11 @@ def fingerprint(obj):
 
 
 def checked(ledger, key, obj):
+    """Current when the newest check saw the entry as it is now, and either confirmed it or had its corrections applied."""
     checks = ledger.get(key)
-    return bool(checks) and checks[-1].get('sha') == fingerprint(obj)
+    if not checks or checks[-1].get('sha') != fingerprint(obj):
+        return False
+    return checks[-1]['verdict'] == 'CONFIRMED' or bool(checks[-1].get('applied'))
 
 
 def main():
@@ -90,17 +94,21 @@ def main():
         (a.out / 'batches.json').write_text(json.dumps(plan, indent=1) + '\n')
         print(f'{len(todo_rows)} provisions and {len(todo_answers)} answers in {len(plan)} batches -> {a.out}')
         return
-    known = {k for k, _ in rows} | {k for k, _ in answers}
-    verdicts = json.loads(a.verdicts.read_text())
-    bad = [v.get('entry') for v in verdicts if v.get('entry') not in known or v.get('verdict') not in VERDICTS]
-    if bad:
-        sys.exit('unknown entry or verdict: ' + ', '.join(map(str, bad[:10])))
     objs = dict(rows) | dict(answers)
+    verdicts = json.loads(a.verdicts.read_text())
+    # An entry may be gone once its verdict is applied (a removed row, an answer that became a provision): such verdicts
+    # are kept as history, and need `applied` to say what happened.
+    bad = [v.get('entry') for v in verdicts if v.get('verdict') not in VERDICTS
+           or (v.get('entry') not in objs and not (v['verdict'] != 'CONFIRMED' and v.get('applied')))]
+    if bad:
+        sys.exit('unknown entry, unknown verdict, or a gone entry without `applied`: ' + ', '.join(map(str, bad[:10])))
     for v in verdicts:
-        note = v.get('reason', '')[:400]
+        check = dict(date=a.date, checker=a.checker, verdict=v['verdict'], note=v.get('reason', '')[:400])
         if v['verdict'] != 'CONFIRMED' and v.get('applied'):
-            note = 'Applied: ' + v['applied'][:200] + '. ' + note
-        ledger.setdefault(v['entry'], []).append(dict(date=a.date, checker=a.checker, verdict=v['verdict'], note=note, sha=fingerprint(objs[v['entry']])))
+            check['applied'] = v['applied'][:200]
+        if v['entry'] in objs:
+            check['sha'] = fingerprint(objs[v['entry']])
+        ledger.setdefault(v['entry'], []).append(check)
     LEDGER.write_text(json.dumps(dict(sorted(ledger.items())), indent=1, ensure_ascii=False) + '\n')
     print(f'recorded {len(verdicts)} checks by {a.checker} on {a.date}')
 

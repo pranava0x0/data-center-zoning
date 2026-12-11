@@ -247,8 +247,12 @@ class Validation(unittest.TestCase):
         self.assertTrue(ledger.checked(book, row['id'], row))
         self.assertFalse(ledger.checked(book, row['id'], dict(row, summary='New.')))
         self.assertFalse(ledger.checked({}, row['id'], row))
+        unapplied = {row['id']: [dict(verdict='CHANGE', sha=ledger.fingerprint(row))]}
+        self.assertFalse(ledger.checked(unapplied, row['id'], row))
+        unapplied[row['id']][0]['applied'] = 'summary corrected'
+        self.assertTrue(ledger.checked(unapplied, row['id'], row))
         answer = dict(status='none_found', searched=[dict(date='2026-12-07', result='r')])
-        book = {'XX d': [dict(sha=ledger.fingerprint(answer))]}
+        book = {'XX d': [dict(verdict='CONFIRMED', sha=ledger.fingerprint(answer))]}
         self.assertTrue(ledger.checked(book, 'XX d', answer))
         self.assertFalse(ledger.checked(book, 'XX d', dict(answer, status='blocked')))
 

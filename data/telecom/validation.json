@@ -49,8 +49,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Substance holds, basis does not. The cited 2016 act is a cell-tower act that could not contain the answer, and the claim that the KRS chapter index could not be retrieved is false: apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37543 (ch. 100) and ?id=38583 (ch. 278) both load. Their section headings show only cellular antenna tower provisions (KRS 100.985-100.987, 278.54611, 278.650, 278.66",
-   "sha": "dcc34e2bee377ae4"
+   "note": "Substance holds, basis does not. The cited 2016 act is a cell-tower act that could not contain the answer, and the claim that the KRS chapter index could not be retrieved is false: apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37543 (ch. 100) and ?id=38583 (ch. 278) both load. Their section headings show only cellular antenna tower provisions (KRS 100.985-100.987, 278.54611, 278.650, 278.66",
+   "sha": "dcc34e2bee377ae4",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "MS small_wireless": [
@@ -58,8 +59,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. A 2019 bill that died in committee cannot settle whether anything was enacted from 2020 on, and the entry itself says the Mississippi Code was not retrievable from an official host. Under the brief that is a blocked cell, not a none_found. I know of no enacted Mississippi small wireless act and a search found none after 2019, so the substance is probably right, but it is not sourced.",
-   "sha": "61e3bd175a0aa5ba"
+   "note": "A 2019 bill that died in committee cannot settle whether anything was enacted from 2020 on, and the entry itself says the Mississippi Code was not retrievable from an official host. Under the brief that is a blocked cell, not a none_found. I know of no enacted Mississippi small wireless act and a search found none after 2019, so the substance is probably right, but it is not sourced.",
+   "sha": "61e3bd175a0aa5ba",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "MT dc_specific_row": [
@@ -148,8 +150,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. The substance is right but the source is not usable under the repo's own rule: app.leg.wa.gov/robots.txt is 'User-agent: * Disallow: /' (it starts with a byte-order mark). The repo already withdrew four other WA cells for exactly this on 2026-12-07; this 2026-12-04 answer (and WA dc_specific_row, same host, same date, not in my sample) was missed. The Department of Revenue incentive page is an off",
-   "sha": "0754cda0f365fe3c"
+   "note": "The substance is right but the source is not usable under the repo's own rule: app.leg.wa.gov/robots.txt is 'User-agent: * Disallow: /' (it starts with a byte-order mark). The repo already withdrew four other WA cells for exactly this on 2026-12-07; this 2026-12-04 answer (and WA dc_specific_row, same host, same date, not in my sample) was missed. The Department of Revenue incentive page is an off",
+   "sha": "0754cda0f365fe3c",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "WY dc_specific_row": [
@@ -193,8 +196,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim in Section 28; brief and summary match. Same wrong status line as the other P-15 row, and Utility capacity is the wrong category for an undergrounding rule.",
-   "sha": "78185da6b0045489"
+   "note": "Quote verbatim in Section 28; brief and summary match. Same wrong status line as the other P-15 row, and Utility capacity is the wrong category for an undergrounding rule.",
+   "sha": "78185da6b0045489",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "az-local-cable-lines-go-in-the-same-trench-as-oth": [
@@ -202,8 +206,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim; it sits in Section 27 (Line Extension), not in construction standards. The status line is wrong: the archived text and the live page both end with ADOPTED February 9, 1982, REVISED December 12, 1988. The brief reads as if it binds any builder; the duty is on cable television licensees. Not checked: how far a 1988 county cable licence ordinance still binds operators holding a unifor",
-   "sha": "b4d9e14786df9d81"
+   "note": "Quote verbatim; it sits in Section 27 (Line Extension), not in construction standards. The status line is wrong: the archived text and the live page both end with ADOPTED February 9, 1982, REVISED December 12, 1988. The brief reads as if it binds any builder; the duty is on cable television licensees. Not checked: how far a 1988 county cable licence ordinance still binds operators holding a unifor",
+   "sha": "b4d9e14786df9d81",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "az-local-county-right-of-way-permits-last-six-mon": [
@@ -229,8 +234,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 18; brief and summary match. Locator only: the sentence is in Sec. 5C-10(F). Current code not checked (403).",
-   "sha": "4102707f026faa7d"
+   "note": "Quote verbatim on page 18; brief and summary match. Locator only: the sentence is in Sec. 5C-10(F). Current code not checked (403).",
+   "sha": "4102707f026faa7d",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "az-local-small-wireless-may-use-existing-conduit": [
@@ -238,8 +244,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 18; brief and summary match. Locator only: Sec. 5C-10(F). Current code not checked (403).",
-   "sha": "79e2495d9eeca8bb"
+   "note": "Quote verbatim on page 18; brief and summary match. Locator only: Sec. 5C-10(F). Current code not checked (403).",
+   "sha": "79e2495d9eeca8bb",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "az-local-small-wireless-providers-relocate-at-the": [
@@ -247,8 +254,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 18, in Sec. 5C-10(D). The summary misstates the 30 days: the text gives the provider 30 days from the invoice to pay, not the City 30 days to bill. Current code not checked: phoenix.municipal.codes returned HTTP 403, so later amendments to Chapter 5C are unverified.",
-   "sha": "e0e88e1a75094534"
+   "note": "Quote verbatim on page 18, in Sec. 5C-10(D). The summary misstates the 30 days: the text gives the provider 30 days from the invoice to pay, not the City 30 days to bill. Current code not checked: phoenix.municipal.codes returned HTTP 403, so later amendments to Chapter 5C are unverified.",
+   "sha": "e0e88e1a75094534",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "az-local-street-crossing-trenches-backfilled-in-t": [
@@ -337,8 +345,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 466 and still in the county's current Article 10 PDF (douglascountyga.gov/DocumentCenter/View/11710, read 2026-12-07). Title, brief and summary match the text. Two field fixes: the sentence is item a of paragraph (2) under 1018(a), and Utility capacity is the wrong category for an undergrounding mandate (other undergrounding rows use ROW occupancy).",
-   "sha": "275d3d309c70b234"
+   "note": "Quote verbatim on page 466 and still in the county's current Article 10 PDF (douglascountyga.gov/DocumentCenter/View/11710, read 2026-12-07). Title, brief and summary match the text. Two field fixes: the sentence is item a of paragraph (2) under 1018(a), and Utility capacity is the wrong category for an undergrounding mandate (other undergrounding rows use ROW occupancy).",
+   "sha": "275d3d309c70b234",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "ga-local-row-authority-georgia-limits-county-charges-on-telepho": [
@@ -382,8 +391,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.1; 40 ft/10 ft test, July 1, 2017 baseline and 500 ft match. Checked Iowa Code 2026 chapter 8C: 8C.7C is unchanged, but 8C.9 repeals the whole chapter on July 1, 2035, which the row should state (as the Illinois row does for its sunset).",
-   "sha": "20f862e5fe8f27b9"
+   "note": "Quote verbatim on p.1; 40 ft/10 ft test, July 1, 2017 baseline and 500 ft match. Checked Iowa Code 2026 chapter 8C: 8C.7C is unchanged, but 8C.9 repeals the whole chapter on July 1, 2035, which the row should state (as the Illinois row does for its sunset).",
+   "sha": "20f862e5fe8f27b9",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "il-small-wireless-illinois-caps-small-wireless-application": [
@@ -436,8 +446,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim at MCL 460.1313(3)(a). The same subsection raises both maximums by 10 percent, rounded to the nearest dollar, every 5 years after the Act's effective date (Mar. 12, 2019), so since Mar. 12, 2024 the operative caps are about $22 and $138, not $20 and $125. The row presents the base figures as current.",
-   "sha": "7f4cc20b27d4bcbc"
+   "note": "Quote verbatim at MCL 460.1313(3)(a). The same subsection raises both maximums by 10 percent, rounded to the nearest dollar, every 5 years after the Act's effective date (Mar. 12, 2019), so since Mar. 12, 2024 the operative caps are about $22 and $138, not $20 and $125. The row presents the base figures as current.",
+   "sha": "7f4cc20b27d4bcbc",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "mn-small-wireless-minnesota-deems-small-wireless-permits-a": [
@@ -445,8 +456,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim at 237.163 subd. 3c(c). Summary misstates the batch extension: it applies when applications received within a single seven-day period from one or more applicants cover more than 30 facilities, not when 'one applicant' files for over 30. Source title names subd. 2 while the quote is in subd. 3c.",
-   "sha": "decbe45b58fc2cb3"
+   "note": "Quote verbatim at 237.163 subd. 3c(c). Summary misstates the batch extension: it applies when applications received within a single seven-day period from one or more applicants cover more than 30 facilities, not when 'one applicant' files for over 30. Source title names subd. 2 while the quote is in subd. 3c.",
+   "sha": "decbe45b58fc2cb3",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "mo-small-wireless-missouri-caps-small-wireless-application": [
@@ -454,8 +466,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim at 67.5116.3(3). The official page marks the section 'Expires 12-31-29; see 67.5122'; the row is silent on the sunset and on the section's other caps.",
-   "sha": "b8994905a2c26918"
+   "note": "Quote verbatim at 67.5116.3(3). The official page marks the section 'Expires 12-31-29; see 67.5122'; the row is silent on the sunset and on the section's other caps.",
+   "sha": "b8994905a2c26918",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "nc-small-wireless-north-carolina-caps-city-small-wireless": [
@@ -499,8 +512,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.3 ('AI data center'). Same adoption-status fix as the other 19:31CC row. Brief's 'so those systems are part of the supported project' is an inference: the definition says what the facility houses, not which costs earn credit.",
-   "sha": "d0e720db72c0ca48"
+   "note": "Quote verbatim on p.3 ('AI data center'). Same adoption-status fix as the other 19:31CC row. Brief's 'so those systems are part of the supported project' is an inference: the definition says what the facility houses, not which costs earn credit.",
+   "sha": "d0e720db72c0ca48",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "nj-dc-network-tax-nj-ai-data-center-tax-credit-counts-fibe": [
@@ -508,8 +522,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.3 ('Capital investment' item 3); 25 percent figure in 19:31CC-1.8. But the archived document is the special adoption, which by its own header expired Sept. 23, 2026. The rules are still in force only because they were permanently adopted: 57 N.J.R. 1884(b) (Aug. 18, 2025), adopted July 23, 2025 as R.2025 d.096 without change, expiration July 23, 2032 (verified in the Register p",
-   "sha": "54e17b3151a7d92e"
+   "note": "Quote verbatim on p.3 ('Capital investment' item 3); 25 percent figure in 19:31CC-1.8. But the archived document is the special adoption, which by its own header expired Sept. 23, 2026. The rules are still in force only because they were permanently adopted: 57 N.J.R. 1884(b) (Aug. 18, 2025), adopted July 23, 2025 as R.2025 d.096 without change, expiration July 23, 2032 (verified in the Register p",
+   "sha": "54e17b3151a7d92e",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "nj-dc-network-tax-nj-ai-data-center-tax-credit-is-closed-t": [
@@ -517,8 +532,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim and still on the live NJEDA page (fetched 2026-12-07). The page says nothing about the statute not being repealed, about a single 'existing award', or about this being New Jersey's 'only' such credit; those are inferences beyond the source.",
-   "sha": "d77cdaedee071ee0"
+   "note": "Quote verbatim and still on the live NJEDA page (fetched 2026-12-07). The page says nothing about the statute not being repealed, about a single 'existing award', or about this being New Jersey's 'only' such credit; those are inferences beyond the source.",
+   "sha": "d77cdaedee071ee0",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "nm-small-wireless-new-mexico-caps-small-wireless-right-of": [
@@ -526,8 +542,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.7; $100/$50 application fees and pole height test match. Summary omits that the same section lets an authority raise the rate yearly by up to half the CPI change, so $250 is a base figure; SB 164 (2025) died.",
-   "sha": "8b1d72960dfba874"
+   "note": "Quote verbatim on p.7; $100/$50 application fees and pole height test match. Summary omits that the same section lets an authority raise the rate yearly by up to half the CPI change, so $250 is a base figure; SB 164 (2025) died.",
+   "sha": "8b1d72960dfba874",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "nm-small-wireless-new-mexico-deems-small-wireless-collocat": [
@@ -535,8 +552,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on PDF p.13 and claims match. The 'not verified' caveat can be resolved: nmlegis.gov shows 2025 SB 164 died in Senate Judiciary (action postponed indefinitely), so it did not amend the Act. Source is still the 2018 enrolled bill, not the compiled NMSA.",
-   "sha": "c147b2cde290544b"
+   "note": "Quote verbatim on PDF p.13 and claims match. The 'not verified' caveat can be resolved: nmlegis.gov shows 2025 SB 164 died in Senate Judiciary (action postponed indefinitely), so it did not amend the Act. Source is still the 2018 enrolled bill, not the compiled NMSA.",
+   "sha": "c147b2cde290544b",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "ok-dc-network-tax-oklahoma-sales-tax-exemption-for-data-pr": [
@@ -544,8 +562,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.72 and the SIC/revenue thresholds and example list match. Two errors: (1) effective 2024-08-11 is the source note of the preceding section; 710:65-13-54's own note reads 'Added at 14 Ok Reg 2711, eff 6-26-97; Amended at 21 Ok Reg 2581, eff 6-25-04'. (2) The summary's statements about the Research and Development Incentives Act (68 O.S. 54001-54005, repealed Nov. 1, 2022, 10-job",
-   "sha": "c3286ccec9346e71"
+   "note": "Quote verbatim on p.72 and the SIC/revenue thresholds and example list match. Two errors: (1) effective 2024-08-11 is the source note of the preceding section; 710:65-13-54's own note reads 'Added at 14 Ok Reg 2711, eff 6-26-97; Amended at 21 Ok Reg 2581, eff 6-25-04'. (2) The summary's statements about the Research and Development Incentives Act (68 O.S. 54001-54005, repealed Nov. 1, 2022, 10-job",
+   "sha": "c3286ccec9346e71",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "ok-small-wireless-oklahoma-caps-small-wireless-right-of-wa": [
@@ -553,8 +572,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.17; $200/$100/$350 figures match. Section 6(H) lets an authority adjust the fees and rates 10 percent every five years, which the row omits, so the dollar figures are base amounts.",
-   "sha": "4ae6a0349bd55750"
+   "note": "Quote verbatim on p.17; $200/$100/$350 figures match. Section 6(H) lets an authority adjust the fees and rates 10 percent every five years, which the row omits, so the dollar figures are base amounts.",
+   "sha": "4ae6a0349bd55750",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "ok-small-wireless-oklahoma-deems-small-wireless-applicatio": [
@@ -562,8 +582,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.11; zoning and height claims match. The caveat is wrong in tone: oklegislature.gov bill history shows SB 1099 (2023) stopped at a House Rules 'Do Pass' on 2023-04-13 and was never enacted, so it did not change 11 O.S. 36-504.",
-   "sha": "9cdb038dca9be007"
+   "note": "Quote verbatim on p.11; zoning and height claims match. The caveat is wrong in tone: oklegislature.gov bill history shows SB 1099 (2023) stopped at a House Rules 'Do Pass' on 2023-04-13 and was never enacted, so it did not change 11 O.S. 36-504.",
+   "sha": "9cdb038dca9be007",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "or-local-row-authority-oregon-caps-the-city-privilege-tax-on-te": [
@@ -598,8 +619,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 33 and in the live PDF. The subsection is 59-46(a)(4); section 59-46 is headed Publicly-maintained infrastructure. The brief says lines go underground, but the text says the easements are to be installed underground; the title and summary keep to the text and the brief should too. The document carries no adoption date (file created April 2025).",
-   "sha": "447b420d28b03ef1"
+   "note": "Quote verbatim on page 33 and in the live PDF. The subsection is 59-46(a)(4); section 59-46 is headed Publicly-maintained infrastructure. The brief says lines go underground, but the text says the easements are to be installed underground; the title and summary keep to the text and the brief should too. The document carries no adoption date (file created April 2025).",
+   "sha": "447b420d28b03ef1",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "tx-local-conduit-must-cross-city-utilities-at-rig": [
@@ -607,8 +629,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 9 and in the live PDF (the city URL now redirects to its CMS host, cms3.revize.com). Brief and summary match. Locator only: Sec. 13-25(j). Later amendments to ch. 13 art. III were not checked; the city's ROW page returned 404 and I did not read the codified version.",
-   "sha": "5d718dc84643969d"
+   "note": "Quote verbatim on page 9 and in the live PDF (the city URL now redirects to its CMS host, cms3.revize.com). Brief and summary match. Locator only: Sec. 13-25(j). Later amendments to ch. 13 art. III were not checked; the city's ROW page returned 404 and I did not read the codified version.",
+   "sha": "5d718dc84643969d",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "tx-local-no-directional-boring-along-large-water": [
@@ -616,8 +639,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 9 and in the live PDF; brief and summary match. Locator only.",
-   "sha": "ca487a2563af4ffc"
+   "note": "Quote verbatim on page 9 and in the live PDF; brief and summary match. Locator only.",
+   "sha": "ca487a2563af4ffc",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "tx-local-relocation-deadline-is-90-days-absent-ag": [
@@ -625,8 +649,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 11, in Sec. 13-27(a). The brief drops the second trigger: the 90 days run from the day the City secures additional right-of-way or transmits construction drawings and notice by email.",
-   "sha": "2b74ffd59ed02090"
+   "note": "Quote verbatim on page 11, in Sec. 13-27(a). The brief drops the second trigger: the 90 days run from the day the City secures additional right-of-way or transmits construction drawings and notice by email.",
+   "sha": "2b74ffd59ed02090",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "tx-local-restore-the-street-within-ten-working-da": [
@@ -643,8 +668,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on page 9 and in the live PDF; the five-foot rule and director exception are in the text. Locator only.",
-   "sha": "0357c6ea05f0a991"
+   "note": "Quote verbatim on page 9 and in the live PDF; the five-foot rule and director exception are in the text. Locator only.",
+   "sha": "0357c6ea05f0a991",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "ut-small-wireless-utah-lets-wireless-providers-place-small": [
@@ -670,8 +696,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim at RCW 47.44.010(1). The section only says the department 'may grant franchises'; it does not say a franchise is required, and WSDOT also uses permits (RCW 47.44.050, see the manual row). Title and brief overstate.",
-   "sha": "4186c233188cc462"
+   "note": "Quote verbatim at RCW 47.44.010(1). The section only says the department 'may grant franchises'; it does not say a franchise is required, and WSDOT also uses permits (RCW 47.44.050, see the manual row). Title and brief overstate.",
+   "sha": "4186c233188cc462",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "wa-dot-row-permit-wsdot-uses-franchises-for-utilities-alon": [
@@ -679,8 +706,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim on p.2; 25-year term, renewal and the 300-foot permit rule match 100.02(1) and (5). The archived chapter nowhere says the manual is 'incorporated by reference in the Utilities Accommodation Policy'.",
-   "sha": "a71cc3e4c5913399"
+   "note": "Quote verbatim on p.2; 25-year term, renewal and the 300-foot permit rule match 100.02(1) and (5). The archived chapter nowhere says the manual is 'incorporated by reference in the Utilities Accommodation Policy'.",
+   "sha": "a71cc3e4c5913399",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "wa-local-row-authority-cities-cannot-charge-franchise-fees-to-t": [
@@ -715,8 +743,9 @@
    "date": "2026-12-07",
    "checker": "Claude Fable 5.2",
    "verdict": "CHANGE",
-   "note": "Applied: corrections applied in a53c23e. Quote verbatim at 66.0414(2)(c)5. Brief's '50-foot height ceilings' misstates a greater-of test, and the row omits 66.0414(2)(c)6., which lets the rate be adjusted 10 percent every 5 years from July 12, 2019.",
-   "sha": "01423ee708b7d175"
+   "note": "Quote verbatim at 66.0414(2)(c)5. Brief's '50-foot height ceilings' misstates a greater-of test, and the row omits 66.0414(2)(c)6., which lets the rate be adjusted 10 percent every 5 years from July 12, 2019.",
+   "sha": "01423ee708b7d175",
+   "applied": "corrections applied in a53c23e"
   }
  ],
  "wi-small-wireless-wisconsin-small-cell-collocation-is-deem": [
