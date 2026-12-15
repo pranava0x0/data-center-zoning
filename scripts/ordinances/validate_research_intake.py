@@ -14,7 +14,7 @@ docs/research-intake.md). Two passes:
     python3 scripts/ordinances/validate_research_intake.py data/ordinance/research_intake/2026-12-14 --fetch
     python3 scripts/ordinances/validate_research_intake.py data/ordinance/research_intake/2026-12-14 --offline
 
-Writes <intake dir>/validation.json and exits 1 if any row is rejected. Validation never edits the rule tables.
+Writes <intake dir>/validation.json (validation.structure.json without a quote pass) and exits 1 if any row is rejected. Validation never edits the rule tables.
 """
 import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))  # scripts/ on the import path
 import argparse, csv, hashlib, json, re, unicodedata
@@ -57,6 +57,8 @@ def norm(s):
 def iso_date(v):
     if v is None:
         return True
+    if not isinstance(v, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', v):
+        return False
     try:
         datetime.strptime(v, '%Y-%m-%d')
         return True
@@ -67,6 +69,8 @@ def iso_date(v):
 def structure(row, targets, pending_geoids=frozenset(), reviewed_pending=frozenset(), current=None):
     """Offline checks for one intake row. Returns (row_errors, [rule_errors per candidate rule])."""
     err = []
+    if not isinstance(row, dict):
+        return [f'row is not a JSON object: {type(row).__name__}'], []
     missing = TOP_KEYS - row.keys()
     if missing:
         err.append(f'missing keys: {sorted(missing)}')
@@ -88,6 +92,9 @@ def structure(row, targets, pending_geoids=frozenset(), reviewed_pending=frozens
     rule_err = []
     for r in rules:
         e = []
+        if not isinstance(r, dict):
+            rule_err.append([f'candidate rule is not a JSON object: {r!r}'[:200]])
+            continue
         miss = RULE_KEYS - r.keys()
         if miss:
             e.append(f'missing keys: {sorted(miss)}')
@@ -110,7 +117,7 @@ def structure(row, targets, pending_geoids=frozenset(), reviewed_pending=frozens
         if not iso_date(r.get('adopted')):
             e.append(f'adopted is not YYYY-MM-DD: {r.get("adopted")!r}')
         rule_err.append(e)
-    dc_rules = [r for r, e in zip(rules, rule_err) if r.get('dc_specific') and not e]
+    dc_rules = [r for r, e in zip(rules, rule_err) if not e and r.get('dc_specific')]
     if st == 'pathway_table' and not any(r.get('districts') for r in dc_rules):
         err.append('pathway_table needs a data-center rule with coded districts')
     if st == 'partial' and not dc_rules:
@@ -123,7 +130,7 @@ def structure(row, targets, pending_geoids=frozenset(), reviewed_pending=frozens
     if was in RANK and st in RANK and RANK[st] < RANK[was]:
         err.append(f'lowers {was} to {st}; a failed re-fetch is not evidence of change (reviewer decision)')
     for p in row.get('pending') or []:
-        if not str((p or {}).get('source_url', '')).startswith(('http://', 'https://')):
+        if not isinstance(p, dict) or not str(p.get('source_url', '')).startswith(('http://', 'https://')):
             err.append(f'pending item without source_url {p!r}')
     return err, rule_err
 
@@ -144,16 +151,19 @@ def fetch(url):
 
 def source_bytes(url, lock, mode):
     """Bytes for url from the pinned store; with mode 'fetch', download and pin anything not yet pinned."""
-    sha = lock.get(url)
-    if sha and (STORE / sha).exists():
-        return (STORE / sha).read_bytes(), sha, None
+    pinned = lock.get(url)
+    if pinned and (STORE / pinned).exists():
+        return (STORE / pinned).read_bytes(), pinned, None
     if mode != 'fetch':
-        return None, None, 'not pinned (run with --fetch)'
+        return None, None, 'pinned bytes missing from cache/research-intake (run with --fetch)' if pinned else 'not pinned (run with --fetch)'
     try:
         body = fetch(url)
     except Exception as e:  # report every refusal or HTTP error as a verdict, never retry another way
         return None, None, f'fetch failed: {type(e).__name__}: {str(e)[:120]}'
     sha = hashlib.sha256(body).hexdigest()
+    if pinned and sha != pinned:
+        # The pinned bytes are gone and the source now serves different ones: never repin silently.
+        return None, None, f'pinned bytes missing and source changed ({pinned[:12]} -> {sha[:12]}); re-review before repinning'
     STORE.mkdir(parents=True, exist_ok=True)
     (STORE / sha).write_bytes(body)
     lock[url] = sha
@@ -188,13 +198,17 @@ def main(argv=None):
                 results.append({'where': where, 'target_id': None, 'verdict': 'rejected', 'errors': [f'bad JSON: {e}'], 'rules': []})
                 continue
             err, rule_err = structure(row, targets, pending_geoids, reviewed_pending, current)
+            if not isinstance(row, dict):
+                results.append({'where': where, 'target_id': None, 'verdict': 'rejected', 'errors': err, 'rules': []})
+                continue
             tid = row.get('target_id')
             if tid in seen:
                 err.append(f'duplicate target_id (also {seen[tid]})')
             seen[tid] = where
             rules = []
             for r, e in zip(row.get('candidate_rules') or [], rule_err):
-                v = {'source_url': r.get('source_url'), 'locator': r.get('locator'), 'errors': list(e)}
+                v = {'source_url': r.get('source_url') if isinstance(r, dict) else None,
+                     'locator': r.get('locator') if isinstance(r, dict) else None, 'errors': list(e)}
                 if mode and not e:
                     url = r['source_url']
                     if url not in texts:
@@ -220,7 +234,8 @@ def main(argv=None):
         summary[r['verdict']] = summary.get(r['verdict'], 0) + 1
     out = {'intake_dir': a.intake_dir.name,
            'quote_check': mode or 'skipped', 'summary': dict(sorted(summary.items())), 'rows': results}
-    (a.intake_dir / 'validation.json').write_text(json.dumps(out, indent=1) + '\n')
+    # A structure-only run must not overwrite the quote verdicts a --fetch/--offline run recorded.
+    (a.intake_dir / ('validation.json' if mode else 'validation.structure.json')).write_text(json.dumps(out, indent=1) + '\n')
     for r in results:
         flag = '' if r['verdict'] in ('accepted', 'structure_ok') else '  <-- ' + '; '.join(
             r['errors'] + [f"rule {v.get('locator')}: {'; '.join(v['errors'])}" for v in r['rules'] if v['errors']])

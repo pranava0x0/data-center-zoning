@@ -33,6 +33,25 @@ def rule(**kw):
     return r
 
 
+class Pinning(unittest.TestCase):
+    def test_missing_pinned_bytes_never_repin_silently(self):
+        with tempfile.TemporaryDirectory() as d:
+            old_store, old_fetch = v.STORE, v.fetch
+            v.STORE, v.fetch = Path(d), (lambda url: PAGE)
+            try:
+                lock = {'https://example.gov/code': 'a' * 64}
+                body, sha, why = v.source_bytes('https://example.gov/code', lock, None)
+                self.assertIn('pinned bytes missing', why)
+                body, sha, why = v.source_bytes('https://example.gov/code', lock, 'fetch')
+                self.assertIn('source changed', why)
+                self.assertEqual(lock['https://example.gov/code'], 'a' * 64)
+                lock = {'https://example.gov/code': hashlib.sha256(PAGE).hexdigest()}
+                body, sha, why = v.source_bytes('https://example.gov/code', lock, 'fetch')
+                self.assertEqual((body, why), (PAGE, None))
+            finally:
+                v.STORE, v.fetch = old_store, old_fetch
+
+
 class Structure(unittest.TestCase):
     def test_blocked_row_passes(self):
         self.assertEqual(v.structure(row(), TARGETS), ([], []))
@@ -56,6 +75,19 @@ class Structure(unittest.TestCase):
         self.assertIn('dc_specific quote names no data-center term', rule_err[1])
         self.assertTrue(any('adopted' in e for e in rule_err[2]))
         self.assertTrue(any('bad district' in e for e in rule_err[2]))
+
+    def test_malformed_json_shapes_are_rejected_not_crashes(self):
+        err, rule_err = v.structure('just a string', TARGETS)
+        self.assertTrue(err and 'not a JSON object' in err[0])
+        err, rule_err = v.structure(row(proposed_status='partial', candidate_rules=['see Sec. 4.2'],
+                                        pending=['draft']), TARGETS)
+        self.assertTrue('not a JSON object' in rule_err[0][0])
+        self.assertIn('partial needs at least one data-center rule', err)
+        self.assertTrue(any('pending item without source_url' in e for e in err))
+
+    def test_adopted_must_be_zero_padded(self):
+        self.assertFalse(v.iso_date('2026-1-5'))
+        self.assertTrue(v.iso_date('2026-01-05'))
 
     def test_no_silent_downgrade(self):
         err, _ = v.structure(row(proposed_status='blocked'), TARGETS, current={'xx-place-1': 'pending_only'})

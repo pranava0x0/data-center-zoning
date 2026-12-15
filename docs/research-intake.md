@@ -40,6 +40,11 @@ python3 scripts/ordinances/validate_research_intake.py data/ordinance/research_i
 - `--offline` reads only pinned bytes. A re-run gives the same `validation.json` as the run that wrote the lock;
   [`tests/test_research_intake.py`](../tests/test_research_intake.py) checks this.
 - A refused or failed fetch is a verdict (`fetch failed: ...`), not a reason to try another transport.
+- If a pinned source's bytes are missing from the store (a fresh clone: `cache/` is not committed), `--fetch`
+  downloads it again but keeps the pin; if the page now hashes differently the rule fails with
+  `source changed` until a reviewer re-checks it and edits the lock.
+- A run without `--fetch`/`--offline` writes `validation.structure.json`, so it never overwrites recorded quote
+  verdicts.
 
 Verdicts: `accepted`, `structure_ok` (no quote pass requested), `rules_rejected` (row fine, a rule failed),
 `rejected`. The script exits 1 if any row or rule is rejected.

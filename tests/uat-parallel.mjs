@@ -1,8 +1,9 @@
 // Run the browser UAT as independent Chrome processes, one per viewport plus one for the journeys after them
 // (reliability, coverage, telecom), and merge their reports into output/uat.json in serial order.
 // Same assertions and budgets as `node tests/viewer.mjs`, which stays the serial reference (`make uat-serial`).
-// UAT_JOBS caps how many run at once (default: all five).
-import {spawn} from 'node:child_process';
+// UAT_JOBS caps how many run at once (default: five, fewer on small machines, since every part asserts latency
+// budgets and contended CPUs would fail them without a real regression). `make uat-serial` is the reference run.
+import {spawn} from 'node:child_process';import os from 'node:os';
 import fs from 'node:fs';import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
@@ -10,7 +11,7 @@ const VIEWPORTS=['desktop','tablet','phone','small-phone'];
 const parts=[...VIEWPORTS.map(v=>({name:v,env:{UAT_PROFILES:v,UAT_REST:'0'}})),{name:'rest',env:{UAT_PROFILES:'-',UAT_REST:'1'}}];
 fs.mkdirSync(path.join(root,'cache'),{recursive:true});
 const dir=fs.mkdtempSync(path.join(root,'cache/uat-parts-'));
-const jobs=Math.max(1,Number(process.env.UAT_JOBS)||parts.length);
+const jobs=Math.max(1,Number(process.env.UAT_JOBS)||Math.min(parts.length,Math.floor(os.availableParallelism()/2)));
 const started=Date.now();
 function run(part){
  const report=path.join(dir,part.name+'.json');
