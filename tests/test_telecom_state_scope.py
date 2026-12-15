@@ -15,6 +15,17 @@ spec = importlib.util.spec_from_file_location('telecom_intake', ROOT / 'scripts/
 intake = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(intake)
 
+def module(name, rel):
+    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+apply_verdicts = module('telecom_apply_verdicts', 'scripts/pipeline/telecom_apply_verdicts.py')
+ledger = module('telecom_validation_ledger', 'scripts/pipeline/telecom_validation_ledger.py')
+live = module('telecom_live_check', 'scripts/pipeline/telecom_live_check.py')
+
 
 def provision(**kw):
     row = dict(id='xx-row', state='VA', jurisdiction='Virginia', jurisdiction_type='state', state_dimension='dot_row_permit', source_id='src',
@@ -225,9 +236,103 @@ class Intake(unittest.TestCase):
         intake.merge_cells([dict(outcome='blocked', cell=('XX', 'd'), entry=entry, replaces=True)], registry)
         self.assertEqual(registry['states']['XX']['cells']['d'], {'status': 'blocked', 'searched': [entry]})
 
+    def test_fetch_retries_over_curl_and_keeps_a_real_refusal(self):
+        calls = []
+
+        def get(url, transport='urllib'):
+            calls.append(transport)
+            if transport == 'urllib':
+                raise intake.net.Refused('robots.txt unreachable over urllib')
+            return b'<p>Text</p>'
+        with mock.patch.object(intake.net, 'get', get):
+            rec, _ = intake.fetch('https://x.gov/a', 'html')
+        self.assertEqual((calls, rec['text']), (['urllib', 'curl'], 'Text'))
+
+        def refuse(url, transport='urllib'):
+            raise intake.net.Refused(f'robots.txt disallows ({transport})')
+        with mock.patch.object(intake.net, 'get', refuse), self.assertRaisesRegex(intake.net.Refused, 'urllib'):
+            intake.fetch('https://x.gov/a', 'html')
+        calls.clear()
+
+        def forbidden(url, transport='urllib'):
+            calls.append(transport)
+            raise intake.HTTPError(url, 403, 'Forbidden', None, None)
+        with mock.patch.object(intake.net, 'get', forbidden), self.assertRaises(intake.HTTPError):
+            intake.fetch('https://x.gov/a', 'html')
+        self.assertEqual(calls, ['urllib'])
+
     def test_filed_proposal_is_held(self):
         [r] = self.run_with([dict(self.item, document_status='filed_proposal', hold_reason='Draft')])
         self.assertEqual(r['row']['publication_status'], 'held')
+
+
+class Validation(unittest.TestCase):
+    def test_an_edit_puts_a_checked_row_back_in_the_queue(self):
+        row = provision(summary='Old.')
+        book = {row['id']: [dict(date='2026-12-07', checker='x', verdict='CONFIRMED', note='', sha=ledger.fingerprint(row))]}
+        self.assertTrue(ledger.checked(book, row['id'], row))
+        self.assertFalse(ledger.checked(book, row['id'], dict(row, summary='New.')))
+        src = dict(url='https://x.gov/a', title='T', text_sha256='abc')
+        book_src = {row['id']: [dict(verdict='CONFIRMED', sha=ledger.fingerprint(row, src))]}
+        self.assertTrue(ledger.checked(book_src, row['id'], row, src))
+        for k in ('url', 'title', 'text_sha256'):
+            self.assertFalse(ledger.checked(book_src, row['id'], row, dict(src, **{k: 'changed'})))
+        for field in ('scope_basis', 'geoid', 'hold_reason'):
+            self.assertFalse(ledger.checked(book, row['id'], dict(row, **{field: 'changed'})))
+        self.assertFalse(ledger.checked({}, row['id'], row))
+        unapplied = {row['id']: [dict(verdict='CHANGE', sha=ledger.fingerprint(row))]}
+        self.assertFalse(ledger.checked(unapplied, row['id'], row))
+        unapplied[row['id']][0]['applied'] = 'summary corrected'
+        self.assertTrue(ledger.checked(unapplied, row['id'], row))
+        answer = dict(status='none_found', searched=[dict(date='2026-12-07', result='r')])
+        book = {'XX d': [dict(verdict='CONFIRMED', sha=ledger.fingerprint(answer))]}
+        self.assertTrue(ledger.checked(book, 'XX d', answer))
+        self.assertFalse(ledger.checked(book, 'XX d', dict(answer, status='blocked')))
+
+    def test_removal_keeps_a_source_other_telecom_data_cites(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp); d = root / 'data/telecom'; (d / 'text').mkdir(parents=True)
+            for sid in ('shared', 'alone'):
+                (d / f'text/{sid}.json').write_text('{}')
+            (d / 'sources.json').write_text(json.dumps({sid: dict(title=sid, text_path=f'data/telecom/text/{sid}.json') for sid in ('shared', 'alone')}))
+            (d / 'provisions.json').write_text(json.dumps([dict(id='a', source_id='shared'), dict(id='b', source_id='alone')]))
+            (d / 'coverage.json').write_text(json.dumps([dict(id='county', source_id='shared')]))
+            v = root / 'v.json'
+            v.write_text(json.dumps([dict(entry='a', verdict='REMOVE'), dict(entry='b', verdict='REMOVE')]))
+            with mock.patch.object(apply_verdicts, 'D', d), mock.patch.object(apply_verdicts, 'R', root), \
+                    mock.patch('sys.argv', ['x', str(v), '--apply']), mock.patch('builtins.print'):
+                apply_verdicts.main()
+            self.assertEqual(list(json.loads((d / 'sources.json').read_text())), ['shared'])
+            self.assertEqual(((d / 'text/shared.json').exists(), (d / 'text/alone.json').exists()), (True, False))
+
+    def test_apply_plan_edits_removes_and_leaves_answers_to_intake(self):
+        rows = [provision(id='a', summary='Old.'), provision(id='b')]
+        verdicts = [dict(entry='a', verdict='CHANGE', changes=dict(summary='New.')), dict(entry='b', verdict='REMOVE'),
+                    dict(entry='XX d', verdict='CHANGE', changes=dict(result='r')), dict(entry='a', verdict='CHANGE', changes=dict(evidence='q')),
+                    dict(entry='b', verdict='REMOVE', skip='reviewer disagrees')]
+        edits, removals, left = apply_verdicts.plan(verdicts, rows, {})
+        self.assertEqual([(p['id'], k, new) for p, k, _, new in edits], [('a', 'summary', 'New.')])
+        self.assertEqual([p['id'] for p in removals], ['b'])
+        self.assertEqual([e for e, _ in left], ['XX d', 'a'])
+        _, _, left = apply_verdicts.plan([dict(entry='a', verdict='CHANGE', changes=dict(source_title='T'))], rows, {})
+        self.assertIn('other rows also cite', left[0][1])
+
+    def test_live_check_tells_a_changed_text_from_a_relayout(self):
+        rows = [dict(id='a', evidence='shall obtain a permit'), dict(id='b', evidence='fee of $20 per year')]
+        page = lambda text: (lambda url, fmt: dict(format='html', text=text))
+        src = dict(url='https://x.gov', format='html')
+        self.assertEqual(live.check(src, rows, page('You shall  obtain a permit. A fee of $20 per year.'))['status'], 'ok')
+        r = live.check(src, rows, page('You shall obtain a permit. A fee of $20 per-year.'))
+        self.assertEqual((r['status'], r['relaid']), ('relaid', ['b']))
+        r = live.check(src, rows, page('You shall obtain a permit. A fee of $25 per year.'))
+        self.assertEqual((r['status'], r['missing']), ('changed', ['b']))
+
+        self.assertEqual(live.check(src, rows, page('Loading...'), archived_chars=5000)['status'], 'unreadable')
+
+        def refuse(url, fmt):
+            raise live.net.Refused('robots.txt disallows')
+        self.assertEqual(live.check(src, rows, refuse)['status'], 'refused')
 
 
 if __name__ == '__main__':

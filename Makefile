@@ -164,7 +164,7 @@ cache-pack:
 cache-restore:
 	$(PYTHON) scripts/pipeline/cache_bundle.py restore $(BUNDLE)
 
-.PHONY: telecom site telecom-scope telecom-intake telecom-plan telecom-review telecom-sample
+.PHONY: telecom site telecom-scope telecom-intake telecom-plan telecom-review telecom-sample telecom-validation telecom-live-check
 # Per-state fiber/telecom matrix: validate and regenerate output/telecom/state_scope.* and docs/telecom-state-scope.md.
 telecom-scope:
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
@@ -184,6 +184,14 @@ telecom-review:
 #   make telecom-sample OUT=sample.md [SINCE=ref] [ROWS=20] [ANSWERS=10] [SEED=1] [FLAGS="KY:small_wireless GA:local_row_authority"]
 telecom-sample:
 	$(PYTHON) scripts/pipeline/telecom_validation_sample.py --out "$(OUT)" $(if $(SINCE),--since $(SINCE),) --rows $(or $(ROWS),20) --answers $(or $(ANSWERS),10) --seed $(or $(SEED),1) $(foreach f,$(FLAGS),--flag $(f))
+# Independent-check ledger: status, or batches of every unchecked row and answer for checkers.
+#   make telecom-validation [OUT=dir] [SIZE=45]
+telecom-validation:
+	$(PYTHON) scripts/pipeline/telecom_validation_ledger.py $(if $(OUT),batches --out "$(OUT)" --size $(or $(SIZE),45),status)
+# Re-fetch every cited source (robots and crawl delays honored) and report quotes no longer in the live text.
+#   make telecom-live-check OUT=dir [STATE=OH]
+telecom-live-check:
+	$(PYTHON) scripts/pipeline/telecom_live_check.py --out "$(OUT)" $(foreach s,$(STATE),--state $(s))
 telecom:
 	$(PYTHON) scripts/pipeline/jurisdiction.py telecom
 site:

@@ -6,6 +6,9 @@ Mark items done with a date; do not delete them.
 
 ## High
 
+- **Telecom validation upkeep**: every telecom row and answer has an independent check recorded in
+  `data/telecom/validation.json` (December 2026). Keep it current: `make telecom-validation`, and rerun
+  `make telecom-live-check` quarterly; its last run found Vermont and Texas statute hosts no longer checkable.
 - **Measure what the atlas misses** ([plan 1](docs/plans/01-measurement-and-trust.md)). No measured recall, precision or
   expert review; no independent stratified audit of negatives. The telecom sample loop (`make telecom-sample`) is the
   model: extend it to ordinance rows and publish the scores.
@@ -17,12 +20,17 @@ Mark items done with a date; do not delete them.
 
 ## Medium
 
-- **Telecom state matrix follow-ups** (from the 2026-12-07 independent validation):
-  - WA `dc_specific_row` is blocked (app.leg.wa.gov disallows retrieval); find another official source.
-  - MS `small_wireless` is blocked; the official code is published only through a JavaScript vendor site.
-  - Ten none_found answers (CA, SD, VT, WY x2, AK, HI, AL, IA, NJ) were confirmed on plausibility, not re-read.
-  - CT 16-50aaa: check the 2026 Supplement. AR, GA, PA session-law rows: check against codified text.
-  - NM and OK small wireless rows cite 2018 enrolled bills, not the compiled code.
+- **Telecom state matrix follow-ups**: done 2026-12-11: WA `dc_specific_row` and MS `small_wireless` answered from
+  official text; the ten plausibility-only none_found answers re-read; CT 16-50aaa has no 2025 amendment. Still open:
+  - MS small wireless rests on bill-status titles, not the compiled Code; NM 63-9I compiled text unreadable (JavaScript host).
+  - CT 2026-session acts unchecked (cga.ct.gov act index refuses automated access); AR Act 548 rows rest on the engrossed bill.
+  - Vermont's legislature site now disallows robots; two archived VT sources can no longer be re-checked.
+  - Texas statutes site now loads by script; Local Gov't Code ch. 284 rows cannot be re-checked live.
+- **Birmingham data center ordinance**: news reports say the council adopted it on June 9, 2026; the row is held on the May 2026 redline. Find the adopted text on an official host.
+- NJ N.J.A.C. 16:25: archived courtesy copy shows expiry Feb 1 2023; readopted 2023 and NJDOT lists a July 2025 adoption. Archive the current text; NJ dot_row_permit rows and NJ dc_specific_row rest on it.
+- NM 17.4.2 NMAC currency unchecked (srca.nm.gov 403). Los Lunas Ord. 479 adoption unconfirmed (held).
+- Bluefield VA: council vote tentatively Dec 8, 2026; outcome unconfirmed; recheck before keeping "not adopted".
+- Hanover Iron Horse: Planning Commission recommended approval 5-2 on Aug 20, 2026; no Board vote found; June 1 proffers may be superseded.
 - **Telecom local rows**: Phoenix ch. 5C and Allen ch. 13 currency unverified (phoenix.municipal.codes 403). Local yield
   is limited because Municode, American Legal, eCode360 and Code Publishing refuse retrieval; prefer city-hosted PDFs.
 - **Finish telecom right-of-way** ([plan 5](docs/plans/05-telecom-right-of-way.md)): Virginia review (9 of 323 entries),

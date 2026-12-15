@@ -24,6 +24,7 @@ state-level item. Nothing is published from a search snippet. After --apply, run
 scripts/collectors/virginia/statewide/telecom_right_of_way.py and scripts/pipeline/telecom_state_scope.py.
 """
 import argparse
+from urllib.error import HTTPError
 import json
 import re
 import sys
@@ -114,8 +115,18 @@ def shape(item, dims):
 
 
 def fetch(url, fmt):
-    """(record, body) through the polite fetcher; raises on refusal or failure."""
-    body = net.get(url)
+    """(record, body) through the polite fetcher; raises on refusal or failure. A host whose TLS urllib cannot negotiate
+    (its robots.txt then reads as unreachable, i.e. disallow-all) is retried over curl, which reads robots.txt again
+    through curl and honors it the same way; a genuine disallow is refused on both."""
+    try:
+        body = net.get(url)
+    except (net.Refused, OSError) as first:
+        if isinstance(first, HTTPError):  # the server answered and refused: a 403 is a block, never retried another way
+            raise
+        try:
+            body = net.get(url, transport='curl')
+        except Exception:
+            raise first
     return extract('intake', body, fmt), body
 
 

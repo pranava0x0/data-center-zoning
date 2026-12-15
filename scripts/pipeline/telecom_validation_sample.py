@@ -31,6 +31,27 @@ def ids_at(ref):
     return {p['id'] for p in json.loads(out.stdout)}
 
 
+INSTRUCTIONS = ('For each entry: read the archived text (path given) and the live official source; check the quote is verbatim and current, '
+                'that the summary and brief claim nothing the source does not say, that the dimension and scope are right, and that the law '
+                'is still in force. Verdict per entry: CONFIRMED, CHANGE (exact correction) or REMOVE (reason).')
+
+
+def render(title, pick, chosen, sources):
+    """Markdown for a checker: each provision with its claim and source, then each no-match or blocked answer."""
+    lines = [title, '', INSTRUCTIONS, '', f'## Provisions ({len(pick)})', '']
+    for p in pick:
+        s = sources.get(p['source_id'], {})
+        lines += [f"### {p['id']}", f"- {p['state']} `{p.get('state_dimension') or 'local'}` · {p['jurisdiction']} · {p['record_type']} / {p['document_status']} · {p['scope_class']}",
+                  f"- Source: {s.get('title')} — {s.get('url')} (archived text: `{s.get('text_path')}`; locator {p.get('locator')}{', page ' + str(p['page']) if p.get('page') else ''})",
+                  f"- Quote: \"{p['evidence']}\"", f"- Title: {p['title']}", f"- Brief: {p['brief']}", f"- Summary: {p['summary']}",
+                  f"- Status reported: {p.get('status_reported')}{'; effective ' + p['effective'] if p.get('effective') else ''}", '']
+    lines += [f'## No-match and blocked answers ({len(chosen)})', '']
+    for c in chosen:
+        lines.append(f"### {c['state']} {c['dimension']} ({c['status']})")
+        lines += [f"- {s['source_title']} — {s['url']} (checked {s['date']}): {s['result']}" for s in c['searched']] + ['']
+    return lines
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--out', type=Path, required=True)
@@ -58,20 +79,8 @@ def main():
     answers = [c for c in cells if c['status'] in ('none_found', 'blocked')]
     chosen = [c for c in answers if (c['state'], c['dimension']) in flags]
     chosen += rng.sample([c for c in answers if c not in chosen], max(0, min(a.answers, len(answers) - len(chosen))))
-    lines = [f'# Telecom validation sample (seed {a.seed}{", since " + a.since if a.since else ""})', '',
-             'For each entry: read the archived text (path given) and the live official source; check the quote is verbatim and current, '
-             'that the summary and brief claim nothing the source does not say, that the dimension and scope are right, and that the law '
-             'is still in force. Verdict per entry: CONFIRMED, CHANGE (exact correction) or REMOVE (reason).', '',
-             f'## Provisions ({len(pick)})', '']
-    for p in pick:
-        s = sources.get(p['source_id'], {})
-        lines += [f"### {p['id']}", f"- {p['state']} `{p['state_dimension']}` · {p['record_type']} / {p['document_status']} · {p['scope_class']}",
-                  f"- Source: {s.get('title')} — {s.get('url')} (archived text: `{s.get('text_path')}`; locator {p.get('locator')}{', page ' + str(p['page']) if p.get('page') else ''})",
-                  f"- Quote: \"{p['evidence']}\"", f"- Brief: {p['brief']}", f"- Summary: {p['summary']}", '']
-    lines += [f'## No-match and blocked answers ({len(chosen)})', '']
-    for c in chosen:
-        lines.append(f"### {c['state']} {c['dimension']} ({c['status']})")
-        lines += [f"- {s['source_title']} — {s['url']} (checked {s['date']}): {s['result']}" for s in c['searched']] + ['']
+    title = f'# Telecom validation sample (seed {a.seed}{", since " + a.since if a.since else ""})'
+    lines = render(title, pick, chosen, sources)
     a.out.write_text('\n'.join(lines))
     print(f'{len(pick)} provisions ({len([p for p in pick if p in fresh])} new), {len(chosen)} answers -> {a.out}')
 
