@@ -276,7 +276,7 @@ NV,32021,counties,Mineral County,38.516647,-118.416279,,retrieval failed,0,https
 NV,32023,counties,Nye County,37.965864,-116.459011,nyecountynv.gov,screened: limited discovery,0,https://www.nyecountynv.gov/DocumentCenter/Index/1588,0,3
 NV,32027,counties,Pershing County,40.439639,-118.409477,pershingcountynv.gov,screened: limited discovery,0,https://pershingcountynv.gov/government/planning_and_building/index.php,0,3
 NV,32029,counties,Storey County,39.438385,-119.524646,,screened: limited discovery,0,https://www.storeycounty.org,0,1
-NV,32031,counties,Washoe County,40.73132,-119.663269,washoecounty.gov,screened: limited discovery,0,https://washoecounty.gov/,0,1
+NV,32031,counties,Washoe County,40.73132,-119.663269,washoecounty.gov,matched source,2,https://washoecounty.gov/,0,1
 NV,32033,counties,White Pine County,39.418176,-114.900565,whitepinecountynv.gov,retrieval failed,0,https://www.whitepinecounty.net,0,0
 NV,32510,counties,Carson City,39.15306,-119.747368,,retrieval failed,0,https://carsoncity.gov/,0,0
 NM,35001,counties,Bernalillo County,35.053628,-106.66908,bernco.gov,retrieval failed,0,https://www.bernco.gov/,0,0

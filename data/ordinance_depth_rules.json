@@ -1459,5 +1459,35 @@
   "url": "https://www.co.columbia.wi.us/columbiacounty/Portals/3/OrdinanceChapter12Sub100/Chapter12Subchapter100.pdf",
   "authority": "Columbia County Board of Supervisors (Code of Ordinances Ch. 12, Subch. 100, Zoning Ordinance, under Wis. Stat. 59.69)",
   "evidence": "a moratorium on the receipt of applications and the ‘granting of all permits or approvals for the placement or construction of data centers"
+ },
+ {
+  "id": "nv-washoe-county-dc-definition",
+  "topic": "definition",
+  "summary": "The county development code defines a Data Center use type: establishments primarily engaged in housing computers, servers, switches, routers and data storage devices for storing, managing, processing and exchanging digital data.",
+  "locator": "Washoe County Development Code Article 304, Sec. 110.304.25(l) Data Center (annotated code dated Sept. 25, 2026)",
+  "evidence": "Data Center use type refers to establishments or places of business primarily engaged in the storage/housing of equipment, such as computers, servers, switches, routers, data storage devices",
+  "state": "NV",
+  "jurisdiction": "Washoe County",
+  "level": "county",
+  "geoid": "32031",
+  "scope": "data center specific",
+  "status": "adopted",
+  "url": "https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Cdc300%20Annotated%2009-25-26.pdf",
+  "authority": "Washoe County Board of County Commissioners"
+ },
+ {
+  "id": "nv-washoe-county-dc-use-table",
+  "topic": "use permission",
+  "summary": "The commercial use table allows Data Center by right in Industrial (I), requires a Board of Adjustment special use permit (S2) in GC, NC, TC, PSP and GR, and does not allow it in the residential, PR, OS and GRA districts.",
+  "locator": "Table 110.302.05.3 Table of Uses (Commercial Use Types), p. 302-6; key: '--' = Not allowed, A = Allowed, S2 = Board of Adjustment Special Use Permit",
+  "evidence": "Data Center -- -- -- -- -- -- -- -- -- S2 S2 S2 A S2 -- -- S2 --",
+  "state": "NV",
+  "jurisdiction": "Washoe County",
+  "level": "county",
+  "geoid": "32031",
+  "scope": "data center specific",
+  "status": "adopted",
+  "url": "https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Cdc300%20Annotated%2009-25-26.pdf",
+  "authority": "Washoe County Board of County Commissioners"
  }
 ]

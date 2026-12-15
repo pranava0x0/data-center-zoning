@@ -273,7 +273,7 @@ Registers whose office comes from the record type or the state program table (on
 
 Another 7,191 records come from registers whose title names the agency (`data/card_identity_datasets.tsv`).
 
-## Ordinance rules (387)
+## Ordinance rules (389)
 
 Titles, offices and one-sentence summaries are in [data/card_identity_rules.tsv](../data/card_identity_rules.tsv). Each row carries the verbatim quote and the page that names the office (`role_quote`, `citation`). The four Fairfax cards come from [data/fairfax_card_evidence.json](../data/fairfax_card_evidence.json).
 
@@ -283,7 +283,7 @@ Titles, offices and one-sentence summaries are in [data/card_identity_rules.tsv]
 | Decides the approval | 66 |
 | Reviews | 5 |
 | Adopted the standard | 156 |
-| Adopted the provision | 81 |
+| Adopted the provision | 83 |
 | Not known | 0 |
 
 Rules with no office: 0.

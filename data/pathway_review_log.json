@@ -425,5 +425,12 @@
     "accepted": "f225d102987e50b6864be8932064b79ffa464cf0ad49500661223d6a4d9ab579",
     "reason": "Round 6 target research (2026-12-01): pathways read from the codified Columbia County use table and moratorium section; first review",
     "date": "2026-12-01"
+  },
+  {
+    "rule_id": "nv-washoe-county-dc-use-table",
+    "previous": null,
+    "accepted": "3c86a5697852ce8a598a300cf7e817fb89503fbcf42cfd47335091c41738db0e",
+    "reason": "New rule from research intake 2026-12-14. Table 110.302.05.3 Data Center row read against the 18-column header and table key (A = Allowed, S2 = Board of Adjustment SUP, -- = Not allowed) in the county-hosted annotated code PDF sha256 fcbe0706.",
+    "date": "2026-12-15"
   }
 ]

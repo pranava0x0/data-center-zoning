@@ -1,13 +1,13 @@
 {
-  "rules": 415,
-  "default_visible_count": 387,
+  "rules": 417,
+  "default_visible_count": 389,
   "held_count": 28,
   "visible_by_state": {
     "VA": 45,
     "TX": 19,
     "OH": 16,
     "LA": 8,
-    "NV": 4,
+    "NV": 6,
     "AZ": 13,
     "NM": 9,
     "MS": 5,
@@ -60,19 +60,19 @@
     "MP": 2,
     "VI": 2
   },
-  "distinct_urls": 271,
+  "distinct_urls": 272,
   "checks": {
-    "snapshot_match": 346,
+    "snapshot_match": 348,
     "retrieval_unavailable": 28,
     "visual_source_check": 41
   },
-  "locations": 219,
+  "locations": 220,
   "states": {
     "VA": 58,
     "TX": 21,
     "OH": 16,
     "LA": 8,
-    "NV": 4,
+    "NV": 6,
     "AZ": 14,
     "NM": 9,
     "MS": 5,
@@ -126,10 +126,10 @@
     "VI": 2
   },
   "coverage_frame": {
-    "matched source": 198,
+    "matched source": 199,
     "retrieval failed": 1129,
     "screened: candidate only": 73,
-    "screened: limited discovery": 3442,
+    "screened: limited discovery": 3441,
     "no local website identified": 2585,
     "evidence held": 14
   },

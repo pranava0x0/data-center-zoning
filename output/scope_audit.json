@@ -6,7 +6,7 @@
     "specific: defined term (dc-dc-eef-definition)": 3,
     "specific: scanned page, visual review only": 33,
     "specific: term elsewhere in instrument": 3,
-    "specific: term in quote": 110,
+    "specific: term in quote": 112,
     "specific: term on cited page": 3,
     "specific: term within 1500 characters of quote": 148
   },
@@ -972,6 +972,26 @@
       "basis": "specific: term within 1500 characters of quote",
       "note": "",
       "locator": "June 1, 2026 resolution discussion",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nv-washoe-county-dc-definition",
+      "state": "NV",
+      "jurisdiction": "Washoe County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Washoe County Development Code Article 304, Sec. 110.304.25(l) Data Center (annotated code dated Sept. 25, 2026)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "nv-washoe-county-dc-use-table",
+      "state": "NV",
+      "jurisdiction": "Washoe County",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term in quote",
+      "note": "",
+      "locator": "Table 110.302.05.3 Table of Uses (Commercial Use Types), p. 302-6; key: '--' = Not allowed, A = Allowed, S2 = Board of Adjustment Special Use Permit",
       "quote_occurrences": 1
     },
     {

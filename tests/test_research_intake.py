@@ -1,4 +1,6 @@
+import contextlib
 import hashlib
+import io
 import json
 import sys
 import tempfile
@@ -96,7 +98,8 @@ class Quotes(unittest.TestCase):
             try:
                 outs = []
                 for _ in range(2):
-                    self.assertEqual(v.main([str(intake), '--offline']), 1)
+                    with contextlib.redirect_stdout(io.StringIO()):
+                        self.assertEqual(v.main([str(intake), '--offline']), 1)
                     outs.append((intake / 'validation.json').read_text())
             finally:
                 v.STORE, v.TARGETS, v.PENDING, v.REVIEWS = old

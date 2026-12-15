@@ -168,7 +168,8 @@ def main(argv=None):
     g.add_argument('--offline', action='store_true', help='check quotes against pinned sources only')
     a = ap.parse_args(argv)
     mode = 'fetch' if a.fetch else 'offline' if a.offline else None
-    targets = {r['target_id']: r['geoid'] for r in csv.DictReader(TARGETS.open())}
+    with TARGETS.open() as f:
+        targets = {r['target_id']: r['geoid'] for r in csv.DictReader(f)}
     pending_geoids = frozenset(p.get('geoid') for p in json.loads(PENDING.read_text()))
     current = {r['target_id']: r.get('status') for r in json.loads(REVIEWS.read_text())}
     reviewed_pending = frozenset(t for t, st in current.items() if st == 'pending_only')
