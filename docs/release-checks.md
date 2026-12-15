@@ -22,14 +22,14 @@ The [COMPASS cross-check](../output/compass_crosscheck.json) reconciles 34,466 f
 
 **Geographic limits.** The first pass reconciled 72,418 geographic entries and 91,811 government units across 50 states, DC and the five inhabited territories. Some are overlapping geographies, statistical places or special districts. 102 leading county, city or township entries have no matched action in our reviewed local registers. [State-by-state counts](national-progress.md) distinguish local provisions, statewide requirements and federal records.
 
-**Browser results.** 5,700 passing assertions. Cold-open measurements are from local Chrome on the test machine, not cellular or production-network benchmarks. The single-file download was 2.99 MB. Tests also opened an isolated copy without its neighboring files.
+**Browser results.** 5,708 passing assertions. Cold-open measurements are from local Chrome on the test machine, not cellular or production-network benchmarks. The single-file download was 2.99 MB. Tests also opened an isolated copy without its neighboring files.
 
 | Viewport | Cold open | Filter change | Local history |
 |---|---:|---:|---:|
-| desktop | 264 ms | 19 ms | 471 ms |
-| tablet | 196 ms | 9 ms | 455 ms |
-| phone | 181 ms | 4 ms | 454 ms |
-| small-phone | 167 ms | 6 ms | 447 ms |
+| desktop | 412 ms | 19 ms | 494 ms |
+| tablet | 396 ms | 17 ms | 538 ms |
+| phone | 338 ms | 17 ms | 493 ms |
+| small-phone | 378 ms | 34 ms | 535 ms |
 
 | Task | Maximum actions / swipes / navigations across measured viewports |
 |---|---:|

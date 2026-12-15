@@ -7,6 +7,10 @@ fs.mkdirSync(path.join(root,'cache'),{recursive:true});
 const tmp=fs.mkdtempSync(path.join(root,'cache/chrome-test-'));
 const B=JSON.parse(fs.readFileSync(path.join(root,'tests/uat-budgets.json'))),wait=ms=>new Promise(r=>setTimeout(r,ms));
 const report={edition:'2026-11-15',passed:false,profiles:{},checks:[],errors:[]};
+// UAT_PROFILES=desktop,phone runs only those viewports ('-' for none); UAT_REST=0 skips the journeys after them
+// (reliability, coverage, telecom); UAT_REPORT moves the report. tests/uat-parallel.mjs uses these to run
+// independent parts in separate Chrome processes. With none set, this is the full serial run.
+const ONLY=process.env.UAT_PROFILES?.split(','),REST=process.env.UAT_REST!=='0',REPORT=process.env.UAT_REPORT||path.join(root,'output/uat.json');
 const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://localhost'),f=path.resolve(root,'.'+decodeURIComponent(u.pathname));if(!f.startsWith(root+path.sep)||!fs.existsSync(f)||!fs.statSync(f).isFile()){res.writeHead(404);res.end();return}res.setHeader('Content-Type',({'.html':'text/html','.js':'text/javascript','.css':'text/css'})[path.extname(f)]||'application/octet-stream');fs.createReadStream(f).pipe(res)});
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port+'/viewer/';
 const chromium=process.env.CHROME_PATH||['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','/usr/bin/chromium','/usr/bin/google-chrome'].find(fs.existsSync);
@@ -37,7 +41,7 @@ try{
  async function click(s){const [x,y]=await xy(s);assert(await ev('(()=>{const t=document.elementFromPoint('+x+','+y+');return '+sel(s)+'.contains(t)})()'),s+' unobscured');await c('Input.dispatchMouseEvent',{type:'mousePressed',x,y,button:'left',clickCount:1});await c('Input.dispatchMouseEvent',{type:'mouseReleased',x,y,button:'left',clickCount:1});cost.actions++}
  async function select(s,value){await xy(s);assert(await ev('Array.from('+sel(s)+'.options).some(o=>o.value==='+q(value)+')'),s+' offers '+value);await ev(sel(s)+'.value='+q(value)+';'+sel(s)+'.dispatchEvent(new Event("change",{bubbles:true}))');cost.actions+=2}
  async function type(s,value){await click(s);await c('Input.insertText',{text:value});cost.actions++}
- for(const [name,width,height] of [['desktop',1320,900],['tablet',768,900],['phone',390,844],['small-phone',360,740]]){
+ for(const [name,width,height] of [['desktop',1320,900],['tablet',768,900],['phone',390,844],['small-phone',360,740]].filter(([n])=>!ONLY||ONLY.includes(n))){
  console.log('Browser profile: '+name);profile=name;const result=report.profiles[profile]={journeys:{}};await c('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<651});
  const start=performance.now();await navigate(base+'index.html');result.coldReadyMs=Math.round(performance.now()-start);
  const assets=await ev("performance.getEntriesByType('resource').map(x=>[x.name,x.decodedBodySize])");result.coldAssetBytes=assets.reduce((n,a)=>n+a[1],0)+await ev("performance.getEntriesByType('navigation')[0].decodedBodySize");
@@ -69,6 +73,9 @@ try{
  }
  await click('#showRecords');const t=performance.now();await type('#query','unlikely 🧭 <record>');await until("!!document.querySelector('.empty')");result.filterMs=Math.round(performance.now()-t);assert(result.filterMs<=B.max.filterMs,'search feedback budget');assert(await ev("document.documentElement.scrollWidth-innerWidth")<=B.max.overflowPixels,'no horizontal overflow');
  }
+ if(REST){
+ // The serial run reaches these journeys still in the small-phone viewport; a split run restores it.
+ if(profile!=='small-phone'){profile='small-phone';cost={actions:0,swipes:0,navigations:0};await c('Emulation.setDeviceMetricsOverride',{width:360,height:740,deviceScaleFactor:1,mobile:true})}
  await navigate(base+'index.html#state=NV&view=permits&q=NVNV106360814');await until("visible.length===2 && !!document.querySelector('.case-timeline summary')");await click('.history-card summary');await click('.case-timeline summary');await until("document.querySelectorAll('.case-timeline[open] li').length===2");assert(await ev("document.querySelector('.case-timeline[open] ol').textContent.includes('Stay granted') && document.querySelector('.case-timeline[open] a').href.startsWith('https://')"),'one action opens stayed federal land case with both dated sources');
  await navigate(base+'index.html#view=permits&issuer=federal');await until("visible.length>0 && visible.every(r=>r.federal_issuer)");assert(await ev("!$('federalGuide').hidden && $('federalOnly').getAttribute('aria-pressed')==='true' && visible.some(r=>r.dataset.includes('Corps')) && !visible.some(r=>r.dataset==='State-issued water permits reported to EPA')"),'federal filter shows its issuers and excludes state-delegated records');
  await click('#federalInstruments');await until("visible.length>0 && visible.every(r=>r.permit_representative&&r.federal_issuer)");assert(await ev("countsFor('').permits===visible.length && document.querySelector('#mapkey').textContent.includes('Distinct permits')"),'all federal instruments reconcile in one action');
@@ -181,6 +188,7 @@ try{
  await c('Emulation.setDeviceMetricsOverride',{width:1320,height:900,deviceScaleFactor:1,mobile:false});
  await navigate(base+'index.html');
  assert(await ev("mode==='rules' && !visible.some(r=>r.technology==='fiber_telecom')"),'return to data-center collection preserves isolation');
- assert(report.errors.length===0,'no uncaught browser errors');assert(external<=B.max.unexpectedExternalRequests,'no external startup dependencies');report.passed=true;console.log('UAT passed: '+report.checks.length+' assertions across four viewports, HTTP and file://.');
+ }
+ assert(report.errors.length===0,'no uncaught browser errors');assert(external<=B.max.unexpectedExternalRequests,'no external startup dependencies');report.passed=true;console.log('UAT passed: '+report.checks.length+' assertions across '+Object.keys(report.profiles).length+' viewports'+(REST?', HTTP and file://.':'.'));
 }catch(e){report.errors.push(String(e));console.error(e);process.exitCode=1}
-finally{fs.writeFileSync(path.join(root,'output/uat.json'),JSON.stringify(report,null,2)+'\n');ws?.close();proc.kill('SIGTERM');server.close();await wait(400);fs.rmSync(tmp,{recursive:true,force:true,maxRetries:5,retryDelay:150})}
+finally{fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');ws?.close();proc.kill('SIGTERM');server.close();await wait(400);fs.rmSync(tmp,{recursive:true,force:true,maxRetries:5,retryDelay:150})}
