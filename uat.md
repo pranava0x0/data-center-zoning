@@ -1,6 +1,11 @@
 # UAT baseline · November 15, 2026
 
-Run `make uat` in this folder. `make build`, `make verify` and the offline source replay `make history` all run the same gate. A failure exits nonzero; the failing journey and completed checks are in [uat.json](output/uat.json). The last run’s [screenshots](uat-screenshots/) are replaced by the next run. Set `CHROME_PATH` if Chrome/Chromium is not in a default location; use Node 22 or later.
+Run `make uat` in this folder. It runs the four viewports and the remaining journeys (reliability, coverage,
+telecom) as five parallel Chrome processes ([uat-parallel.mjs](tests/uat-parallel.mjs)) and merges their reports, so
+latency figures are measured with five browsers sharing the machine; budgets still hold with at least 3x headroom.
+`make uat-serial` is the single-browser reference run with the same journeys (on 2026-12-14: 929 s serial,
+559 s parallel). `UAT_JOBS=2 make uat` caps concurrency. `make build-timed` times every build step into
+`output/build-timing.tsv`. `make build`, `make verify` and the offline source replay `make history` all run the same gate. A failure exits nonzero; the failing journey and completed checks are in [uat.json](output/uat.json). The last run’s [screenshots](uat-screenshots/) are replaced by the next run. Set `CHROME_PATH` if Chrome/Chromium is not in a default location; use Node 22 or later.
 
 The atlas is a static page with the published state and territory permit registers and their supporting fields compressed inside index.html; a register is decoded only when opened. A legacy link to history.html opens the same page and retains the locality. The isolated-file test copies index.html to an otherwise empty directory and opens Botetourt’s permit cards and record details. The suite starts a loopback HTTP server on an unused port, disables the browser cache, uses an isolated profile, and also opens a file:// deep link. No external site has to be reachable to rebuild.
 

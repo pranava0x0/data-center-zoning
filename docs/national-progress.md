@@ -26,7 +26,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [Colorado](../viewer/index.html#view=permits&state=CO) | 87 | Arapahoe County (11) | Centennial city (7) | 3 | 76 | 11 |
 | [Michigan](../viewer/index.html#view=permits&state=MI) | 75 | Wayne County (4) | Detroit city (2) | 6 | 24 | 5 |
 | [Tennessee](../viewer/index.html#view=permits&state=TN) | 74 | Williamson County (6) | Brentwood city (3), Franklin city (3), Gallatin city (3) | 8 | 57 | 7 |
-| [Nevada](../viewer/index.html#view=permits&state=NV) | 73 | Clark County (23) | Henderson city (2), Las Vegas city (2), North Las Vegas city (2) | 4 | 108 | 59 |
+| [Nevada](../viewer/index.html#view=permits&state=NV) | 73 | Clark County (23) | Henderson city (2), Las Vegas city (2), North Las Vegas city (2) | 6 | 108 | 59 |
 | [Utah](../viewer/index.html#view=permits&state=UT) | 69 | Salt Lake County (13) | Bluffdale city (5), Eagle Mountain city (5) | 4 | 108 | 46 |
 | [Iowa](../viewer/index.html#view=permits&state=IA) | 67 | Polk County (24) | West Des Moines city (25) | 7 | 4701 | 62 |
 | [Maryland](../viewer/index.html#view=permits&state=MD) | 62 | Baltimore city (6) | Baltimore city (6) | 2 | 65 | 14 |

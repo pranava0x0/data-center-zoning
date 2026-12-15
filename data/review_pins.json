@@ -1595,5 +1595,13 @@
   "wi-columbia-county-data-center-moratorium": {
     "sha256": "2180dd799507e25cd485d0337af724a00d7eb52abdc85c1aa1cbd0580519aa28",
     "record_sha256": "263ad7beaa121d69d728a5457a6d169a6823cf7762afb86aba34375b216a9d17"
+  },
+  "nv-washoe-county-dc-definition": {
+    "sha256": "fcbe0706ead178c3b1f9019b0087102a67815a5fbd5a1965348eee37cb01e14a",
+    "record_sha256": "094fe456d32444c1be53b4ca2b697d3f8246d0d36cfe18bc8560593bcb36ad63"
+  },
+  "nv-washoe-county-dc-use-table": {
+    "sha256": "fcbe0706ead178c3b1f9019b0087102a67815a5fbd5a1965348eee37cb01e14a",
+    "record_sha256": "dc86217903059170dd59cc6b891da6d009b3dbc2e1c46fab0c5c0894ed8a3485"
   }
 }

@@ -198,11 +198,21 @@
    "targets": 15,
    "minutes_per_unit": 0.8,
    "tokens_per_unit": 14026
+  },
+  {
+   "date": "2026-12-14",
+   "batch": "blocked/pending ordinance targets re-chase (9 Sonnet agents, 45 target rows)",
+   "subagent_tokens": 661904,
+   "tool_calls": 81,
+   "minutes": 7.7,
+   "targets": 45,
+   "minutes_per_unit": 0.17,
+   "tokens_per_unit": 14709
   }
  ],
  "totals": {
-  "subagent_tokens": 4382241,
-  "tool_calls": 2076,
-  "agent_minutes": 243.4
+  "subagent_tokens": 5044145,
+  "tool_calls": 2157,
+  "agent_minutes": 251.1
  }
 }

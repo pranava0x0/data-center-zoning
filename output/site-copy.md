@@ -764,6 +764,18 @@ City of Reno Development Services
 
 Reno's June 1, 2026 resolution stops accepting data center conditional use applications through August 31, 2027, or until rules are adopted.
 
+Definition: data center in the county development code
+
+Washoe County Board of County Commissioners
+
+Washoe County defines a Data Center use type for facilities housing servers, network and data storage equipment.
+
+Data center use: allowed in Industrial, special use permit in five districts
+
+Washoe County Board of County Commissioners
+
+Data centers are allowed by right in Industrial and need a Board of Adjustment special use permit in GC, NC, TC, PSP and GR.
+
 Construction stormwater
 
 Arizona Department of Environmental Quality

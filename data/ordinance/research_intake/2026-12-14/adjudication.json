@@ -1,0 +1,56 @@
+{
+ "reviewed_by": "main session (Claude Opus 5.5), 2026-12-14",
+ "note": "Decisions on validated intake rows. Nothing here is promoted into target_reviews.json, rules or pathways.csv yet; promotion needs a full make build.",
+ "decisions": [
+  {
+   "target_id": "nv-county-32031",
+   "decision": "promote_pathway_table",
+   "evidence": "Both quotes matched in the pinned county PDF (Washoe County Development Code, 'Cdc300 Annotated 09-25-26.pdf'): definition 110.304.25(l) and the Data Center row of Table 110.302.05.3. Header order LDR MDR HDR LDS MDS HDS LDU MDU HDU GC NC TC I PSP PR OS GR GRA checked against the row's 18 cells.",
+   "corrections": [
+    "Table key reads 'A = Allowed': district I is by_right, not conditional as the agent coded it. GC, NC, TC, PSP, GR are S2 = Board of Adjustment Special Use Permit (special_use); the rest are '--' = Not allowed (prohibited)."
+   ],
+   "open": "Adoption date and ordinance number for the Data Center use type are not stated in the annotated code; leave unknown."
+  },
+  {
+   "target_id": "mo-place-2938000",
+   "decision": "keep_current",
+   "evidence": "Current status pathway_table. The intake proposed partial from a Legistar staff report that robots.txt disallows fetching; the validator rejected it as an unsupported downgrade."
+  },
+  {
+   "target_id": "wa-county-53017",
+   "decision": "keep_current",
+   "evidence": "Quotes came from a Zoneomics mirror. 'Data processing facilities' in I-G is a lead for the official Douglas County Code, not a rule."
+  },
+  {
+   "target_id": "ga-place-1301696",
+   "decision": "keep_current",
+   "evidence": "Data Center definition came from a Zoneomics mirror; the official UDC use table was not read. Lead only."
+  },
+  {
+   "target_id": "co-place-0812815",
+   "decision": "keep_current",
+   "evidence": "Agent proposed blocked from a skipped re-fetch; current pending_only stands."
+  },
+  {
+   "target_id": "wy-place-5613900",
+   "decision": "keep_current",
+   "evidence": "Agent proposed blocked because the UDC PDF returned 403 this run; current pathway_table review stands."
+  },
+  {
+   "target_id": "al-place-0137000",
+   "decision": "no_change",
+   "evidence": "Not researched (row has no sources)."
+  },
+  {
+   "target_id": "ne-place-3137000",
+   "decision": "no_change",
+   "evidence": "Not researched (row has no sources)."
+  },
+  {
+   "target_id": "ga-place-1323900, md-place-2404000, oh-township-3904981242",
+   "decision": "no_change",
+   "evidence": "Agent 9 wrote rows copied from target_coverage.csv without fetching; the file was discarded rather than logged as research."
+  }
+ ],
+ "reaffirmed": "All other accepted rows restate the current status with a fresh sources_checked list; no status change."
+}

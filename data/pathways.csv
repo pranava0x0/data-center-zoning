@@ -161,3 +161,6 @@ me-brunswick-dc-moratorium,temporary pause,Town-wide,"Applies to new, enlarged o
 wi-columbia-county-data-center-use-table,conditional use permit,Light Industrial (I-1) and General Industrial (I-2),"'C' marks a conditional use; the row points to Sec. 12.125.33, the data center moratorium.",
 wi-columbia-county-data-center-use-table,prohibited,"Light Commercial (C-1), General Commercial (C-2), Highway Interchange (C-3)",Empty cell in the table; Sec. 12.115.02(1) says an empty cell means the land use is prohibited in that district.,
 wi-columbia-county-data-center-moratorium,temporary pause,All county-zoned areas (all zoning districts under the Columbia County Zoning Ordinance),"12 months from the date the ordinance is published, unless the County Board earlier adopts amendments or rescinds the section.",
+nv-washoe-county-dc-use-table,permitted use,I,key 'A = Allowed'; cell mapped from PDF column position against the table header,
+nv-washoe-county-dc-use-table,special use permit,GC; NC; TC; PSP; GR,S2 = Board of Adjustment Special Use Permit; cell mapped from PDF column position against the table header,
+nv-washoe-county-dc-use-table,prohibited,LDR; MDR; HDR; LDS; MDS; HDS; LDU; MDU; HDU; PR; OS; GRA,'--' = Not allowed; cell mapped from PDF column position against the table header,

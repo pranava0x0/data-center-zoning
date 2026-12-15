@@ -475,11 +475,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 176,
-      "coldAssetBytes": 2985701,
-      "portableByteBudget": 3156050,
-      "localHistoryMs": 249,
-      "filterMs": 14
+      "coldReadyMs": 300,
+      "coldAssetBytes": 2986861,
+      "portableByteBudget": 3157250,
+      "localHistoryMs": 490,
+      "filterMs": 8
     },
     "tablet": {
       "journeys": {
@@ -954,11 +954,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 122,
-      "coldAssetBytes": 2985701,
-      "portableByteBudget": 3156050,
-      "localHistoryMs": 225,
-      "filterMs": 5
+      "coldReadyMs": 391,
+      "coldAssetBytes": 2986861,
+      "portableByteBudget": 3157250,
+      "localHistoryMs": 504,
+      "filterMs": 14
     },
     "phone": {
       "journeys": {
@@ -1433,11 +1433,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 107,
-      "coldAssetBytes": 2985701,
-      "portableByteBudget": 3156050,
-      "localHistoryMs": 223,
-      "filterMs": 5
+      "coldReadyMs": 379,
+      "coldAssetBytes": 2986861,
+      "portableByteBudget": 3157250,
+      "localHistoryMs": 459,
+      "filterMs": 22
     },
     "small-phone": {
       "journeys": {
@@ -1912,11 +1912,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 111,
-      "coldAssetBytes": 2985701,
-      "portableByteBudget": 3156050,
-      "localHistoryMs": 212,
-      "filterMs": 5
+      "coldReadyMs": 378,
+      "coldAssetBytes": 2986861,
+      "portableByteBudget": 3157250,
+      "localHistoryMs": 482,
+      "filterMs": 12
     }
   },
   "checks": [
@@ -3292,6 +3292,8 @@
     "desktop: #query unobscured",
     "desktop: search feedback budget",
     "desktop: no horizontal overflow",
+    "desktop: no uncaught browser errors",
+    "desktop: no external startup dependencies",
     "tablet: cold-load budgets",
     "tablet: no separate script or stylesheet requests",
     "tablet: All-state overview with categories",
@@ -4664,6 +4666,8 @@
     "tablet: #query unobscured",
     "tablet: search feedback budget",
     "tablet: no horizontal overflow",
+    "tablet: no uncaught browser errors",
+    "tablet: no external startup dependencies",
     "phone: cold-load budgets",
     "phone: no separate script or stylesheet requests",
     "phone: All-state overview with categories",
@@ -6038,6 +6042,8 @@
     "phone: #query unobscured",
     "phone: search feedback budget",
     "phone: no horizontal overflow",
+    "phone: no uncaught browser errors",
+    "phone: no external startup dependencies",
     "small-phone: cold-load budgets",
     "small-phone: no separate script or stylesheet requests",
     "small-phone: All-state overview with categories",
@@ -7412,6 +7418,8 @@
     "small-phone: #query unobscured",
     "small-phone: search feedback budget",
     "small-phone: no horizontal overflow",
+    "small-phone: no uncaught browser errors",
+    "small-phone: no external startup dependencies",
     "small-phone: .history-card summary in viewport",
     "small-phone: .history-card summary unobscured",
     "small-phone: .case-timeline summary in viewport",

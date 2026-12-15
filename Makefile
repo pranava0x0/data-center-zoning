@@ -1,6 +1,6 @@
 PYTHON ?= python3
 .DEFAULT_GOAL := build
-.PHONY: build verify uat history collect geography discover-va replay-sample jurisdictions check-all
+.PHONY: build verify uat uat-serial build-timed history collect geography discover-va replay-sample jurisdictions check-all
 # Every published site build goes through data checks and browser journeys.
 build:
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
@@ -50,9 +50,18 @@ build:
 	$(PYTHON) -m unittest discover -s tests -p test_publication.py
 	$(MAKE) uat
 verify: build
+# Browser UAT runs its four viewports and the remaining journeys as parallel Chrome processes (UAT_JOBS caps them);
+# uat-serial is the single-process reference run with identical assertions.
 uat:
+	node tests/uat-parallel.mjs
+	$(PYTHON) scripts/pipeline/release_summary.py
+uat-serial:
 	node tests/viewer.mjs
 	$(PYTHON) scripts/pipeline/release_summary.py
+# Same as build, but every recipe line is timed into output/build-timing.tsv (watch it with tail -f).
+build-timed:
+	rm -f output/build-timing.tsv
+	$(MAKE) build SHELL=scripts/tools/timed-shell.sh
 history:
 	$(PYTHON) scripts/collectors/virginia/loudoun_county/building_and_zoning_gis.py
 	$(PYTHON) scripts/collectors/virginia/loudoun_county/monthly_reports.py

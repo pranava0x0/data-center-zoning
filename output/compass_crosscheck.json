@@ -2250,7 +2250,7 @@
       "unrecognized_permit_semantics": {}
     },
     "NV": {
-      "published_rules": 4,
+      "published_rules": 6,
       "held_rules": 0,
       "jurisdiction_frame": 227,
       "government_roster": 186,
@@ -2262,21 +2262,21 @@
       },
       "pilot_frame": 37,
       "coverage_labels": {
-        "matched source": 2,
+        "matched source": 3,
         "retrieval failed": 13,
         "screened: candidate only": 1,
-        "screened: limited discovery": 21
+        "screened: limited discovery": 20
       },
       "document_types": {
-        "adopted": 1,
+        "adopted": 3,
         "agency_guidance": 3
       },
       "published_families": {
         "Construction & land": 1,
-        "Land use & zoning": 2,
+        "Land use & zoning": 4,
         "Water & wastewater": 1
       },
-      "explicit_district_pathways": 2,
+      "explicit_district_pathways": 5,
       "embedded_thresholds": 1,
       "history_rows": 108,
       "unnumbered_cited_events": 0,

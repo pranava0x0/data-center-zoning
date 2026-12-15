@@ -1300,6 +1300,28 @@
           "qualifier": "12 months from the date the ordinance is published, unless the County Board earlier adopts amendments or rescinds the section."
         }
       ]
+    },
+    "nv-washoe-county-dc-use-table": {
+      "source_url": "https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Cdc300%20Annotated%2009-25-26.pdf",
+      "source_sha256": "fcbe0706ead178c3b1f9019b0087102a67815a5fbd5a1965348eee37cb01e14a",
+      "locator": "Table 110.302.05.3 Table of Uses (Commercial Use Types), p. 302-6; key: '--' = Not allowed, A = Allowed, S2 = Board of Adjustment Special Use Permit",
+      "paths": [
+        {
+          "path": "permitted use",
+          "district_or_area": "I",
+          "qualifier": "key 'A = Allowed'; cell mapped from PDF column position against the table header"
+        },
+        {
+          "path": "prohibited",
+          "district_or_area": "LDR; MDR; HDR; LDS; MDS; HDS; LDU; MDU; HDU; PR; OS; GRA",
+          "qualifier": "'--' = Not allowed; cell mapped from PDF column position against the table header"
+        },
+        {
+          "path": "special use permit",
+          "district_or_area": "GC; NC; TC; PSP; GR",
+          "qualifier": "S2 = Board of Adjustment Special Use Permit; cell mapped from PDF column position against the table header"
+        }
+      ]
     }
   },
   "held_rule_ids": [

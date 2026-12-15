@@ -243,12 +243,17 @@
  },
  {
   "target_id": "nv-county-32031",
-  "status": "blocked",
-  "reason": "Washoe County Development Code (Chapter 110) full Article 302 use table could not be fetched: official code is on Municode (403) and no current Article 302 PDF was found; 2025-2026 amendment ordinance working copies returned in search concern housing, equine facilities and parking, not data centers. No data center provision confirmed or ruled out.",
+  "status": "pathway_table",
+  "reason": "County-hosted annotated Development Code Article 302/304 PDF (dated 2026-09-25) returns HTTP 200: Sec. 110.304.25(l) defines Data Center; Table 110.302.05.3 lists it A (Allowed) in I, S2 in GC/NC/TC/PSP/GR, not allowed elsewhere. Found by research intake 2026-12-14 (agent 6); quotes validated against pinned bytes; I-district path corrected from the agent's 'conditional' per the table key. Adoption date of the use type not stated.",
   "sources_checked": [
-   "https://www.washoecounty.gov/bcc/files/ordinance files/2026/BCC 8-25-26 - Attachment A - Ordinance Working Copy.pdf (search result, not read)"
+   "https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Cdc300%20Annotated%2009-25-26.pdf",
+   "https://library.municode.com/nv/washoe_county (403)"
   ],
-  "reviewed": "2026-11-29"
+  "reviewed": "2026-12-14",
+  "rule_ids": [
+   "nv-washoe-county-dc-definition",
+   "nv-washoe-county-dc-use-table"
+  ]
  },
  {
   "target_id": "nv-county-32029",
