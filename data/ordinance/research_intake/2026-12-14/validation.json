@@ -1,0 +1,441 @@
+{
+ "intake_dir": "2026-12-14",
+ "quote_check": "offline",
+ "summary": {
+  "accepted": 33,
+  "rejected": 12
+ },
+ "rows": [
+  {
+   "where": "agent-1.jsonl:1",
+   "target_id": "ca-county-06085",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-1.jsonl:2",
+   "target_id": "ga-county-13121",
+   "proposed_status": "blocked",
+   "verdict": "rejected",
+   "errors": [
+    "lowers partial to blocked; a failed re-fetch is not evidence of change (reviewer decision)"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-1.jsonl:3",
+   "target_id": "ut-county-49035",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-1.jsonl:4",
+   "target_id": "or-county-41013",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-1.jsonl:5",
+   "target_id": "nd-township-3802123260",
+   "proposed_status": "blocked",
+   "verdict": "rejected",
+   "errors": [
+    "lowers partial to blocked; a failed re-fetch is not evidence of change (reviewer decision)"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-1.jsonl:6",
+   "target_id": "ne-place-3138295",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-2.jsonl:1",
+   "target_id": "va-county-51153",
+   "proposed_status": "pending_only",
+   "verdict": "rejected",
+   "errors": [
+    "lowers pathway_table to pending_only; a failed re-fetch is not evidence of change (reviewer decision)"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-2.jsonl:2",
+   "target_id": "il-place-1723256",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-2.jsonl:3",
+   "target_id": "ny-place-3651055",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-2.jsonl:4",
+   "target_id": "or-place-4159850",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-2.jsonl:5",
+   "target_id": "nj-township-3402359010",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-2.jsonl:6",
+   "target_id": "nm-county-35001",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-3.jsonl:1",
+   "target_id": "tx-place-4805000",
+   "proposed_status": "pending_only",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-3.jsonl:2",
+   "target_id": "tx-place-4819000",
+   "proposed_status": "pending_only",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-3.jsonl:3",
+   "target_id": "oh-township-3915939046",
+   "proposed_status": "pending_only",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-3.jsonl:4",
+   "target_id": "tx-place-4865000",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-3.jsonl:5",
+   "target_id": "ia-place-1916860",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-3.jsonl:6",
+   "target_id": "tx-place-4861796",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-4.jsonl:1",
+   "target_id": "or-county-41067",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-4.jsonl:2",
+   "target_id": "or-place-4175650",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-4.jsonl:3",
+   "target_id": "ne-county-31055",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-4.jsonl:4",
+   "target_id": "wa-county-53017",
+   "proposed_status": "partial",
+   "verdict": "rejected",
+   "errors": [
+    "partial needs at least one data-center rule"
+   ],
+   "rules": [
+    {
+     "source_url": "https://www.zoneomics.com/code/douglas-county-unincorporated-WA/chapter_16",
+     "locator": "DCC 18.60.020(H) Permitted uses, I-G district",
+     "errors": [
+      "third-party mirror www.zoneomics.com; cite the official host or code publisher"
+     ]
+    },
+    {
+     "source_url": "https://www.zoneomics.com/code/douglas-county-unincorporated-WA/chapter_16",
+     "locator": "DCC 18.60 prohibited uses list, item J (I-G district)",
+     "errors": [
+      "third-party mirror www.zoneomics.com; cite the official host or code publisher"
+     ]
+    }
+   ]
+  },
+  {
+   "where": "agent-4.jsonl:5",
+   "target_id": "ga-place-1301696",
+   "proposed_status": "partial",
+   "verdict": "rejected",
+   "errors": [
+    "partial needs at least one data-center rule"
+   ],
+   "rules": [
+    {
+     "source_url": "https://www.zoneomics.com/code/alpharetta-GA/chapter_3",
+     "locator": "UDC Definitions (Article 3)",
+     "errors": [
+      "third-party mirror www.zoneomics.com; cite the official host or code publisher"
+     ]
+    }
+   ]
+  },
+  {
+   "where": "agent-4.jsonl:6",
+   "target_id": "sc-county-45015",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-5.jsonl:1",
+   "target_id": "wa-county-53025",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-5.jsonl:2",
+   "target_id": "il-county-17043",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-5.jsonl:3",
+   "target_id": "nj-place-3466570",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-5.jsonl:4",
+   "target_id": "az-place-0428380",
+   "proposed_status": "blocked",
+   "verdict": "rejected",
+   "errors": [
+    "lowers pathway_table to blocked; a failed re-fetch is not evidence of change (reviewer decision)"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-5.jsonl:5",
+   "target_id": "ia-place-1901630",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-5.jsonl:6",
+   "target_id": "nj-township-3403524900",
+   "proposed_status": "blocked",
+   "verdict": "rejected",
+   "errors": [
+    "lowers pathway_table to blocked; a failed re-fetch is not evidence of change (reviewer decision)"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-6.jsonl:1",
+   "target_id": "nv-county-32031",
+   "proposed_status": "pathway_table",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": [
+    {
+     "source_url": "https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Cdc300%20Annotated%2009-25-26.pdf",
+     "locator": "Washoe Co. Dev. Code 110.304.25(l) Data Center",
+     "errors": [],
+     "sha256": "fcbe0706ead178c3b1f9019b0087102a67815a5fbd5a1965348eee37cb01e14a",
+     "quote_matched": true
+    },
+    {
+     "source_url": "https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Cdc300%20Annotated%2009-25-26.pdf",
+     "locator": "Table 110.302.05.3 Table of Uses (Commercial), p.302-6; columns LDR..GRA",
+     "errors": [],
+     "sha256": "fcbe0706ead178c3b1f9019b0087102a67815a5fbd5a1965348eee37cb01e14a",
+     "quote_matched": true
+    }
+   ]
+  },
+  {
+   "where": "agent-6.jsonl:2",
+   "target_id": "mo-place-2938000",
+   "proposed_status": "partial",
+   "verdict": "rejected",
+   "errors": [
+    "lowers pathway_table to partial; a failed re-fetch is not evidence of change (reviewer decision)"
+   ],
+   "rules": [
+    {
+     "source_url": "https://kansascity.legistar1.com/kansascity/attachments/cdbbb6d8-7b6b-4d29-9096-b9e45f2d7a22.pdf",
+     "locator": "Staff report, summary of amendments (page 2)",
+     "errors": [
+      "not pinned (run with --fetch)"
+     ],
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "where": "agent-6.jsonl:3",
+   "target_id": "ia-place-1983910",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-6.jsonl:4",
+   "target_id": "ms-county-28089",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-6.jsonl:5",
+   "target_id": "wa-place-5372625",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-6.jsonl:6",
+   "target_id": "in-county-18141",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-7.jsonl:1",
+   "target_id": "co-place-0812815",
+   "proposed_status": "blocked",
+   "verdict": "rejected",
+   "errors": [
+    "lowers pending_only to blocked; a failed re-fetch is not evidence of change (reviewer decision)"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-7.jsonl:2",
+   "target_id": "tx-place-4827000",
+   "proposed_status": "pending_only",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-7.jsonl:3",
+   "target_id": "ut-county-49049",
+   "proposed_status": "pending_only",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-7.jsonl:4",
+   "target_id": "al-place-0137000",
+   "proposed_status": "blocked",
+   "verdict": "rejected",
+   "errors": [
+    "no sources_checked"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-7.jsonl:5",
+   "target_id": "ne-place-3137000",
+   "proposed_status": "blocked",
+   "verdict": "rejected",
+   "errors": [
+    "no sources_checked"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-7.jsonl:6",
+   "target_id": "wy-place-5613900",
+   "proposed_status": "blocked",
+   "verdict": "rejected",
+   "errors": [
+    "lowers pathway_table to blocked; a failed re-fetch is not evidence of change (reviewer decision)"
+   ],
+   "rules": []
+  },
+  {
+   "where": "agent-8.jsonl:1",
+   "target_id": "az-place-0473000",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-8.jsonl:2",
+   "target_id": "az-place-0465000",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  },
+  {
+   "where": "agent-8.jsonl:3",
+   "target_id": "co-county-08035",
+   "proposed_status": "blocked",
+   "verdict": "accepted",
+   "errors": [],
+   "rules": []
+  }
+ ]
+}
