@@ -1,6 +1,7 @@
 """Per-state scope of fiber and telecom requirements that matter to data centers.
 
-The matrix has one cell per state (50 states and DC) and question (data/telecom/state_scope.json, `dimensions`).
+The matrix has one cell per area (50 states, DC and five inhabited territories) and question
+(data/telecom/state_scope.json, `dimensions`). The `state` field also identifies territories for compatibility.
 A cell is `found` only when reviewed provisions exist: a state-level row in data/telecom/provisions.json whose
 `state_dimension` names the question. The registry never types `found`; it records searches that found nothing
 applicable (`none_found`) and sources that could not be retrieved (`blocked`), each with the URL checked, the date and
@@ -16,6 +17,7 @@ R = Path(__file__).resolve().parents[2]
 D = R / 'data/telecom'
 STATUSES = ('found', 'none_found', 'blocked', 'not_searched')
 TYPED = ('none_found', 'blocked')
+EXPECTED_AREAS = frozenset('AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY AS GU MP PR VI'.split())
 
 
 def load(root=R):
@@ -60,8 +62,8 @@ def problems(registry, provisions, sources):
         if d.get('priority') not in ('core', 'secondary') or not d.get('question'):
             out.append('dimension needs a priority and a question: ' + d['key'])
     states = registry['states']
-    if len(states) != 51 or 'DC' not in states:
-        out.append(f'expected the 50 states and DC, found {len(states)} entries')
+    if set(states) != EXPECTED_AREAS:
+        out.append(f'expected 50 states, DC and five inhabited territories; missing {sorted(EXPECTED_AREAS - set(states))}, unexpected {sorted(set(states) - EXPECTED_AREAS)}')
     ids = [p['id'] for p in provisions]
     if len(set(ids)) != len(ids):
         out.append('duplicate provision ids')
@@ -149,4 +151,5 @@ def progress(rows):
     n = len({r['dimension'] for r in core})
     out['states_complete'] = sum(v == n for v in states.values())
     out['states_started'] = sum(v > 0 for v in states.values())
+    out['jurisdiction_count'] = len(states)
     return out

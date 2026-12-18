@@ -4,7 +4,7 @@ At 2026-11-16T09:01:23+00:00, the four cooperating chats reported **662,338,306 
 The deterministic collectors, extractors, ranker and viewer call **no model APIs**. A repeat against fixed inputs takes zero model tokens. Human or model review is still needed for new facts, amendments, scans, negatives and conflicting versions. Do not multiply the engineering session's gross token count by the number of states.
 
 ## Measurements
-* The full working evidence cache currently contains 12.33 GB across 74,328 files, including history, nationwide searches and codebooks. These are logical file sizes; mirrored copies count once per file. The [breakdown](../output/scale.json) separates archives from the much smaller viewer and exports.
+* The full working evidence cache currently contains 11.97 GB across 74,119 files, including history, nationwide searches and codebooks. These are logical file sizes; mirrored copies count once per file. The [breakdown](../output/scale.json) separates archives from the much smaller viewer and exports.
 * 417 research rows, 252 unique archived source documents referenced by those rows, 521.55 MB of original curated source bytes. Median 256.6 kB; 90th percentile 5270.3 kB. Failed or blocked downloads contribute no source bytes and skew this sample.
 * The Virginia first-pass archive used 84.7 MB to screen 324 directory entries; 249 returned a document. It includes home pages/local PDFs, not a full run through each code book. Discovery files can overlap curated sources; adding the two is not a distinct-document estimate.
 * The expanded JSON export uses 2,432 bytes per row; the standalone atlas is 2.99 MB including permit records and map boundaries. Raw documents are stored separately and deduplicated by hash within each archive.

@@ -110,7 +110,7 @@ def framework_role(p):
     """State law that caps fees, sets shot clocks or limits local authority is kept apart from the local rule it bounds."""
     if p['category'] == 'Data center network equipment' and p['jurisdiction_type'] == 'state':
         return 'state_tax_incentive'
-    if p['record_type'] == 'rezoning_proffer':
+    if p['record_type'] in ('rezoning_proffer', 'lease_authorization'):
         return 'project_condition'
     if p['jurisdiction_type'] == 'state':
         return {'statute': 'state_framework', 'historical_session_law': 'state_framework', 'regulation': 'state_agency_rule', 'executive_directive': 'state_executive_directive'}.get(p['record_type'], 'state_agency_guidance')

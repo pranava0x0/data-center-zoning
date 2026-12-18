@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "state": "NJ",
+  "url": "https://nj.gov/transportation/about/rules/documents/16-25-Current.pdf",
+  "access": "retrieved through telecom_intake.fetch; robots honored",
+  "archived_sha256": "4c4fdcff5717bd89f6db4b8a66171bb52dce6de212e061b881eb1886ee20fc1f",
+  "retrieved_sha256": "4c4fdcff5717bd89f6db4b8a66171bb52dce6de212e061b881eb1886ee20fc1f",
+  "page_count": 38,
+  "reading_scope": "First-page courtesy-copy/version notice inspected; no full rule currency review",
+  "finding": "The document at the Current.pdf URL still displays Expires on February 1, 2023. Re-downloading it does not establish the controlling version after readoption or amendment.",
+  "action": "No canonical row, source pin, or independent-check fingerprint changed; locate the newer adopted instrument.",
+  "matches_archived_bytes": true
+}

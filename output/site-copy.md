@@ -114,6 +114,10 @@ Download datasets & coverage
 
 Methods & limits
 
+Accuracy audit
+
+Compare features
+
 Jurisdiction directory
 
 Ordinance methods

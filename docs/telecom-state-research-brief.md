@@ -1,8 +1,10 @@
-# Research brief: fiber and telecom requirements by state
+# Research brief: fiber and telecom requirements by state and territory
 
 Use this brief for every batch of the per-state matrix (`data/telecom/state_scope.json`). It is written for a research agent or a person; the output goes through `scripts/collectors/telecom_intake.py`, which re-fetches and re-checks every quote.
 
-## The five core questions (one cell each per state)
+The frame contains 50 states, DC and the five inhabited territories. For compatibility, `state` and the `state` jurisdiction type include territorial governments. Establish each territory’s actual governing and permitting authorities; do not assume state/municipal divisions apply. An open cell cannot be resolved by a lead alone.
+
+## The five core questions (one cell each per area)
 
 | dimension | Question | Typical official source |
 |---|---|---|

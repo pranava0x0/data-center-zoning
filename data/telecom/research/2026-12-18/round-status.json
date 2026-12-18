@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-18",
+  "states_reviewed": [
+    "AL",
+    "AZ",
+    "GA",
+    "IL",
+    "IN",
+    "NJ",
+    "OK",
+    "PA",
+    "SC",
+    "TX",
+    "WA"
+  ],
+  "new_provision_ids": [
+    "sc-dc-service-provider-tax-exclusion",
+    "tx-elpaso-mcallen-dc-conduit-lease-2019"
+  ],
+  "updated_held_ids": [
+    "az-page-dc-fiber-accessory-use"
+  ],
+  "independent_review": "pending: 3 provisions; baseline independent checks retained",
+  "checks": {
+    "telecom_scope": "passed: 28 tests",
+    "snapshot_site": "passed: 11 publication tests",
+    "python_suite": "passed: 209 tests",
+    "full_build": "blocked: 42 unrelated pathway fingerprints; snapshots restored",
+    "browser_uat": "passed: 5700 assertions; desktop, tablet, phone, small-phone; HTTP and file URLs"
+  },
+  "publication": "local build only; no deployment or commit performed"
+}

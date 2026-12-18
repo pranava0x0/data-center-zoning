@@ -1,0 +1,1796 @@
+{
+  "schema_version": 1,
+  "area_count": 56,
+  "exhaustive_area_count": 0,
+  "definition": "Exhaustive requires a bounded, reviewed authority and source inventory, all applicable local instruments and registers through a stated cutoff, documented retrieval gaps, and independent review. Existing evidence counts do not establish that standard.",
+  "frame_limits": "Geographies and government rosters overlap. Government counts include special and school districts whose ordinance authority is not established. Counts are entries, not distinct zoning authorities. Tribal governments have a separate national frame.",
+  "sources": [
+    "data/national/priority.csv",
+    "data/national/jurisdictions.csv",
+    "data/national/government_units.csv",
+    "output/ordinance/target_coverage.csv",
+    "output/rules.json",
+    "output/permit_history.csv",
+    "output/telecom/release.json",
+    "output/telecom/state_scope.json"
+  ],
+  "jurisdictions": [
+    {
+      "state": "VA",
+      "name": "Virginia",
+      "geographic_entries": 1386,
+      "government_roster_entries": 651,
+      "published_local_provisions": 36,
+      "held_provisions": 13,
+      "history_events": 3544,
+      "published_telecom_requirements": 129,
+      "priority_targets": 7,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "pathway_table": 4,
+        "blocked": 1,
+        "partial": 1,
+        "pending_only": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "TX",
+      "name": "Texas",
+      "geographic_entries": 2980,
+      "government_roster_entries": 5500,
+      "published_local_provisions": 17,
+      "held_provisions": 2,
+      "history_events": 962,
+      "published_telecom_requirements": 42,
+      "priority_targets": 21,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_zoning_authority": 10,
+        "blocked": 4,
+        "pending_only": 3,
+        "pathway_table": 4
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "CA",
+      "name": "California",
+      "geographic_entries": 2082,
+      "government_roster_entries": 4535,
+      "published_local_provisions": 15,
+      "held_provisions": 0,
+      "history_events": 547,
+      "published_telecom_requirements": 5,
+      "priority_targets": 15,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "blocked": 7,
+        "partial": 4,
+        "no_dc_provision_found": 1,
+        "pathway_table": 3
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "OH",
+      "name": "Ohio",
+      "geographic_entries": 2961,
+      "government_roster_entries": 3934,
+      "published_local_provisions": 13,
+      "held_provisions": 0,
+      "history_events": 273,
+      "published_telecom_requirements": 34,
+      "priority_targets": 13,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "pathway_table": 4,
+        "no_dc_provision_found": 3,
+        "no_zoning_authority": 3,
+        "pending_only": 2,
+        "blocked": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "GA",
+      "name": "Georgia",
+      "geographic_entries": 1422,
+      "government_roster_entries": 1372,
+      "published_local_provisions": 14,
+      "held_provisions": 0,
+      "history_events": 364,
+      "published_telecom_requirements": 9,
+      "priority_targets": 8,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "pathway_table": 1,
+        "blocked": 5,
+        "partial": 1,
+        "pending_only": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "AZ",
+      "name": "Arizona",
+      "geographic_entries": 563,
+      "government_roster_entries": 686,
+      "published_local_provisions": 12,
+      "held_provisions": 1,
+      "history_events": 509,
+      "published_telecom_requirements": 8,
+      "priority_targets": 7,
+      "telecom_core_statuses": {
+        "blocked": 5
+      },
+      "priority_statuses": {
+        "pathway_table": 3,
+        "partial": 1,
+        "blocked": 3
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "NY",
+      "name": "New York",
+      "geographic_entries": 2379,
+      "government_roster_entries": 3486,
+      "published_local_provisions": 2,
+      "held_provisions": 1,
+      "history_events": 506,
+      "published_telecom_requirements": 5,
+      "priority_targets": 6,
+      "telecom_core_statuses": {
+        "found": 3,
+        "blocked": 1,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_zoning_authority": 1,
+        "blocked": 4,
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "IL",
+      "name": "Illinois",
+      "geographic_entries": 3259,
+      "government_roster_entries": 6923,
+      "published_local_provisions": 12,
+      "held_provisions": 0,
+      "history_events": 403,
+      "published_telecom_requirements": 8,
+      "priority_targets": 21,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1,
+        "blocked": 5,
+        "no_zoning_authority": 12,
+        "pathway_table": 2,
+        "partial": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "FL",
+      "name": "Florida",
+      "geographic_entries": 1342,
+      "government_roster_entries": 1936,
+      "published_local_provisions": 2,
+      "held_provisions": 0,
+      "history_events": 51,
+      "published_telecom_requirements": 7,
+      "priority_targets": 5,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "blocked": 2,
+        "pending_only": 3
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "PA",
+      "name": "Pennsylvania",
+      "geographic_entries": 4643,
+      "government_roster_entries": 4836,
+      "published_local_provisions": 28,
+      "held_provisions": 0,
+      "history_events": 142,
+      "published_telecom_requirements": 9,
+      "priority_targets": 7,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_zoning_authority": 2,
+        "pathway_table": 1,
+        "pending_only": 1,
+        "blocked": 3
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "WA",
+      "name": "Washington",
+      "geographic_entries": 921,
+      "government_roster_entries": 1890,
+      "published_local_provisions": 3,
+      "held_provisions": 2,
+      "history_events": 91,
+      "published_telecom_requirements": 12,
+      "priority_targets": 6,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "blocked": 3,
+        "partial": 2,
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "IN",
+      "name": "Indiana",
+      "geographic_entries": 2079,
+      "government_roster_entries": 2644,
+      "published_local_provisions": 14,
+      "held_provisions": 0,
+      "history_events": 480,
+      "published_telecom_requirements": 5,
+      "priority_targets": 7,
+      "telecom_core_statuses": {
+        "found": 3,
+        "blocked": 1,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 1,
+        "no_zoning_authority": 4,
+        "pathway_table": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "NJ",
+      "name": "New Jersey",
+      "geographic_entries": 1291,
+      "government_roster_entries": 1400,
+      "published_local_provisions": 7,
+      "held_provisions": 0,
+      "history_events": 47,
+      "published_telecom_requirements": 6,
+      "priority_targets": 13,
+      "telecom_core_statuses": {
+        "found": 3,
+        "blocked": 1,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_zoning_authority": 5,
+        "blocked": 6,
+        "pathway_table": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "OR",
+      "name": "Oregon",
+      "geographic_entries": 675,
+      "government_roster_entries": 1530,
+      "published_local_provisions": 5,
+      "held_provisions": 0,
+      "history_events": 260,
+      "published_telecom_requirements": 7,
+      "priority_targets": 11,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "pathway_table": 2,
+        "blocked": 5,
+        "partial": 1,
+        "pending_only": 1,
+        "no_dc_provision_found": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "NC",
+      "name": "North Carolina",
+      "geographic_entries": 1918,
+      "government_roster_entries": 1139,
+      "published_local_provisions": 13,
+      "held_provisions": 1,
+      "history_events": 148,
+      "published_telecom_requirements": 7,
+      "priority_targets": 7,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "partial": 1,
+        "pathway_table": 2,
+        "blocked": 3,
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "MN",
+      "name": "Minnesota",
+      "geographic_entries": 3764,
+      "government_roster_entries": 3643,
+      "published_local_provisions": 6,
+      "held_provisions": 0,
+      "history_events": 51,
+      "published_telecom_requirements": 9,
+      "priority_targets": 5,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_zoning_authority": 1,
+        "blocked": 1,
+        "pathway_table": 2,
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "MO",
+      "name": "Missouri",
+      "geographic_entries": 2591,
+      "government_roster_entries": 3783,
+      "published_local_provisions": 4,
+      "held_provisions": 3,
+      "history_events": 21,
+      "published_telecom_requirements": 9,
+      "priority_targets": 5,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 2,
+        "no_dc_provision_found": 1,
+        "pathway_table": 1,
+        "no_zoning_authority": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "CO",
+      "name": "Colorado",
+      "geographic_entries": 756,
+      "government_roster_entries": 3670,
+      "published_local_provisions": 2,
+      "held_provisions": 0,
+      "history_events": 76,
+      "published_telecom_requirements": 9,
+      "priority_targets": 6,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1,
+        "pending_only": 1,
+        "blocked": 3,
+        "pathway_table": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "MI",
+      "name": "Michigan",
+      "geographic_entries": 2409,
+      "government_roster_entries": 2861,
+      "published_local_provisions": 5,
+      "held_provisions": 0,
+      "history_events": 24,
+      "published_telecom_requirements": 7,
+      "priority_targets": 2,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "pending_only": 1,
+        "blocked": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "TN",
+      "name": "Tennessee",
+      "geographic_entries": 1455,
+      "government_roster_entries": 1028,
+      "published_local_provisions": 6,
+      "held_provisions": 0,
+      "history_events": 57,
+      "published_telecom_requirements": 8,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1,
+        "blocked": 1,
+        "partial": 1,
+        "pathway_table": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "NV",
+      "name": "Nevada",
+      "geographic_entries": 227,
+      "government_roster_entries": 186,
+      "published_local_provisions": 4,
+      "held_provisions": 0,
+      "history_events": 108,
+      "published_telecom_requirements": 8,
+      "priority_targets": 5,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 2,
+        "pathway_table": 1,
+        "blocked": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "UT",
+      "name": "Utah",
+      "geographic_entries": 457,
+      "government_roster_entries": 632,
+      "published_local_provisions": 1,
+      "held_provisions": 1,
+      "history_events": 108,
+      "published_telecom_requirements": 8,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "blocked": 2,
+        "pending_only": 1,
+        "partial": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "IA",
+      "name": "Iowa",
+      "geographic_entries": 2789,
+      "government_roster_entries": 1837,
+      "published_local_provisions": 4,
+      "held_provisions": 1,
+      "history_events": 4701,
+      "published_telecom_requirements": 9,
+      "priority_targets": 8,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 4,
+        "no_dc_provision_found": 2,
+        "pathway_table": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "MD",
+      "name": "Maryland",
+      "geographic_entries": 851,
+      "government_roster_entries": 377,
+      "published_local_provisions": 1,
+      "held_provisions": 2,
+      "history_events": 65,
+      "published_telecom_requirements": 6,
+      "priority_targets": 2,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "OK",
+      "name": "Oklahoma",
+      "geographic_entries": 1229,
+      "government_roster_entries": 1834,
+      "published_local_provisions": 6,
+      "held_provisions": 0,
+      "history_events": 54,
+      "published_telecom_requirements": 6,
+      "priority_targets": 2,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1,
+        "partial": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "MA",
+      "name": "Massachusetts",
+      "geographic_entries": 620,
+      "government_roster_entries": 1089,
+      "published_local_provisions": 1,
+      "held_provisions": 0,
+      "history_events": 160,
+      "published_telecom_requirements": 4,
+      "priority_targets": 3,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 2,
+        "partial": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "WI",
+      "name": "Wisconsin",
+      "geographic_entries": 2806,
+      "government_roster_entries": 3040,
+      "published_local_provisions": 5,
+      "held_provisions": 0,
+      "history_events": 67,
+      "published_telecom_requirements": 7,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 2,
+        "no_zoning_authority": 1,
+        "pending_only": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "NE",
+      "name": "Nebraska",
+      "geographic_entries": 1869,
+      "government_roster_entries": 2522,
+      "published_local_provisions": 2,
+      "held_provisions": 0,
+      "history_events": 151,
+      "published_telecom_requirements": 7,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "partial": 1,
+        "blocked": 3
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "KY",
+      "name": "Kentucky",
+      "geographic_entries": 1169,
+      "government_roster_entries": 1301,
+      "published_local_provisions": 3,
+      "held_provisions": 0,
+      "history_events": 15,
+      "published_telecom_requirements": 5,
+      "priority_targets": 3,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 3
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "WY",
+      "name": "Wyoming",
+      "geographic_entries": 300,
+      "government_roster_entries": 813,
+      "published_local_provisions": 1,
+      "held_provisions": 1,
+      "history_events": 30,
+      "published_telecom_requirements": 5,
+      "priority_targets": 2,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "partial": 1,
+        "blocked": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "ND",
+      "name": "North Dakota",
+      "geographic_entries": 2221,
+      "government_roster_entries": 2563,
+      "published_local_provisions": 12,
+      "held_provisions": 0,
+      "history_events": 18,
+      "published_telecom_requirements": 5,
+      "priority_targets": 3,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "pathway_table": 1,
+        "blocked": 1,
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "KS",
+      "name": "Kansas",
+      "geographic_entries": 2367,
+      "government_roster_entries": 3709,
+      "published_local_provisions": 3,
+      "held_provisions": 0,
+      "history_events": 12,
+      "published_telecom_requirements": 8,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1,
+        "blocked": 2,
+        "no_zoning_authority": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "MS",
+      "name": "Mississippi",
+      "geographic_entries": 920,
+      "government_roster_entries": 964,
+      "published_local_provisions": 2,
+      "held_provisions": 0,
+      "history_events": 32,
+      "published_telecom_requirements": 5,
+      "priority_targets": 3,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 2,
+        "pathway_table": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "SC",
+      "name": "South Carolina",
+      "geographic_entries": 821,
+      "government_roster_entries": 665,
+      "published_local_provisions": 1,
+      "held_provisions": 0,
+      "history_events": 38,
+      "published_telecom_requirements": 11,
+      "priority_targets": 5,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 4,
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "AL",
+      "name": "Alabama",
+      "geographic_entries": 1052,
+      "government_roster_entries": 1206,
+      "published_local_provisions": 2,
+      "held_provisions": 0,
+      "history_events": 50,
+      "published_telecom_requirements": 5,
+      "priority_targets": 3,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 2,
+        "partial": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "CT",
+      "name": "Connecticut",
+      "geographic_entries": 399,
+      "government_roster_entries": 774,
+      "published_local_provisions": 4,
+      "held_provisions": 0,
+      "history_events": 8,
+      "published_telecom_requirements": 10,
+      "priority_targets": 8,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_zoning_authority": 1,
+        "blocked": 3,
+        "no_dc_provision_found": 3,
+        "pathway_table": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "LA",
+      "name": "Louisiana",
+      "geographic_entries": 1125,
+      "government_roster_entries": 533,
+      "published_local_provisions": 6,
+      "held_provisions": 0,
+      "history_events": 33,
+      "published_telecom_requirements": 7,
+      "priority_targets": 1,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "NM",
+      "name": "New Mexico",
+      "geographic_entries": 692,
+      "government_roster_entries": 997,
+      "published_local_provisions": 7,
+      "held_provisions": 0,
+      "history_events": 40,
+      "published_telecom_requirements": 9,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 2,
+        "blocked": 1,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "blocked": 2,
+        "no_dc_provision_found": 1,
+        "pathway_table": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "WV",
+      "name": "West Virginia",
+      "geographic_entries": 720,
+      "government_roster_entries": 640,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 13,
+      "published_telecom_requirements": 5,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 3,
+        "blocked": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "NH",
+      "name": "New Hampshire",
+      "geographic_entries": 371,
+      "government_roster_entries": 551,
+      "published_local_provisions": 3,
+      "held_provisions": 0,
+      "history_events": 5,
+      "published_telecom_requirements": 5,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "no_zoning_authority": 1,
+        "blocked": 2,
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "HI",
+      "name": "Hawaii",
+      "geographic_entries": 213,
+      "government_roster_entries": 22,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 9,
+      "published_telecom_requirements": 5,
+      "priority_targets": 0,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {},
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "AR",
+      "name": "Arkansas",
+      "geographic_entries": 1797,
+      "government_roster_entries": 1543,
+      "published_local_provisions": 2,
+      "held_provisions": 0,
+      "history_events": 29,
+      "published_telecom_requirements": 8,
+      "priority_targets": 2,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1,
+        "blocked": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "ID",
+      "name": "Idaho",
+      "geographic_entries": 451,
+      "government_roster_entries": 1160,
+      "published_local_provisions": 3,
+      "held_provisions": 0,
+      "history_events": 11,
+      "published_telecom_requirements": 7,
+      "priority_targets": 2,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "blocked": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "AK",
+      "name": "Alaska",
+      "geographic_entries": 423,
+      "government_roster_entries": 237,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 65,
+      "published_telecom_requirements": 3,
+      "priority_targets": 0,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {},
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "MT",
+      "name": "Montana",
+      "geographic_entries": 748,
+      "government_roster_entries": 1228,
+      "published_local_provisions": 1,
+      "held_provisions": 0,
+      "history_events": 15,
+      "published_telecom_requirements": 5,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 4,
+        "none_found": 1
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1,
+        "pending_only": 1,
+        "blocked": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "SD",
+      "name": "South Dakota",
+      "geographic_entries": 1880,
+      "government_roster_entries": 1887,
+      "published_local_provisions": 7,
+      "held_provisions": 0,
+      "history_events": 9,
+      "published_telecom_requirements": 4,
+      "priority_targets": 3,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 2,
+        "blocked": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "DE",
+      "name": "Delaware",
+      "geographic_entries": 110,
+      "government_roster_entries": 334,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 3,
+      "published_telecom_requirements": 6,
+      "priority_targets": 0,
+      "telecom_core_statuses": {
+        "found": 2,
+        "none_found": 3
+      },
+      "priority_statuses": {},
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "ME",
+      "name": "Maine",
+      "geographic_entries": 701,
+      "government_roster_entries": 988,
+      "published_local_provisions": 2,
+      "held_provisions": 0,
+      "history_events": 1,
+      "published_telecom_requirements": 6,
+      "priority_targets": 4,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "no_zoning_authority": 1,
+        "pathway_table": 1,
+        "blocked": 1,
+        "no_dc_provision_found": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "RI",
+      "name": "Rhode Island",
+      "geographic_entries": 82,
+      "government_roster_entries": 158,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 3,
+      "published_telecom_requirements": 7,
+      "priority_targets": 0,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {},
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "DC",
+      "name": "District of Columbia",
+      "geographic_entries": 4,
+      "government_roster_entries": 5,
+      "published_local_provisions": 4,
+      "held_provisions": 0,
+      "history_events": 18,
+      "published_telecom_requirements": 5,
+      "priority_targets": 1,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "pathway_table": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "PR",
+      "name": "Puerto Rico",
+      "geographic_entries": 1310,
+      "government_roster_entries": 0,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 33,
+      "published_telecom_requirements": 0,
+      "priority_targets": 2,
+      "telecom_core_statuses": {
+        "not_searched": 4,
+        "blocked": 1
+      },
+      "priority_statuses": {
+        "blocked": 2
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "not established",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "VT",
+      "name": "Vermont",
+      "geographic_entries": 451,
+      "government_roster_entries": 567,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 8,
+      "published_telecom_requirements": 3,
+      "priority_targets": 2,
+      "telecom_core_statuses": {
+        "found": 3,
+        "none_found": 2
+      },
+      "priority_statuses": {
+        "no_dc_provision_found": 1,
+        "no_zoning_authority": 1
+      },
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "AS",
+      "name": "American Samoa",
+      "geographic_entries": 99,
+      "government_roster_entries": 0,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 1,
+      "published_telecom_requirements": 0,
+      "priority_targets": 0,
+      "telecom_core_statuses": {
+        "not_searched": 5
+      },
+      "priority_statuses": {},
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "not established",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "GU",
+      "name": "Guam",
+      "geographic_entries": 79,
+      "government_roster_entries": 0,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 9,
+      "published_telecom_requirements": 0,
+      "priority_targets": 0,
+      "telecom_core_statuses": {
+        "blocked": 1,
+        "not_searched": 4
+      },
+      "priority_statuses": {},
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "not established",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "MP",
+      "name": "Commonwealth of the Northern Mariana Islands",
+      "geographic_entries": 152,
+      "government_roster_entries": 0,
+      "published_local_provisions": 1,
+      "held_provisions": 0,
+      "history_events": 0,
+      "published_telecom_requirements": 1,
+      "priority_targets": 0,
+      "telecom_core_statuses": {
+        "found": 1,
+        "not_searched": 4
+      },
+      "priority_statuses": {},
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "no reviewed history series",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    },
+    {
+      "state": "VI",
+      "name": "United States Virgin Islands",
+      "geographic_entries": 37,
+      "government_roster_entries": 0,
+      "published_local_provisions": 0,
+      "held_provisions": 0,
+      "history_events": 1,
+      "published_telecom_requirements": 1,
+      "priority_targets": 0,
+      "telecom_core_statuses": {
+        "found": 1,
+        "not_searched": 4
+      },
+      "priority_statuses": {},
+      "exhaustive": false,
+      "ordinance_research": "partial",
+      "permit_research": "partial",
+      "telecom_research": "partial",
+      "remaining": [
+        "Inventory all applicable authorities and source editions",
+        "Review local codes and amendment histories",
+        "Search permit registers with documented date bounds",
+        "Resolve blocked sources and held claims",
+        "Independently validate findings and apparent negatives"
+      ]
+    }
+  ],
+  "supplementary_frames": {
+    "outlying_islands": [
+      {
+        "name": "Baker Island",
+        "id": "UM-Baker",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      },
+      {
+        "name": "Howland Island",
+        "id": "UM-Howland",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      },
+      {
+        "name": "Jarvis Island",
+        "id": "UM-Jarvis",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      },
+      {
+        "name": "Johnston Atoll",
+        "id": "UM-Johnston",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      },
+      {
+        "name": "Kingman Reef",
+        "id": "UM-Kingman",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      },
+      {
+        "name": "Midway Atoll",
+        "id": "UM-Midway",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      },
+      {
+        "name": "Navassa Island",
+        "id": "UM-Navassa",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      },
+      {
+        "name": "Palmyra Atoll",
+        "id": "UM-Palmyra",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      },
+      {
+        "name": "Wake Atoll",
+        "id": "UM-Wake",
+        "url": "https://www.doi.gov/oia/islands/politicatypes",
+        "note": "No municipal issuer in the Census government roster",
+        "research_status": "exhaustive research not established"
+      }
+    ],
+    "tribal_governments": 577,
+    "scope": "These supplementary frames are outside the 56 state/DC/inhabited-territory entries. No exhaustive research claim is made for them."
+  },
+  "history_replay": {
+    "registered_jurisdictions": 55,
+    "passing_jurisdictions": 55,
+    "missing_jurisdictions": [
+      "MP"
+    ],
+    "archive_receipts_ok": true,
+    "meaning": "Deterministic cache replay only; not exhaustive research or a live refresh."
+  }
+}

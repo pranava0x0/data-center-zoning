@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-11",
- "method": "One cell per state and question. A cell is found when at least one reviewed provision (jurisdiction_type state, matching state_dimension) is in data/telecom/provisions.json; that status is derived, never typed here. This file records only searches that found nothing applicable (none_found) and sources that could not be retrieved (blocked), each with the official URL checked, the date and what was found. none_found is a statement about the cited sources, not a legal negative. Local rules are counted separately and do not fill a state cell.",
+ "as_of": "2026-12-18",
+ "method": "One cell per state or inhabited territory and question (50 states, DC and five inhabited territories). The state field and state-level classification include territorial governments for compatibility. Unanswered territory cells remain not_searched; source leads alone do not resolve them. A cell is found when at least one reviewed provision (jurisdiction_type state, matching state_dimension) is in data/telecom/provisions.json; that status is derived, never typed here. This file records only searches that found nothing applicable (none_found) and sources that could not be retrieved (blocked), each with the official URL checked, the date and what was found. none_found is a statement about the cited sources, not a legal negative. Local rules are counted separately and do not fill a state cell.",
  "dimensions": [
   {
    "key": "dot_row_permit",
@@ -40,49 +40,50 @@
   }
  ],
  "progress": {
-  "core_cells": 255,
-  "resolved": 255,
-  "percent": 100.0,
+  "core_cells": 280,
+  "resolved": 259,
+  "percent": 92.5,
   "by_status": {
-   "found": 176,
+   "found": 178,
    "none_found": 70,
-   "blocked": 9,
-   "not_searched": 0
+   "blocked": 11,
+   "not_searched": 21
   },
   "by_dimension": {
    "dot_row_permit": {
-    "found": 50,
+    "found": 52,
     "none_found": 0,
-    "blocked": 1,
-    "not_searched": 0
+    "blocked": 2,
+    "not_searched": 2
    },
    "local_row_authority": {
     "found": 46,
     "none_found": 0,
     "blocked": 5,
-    "not_searched": 0
+    "not_searched": 5
    },
    "broadband_row_access": {
     "found": 47,
     "none_found": 3,
-    "blocked": 1,
-    "not_searched": 0
+    "blocked": 2,
+    "not_searched": 4
    },
    "dc_network_tax": {
     "found": 32,
     "none_found": 18,
     "blocked": 1,
-    "not_searched": 0
+    "not_searched": 5
    },
    "dc_specific_row": {
     "found": 1,
     "none_found": 49,
     "blocked": 1,
-    "not_searched": 0
+    "not_searched": 5
    }
   },
   "states_complete": 51,
-  "states_started": 51
+  "states_started": 55,
+  "jurisdiction_count": 56
  },
  "states": {
   "AK": {
@@ -99,6 +100,12 @@
   },
   "AR": {
    "name": "Arkansas",
+   "local_dc_specific": 0,
+   "local_general": 0,
+   "local_held": 0
+  },
+  "AS": {
+   "name": "American Samoa",
    "local_dc_specific": 0,
    "local_general": 0,
    "local_held": 0
@@ -150,6 +157,12 @@
    "local_dc_specific": 1,
    "local_general": 2,
    "local_held": 1
+  },
+  "GU": {
+   "name": "Guam",
+   "local_dc_specific": 0,
+   "local_general": 0,
+   "local_held": 0
   },
   "HI": {
    "name": "Hawaii",
@@ -232,6 +245,12 @@
   "MO": {
    "name": "Missouri",
    "local_dc_specific": 1,
+   "local_general": 0,
+   "local_held": 0
+  },
+  "MP": {
+   "name": "Northern Mariana Islands",
+   "local_dc_specific": 0,
    "local_general": 0,
    "local_held": 0
   },
@@ -319,6 +338,12 @@
    "local_general": 0,
    "local_held": 0
   },
+  "PR": {
+   "name": "Puerto Rico",
+   "local_dc_specific": 0,
+   "local_general": 0,
+   "local_held": 0
+  },
   "RI": {
    "name": "Rhode Island",
    "local_dc_specific": 0,
@@ -345,7 +370,7 @@
   },
   "TX": {
    "name": "Texas",
-   "local_dc_specific": 2,
+   "local_dc_specific": 3,
    "local_general": 21,
    "local_held": 0
   },
@@ -360,6 +385,12 @@
    "local_dc_specific": 0,
    "local_general": 110,
    "local_held": 9
+  },
+  "VI": {
+   "name": "U.S. Virgin Islands",
+   "local_dc_specific": 0,
+   "local_general": 0,
+   "local_held": 0
   },
   "VT": {
    "name": "Vermont",
@@ -725,6 +756,84 @@
     "Cities and counties may charge no more than $100 per small wireless facility in application fees, and $30 a year per facility for right-of-way use.",
     "An authority must process a small wireless collocation application within 60 days, or 90 days if it includes a new or replacement pole."
    ],
+   "searched": []
+  },
+  {
+   "state": "AS",
+   "state_name": "American Samoa",
+   "dimension": "dot_row_permit",
+   "label": "State DOT permit",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "AS",
+   "state_name": "American Samoa",
+   "dimension": "local_row_authority",
+   "label": "Local ROW authority",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "AS",
+   "state_name": "American Samoa",
+   "dimension": "broadband_row_access",
+   "label": "Broadband access and dig-once",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "AS",
+   "state_name": "American Samoa",
+   "dimension": "dc_network_tax",
+   "label": "Data center network equipment tax",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "AS",
+   "state_name": "American Samoa",
+   "dimension": "dc_specific_row",
+   "label": "Data-center-specific telecom or ROW rule",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "AS",
+   "state_name": "American Samoa",
+   "dimension": "small_wireless",
+   "label": "Small wireless",
+   "priority": "secondary",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
    "searched": []
   },
   {
@@ -1666,6 +1775,92 @@
      "result": "legis.ga.gov serves only a JavaScript loading page to automated clients and its API returns HTTP 500; no other official host publishing the Code text was found"
     }
    ]
+  },
+  {
+   "state": "GU",
+   "state_name": "Guam",
+   "dimension": "dot_row_permit",
+   "label": "State DOT permit",
+   "priority": "core",
+   "status": "blocked",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": [
+    {
+     "url": "https://www.guamcourts.org/compileroflaws/GCA/05gca/5gc053.pdf",
+     "source_title": "5 GCA Chapter 53 Care and Protection of Highways",
+     "date": "2026-12-18",
+     "result": "The project’s polite fetcher refused retrieval (robots.txt disallows this URL). No original text was captured or verified in this pass; search-index text was used only to identify the lead. The permit rule and current edition remain unverified.",
+     "kind": "blocked"
+    }
+   ]
+  },
+  {
+   "state": "GU",
+   "state_name": "Guam",
+   "dimension": "local_row_authority",
+   "label": "Local ROW authority",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "GU",
+   "state_name": "Guam",
+   "dimension": "broadband_row_access",
+   "label": "Broadband access and dig-once",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "GU",
+   "state_name": "Guam",
+   "dimension": "dc_network_tax",
+   "label": "Data center network equipment tax",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "GU",
+   "state_name": "Guam",
+   "dimension": "dc_specific_row",
+   "label": "Data-center-specific telecom or ROW rule",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "GU",
+   "state_name": "Guam",
+   "dimension": "small_wireless",
+   "label": "Small wireless",
+   "priority": "secondary",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
   },
   {
    "state": "HI",
@@ -3228,6 +3423,88 @@
     "A Missouri city or county must allow small wireless collocation in the right-of-way without zoning review.",
     "An application to collocate on an existing authority pole costs no more than $100 per small wireless facility."
    ],
+   "searched": []
+  },
+  {
+   "state": "MP",
+   "state_name": "Northern Mariana Islands",
+   "dimension": "dot_row_permit",
+   "label": "State DOT permit",
+   "priority": "core",
+   "status": "found",
+   "published": 1,
+   "held": 0,
+   "provision_ids": [
+    "mp-public-row-work-permit"
+   ],
+   "briefs": [
+    "Obtain CNMI DPW approval and a permit before public right-of-way work, subject to the regulation’s specific exceptions."
+   ],
+   "searched": []
+  },
+  {
+   "state": "MP",
+   "state_name": "Northern Mariana Islands",
+   "dimension": "local_row_authority",
+   "label": "Local ROW authority",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "MP",
+   "state_name": "Northern Mariana Islands",
+   "dimension": "broadband_row_access",
+   "label": "Broadband access and dig-once",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "MP",
+   "state_name": "Northern Mariana Islands",
+   "dimension": "dc_network_tax",
+   "label": "Data center network equipment tax",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "MP",
+   "state_name": "Northern Mariana Islands",
+   "dimension": "dc_specific_row",
+   "label": "Data-center-specific telecom or ROW rule",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "MP",
+   "state_name": "Northern Mariana Islands",
+   "dimension": "small_wireless",
+   "label": "Small wireless",
+   "priority": "secondary",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
    "searched": []
   },
   {
@@ -4842,6 +5119,92 @@
    "searched": []
   },
   {
+   "state": "PR",
+   "state_name": "Puerto Rico",
+   "dimension": "dot_row_permit",
+   "label": "State DOT permit",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "PR",
+   "state_name": "Puerto Rico",
+   "dimension": "local_row_authority",
+   "label": "Local ROW authority",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "PR",
+   "state_name": "Puerto Rico",
+   "dimension": "broadband_row_access",
+   "label": "Broadband access and dig-once",
+   "priority": "core",
+   "status": "blocked",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": [
+    {
+     "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/213-1996.pdf",
+     "source_title": "Ley de Telecomunicaciones de Puerto Rico de 1996, Ley 213-1996",
+     "date": "2026-12-18",
+     "result": "The project’s polite fetcher refused retrieval (robots.txt disallows this URL). The search lead points to public-property and conduit access, but no original text was captured or verified in this pass. No access entitlement or current-law conclusion is entered.",
+     "kind": "blocked"
+    }
+   ]
+  },
+  {
+   "state": "PR",
+   "state_name": "Puerto Rico",
+   "dimension": "dc_network_tax",
+   "label": "Data center network equipment tax",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "PR",
+   "state_name": "Puerto Rico",
+   "dimension": "dc_specific_row",
+   "label": "Data-center-specific telecom or ROW rule",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "PR",
+   "state_name": "Puerto Rico",
+   "dimension": "small_wireless",
+   "label": "Small wireless",
+   "priority": "secondary",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
    "state": "RI",
    "state_name": "Rhode Island",
    "dimension": "dot_row_permit",
@@ -5024,13 +5387,15 @@
    "label": "Data center network equipment tax",
    "priority": "core",
    "status": "found",
-   "published": 1,
+   "published": 2,
    "held": 0,
    "provision_ids": [
-    "sc-dc-network-tax-sc-datacenter-sales-tax-exemption-covers"
+    "sc-dc-network-tax-sc-datacenter-sales-tax-exemption-covers",
+    "sc-dc-service-provider-tax-exclusion"
    ],
    "briefs": [
-    "Network devices and cabling bought for a qualifying SC datacenter are within the sales and use tax exemption (12-36-2120(79))."
+    "Network devices and cabling bought for a qualifying SC datacenter are within the sales and use tax exemption (12-36-2120(79)).",
+    "A data center with contracted peak demand of at least 50 MW becoming an electric customer after 2026 cannot use the section 58-9-3100 provider exemption/refund."
    ],
    "searched": [
     {
@@ -5726,6 +6091,88 @@
     "VDOT’s existing-structure small-cell districtwide process has a 30-day deadline; deemed grant requires a complete application and does not waive separate work permits.",
     "Localities and VDOT may not adopt a moratorium on considering wireless providers’ requests for right-of-way access."
    ],
+   "searched": []
+  },
+  {
+   "state": "VI",
+   "state_name": "U.S. Virgin Islands",
+   "dimension": "dot_row_permit",
+   "label": "State DOT permit",
+   "priority": "core",
+   "status": "found",
+   "published": 1,
+   "held": 0,
+   "provision_ids": [
+    "vi-dpw-utility-traffic-control-plan"
+   ],
+   "briefs": [
+    "Submit the road-excavation traffic control plan for DPW approval at least one week before construction."
+   ],
+   "searched": []
+  },
+  {
+   "state": "VI",
+   "state_name": "U.S. Virgin Islands",
+   "dimension": "local_row_authority",
+   "label": "Local ROW authority",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "VI",
+   "state_name": "U.S. Virgin Islands",
+   "dimension": "broadband_row_access",
+   "label": "Broadband access and dig-once",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "VI",
+   "state_name": "U.S. Virgin Islands",
+   "dimension": "dc_network_tax",
+   "label": "Data center network equipment tax",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "VI",
+   "state_name": "U.S. Virgin Islands",
+   "dimension": "dc_specific_row",
+   "label": "Data-center-specific telecom or ROW rule",
+   "priority": "core",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
+   "searched": []
+  },
+  {
+   "state": "VI",
+   "state_name": "U.S. Virgin Islands",
+   "dimension": "small_wireless",
+   "label": "Small wireless",
+   "priority": "secondary",
+   "status": "not_searched",
+   "published": 0,
+   "held": 0,
+   "provision_ids": [],
+   "briefs": [],
    "searched": []
   },
   {

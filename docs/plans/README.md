@@ -2,7 +2,7 @@
 
 This is a plan, not a release. It evaluates the atlas at commit `8015d56`, compares it with NLR's COMPASS,
 lists what is unfinished, and sets out eleven directions of expansion. Each direction has its own file with
-steps and acceptance checks. Nothing here has been implemented.
+steps and acceptance checks. This is the original evaluation; current implementation status is tracked in [backlog.md](../../backlog.md). The independent audit infrastructure and operating playbook were added December 18; the independent searches remain pending.
 
 ## Verdict
 

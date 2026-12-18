@@ -3,6 +3,7 @@ PYTHON ?= python3
 .PHONY: build verify uat uat-serial build-timed history collect geography discover-va replay-sample jurisdictions check-all
 # Every published site build goes through data checks and browser journeys.
 build:
+	$(PYTHON) scripts/pipeline/cache_preflight.py
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
 	$(PYTHON) scripts/pipeline/telecom_state_scope.py
 	$(PYTHON) scripts/ordinances/discovery/screen_local_sites.py
@@ -204,8 +205,28 @@ telecom-live-check:
 telecom:
 	$(PYTHON) scripts/pipeline/jurisdiction.py telecom
 site:
+	$(PYTHON) -m unittest tests.test_audit
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
 	$(PYTHON) scripts/pipeline/telecom_state_scope.py --check
 	$(PYTHON) scripts/pipeline/build_viewer.py --snapshot-geography
 	$(PYTHON) scripts/pipeline/publish_site.py
 	$(PYTHON) -m unittest discover -s tests -p test_publication.py
+
+.PHONY: audit
+# Validate the frozen independent-review worksheet and regenerate its score report.
+audit:
+	$(PYTHON) scripts/pipeline/audit_score.py data/audit/2026-12-18 --out output/audit/2026-12-18.json
+	$(PYTHON) -m unittest tests.test_audit
+
+.PHONY: audit-uat
+audit-uat:
+	node tests/viewer.mjs --audit-only
+
+.PHONY: research-status research-gate compass-interchange
+research-status:
+	$(PYTHON) scripts/pipeline/national_research_status.py
+research-gate:
+	$(PYTHON) scripts/pipeline/national_research_status.py --require-exhaustive
+compass-interchange:
+	$(PYTHON) scripts/pipeline/export_compass_contract.py
+	$(PYTHON) -m unittest tests.test_national_interchange

@@ -1,0 +1,88 @@
+[
+ {
+  "item": "#0 MP dot_row_permit: CNMI requires a permit before work in public rights-of-way",
+  "outcome": "accepted",
+  "row": {
+   "id": "mp-public-row-work-permit",
+   "state": "MP",
+   "jurisdiction": "Northern Mariana Islands",
+   "geoid": "69",
+   "record_type": "regulation",
+   "title": "CNMI requires a permit before work in public rights-of-way",
+   "issuer": "CNMI Department of Public Works",
+   "brief": "Obtain CNMI DPW approval and a permit before public right-of-way work, subject to the regulation\u2019s specific exceptions.",
+   "summary": "The posted CNMI regulation requires application approval and a permit before public right-of-way work, except as specifically provided otherwise. Section 155-20.1-101(b)(2)(ii)(B) also requires a permit and a bond or similarly secure undertaking for private telecom or electrical cable; the Secretary determines the amount.",
+   "source_id": "mp-nmiac-155-20-1-public-rights-of-way-a",
+   "locator": "NMIAC 155-20.1-110(b), PDF p. 8; private cable bond clause 155-20.1-101(b)(2)(ii)(B), PDF p. 7; application plans 155-20.1-301, PDF p. 11",
+   "evidence": "the Department has approved the application and until a permit has been issued for such work",
+   "category": "ROW occupancy",
+   "scope_class": "general",
+   "scope_basis": "General public right-of-way regulation expressly includes private telecommunications entities; not specific to data centers.",
+   "status_reported": "February 15, 2025 codification on the live Law Revision Commission portal reviewed December 18, 2026; subsequent register amendments not exhaustively reviewed",
+   "jurisdiction_type": "state",
+   "document_status": "adopted",
+   "publication_status": "published",
+   "page": 8,
+   "state_dimension": "dot_row_permit"
+  }
+ },
+ {
+  "item": "#1 VI dot_row_permit: USVI DPW requires advance traffic-plan approval for road excavation",
+  "outcome": "accepted",
+  "row": {
+   "id": "vi-dpw-utility-traffic-control-plan",
+   "state": "VI",
+   "jurisdiction": "U.S. Virgin Islands",
+   "geoid": "78",
+   "record_type": "agency_guidance",
+   "title": "USVI DPW requires advance traffic-plan approval for road excavation",
+   "issuer": "Virgin Islands Department of Public Works",
+   "brief": "Submit the road-excavation traffic control plan for DPW approval at least one week before construction.",
+   "summary": "The posted DPW road-excavation packet includes telephone and fiberoptic communications installations and requires traffic-control-plan approval at least one week before construction. Its application instructions are agency requirements, not an enacted data-center ordinance or evidence that an individual permit was issued.",
+   "source_id": "vi-virgin-islands-dpw-road-excavation-pe",
+   "locator": "Road Excavation Permit Requirements, PDF p. 4 item 3; telephone installation p. 1 and communications-line fields p. 3",
+   "evidence": "All Traffic Control Plans must be submitted to DPW and approved at least one week prior to the start of construction.",
+   "category": "Traffic control",
+   "scope_class": "general",
+   "scope_basis": "General road-excavation application requirements include communications lines; not written specifically for data centers.",
+   "status_reported": "Packet linked from the live DPW permits page reviewed December 18, 2026; no enactment or effective date inferred from the filename",
+   "jurisdiction_type": "state",
+   "document_status": "agency_guidance",
+   "publication_status": "published",
+   "page": 4,
+   "state_dimension": "dot_row_permit"
+  }
+ },
+ {
+  "item": "#2 GU dot_row_permit: 5 GCA Chapter 53 Care and Protection of Highways",
+  "outcome": "blocked",
+  "cell": [
+   "GU",
+   "dot_row_permit"
+  ],
+  "replaces": false,
+  "entry": {
+   "url": "https://www.guamcourts.org/compileroflaws/GCA/05gca/5gc053.pdf",
+   "source_title": "5 GCA Chapter 53 Care and Protection of Highways",
+   "date": "2026-12-18",
+   "result": "The project\u2019s polite fetcher refused retrieval (robots.txt disallows this URL). No original text was captured or verified in this pass; search-index text was used only to identify the lead. The permit rule and current edition remain unverified.",
+   "kind": "blocked"
+  }
+ },
+ {
+  "item": "#3 PR broadband_row_access: Ley de Telecomunicaciones de Puerto Rico de 1996, Ley 213-1996",
+  "outcome": "blocked",
+  "cell": [
+   "PR",
+   "broadband_row_access"
+  ],
+  "replaces": false,
+  "entry": {
+   "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/213-1996.pdf",
+   "source_title": "Ley de Telecomunicaciones de Puerto Rico de 1996, Ley 213-1996",
+   "date": "2026-12-18",
+   "result": "The project\u2019s polite fetcher refused retrieval (robots.txt disallows this URL). The search lead points to public-property and conduit access, but no original text was captured or verified in this pass. No access entitlement or current-law conclusion is entered.",
+   "kind": "blocked"
+  }
+ }
+]

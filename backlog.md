@@ -6,19 +6,26 @@ Mark items done with a date; do not delete them.
 
 ## High
 
-- **Telecom validation upkeep**: every telecom row and answer has an independent check recorded in
-  `data/telecom/validation.json` (December 2026). Keep it current: `make telecom-validation`, and rerun
+- **Telecom validation upkeep**: the December 14 baseline has independent checks recorded in
+  `data/telecom/validation.json`. The [December 18 round](docs/2026-12-18-data-center-fiber-burndown.md) adds two provisions
+  and edits one held Page row; all three await [independent review](data/telecom/research/2026-12-18/independent-review/batch-1.md). Keep it current: `make telecom-validation`, and rerun
   `make telecom-live-check` quarterly; its last run found Vermont and Texas statute hosts no longer checkable.
+- **Audit infrastructure**: done 2026-12-18: frozen 150-entry draw across 42 strata, blind worksheet, validated scoring and adjudication linkage, public audit page and checksummed downloads; `make audit`. [Protocol](docs/accuracy-audit.md). Searches and scores remain pending.
+- **Rebuild cache restoration**: done 2026-12-18: restored 98 missing pinned files supporting 75 published ordinance records and the moratorium register from older local worktrees, accepting only exact hash matches. The new preflight prevents incomplete caches from changing research outputs.
 - **Measure what the atlas misses** ([plan 1](docs/plans/01-measurement-and-trust.md)). No measured recall, precision or
   expert review; no independent stratified audit of negatives. The telecom sample loop (`make telecom-sample`) is the
   model: extend it to ordinance rows and publish the scores.
-- **Check NLR COMPASS's data-center module** ([plans README](docs/plans/README.md)). Verify what v0.33.0 extracts and
-  whether a dataset is announced; it decides how unique the ordinance table stays.
+- **NLR COMPASS module check**: done 2026-12-18: verified the tagged schema, extractor and configuration in v0.33.0. [Findings and primary sources](docs/2026-12-18-compass-data-center-module.md). A released data-center dataset was not established; continue checking upstream dataset announcements.
 - **Telecom: decide the codes.ohio.gov robots policy.** Its robots.txt is one malformed line,
   `User-agent: * Disallow: /`. Python's parser allows retrieval; the evident intent is disallow-all. 16 published Ohio
   rows depend on it. Deferred by the maintainer on 2026-12-07 ("leave for now").
 
 ## Medium
+
+- **Data center fiber state burndown**: two additions retained 2026-12-18 for TX and SC; Page AZ draft updated.
+  [Eleven-state review and follow-up queue](docs/2026-12-18-data-center-fiber-burndown.md) tracks PA scanned adopted texts,
+  GA blocked final text, AL redline/final reconciliation, IN local adoption evidence, AZ Council action, TX current-law
+  reconciliation, SC separate incentive text and WA urban/rural definitions. This is a bounded research pass, not state completeness.
 
 - **Telecom state matrix follow-ups**: done 2026-12-11: WA `dc_specific_row` and MS `small_wireless` answered from
   official text; the ten plausibility-only none_found answers re-read; CT 16-50aaa has no 2025 amendment. Still open:
@@ -41,6 +48,7 @@ Mark items done with a date; do not delete them.
   ([plan 4](docs/plans/04-case-outcomes-and-timelines.md)).
 - **Coverage where it matters**: 102 leading localities have no matched local register
   ([plan 3](docs/plans/03-ordinance-depth-and-change-tracking.md)).
+- **Operations playbook and contributor path**: done 2026-12-18: [refresh playbook](REFRESH.md), [contributor guide](CONTRIBUTING.md), and preflight guard for incomplete ordinance caches.
 - **Operations** ([plan 11](docs/plans/11-operations-and-refresh.md)): refresh schedule, per-locality refresh command,
   scheduled change detection, a hosted evidence cache so a fresh checkout can rebuild.
 
@@ -50,3 +58,12 @@ Mark items done with a date; do not delete them.
 - Decision-maker attribution is partly inferred; make role evidence a public column.
 - Directions 6 to 10 (adjacent approvals, on-site power, site joins, policy analysis, audiences) after 1 to 4.
 - UAT runs desktop Chromium with viewport emulation only; no physical Safari or screen-reader pass.
+
+## National completion and COMPASS integration · December 18
+
+- Exhaustive local research requested for all 50 states, DC and five inhabited territories. The machine-readable national research reconciliation explicitly establishes **0/56 exhaustive**, with 272 priority targets and the full Census/government frame retained as inputs. Geographic and replay checks are separate.
+- Offline replay: 55/55 registered history jurisdictions pass; MP has no reviewed history series and is an explicit gap. The telecom matrix now covers all 56 areas. A bounded territory pass adds the posted CNMI regulation and USVI agency instructions; Guam/Puerto Rico sources were blocked and 21 territory core cells remain unanswered. All new claims and block answers await independent review.
+- COMPASS v0.34.0 schema pinned with upstream license; numeric candidate adapter and feature comparison viewer implemented. Independent full-excerpt review and actual upstream/hosted ingestion remain open.
+- Antigravity PR 16 reviewed in the adjacent twin project: nine tests pass, but Python/browser ordinance verdict parity has unresolved issues. See the dated review before importing modeled results or presets.
+
+- **Territory telecom frame and source pass**: 2026-12-18: expanded the matrix from 51 to 56 areas, verified the CNMI 2025 codification and USVI posted application text, retained two retrieval blocks and an American Samoa application-center lead. See [scope and limitations](docs/2026-12-18-territory-telecom-review.md); this does not close exhaustive local research.

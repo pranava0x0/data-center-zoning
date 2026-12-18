@@ -1,0 +1,53 @@
+[
+  {
+    "id": "gu-highways",
+    "url": "https://www.guamcourts.org/compileroflaws/GCA/05gca/5gc053.pdf",
+    "access_outcome": "failed",
+    "error": "robots.txt disallows https://www.guamcourts.org/compileroflaws/GCA/05gca/5gc053.pdf",
+    "attempted_on": "2026-12-18"
+  },
+  {
+    "id": "pr-telecom",
+    "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/213-1996.pdf",
+    "access_outcome": "failed",
+    "error": "robots.txt disallows https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/213-1996.pdf",
+    "attempted_on": "2026-12-18"
+  },
+  {
+    "id": "vi-excavation",
+    "url": "https://dpw.vi.gov/wp-content/uploads/2024/02/Road-Excavation-Permit-Application-2021-renewed-002.pdf",
+    "retrieved_at": "2026-12-18T23:43:22.978199+00:00",
+    "access_outcome": "retrieved_pdf_text_layer",
+    "sha256": "421f7dea4a3c9ade379492b34409e4d2453cb6cbbb4c78396bd8afe2584fd923",
+    "text_path": "data/research/territories/2026-12-18/vi-excavation.json",
+    "text_sha256": "cf30f2a2ce7588cc1c7ad3f60ec9f9bb98d44172452fe20eb2846753bd68a30c",
+    "page_count": 10,
+    "raw_path": "cache/research-territories/2026-12-18/vi-excavation.pdf",
+    "canonical_source_id": "vi-virgin-islands-dpw-road-excavation-pe",
+    "canonical_text_path": "data/telecom/text/vi-virgin-islands-dpw-road-excavation-pe.json"
+  },
+  {
+    "id": "mp-row",
+    "url": "https://www.cnmilaw.gov/docs/admincode/T155/T155-20.1.pdf",
+    "retrieved_at": "2026-12-18T23:44:33.309076+00:00",
+    "access_outcome": "retrieved_pdf",
+    "sha256": "7c48620264e084aff81a956b6e6e461fc8455d584f98569145471c8b069f5793",
+    "text_path": "data/research/territories/2026-12-18/mp-row.json",
+    "text_sha256": "95124cbfe18741172d5d2cee7f8b582ef7b646221ccc1fcd6a6095344d8b56ca",
+    "page_count": 27,
+    "raw_path": "cache/research-territories/2026-12-18/mp-row.pdf",
+    "canonical_source_id": "mp-nmiac-155-20-1-public-rights-of-way-a",
+    "canonical_text_path": "data/telecom/text/mp-nmiac-155-20-1-public-rights-of-way-a.json"
+  },
+  {
+    "id": "as-application-center",
+    "url": "https://doc.as.gov/application-center",
+    "retrieved_at": "2026-12-18T23:44:34.579815+00:00",
+    "access_outcome": "retrieved_html",
+    "sha256": "be117c62e766192a6d1bae71c1de55b97c1d4093268d8b0ad3361807ca5e820c",
+    "text_path": "data/research/territories/2026-12-18/as-application-center.json",
+    "text_sha256": "cbe97f51ecc2eb7f221b0e10e3185bddde96ec6461a7cd0294ee591d82fc34b0",
+    "page_count": 0,
+    "raw_path": "cache/research-territories/2026-12-18/as-application-center.html"
+  }
+]
