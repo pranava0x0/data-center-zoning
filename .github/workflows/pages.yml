@@ -23,6 +23,10 @@ jobs:
           node-version: '22'
       - run: python3 -m pip install -r requirements.txt
       - run: make site
+      - name: Territory captures and interchange regression checks
+        run: |
+          make research-source-checks
+          python3 -m unittest tests.test_cache_bundle tests.test_national_interchange
       - run: python3 scripts/pipeline/audit_descriptions.py
       - name: Replay telecom collector twice and check sibling isolation
         run: python3 scripts/pipeline/jurisdiction.py telecom

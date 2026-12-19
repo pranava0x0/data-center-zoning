@@ -15,6 +15,23 @@ from pipeline import cache_bundle
 
 
 class EvidenceBundle(unittest.TestCase):
+    def test_nested_backup_is_rejected_before_inventory_or_overwrite(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            cache=root/'cache'
+            backups=cache/'backups'
+            backups.mkdir(parents=True)
+            existing=backups/'earlier.tar'
+            existing.write_bytes(b'earlier backup')
+            alias=root/'alias'
+            alias.symlink_to(backups,target_is_directory=True)
+            with patch.multiple(cache_bundle,ROOT=root,CACHE=cache,INV=cache/'INVENTORY.tsv'):
+                for dest in (cache,backups,alias):
+                    with self.subTest(dest=dest),self.assertRaisesRegex(ValueError,'outside the source cache'):
+                        cache_bundle.pack(dest)
+                self.assertFalse((cache/'INVENTORY.tsv').exists())
+                self.assertEqual(existing.read_bytes(),b'earlier backup')
+
     def test_hardlinked_evidence_roundtrips_as_regular_files(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

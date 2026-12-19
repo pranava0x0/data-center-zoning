@@ -40,8 +40,12 @@ def inventory():
 
 
 def pack(dest):
+    dest = Path(dest).resolve()
+    cache_root = CACHE.resolve()
+    if dest == cache_root or cache_root in dest.parents:
+        raise ValueError('Cache bundle destination must be outside the source cache')
     inventory()
-    dest = Path(dest); dest.mkdir(parents=True, exist_ok=True)
+    dest.mkdir(parents=True, exist_ok=True)
     out = dest / f'cache-{date.today().isoformat()}.tar'
     # Source recovery can create hard-linked cache aliases. Store their bytes as regular members;
     # restore deliberately rejects link members and must be able to read bundles made here.
