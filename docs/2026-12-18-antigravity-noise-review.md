@@ -3,8 +3,8 @@
 Candidate session: “Data Center Noise Ordinance UX Improvement,” Antigravity conversation
 `8299dbfa-2142-429c-8913-daf1976ebece`, workspace `data center digital twin`. Reviewed the actual
 merged source at `8435f0d`, including follow-up fixes through `c637758`, rather than relying on the session
-summary. [PR 16](https://github.com/pranava0x0/datacentermodeling/pull/16) is merged. No files in that
-workspace were changed by this review. The nine proposal-screener tests pass locally.
+summary. [PR 16](https://github.com/pranava0x0/datacentermodeling/pull/16) is merged. The initial review did not change files in that
+workspace; the subsequent repair is recorded below. The nine proposal-screener tests pass locally.
 
 ## Findings
 
@@ -43,3 +43,10 @@ python3 scripts/review/companion_noise.py --repo "/path/to/data center digital t
 ```
 
 The script reads the companion engines, records its actual Git revision and compares identical receiver inputs. At `8435f0d` all three checks fail (daytime verdict parity, no positive verdict without receivers, and zoning-setback verdict parity). Exit 1 blocks treating the engines as interchangeable. It does not alter the companion repository or claim to validate any real ordinance. The companion's nine existing proposal tests separately pass.
+
+
+## Repair after the review
+
+User instruction to proceed authorized the local repair on `codex/ordinance-verdict-parity`, commit `1e8e39a09e92bec9c20b92f22d3ec6c02b9df719`. The original failures remain in `output/research/companion-noise-review-baseline.json`; the current report records the corrected engines and their SHA-256 hashes. All three reproduced regressions now pass. Python checks day limits, installed-equipment setback and generator contribution rules. Both engines return an indeterminate verdict for missing required receiver data unless a known violation already establishes failure. The five presets now clearly describe illustrative or hypothetical inputs while retaining their existing share-link IDs.
+
+The companion's 13 proposal tests include 20 shared synthetic verdict fixtures and five full-proposal comparisons. All 58 repository tests pass. Browser review confirmed illustrative profile labels, a daytime violation, the full-numeric-limit generator clause, and no captured console errors. These are software regression checks, not an independent legal or acoustic accuracy audit. The viewer explicitly limits its verdict to modeled numeric limits; notices, schedules, baseline studies and post-construction audits remain unevaluated. The draft clauses and modeled numbers remain outside the atlas legal export. Changes are committed locally; no push, merge or deployment has occurred.

@@ -81,7 +81,7 @@ The frame includes 50 states, DC and five inhabited territories. Unanswered terr
 | TX | found (3) | found (5) | found (1) | found (1) | none found | 3 | 21 |
 | UT | found (1) | found (1) | found (1) | none found | none found | 1 | 2 |
 | VA | found (12) | found (1) | found (1) | found (1) | none found | 0 | 110 |
-| VI | found (1) | · | · | · | · | 0 | 0 |
+| VI | found (2) | · | · | · | · | 0 | 0 |
 | VT | found (1) | found (1) | found (1) | none found | none found | 0 | 0 |
 | WA | found (3) | found (3) | found (3) | none found | none found | 0 | 0 |
 | WI | found (1) | found (2) | found (1) | found (1) | none found | 0 | 0 |
@@ -518,7 +518,7 @@ The frame includes 50 states, DC and five inhabited territories. Unanswered terr
 
 ### U.S. Virgin Islands (VI)
 
-- **State DOT permit**: Submit the road-excavation traffic control plan for DPW approval at least one week before construction.
+- **State DOT permit**: Submit the road-excavation traffic control plan for DPW approval at least one week before construction. Submit utility relocation plans and cost estimates to DPW for approval on highway projects covered by its acquisition program.
 
 ### Vermont (VT)
 

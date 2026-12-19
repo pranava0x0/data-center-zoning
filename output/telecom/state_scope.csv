@@ -299,7 +299,7 @@ VA,Virginia,broadband_row_access,Broadband access and dig-once,core,found,1,0,va
 VA,Virginia,dc_network_tax,Data center network equipment tax,core,found,1,0,va-sales-tax-dc-network-equipment,
 VA,Virginia,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://law.lis.virginia.gov/vacodefull/title56/chapter15/
 VA,Virginia,small_wireless,Small wireless,secondary,found,4,0,va-telecom-small-cell-no-se va-telecom-small-cell-60-days va-telecom-vdot-small-cell-30-days va-telecom-wireless-no-moratorium,
-VI,U.S. Virgin Islands,dot_row_permit,State DOT permit,core,found,1,0,vi-dpw-utility-traffic-control-plan,
+VI,U.S. Virgin Islands,dot_row_permit,State DOT permit,core,found,2,0,vi-dpw-utility-traffic-control-plan vi-dpw-highway-utility-relocation-plans,
 VI,U.S. Virgin Islands,local_row_authority,Local ROW authority,core,not_searched,0,0,,
 VI,U.S. Virgin Islands,broadband_row_access,Broadband access and dig-once,core,not_searched,0,0,,
 VI,U.S. Virgin Islands,dc_network_tax,Data center network equipment tax,core,not_searched,0,0,,

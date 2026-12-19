@@ -183,7 +183,7 @@
       "unrecognized_permit_semantics": {}
     },
     "AS": {
-      "published_rules": 1,
+      "published_rules": 3,
       "held_rules": 0,
       "jurisdiction_frame": 99,
       "government_roster": 0,
@@ -193,10 +193,11 @@
         "matched source": 1
       },
       "document_types": {
-        "adopted": 1
+        "adopted": 3
       },
       "published_families": {
-        "Construction & land": 1
+        "Construction & land": 2,
+        "Land use & zoning": 1
       },
       "explicit_district_pathways": 0,
       "embedded_thresholds": 0,
@@ -982,7 +983,7 @@
       "unrecognized_permit_semantics": {}
     },
     "IL": {
-      "published_rules": 13,
+      "published_rules": 14,
       "held_rules": 0,
       "jurisdiction_frame": 3259,
       "government_roster": 6923,
@@ -997,18 +998,18 @@
         "matched source": 6
       },
       "document_types": {
-        "adopted": 9,
+        "adopted": 10,
         "agency_guidance": 3,
         "official_adoption_summary": 1
       },
       "published_families": {
         "Construction & land": 1,
         "Land use & zoning": 6,
-        "Site standards": 3,
+        "Site standards": 4,
         "Water & wastewater": 3
       },
       "explicit_district_pathways": 4,
-      "embedded_thresholds": 3,
+      "embedded_thresholds": 4,
       "history_rows": 403,
       "unnumbered_cited_events": 0,
       "history_families": {

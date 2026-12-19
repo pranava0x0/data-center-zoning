@@ -1,5 +1,6 @@
 {
   "edition": "2026-11-15",
+  "standalone_sha256": "074d82f55053cf8e59f4cd1e6acca72f7b4fbbdf0d8b6b27e02d9784dc3599ef",
   "passed": true,
   "profiles": {},
   "checks": [
@@ -49,7 +50,8 @@
     "explorer: feature search handles empty results safely 360",
     "explorer: feature explorer no document overflow 360",
     "explorer: no uncaught browser errors",
-    "explorer: no external startup dependencies"
+    "explorer: no external startup dependencies",
+    "explorer: standalone bytes unchanged during browser validation"
   ],
   "errors": []
 }

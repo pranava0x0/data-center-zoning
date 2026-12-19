@@ -5310,5 +5310,18 @@
     "content_type": "application/pdf",
     "retrieved_at": "2026-12-18T23:46:17+00:00",
     "status": "retrieved"
+  },
+  "vi-virgin-islands-dpw-right-of-way-manua": {
+    "url": "https://dpw.vi.gov/wp-content/uploads/2025/06/VI-ROW-Manual-2025.pdf",
+    "title": "Virgin Islands DPW Right-of-Way Manual (2025 posted edition), Utility Coordination SOP",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/vi-virgin-islands-dpw-right-of-way-manua.json",
+    "text_sha256": "8ebbd99af75a5cf20a4bc39f90ecee0ddeb10b6bb37d2037e62d3102bb51abb4",
+    "sha256": "15163bbe28714ceb5f960ad1e69761ec83936ffa00db448d0707dd01ae36b97d",
+    "bytes": 626268,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-19T00:27:50+00:00",
+    "status": "retrieved"
   }
 }

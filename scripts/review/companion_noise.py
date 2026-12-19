@@ -4,6 +4,7 @@ python3 scripts/review/companion_noise.py --repo '/path/to/data center digital t
 An exit code of 1 means an integration check failed, not that the atlas build failed.
 """
 import argparse
+import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -37,9 +38,13 @@ console.log(JSON.stringify({day_pass:day.pass,empty_pass:empty.pass,setback_pass
                   no_positive_verdict_without_receivers=js['empty_pass'] is not True,
                   zoning_setback_verdict_parity=py_setback['pass_ordinance']==js['setback_pass'])
     report = dict(repository=str(root), revision=subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD']).decode().strip(),
+                  working_tree_dirty=bool(subprocess.check_output(['git','-C',str(root),'status','--porcelain'])),
+                  engine_sha256={name: hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['tools/screen_proposal.py','viz/iso9613.js']},
                   custom_test_limits='Hypothetical inputs only; not a test of any actual ordinance.',
                   python_day_pass=result['pass_ordinance'], python_setback_pass=py_setback['pass_ordinance'],
-                  javascript=js, checks=checks, integration_ready=all(checks.values()))
+                  javascript=js, checks=checks, integration_ready=all(checks.values()),
+                  readiness_scope='Three modeled numeric-engine regression checks only; not legal ingestion or acoustic accuracy validation.',
+                  adopted_legal_presets_validated=False)
     print(json.dumps(report,indent=2))
     return 0 if report['integration_ready'] else 1
 

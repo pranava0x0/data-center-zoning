@@ -1,14 +1,14 @@
 {
   "method": "Published rows only. The defining term is searched in the quote, within 1,500 characters of it in the archived text, then on the cited page. A specific label with no term anywhere in the archived instrument fails.",
   "counts": {
-    "general": 86,
+    "general": 88,
     "general: reviewed classification row": 1,
     "specific: defined term (dc-dc-eef-definition)": 3,
     "specific: scanned page, visual review only": 33,
     "specific: term elsewhere in instrument": 3,
     "specific: term in quote": 112,
     "specific: term on cited page": 3,
-    "specific: term within 1500 characters of quote": 148
+    "specific: term within 1500 characters of quote": 149
   },
   "failed": [],
   "repeated_quotes": [
@@ -1892,6 +1892,16 @@
       "basis": "specific: term within 1500 characters of quote",
       "note": "",
       "locator": "File 26-0112, exhibit A, §49-104.3(c)(25)(b)(iii), pp. 6–7",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "il-aurora-roof-chiller-setback",
+      "state": "IL",
+      "jurisdiction": "Aurora",
+      "scope_class": "data_center_specific",
+      "basis": "specific: term within 1500 characters of quote",
+      "note": "",
+      "locator": "File 26-0112, exhibit A, §49-104.3(c)(25)(b)(ii), PDF p. 6",
       "quote_occurrences": 1
     },
     {
@@ -3892,6 +3902,26 @@
       "basis": "general",
       "note": "",
       "locator": "American Samoa Administrative Code § 26.0207(A)",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "as-pnrs-land-use-permit",
+      "state": "AS",
+      "jurisdiction": "American Samoa",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "ASAC 26.0206(B), 26.0207(A)–(B), 26.0208; PDF pp. 732–736",
+      "quote_occurrences": 1
+    },
+    {
+      "id": "as-pnrs-utility-line-plans",
+      "state": "AS",
+      "jurisdiction": "American Samoa",
+      "scope_class": "general",
+      "basis": "general",
+      "note": "",
+      "locator": "ASAC 26.0207(G)(17), PDF p. 735; application-package requirements 26.0207(F), PDF p. 734",
       "quote_occurrences": 1
     },
     {

@@ -1,0 +1,17 @@
+{
+  "bundle": "tmp/releases/2026-12-18-v3/evidence/cache-2026-12-18.tar",
+  "bundle_sha256": "bc217871dbf445d8045bc393be463367269e8774dde56c7c5f1f58d815389a37",
+  "bundle_bytes": 11432744960,
+  "inventory_sha256": "d92abd5bbd96f3c380f56553c4b1e91cabad9c95d6323e660ff2164dfcd0c2ed",
+  "restored_files": 71618,
+  "restored_source_bytes": 11292650879,
+  "fresh_temporary_cache": true,
+  "workspace_cache_overwritten": false,
+  "temporary_restore_removed": true,
+  "inventory_sizes_and_hashes_verified": true,
+  "passed": true,
+  "transcript": [
+    "restored; all files verified"
+  ],
+  "meaning": "Complete bundle inventory roundtrip through the existing restore implementation; not research completeness or independent source interpretation."
+}

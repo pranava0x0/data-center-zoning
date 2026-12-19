@@ -18,6 +18,7 @@ CROSSWALK = {
  'residential separation': ('setback - residential', 'max'),
  'residential setback': ('setback - residential', 'max'),
  'ground-mounted chiller setback': ('setback for mechanical equipment', 'max'),
+ 'roof-mounted chiller setback': ('setback for mechanical equipment', 'max'),
  'minimum_data_center_lot': ('minimum lot size', 'max'),
  'minimum lot area': ('minimum lot size', 'max'),
  'boundary sound level': ('noise', 'min'),
@@ -33,6 +34,8 @@ def export(root=R):
             raise ValueError('Pinned COMPASS contract changed: ' + f['path'])
     schema = json.loads((directory / 'data_centers_schema.json').read_text())
     validator = jsonschema.Draft202012Validator(schema)
+    excerpt_path = directory / 'excerpt_reviews.json'
+    excerpts = json.loads(excerpt_path.read_text()) if excerpt_path.exists() else {}
     rules = json.loads((root / 'output/rules.json').read_text())
     grouped = defaultdict(list)
     queue = []
@@ -65,23 +68,37 @@ def export(root=R):
             choose = max if items[0][3] == 'max' else min
             selected = choose(items, key=lambda item: item[1]['value'])
             r, t, _, _ = selected
+            reviewed_excerpts = []
+            for rule, _, _, _ in items:
+                review = excerpts.get(rule['id'])
+                if not review:
+                    raise ValueError('Missing reviewed COMPASS excerpt: ' + rule['id'])
+                if review:
+                    if review['source_sha256'] != rule['sha256'] or review['source_url'] != rule['url']:
+                        raise ValueError('COMPASS excerpt source drift: ' + rule['id'])
+                    if hashlib.sha256(review['ordinance_text'].encode()).hexdigest() != review['excerpt_sha256']:
+                        raise ValueError('COMPASS excerpt text drift: ' + rule['id'])
+                    if review['ordinance_text'] not in reviewed_excerpts:
+                        reviewed_excerpts.append(review['ordinance_text'])
             alternatives = [dict(rule_id=x['id'], metric=y['metric'], value=y['value'], unit=y['unit'],
                                  comparator=y['operator'], condition=y['context']) for x, y, _, _ in items]
             outputs.append(dict(feature=feature, data_center_type=None, value=t['value'], units=UNITS[t['unit']],
                                 section=r['locator'], summary=r['summary'] + ' Conditions: ' + t['context'] +
                                 ' All coded alternatives: ' + json.dumps(alternatives, ensure_ascii=False),
-                                ordinance_text=r['evidence'], explanation='Deterministic crosswalk of an existing reviewed threshold. The source excerpt and feature interpretation require independent COMPASS review.'))
+                                ordinance_text='\n\n'.join(reviewed_excerpts) if reviewed_excerpts else r['evidence'], explanation='Deterministic crosswalk of reviewed thresholds; the most restrictive coded value is selected and conditions retained. The source excerpt and feature interpretation require independent COMPASS review.'))
             sidecars.append(dict(output_index=len(outputs)-1, rule_ids=sorted({x['id'] for x, _, _, _ in items}),
                                  source_url=r['url'], source_sha256=r['sha256'], alternatives=alternatives,
                                  comparator=t['operator'], document_status=r['document_status'],
                                  scope_class=r['scope_class'], review_status='candidate_requires_independent_review',
-                                 excerpt_limit='Atlas evidence may be a short passage rather than the complete excerpt requested by COMPASS.'))
-        payload = dict(outputs=outputs, extraction_notes='Atlas numeric subset only; unmapped, state/general, qualitative and held records are excluded. Schema-valid candidate with original short excerpts; semantic and full-excerpt review remain required.')
+                                 excerpt_review='author_reviewed_independent_review_pending' if reviewed_excerpts else 'short_atlas_anchor_only',
+                                 excerpt_pages=sorted({page for x, _, _, _ in items for page in excerpts.get(x['id'], {}).get('pdf_pages', [])}),
+                                 excerpt_limit='Selected operative clauses and exceptions reviewed by the author; independent completeness review remains pending.' if reviewed_excerpts else 'Atlas evidence may be a short passage rather than the complete excerpt requested by COMPASS.'))
+        payload = dict(outputs=outputs, extraction_notes='Atlas numeric subset only; unmapped, state/general, qualitative and held records are excluded. Schema-valid candidate with selected operative clauses reviewed by the author; independent semantic and excerpt-completeness review remain required.')
         validator.validate(payload)
         bundles.append(dict(jurisdiction=dict(state=key[0], level=key[1], name=key[2], geoid=key[3]),
                             payload=payload, sidecars=sidecars))
     result = dict(contract_tag=manifest['tag'], schema_version=schema['version'],
-                  compatibility='Validated against the tagged upstream JSON schema. No upstream pipeline execution or hosted viewer ingestion is claimed.',
+                  compatibility='Validated against the tagged upstream JSON schema. The actual upstream structured-data finalizer is tested separately in output/research/compass-upstream-smoke.json. LLM extraction and hosted viewer ingestion are not tested.',
                   source_rule_count=len(rules), exported_outputs=sum(len(b['payload']['outputs']) for b in bundles),
                   bundles=bundles, review_queue=queue)
     out = root / 'output/compass';out.mkdir(parents=True, exist_ok=True)

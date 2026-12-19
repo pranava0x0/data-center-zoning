@@ -52,7 +52,7 @@ class Publication(unittest.TestCase):
 
     def test_manifest_and_zip_roundtrip(self):
         manifest = json.loads((self.d / 'manifest.json').read_text())
-        self.assertEqual(manifest['release'], '2026-12-18-v2')
+        self.assertEqual(manifest['release'], '2026-12-18-v3')
         self.assertEqual(manifest['schema_version'], '1.2.0')
         archive=next(self.d.glob('*.zip'))
         self.assertEqual((self.d/'archive.sha256').read_text().split()[0],hashlib.sha256(archive.read_bytes()).hexdigest())
@@ -126,7 +126,7 @@ class Publication(unittest.TestCase):
         held={r['id'] for r in self.csv('telecom-held.csv')}
         self.assertFalse(published & held)
         self.assertEqual(published | held,set(all_rows))
-        self.assertEqual(len(published),531)
+        self.assertEqual(len(published),532)
         self.assertEqual(len(held),17)
         self.assertTrue(all(all_rows[i]['document_status']!='adopted' and all_rows[i].get('hold_reason') for i in held))
         features=json.loads((self.d/'features.json').read_text())

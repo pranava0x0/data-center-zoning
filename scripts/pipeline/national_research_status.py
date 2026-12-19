@@ -3,6 +3,10 @@ import csv
 from collections import Counter
 import json
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from lib.outlying import REVIEW as OUTLYING_REVIEW, authority_reviews
 
 R = Path(__file__).resolve().parents[2]
 
@@ -24,6 +28,8 @@ def build(root=R):
     history = read(root / 'output/permit_history.csv')
     telecom = json.loads((root / 'output/telecom/release.json').read_text())['provisions']
     telecom_scope = json.loads((root / 'output/telecom/state_scope.json').read_text())
+    territorial_notices = json.loads((root / 'data/history/territories/territorial_review.json').read_text())
+    territorial_checks = json.loads((root / 'data/national/territory_history_checks.json').read_text())
     def count(rows, condition=lambda x: True):
         return Counter(r['state'] for r in rows if condition(r))
     geo = count(geographies)
@@ -36,12 +42,22 @@ def build(root=R):
     for area in areas:
         state = area['state']
         own = [r for r in targets if r['state'] == state]
+        notices = territorial_notices.get(state, {}).get('linked_pdf_or_notice_documents', [])
+        layers = [r for r in territorial_checks if r['state'] == state and 'described_rows' in r]
+        discovery = dict(notice_documents=len(notices), notice_pages=sum(r.get('pages', 0) for r in notices),
+                         notice_errors=sum('error' in r for r in notices),
+                         initially_text_poor_pages=sum(len(r.get('text_poor_pages', [])) for r in notices),
+                         ocr_screened_pages=sum(len(r.get('ocr_review', {}).get('pages', [])) for r in notices),
+                         gis_layers=len(layers), gis_rows=sum(r['rows'] for r in layers),
+                         gis_described_rows=sum(r['described_rows'] for r in layers),
+                         scope='Frozen linked notice texts and disclosed GIS descriptions only; not a complete permit ledger or a legal absence finding.') if notices or layers else None
         rows.append(dict(state=state, name=area['name'], geographic_entries=geo[state], government_roster_entries=gov[state],
                          published_local_provisions=local[state], held_provisions=held[state], history_events=hist[state],
                          published_telecom_requirements=tc[state], priority_targets=len(own),
                          telecom_core_statuses=dict(Counter(c['status'] for c in telecom_scope['cells'] if c['state'] == state and c['priority'] == 'core')),
                          priority_statuses=dict(Counter(x['status'] for x in own)), exhaustive=False,
-                         ordinance_research='partial', permit_research='partial' if hist[state] else 'no reviewed history series',
+                         ordinance_research='partial', permit_research='partial' if hist[state] else 'bounded discovery reviewed; no verified event series' if discovery else 'no reviewed history series',
+                         permit_discovery=discovery,
                          telecom_research='partial' if tc[state] else 'not established',
                          remaining=['Inventory all applicable authorities and source editions', 'Review local codes and amendment histories',
                                     'Search permit registers with documented date bounds', 'Resolve blocked sources and held claims',
@@ -50,12 +66,15 @@ def build(root=R):
                   definition='Exhaustive requires a bounded, reviewed authority and source inventory, all applicable local instruments and registers through a stated cutoff, documented retrieval gaps, and independent review. Existing evidence counts do not establish that standard.',
                   frame_limits='Geographies and government rosters overlap. Government counts include special and school districts whose ordinance authority is not established. Counts are entries, not distinct zoning authorities. Tribal governments have a separate national frame.',
                   sources=['data/national/priority.csv', 'data/national/jurisdictions.csv', 'data/national/government_units.csv',
-                           'output/ordinance/target_coverage.csv', 'output/rules.json', 'output/permit_history.csv', 'output/telecom/release.json', 'output/telecom/state_scope.json'],
+                           'output/ordinance/target_coverage.csv', 'output/rules.json', 'output/permit_history.csv', 'output/telecom/release.json', 'output/telecom/state_scope.json',
+                           'data/history/territories/territorial_review.json', 'data/national/territory_history_checks.json'],
                   jurisdictions=rows)
     outlying = root / 'data/national/outlying.json'
     tribal = root / 'data/national/tribal_governments.json'
+    outlying_reviews = authority_reviews(root)
+    result['sources'].extend(['data/national/outlying.json', str(OUTLYING_REVIEW)])
     result['supplementary_frames'] = dict(
-        outlying_islands=[dict(x, research_status='exhaustive research not established') for x in json.loads(outlying.read_text())] if outlying.exists() else [],
+        outlying_islands=[dict(x, research_status='exhaustive research not established', authority_review=outlying_reviews[x['id']]) for x in json.loads(outlying.read_text())] if outlying.exists() else [],
         tribal_governments=len(json.loads(tribal.read_text())) if tribal.exists() else None,
         scope='These supplementary frames are outside the 56 state/DC/inhabited-territory entries. No exhaustive research claim is made for them.')
     replay_path = root / 'output/jurisdiction_checks.json'

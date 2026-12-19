@@ -1603,5 +1603,17 @@
   "nv-washoe-county-dc-use-table": {
     "sha256": "fcbe0706ead178c3b1f9019b0087102a67815a5fbd5a1965348eee37cb01e14a",
     "record_sha256": "dc86217903059170dd59cc6b891da6d009b3dbc2e1c46fab0c5c0894ed8a3485"
+  },
+  "il-aurora-roof-chiller-setback": {
+    "sha256": "3090d5a1589cf4e875d9ae94c584f53a94b040e1f89c8f817b21f280dfffb611",
+    "record_sha256": "a15b8007440019735932818df9a958c06a6ab75a7930e92c2ed84d84b0302e59"
+  },
+  "as-pnrs-land-use-permit": {
+    "sha256": "85bcdfd81ff63c3b60c06bfd124803e4566ef7564f5430f2e41dfeed5ccce18e",
+    "record_sha256": "a9ddd000d33cf9b638116f08afd3118da2484afd4dc7427d3faa36a4cd8f90ad"
+  },
+  "as-pnrs-utility-line-plans": {
+    "sha256": "85bcdfd81ff63c3b60c06bfd124803e4566ef7564f5430f2e41dfeed5ccce18e",
+    "record_sha256": "501bf04a225b59f828791b3ec1859af593cbf40c983ae51947be3ca87f1aa16d"
   }
 }

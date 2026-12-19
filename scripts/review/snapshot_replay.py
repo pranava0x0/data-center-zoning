@@ -1,4 +1,4 @@
-"""Rebuild the current snapshot without ignored caches and compare the release archive.
+"""Rebuild the current snapshot without ignored caches and compare the release archive and standalone viewer.
 
 This validates snapshot packaging, not full source-cache replay or research completeness.
 The current working tree is copied, including authorized uncommitted files; Git metadata is not copied.
@@ -59,12 +59,16 @@ socket.getaddrinfo = blocked
     replayed = sorted((root / '_site/downloads').glob('atlas-*.zip'))
     hashes = {p.name: sha(p) for p in original}
     replay_hashes = {p.name: sha(p) for p in replayed}
-    passed = completed.returncode == 0 and bool(hashes) and hashes == replay_hashes
+    original_viewer = sha(R / 'viewer/index.html')
+    replayed_viewer = sha(root / 'viewer/index.html')
+    passed = completed.returncode == 0 and bool(hashes) and hashes == replay_hashes and original_viewer == replayed_viewer
     report = dict(revision=subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=R).decode().strip(),
                   working_tree_included=True, copied_files=copied, initial_cache_present=False,
                   input_inventory_sha256=sha(inventory_file), input_inventory=str(inventory_file),
                   python_network_blocked=True, site_exit_code=completed.returncode,
                   original_archives=hashes, replayed_archives=replay_hashes, byte_identical=hashes == replay_hashes,
+                  standalone_original_sha256=original_viewer, standalone_replayed_sha256=replayed_viewer,
+                  standalone_byte_identical=original_viewer == replayed_viewer,
                   log=str(log), snapshot=str(root), passed=passed)
     (temp / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))

@@ -6100,13 +6100,15 @@
    "label": "State DOT permit",
    "priority": "core",
    "status": "found",
-   "published": 1,
+   "published": 2,
    "held": 0,
    "provision_ids": [
-    "vi-dpw-utility-traffic-control-plan"
+    "vi-dpw-utility-traffic-control-plan",
+    "vi-dpw-highway-utility-relocation-plans"
    ],
    "briefs": [
-    "Submit the road-excavation traffic control plan for DPW approval at least one week before construction."
+    "Submit the road-excavation traffic control plan for DPW approval at least one week before construction.",
+    "Submit utility relocation plans and cost estimates to DPW for approval on highway projects covered by its acquisition program."
    ],
    "searched": []
   },

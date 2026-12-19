@@ -28,10 +28,12 @@ function run(part){
 }
 const results=new Array(parts.length);let next=0;
 await Promise.all(Array.from({length:Math.min(jobs,parts.length)},async()=>{while(next<parts.length){const i=next++;results[i]=await run(parts[i])}}));
-const merged={edition:null,passed:true,profiles:{},checks:[],errors:[]};
+const merged={edition:null,standalone_sha256:null,passed:true,profiles:{},checks:[],errors:[]};
 for(const {part,code,report} of results){
  if(!report){merged.passed=false;merged.errors.push(part.name+': no report (exit '+code+')');continue}
  merged.edition??=report.edition;
+ merged.standalone_sha256??=report.standalone_sha256;
+ if(!report.standalone_sha256||report.standalone_sha256!==merged.standalone_sha256){merged.passed=false;merged.errors.push(part.name+': standalone HTML hash differs across browser parts')}
  if(code!==0||!report.passed)merged.passed=false;
  for(const [k,v] of Object.entries(report.profiles)){
   const into=merged.profiles[k]??={journeys:{}};

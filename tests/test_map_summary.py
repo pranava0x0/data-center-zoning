@@ -1,11 +1,25 @@
 """Map numbers count distinct documented permits, independently of action/register counts."""
-import csv, json, re, unittest
+import base64, copy, csv, gzip, json, re, sys, unittest
 from collections import Counter,defaultdict
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'scripts'))
+from pipeline.build_viewer import assigned
+from pipeline.national_map import prepare_labels
 with (ROOT/'data/history/series.csv').open() as f:
     STATE_SET={r['state'] for r in csv.DictReader(f)}
 class MapCounts(unittest.TestCase):
+    def test_standalone_map_labels_follow_current_evidence(self):
+        page=(ROOT/'viewer/index.html').read_text()
+        encoded=re.search(r'<script id="pack-rules"[^>]*>([^<]+)</script>',page).group(1)
+        packed=json.loads(gzip.decompress(base64.b64decode(encoded)))
+        rules=assigned(ROOT/'viewer/data.js')
+        hi=json.loads((ROOT/'viewer/history-index.js').read_text().split(';window.PERMIT_CHUNKS')[0].split('=',1)[1])
+        expected=prepare_labels(copy.deepcopy(rules),hi)
+        self.assertEqual(packed['geo'],expected)
+        self.assertEqual(packed['rules'],rules['rules'])
+        by_id={r[0]:r for r in packed['geo']}
+        self.assertEqual(by_id['60'][7],sum(r['check'] in ('snapshot_match','visual_source_check') and r['state']=='AS' for r in rules['rules']))
     def test_map_matches_permit_keys(self):
         text=(ROOT/'viewer/history-index.js').read_text()
         index=json.loads(text.split('=',1)[1].split(';window.PERMIT_CHUNKS')[0])

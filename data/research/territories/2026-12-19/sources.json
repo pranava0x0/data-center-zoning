@@ -1,0 +1,102 @@
+[
+  {
+    "id": "as-admin-2024",
+    "url": "https://www.osas.as/_files/ugd/4c56eb_4230571f871d4c7590fbe5ae9b1f771b.pdf",
+    "attempted_at": "2026-12-19T00:06:46.579751+00:00",
+    "access_outcome": "retrieved_pdf",
+    "raw_path": "cache/research-territories/2026-12-19/as-admin-2024.pdf",
+    "sha256": "85bcdfd81ff63c3b60c06bfd124803e4566ef7564f5430f2e41dfeed5ccce18e",
+    "bytes": 13584721,
+    "text_path": "data/research/territories/2026-12-19/as-admin-2024.json",
+    "text_sha256": "6d1c58c14f2ff982bc71a93705767f3ad7f38789983ea5f4ee280d8c998d0006",
+    "pages": 951,
+    "reading_scope": "Author read PDF pp. 7–8, 378, 436–437, 516, 521, 617–618, 730–736 and 743. Keyword screen of extracted 951-page text; not a reading of all pages or a current statutory amendment review. Added only PNRS prior-approval and utility-plan requirements from pp. 732–736. Local telecom chapter has an editorial provenance caveat; no ROW entitlement inferred."
+  },
+  {
+    "id": "pr-incentives-2026",
+    "url": "https://docs.pr.gov/files/DDEC/Incentivo-%20Leyes/Ley60-2019.pdf",
+    "attempted_at": "2026-12-19T00:08:30.040701+00:00",
+    "access_outcome": "retrieved_pdf",
+    "raw_path": "cache/research-territories/2026-12-19/pr-incentives-2026.pdf",
+    "sha256": "216c98d4b7a46d2ef1821ec96ddb1b8dc72f13ac838c43a20bbd3c9abc1a78da",
+    "bytes": 3140878,
+    "text_path": "data/research/territories/2026-12-19/pr-incentives-2026.json",
+    "text_sha256": "a8fb30f544fe609ac83a08d155ce5f42ac73843b410f93ffd1702549df8aa0f0",
+    "pages": 290,
+    "reading_scope": "Author read selected PDF pp. 86, 134–135, 137–140, 148–152 and 185. Keyword review of equipment/network terms. The May 12, 2026 compilation lists electronic-information and storage activities and general industrial tax provisions, but this pass does not establish fiber/network equipment eligibility. No tax provision promoted."
+  },
+  {
+    "id": "pr-broadband-plan",
+    "url": "https://docs.pr.gov/files/Broadband/Documentos/PRBP%20-%205%20A%C3%B1os.pdf",
+    "raw_path": "cache/research-territories/2026-12-19/pr-broadband-plan.pdf",
+    "text_path": "data/research/territories/2026-12-19/pr-broadband-plan.json",
+    "attempted_at": "2026-12-19T00:18:01.335595+00:00",
+    "sha256": "cfa664b7386e96bb77695bdf43c457489ca6c660b7542897112aa5def812a187",
+    "bytes": 21390838,
+    "access_outcome": "retrieved_pdf",
+    "text_sha256": "ddc350beb0ece764b5ba6611ed072bff8ee8142252a39dc4f00e89df78fb16e6",
+    "pages": 121,
+    "extractor": "PyMuPDF 1.26.4",
+    "reading_scope": "Author read PDF pp. 87–90 on environmental, private-property and pole/conduit barriers. Historical planning document discusses 2019 small-wireless legislation and code annulments through 2023; not proof of the currently operative 2026 permit regime. No 30-day approval entitlement promoted."
+  },
+  {
+    "id": "gu-broadband-plan",
+    "url": "https://governor.guam.gov/wp-content/uploads/2023/08/Guam-5-Year-Action-Plan-Final-082823.pdf",
+    "raw_path": "cache/research-territories/2026-12-19/gu-broadband-plan.pdf",
+    "text_path": "data/research/territories/2026-12-19/gu-broadband-plan.json",
+    "attempted_at": "2026-12-19T00:21:29.954037+00:00",
+    "access_outcome": "capture_or_extraction_failed",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "id": "vi-row-2025",
+    "url": "https://dpw.vi.gov/wp-content/uploads/2025/06/VI-ROW-Manual-2025.pdf",
+    "raw_path": "cache/research-territories/2026-12-19/vi-row-2025.pdf",
+    "text_path": "data/research/territories/2026-12-19/vi-row-2025.json",
+    "attempted_at": "2026-12-19T00:18:59.908013+00:00",
+    "sha256": "15163bbe28714ceb5f960ad1e69761ec83936ffa00db448d0707dd01ae36b97d",
+    "bytes": 626268,
+    "access_outcome": "retrieved_pdf",
+    "text_sha256": "2b8b9b803a7798153cf87e5e039a3212d72e4ee04b49883367958b48e64c550a",
+    "pages": 42,
+    "extractor": "PyMuPDF 1.26.4",
+    "reading_scope": "Author read PDF pp. 8–12 of 42, utility-coordination SOP. Applies to DPW highway projects involving ROW acquisitions; not a general access right for private fiber construction. Added bounded plan/estimate submission guidance, pending independent review."
+  },
+  {
+    "id": "mp-telecom-regulations",
+    "url": "https://www.cnmilaw.gov/docs/admincode/T45/T45-10.pdf",
+    "raw_path": "cache/research-territories/2026-12-19/mp-telecom-regulations.pdf",
+    "text_path": "data/research/territories/2026-12-19/mp-telecom-regulations.json",
+    "attempted_at": "2026-12-19T00:21:33.027082+00:00",
+    "sha256": "9861f21aee102053f1666300895e8916971134c39e5aac78bd83aea4a6ff292e",
+    "bytes": 343339,
+    "access_outcome": "retrieved_pdf",
+    "text_sha256": "29e9acdd0290ea9f31f0baeabb90b9b1bf697fae1561f245087de7cf94e45573",
+    "pages": 25,
+    "extractor": "PyMuPDF 1.26.4",
+    "reading_scope": "Read live LRC contents and chapter-authority/history pp. 1–5; machine keyword screen across 25 extracted pages. No ROW, conduit or data-center clause located by those terms. Selected review only; does not establish absence in statutes, other regulations or later registers."
+  },
+  {
+    "id": "mp-tax-certificate",
+    "url": "https://www.cnmilaw.gov/docs/admincode/T25/T25-30.pdf",
+    "raw_path": "cache/research-territories/2026-12-19/mp-tax-certificate.pdf",
+    "text_path": "data/research/territories/2026-12-19/mp-tax-certificate.json",
+    "attempted_at": "2026-12-19T00:21:34.114802+00:00",
+    "sha256": "897ff913868abcfe03c798327231a4fe994e5ed28081212e50f5b93f34a81b6a",
+    "bytes": 157650,
+    "access_outcome": "retrieved_pdf",
+    "text_sha256": "fa4dbee10addd2815be7cb4587c872247a525ea778cbe33489d2ad59fb053677",
+    "pages": 19,
+    "extractor": "PyMuPDF 1.26.4",
+    "reading_scope": "Author read PDF pp. 2–6 and 15: chapter authority/history, high-technology and internet-business definitions, submission requirements and effects of suspension/revocation. No data-center network-equipment coverage established. Remaining tax-benefit clauses, statutes and later amendments require further review; no tax provision promoted."
+  },
+  {
+    "id": "pr-small-wireless-law",
+    "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/127-2019.pdf",
+    "raw_path": "cache/research-territories/2026-12-19/pr-small-wireless-law.pdf",
+    "text_path": "data/research/territories/2026-12-19/pr-small-wireless-law.json",
+    "attempted_at": "2026-12-19T00:21:34.837883+00:00",
+    "access_outcome": "capture_or_extraction_failed",
+    "error": "Refused: robots.txt disallows https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/127-2019.pdf"
+  }
+]

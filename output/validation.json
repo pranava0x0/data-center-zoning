@@ -1,6 +1,6 @@
 {
-  "rules": 417,
-  "default_visible_count": 389,
+  "rules": 420,
+  "default_visible_count": 392,
   "held_count": 28,
   "visible_by_state": {
     "VA": 45,
@@ -16,7 +16,7 @@
     "CA": 16,
     "GA": 15,
     "NY": 4,
-    "IL": 13,
+    "IL": 14,
     "FL": 3,
     "PA": 30,
     "WA": 4,
@@ -55,14 +55,14 @@
     "DC": 6,
     "PR": 1,
     "VT": 1,
-    "AS": 1,
+    "AS": 3,
     "GU": 1,
     "MP": 2,
     "VI": 2
   },
   "distinct_urls": 272,
   "checks": {
-    "snapshot_match": 348,
+    "snapshot_match": 351,
     "retrieval_unavailable": 28,
     "visual_source_check": 41
   },
@@ -81,7 +81,7 @@
     "CA": 16,
     "GA": 15,
     "NY": 5,
-    "IL": 13,
+    "IL": 14,
     "FL": 3,
     "PA": 30,
     "WA": 6,
@@ -120,7 +120,7 @@
     "DC": 6,
     "PR": 1,
     "VT": 1,
-    "AS": 1,
+    "AS": 3,
     "GU": 1,
     "MP": 2,
     "VI": 2

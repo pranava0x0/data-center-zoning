@@ -9,7 +9,7 @@ no accuracy estimate has been established. Existing telecom validation remains a
 Run `make audit` to validate the labels and regenerate `output/audit/2026-12-18.json`.
 Run `make audit-uat` for the audit-page browser checks at four viewport sizes.
 `make site` also validates the worksheet and packages the draw, labels, adjudications and scores in the
-checksummed release (`2026-12-18-v2`, schema `1.2.0`). Invalid completed labels stop publication.
+checksummed release (`2026-12-18-v3`, schema `1.2.0`). Invalid completed labels stop publication.
 
 The draw uses SHA-256 ranking with seed 20261218 and equal round-robin allocation across nonempty strata.
 Each stratum receives at least one entry; small strata can be censuses. Input file hashes, marker cutoffs,
@@ -65,3 +65,5 @@ an adequate completed sample. This workflow implements the audit infrastructure 
 not satisfy its independent-review or decision-maker-evidence acceptance checks.
 
 The original geographic-check snapshot is retained under `data/audit/2026-12-18/frame/` because upstream research added Washoe County after this draw was frozen. Replay tests use that pinned input; they do not redraw the sample after seeing it.
+
+The v3 additions do not redraw or relabel the frozen sample. Its saved inputs and fingerprints remain the original audit frame. No result has been scored as accurate merely because the release software passed.

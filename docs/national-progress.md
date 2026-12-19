@@ -13,7 +13,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [Georgia](../viewer/index.html#view=permits&state=GA) | 232 | Douglas County (22) | Alpharetta city (9) | 15 | 364 | 228 |
 | [Arizona](../viewer/index.html#view=permits&state=AZ) | 176 | Maricopa County (69) | Mesa city (17) | 13 | 509 | 90 |
 | [New York](../viewer/index.html#view=permits&state=NY) | 168 | Niagara County (13) | Niagara Falls city (12) | 4 | 506 | 0 |
-| [Illinois](../viewer/index.html#view=permits&state=IL) | 164 | Cook County (36) | Elk Grove Village village (21) | 13 | 403 | 153 |
+| [Illinois](../viewer/index.html#view=permits&state=IL) | 164 | Cook County (36) | Elk Grove Village village (21) | 14 | 403 | 153 |
 | [Florida](../viewer/index.html#view=permits&state=FL) | 141 | Miami-Dade County (4), Orange County (4) | Eatonville town (3) | 3 | 51 | 4 |
 | [Pennsylvania](../viewer/index.html#view=permits&state=PA) | 132 | Venango County (32) | Green Tree borough (1), Philadelphia city (1), Pittsburgh city (1) | 30 | 142 | 14 |
 | [Washington](../viewer/index.html#view=permits&state=WA) | 117 | Grant County (33) | Quincy city (33) | 4 | 91 | 14 |
@@ -58,7 +58,7 @@ State order follows operating, under-construction and planned listings in the [d
 | [District of Columbia](../viewer/index.html#view=permits&state=DC) | 13 | District of Columbia (1) | — | 6 | 18 | 0 |
 | [Puerto Rico](../viewer/index.html#view=permits&state=PR) | 11 | Guaynabo Municipio (1), San Juan Municipio (1) | — | 1 | 33 | 0 |
 | [Vermont](../viewer/index.html#view=permits&state=VT) | 9 | Windham County (1) | — | 1 | 8 | 0 |
-| [American Samoa](../viewer/index.html#view=permits&state=AS) | — | — | — | 1 | 1 | 1 |
+| [American Samoa](../viewer/index.html#view=permits&state=AS) | — | — | — | 3 | 1 | 1 |
 | [Guam](../viewer/index.html#view=permits&state=GU) | — | — | — | 1 | 9 | 3 |
 | [Commonwealth of the Northern Mariana Islands](../viewer/index.html#view=permits&state=MP) | — | — | — | 2 | 0 | 0 |
 | [United States Virgin Islands](../viewer/index.html#view=permits&state=VI) | — | — | — | 2 | 1 | 1 |

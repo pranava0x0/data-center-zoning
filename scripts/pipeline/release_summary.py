@@ -1,6 +1,6 @@
 """Write the handoff from the UAT, COMPASS, coverage and byte-audit outputs."""
 import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))  # scripts/ on the import path
-import csv
+import csv, hashlib
 import lib.discovery as c
 def main():
  def j(name):return c.read(c.OUT/(name+'.json'),{})
@@ -10,6 +10,7 @@ def main():
  assert qa['passed'] and not qa['errors'] and checks['check']=='pass' and not checks['errors'] and geo['local_first_pass_complete']
  # Each browser profile must have loaded exactly the bytes in the finalized standalone HTML.
  size=(c.R/'viewer/index.html').stat().st_size
+ assert qa.get('standalone_sha256')==hashlib.sha256((c.R/'viewer/index.html').read_bytes()).hexdigest(), 'Browser report describes different standalone bytes; run make uat'
  for v in qa['profiles'].values():assert v['coldAssetBytes']==size, 'Browser report describes a different build; run make uat'
  assert mat['history_records_with_matched_bytes']==h['rows'] and not mat['unmatched_hashes']
  with (c.OUT/'priority_local_backlog.csv').open() as fp:backlog=len(list(csv.DictReader(fp)))
@@ -53,16 +54,23 @@ The [COMPASS cross-check](../output/compass_crosscheck.json) reconciles {checks[
     dest+='\n**Independent accuracy audit.** Frozen sample: '+str(audit['sample_size'])+' entries; '+', '.join(k.replace('_',' ')+': '+str(v) for k,v in sorted(audit['outcomes'].items()))+'. Source checks and accuracy measurements are separate. [Audit page](../viewer/accuracy.html) · [Review protocol](accuracy-audit.md).\n'
  research=j('research/national-status')
  if research:
-    dest+=f"\n**Exhaustive research.** {research['exhaustive_area_count']}/{research['area_count']} areas established exhaustive. Geographic presence and cached replay do not close local ordinance or permit research. [National reconciliation](../output/research/national-status.json) · [Territory source pass](2026-12-18-territory-telecom-review.md).\n"
+    dest+=f"\n**Exhaustive research.** {research['exhaustive_area_count']}/{research['area_count']} areas established exhaustive. Geographic presence and cached replay do not close local ordinance or permit research. [National reconciliation](../output/research/national-status.json) · [Territory source pass](2026-12-19-territory-source-review.md).\n"
  interchange=j('compass/data-center-interchange')
  if interchange:
-    dest+=f"\n**COMPASS interchange.** {interchange['exported_outputs']} numeric candidate outputs validate against the pinned {interchange['contract_tag']} schema. Independent semantic/full-excerpt review and actual upstream ingestion remain unproven. [Contract and limitations](compass-interchange.md) · [Comparison viewer](../viewer/explorer.html).\n"
+    dest+=f"\n**COMPASS interchange.** {interchange['exported_outputs']} numeric candidate outputs validate against the pinned {interchange['contract_tag']} schema."
+    upstream=j('research/compass-upstream-smoke')
+    if upstream and upstream['passed']:
+       dest+=f" The actual upstream structured-data finalizer preserves all {upstream['output_rows']} candidates and their source excerpts. [Finalizer check](../output/research/compass-upstream-smoke.json)."
+    dest+=' Independent legal review, LLM extraction and hosted viewer ingestion remain unproven. [Contract and limitations](compass-interchange.md) · [Comparison viewer](../viewer/explorer.html).\n'
  replay=j('research/snapshot-replay')
  if replay and replay['passed']:
-    dest+='\n**Snapshot repeatability.** An isolated working-tree copy without the ignored evidence cache, with Python network connections blocked, rebuilt a byte-identical release ZIP. [Recorded result](../output/research/snapshot-replay.json) · [Repeat script](../scripts/review/snapshot_replay.py). This checks packaging rather than exhaustive research.\n'
+    artifacts='release ZIP and standalone viewer' if replay.get('standalone_byte_identical') else 'release ZIP'
+    dest+=f'\n**Snapshot repeatability.** An isolated working-tree copy without the ignored evidence cache, with Python network connections blocked, rebuilt a byte-identical {artifacts}. [Recorded result](../output/research/snapshot-replay.json) · [Repeat script](../scripts/review/snapshot_replay.py). This checks packaging rather than exhaustive research.\n'
  companion=j('research/companion-noise-review')
  if companion and not companion['integration_ready']:
     dest+='\n**Companion model review.** Three noise-engine integration checks fail at the reviewed companion revision. Its uncited presets remain outside legal-feature exports. [Review findings](2026-12-18-antigravity-noise-review.md) · [Recorded checks](../output/research/companion-noise-review.json).\n'
+ elif companion:
+    dest+='\n**Companion model repair.** The three reproduced numeric-engine regressions pass at the recorded repair revision. Shared synthetic fixtures and the companion test suite also pass. Presets are explicitly illustrative; no adopted legal preset or measured acoustic accuracy has been validated. [Review and repair](2026-12-18-antigravity-noise-review.md) · [Recorded checks](../output/research/companion-noise-review.json).\n'
  dest+='\n[All browser journeys and measured interaction budgets](../output/uat.json) · [Repeat the build](../Makefile) · [Token and storage estimates](scale.md).\n'
  (c.R/'docs/release-checks.md').write_text(dest)
 if __name__=='__main__':main()

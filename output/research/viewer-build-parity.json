@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "byte_identical": true,
+  "python_network_blocked": true,
+  "builds": {
+    "full_cache": {
+      "bytes": 2992247,
+      "sha256": "074d82f55053cf8e59f4cd1e6acca72f7b4fbbdf0d8b6b27e02d9784dc3599ef",
+      "stdout": "Standalone atlas: 2,992,247 bytes; 55 state permit registers"
+    },
+    "snapshot": {
+      "bytes": 2992247,
+      "sha256": "074d82f55053cf8e59f4cd1e6acca72f7b4fbbdf0d8b6b27e02d9784dc3599ef",
+      "stdout": "Standalone atlas: 2,992,247 bytes; 55 state permit registers"
+    }
+  },
+  "meaning": "Current evidence labels and frozen display polygons produce identical standalone HTML in both modes; not a research-completeness check."
+}

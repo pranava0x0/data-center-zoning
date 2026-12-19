@@ -1,18 +1,21 @@
 {
-  "revision": "5fc49342fb4e675783b7eaeb537e42f92c1e514c",
+  "revision": "8bac007b5ee1d2e11ad26a2c94aecf760e63c750",
   "working_tree_included": true,
-  "copied_files": 2492,
+  "copied_files": 2542,
   "initial_cache_present": false,
-  "input_inventory_sha256": "b8d75f09f5c7088a668551b8cf21fb048f4f890c452bc46cf4f3364895a24818",
+  "input_inventory_sha256": "365ea13c2162451d923ebf93da6ffbe5b01ebaadee49fb40afbc536f7b4999ba",
   "python_network_blocked": true,
   "site_exit_code": 0,
   "original_archives": {
-    "atlas-2026-12-18-v2.zip": "7a26ba8095cb742ab49c95aa67c2f8d75ddc6eb164e01590ff5252f91a5117e4"
+    "atlas-2026-12-18-v3.zip": "5486e29586d737a8214934ba59e1321d7a928be41a128dd51904d7d0ede471de"
   },
   "replayed_archives": {
-    "atlas-2026-12-18-v2.zip": "7a26ba8095cb742ab49c95aa67c2f8d75ddc6eb164e01590ff5252f91a5117e4"
+    "atlas-2026-12-18-v3.zip": "5486e29586d737a8214934ba59e1321d7a928be41a128dd51904d7d0ede471de"
   },
   "byte_identical": true,
+  "standalone_original_sha256": "074d82f55053cf8e59f4cd1e6acca72f7b4fbbdf0d8b6b27e02d9784dc3599ef",
+  "standalone_replayed_sha256": "074d82f55053cf8e59f4cd1e6acca72f7b4fbbdf0d8b6b27e02d9784dc3599ef",
+  "standalone_byte_identical": true,
   "passed": true,
-  "reading": "Isolated snapshot packaging replay of the then-current working tree; not a research-completeness or full source-cache replay check."
+  "reading": "Isolated snapshot packaging and standalone-viewer replay of the working tree; not exhaustive research or full source-cache replay."
 }

@@ -878,11 +878,13 @@
   "https://www.osas.as/_files/ugd/4c56eb_4230571f871d4c7590fbe5ae9b1f771b.pdf": {
     "url": "https://www.osas.as/_files/ugd/4c56eb_4230571f871d4c7590fbe5ae9b1f771b.pdf",
     "resolved": "https://www.osas.as/_files/ugd/4c56eb_4230571f871d4c7590fbe5ae9b1f771b.pdf",
-    "fetched_at": "2026-11-16T05:45:38+00:00",
     "sha256": "85bcdfd81ff63c3b60c06bfd124803e4566ef7564f5430f2e41dfeed5ccce18e",
     "text_sha256": "47d473e18f1694d9563a0a12c789b0b5f9f160ffbec61296b680ac93d0e0ecec",
     "bytes": 13584721,
-    "adapter": "pdf"
+    "adapter": "pdf",
+    "fetched_at": "2026-12-19T00:06:46.579751+00:00",
+    "imported_from": "cache/research-territories/2026-12-19/as-admin-2024.pdf",
+    "capture_method": "HTTP response; official Secretary of American Samoa 2024 codification; later amendments not exhaustively reviewed"
   },
   "https://bsp.guam.gov/guam%E2%80%90development%E2%80%90guidebook/": {
     "url": "https://bsp.guam.gov/guam%E2%80%90development%E2%80%90guidebook/",

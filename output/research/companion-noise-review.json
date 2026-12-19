@@ -1,19 +1,34 @@
 {
-  "revision": "8435f0db706f58e6cf90b50210627ceb12570126",
+  "revision": "1e8e39a09e92bec9c20b92f22d3ec6c02b9df719",
+  "working_tree_dirty": false,
+  "engine_sha256": {
+    "tools/screen_proposal.py": "36682275a409265e720de20cb00900caff54ae257a408cf656d6bcd8526e7f8f",
+    "viz/iso9613.js": "ba111c4ab4e13f88f2de038a8662ec804322f854f9bf92d86f26bcf5e9683f8e"
+  },
   "custom_test_limits": "Hypothetical inputs only; not a test of any actual ordinance.",
-  "python_day_pass": true,
-  "python_setback_pass": true,
+  "python_day_pass": false,
+  "python_setback_pass": false,
   "javascript": {
     "day_pass": false,
-    "empty_pass": true,
+    "empty_pass": null,
     "setback_pass": false
   },
   "checks": {
-    "daytime_verdict_parity": false,
-    "no_positive_verdict_without_receivers": false,
-    "zoning_setback_verdict_parity": false
+    "daytime_verdict_parity": true,
+    "no_positive_verdict_without_receivers": true,
+    "zoning_setback_verdict_parity": true
   },
-  "integration_ready": false,
+  "integration_ready": true,
+  "readiness_scope": "Three modeled numeric-engine regression checks only; not legal ingestion or acoustic accuracy validation.",
+  "adopted_legal_presets_validated": false,
   "repository_url": "https://github.com/pranava0x0/datacentermodeling",
-  "source_changes_made": false
+  "source_changes_made": true,
+  "companion_branch": "codex/ordinance-verdict-parity",
+  "validation": {
+    "repository_tests": 58,
+    "proposal_tests": 13,
+    "shared_verdict_cases": 20,
+    "full_proposal_comparisons": 5,
+    "browser_console_errors": 0
+  }
 }

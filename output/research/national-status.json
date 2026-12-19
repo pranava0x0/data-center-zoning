@@ -12,7 +12,11 @@
     "output/rules.json",
     "output/permit_history.csv",
     "output/telecom/release.json",
-    "output/telecom/state_scope.json"
+    "output/telecom/state_scope.json",
+    "data/history/territories/territorial_review.json",
+    "data/national/territory_history_checks.json",
+    "data/national/outlying.json",
+    "data/research/outlying/2026-12-19/authority-review.json"
   ],
   "jurisdictions": [
     {
@@ -38,6 +42,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -70,6 +75,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -102,6 +108,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -135,6 +142,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -167,6 +175,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -197,6 +206,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -229,6 +239,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -243,7 +254,7 @@
       "name": "Illinois",
       "geographic_entries": 3259,
       "government_roster_entries": 6923,
-      "published_local_provisions": 12,
+      "published_local_provisions": 13,
       "held_provisions": 0,
       "history_events": 403,
       "published_telecom_requirements": 8,
@@ -262,6 +273,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -292,6 +304,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -324,6 +337,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -355,6 +369,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -387,6 +402,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -419,6 +435,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -452,6 +469,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -484,6 +502,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -516,6 +535,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -548,6 +568,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -580,6 +601,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -610,6 +632,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -642,6 +665,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -673,6 +697,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -704,6 +729,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -735,6 +761,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -764,6 +791,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -794,6 +822,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -824,6 +853,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -855,6 +885,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -885,6 +916,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -914,6 +946,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -944,6 +977,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -975,6 +1009,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1006,6 +1041,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1036,6 +1072,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1066,6 +1103,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1096,6 +1134,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1128,6 +1167,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1157,6 +1197,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1189,6 +1230,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1219,6 +1261,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1250,6 +1293,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1277,6 +1321,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1307,6 +1352,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1336,6 +1382,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1363,6 +1410,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1394,6 +1442,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1424,6 +1473,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1451,6 +1501,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1483,6 +1534,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1510,6 +1562,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1539,6 +1592,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1568,6 +1622,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "not established",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1598,6 +1653,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1624,6 +1680,17 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": {
+        "notice_documents": 34,
+        "notice_pages": 34,
+        "notice_errors": 0,
+        "initially_text_poor_pages": 0,
+        "ocr_screened_pages": 0,
+        "gis_layers": 0,
+        "gis_rows": 0,
+        "gis_described_rows": 0,
+        "scope": "Frozen linked notice texts and disclosed GIS descriptions only; not a complete permit ledger or a legal absence finding."
+      },
       "telecom_research": "not established",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1651,6 +1718,7 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": null,
       "telecom_research": "not established",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1677,7 +1745,18 @@
       "priority_statuses": {},
       "exhaustive": false,
       "ordinance_research": "partial",
-      "permit_research": "no reviewed history series",
+      "permit_research": "bounded discovery reviewed; no verified event series",
+      "permit_discovery": {
+        "notice_documents": 111,
+        "notice_pages": 116,
+        "notice_errors": 0,
+        "initially_text_poor_pages": 19,
+        "ocr_screened_pages": 19,
+        "gis_layers": 2,
+        "gis_rows": 260,
+        "gis_described_rows": 256,
+        "scope": "Frozen linked notice texts and disclosed GIS descriptions only; not a complete permit ledger or a legal absence finding."
+      },
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1695,7 +1774,7 @@
       "published_local_provisions": 0,
       "held_provisions": 0,
       "history_events": 1,
-      "published_telecom_requirements": 1,
+      "published_telecom_requirements": 2,
       "priority_targets": 0,
       "telecom_core_statuses": {
         "found": 1,
@@ -1705,6 +1784,17 @@
       "exhaustive": false,
       "ordinance_research": "partial",
       "permit_research": "partial",
+      "permit_discovery": {
+        "notice_documents": 141,
+        "notice_pages": 489,
+        "notice_errors": 0,
+        "initially_text_poor_pages": 3,
+        "ocr_screened_pages": 3,
+        "gis_layers": 0,
+        "gis_rows": 0,
+        "gis_described_rows": 0,
+        "scope": "Frozen linked notice texts and disclosed GIS descriptions only; not a complete permit ledger or a legal absence finding."
+      },
       "telecom_research": "partial",
       "remaining": [
         "Inventory all applicable authorities and source editions",
@@ -1722,63 +1812,225 @@
         "id": "UM-Baker",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Baker",
+          "name": "Baker Island",
+          "source_id": "baker-island",
+          "url": "https://www.fws.gov/locations/baker-island-national-wildlife-refuge",
+          "source_sha256": "615c1816f791c32e3d78378dfb8d2ac353a30048cfed1687eb959251c0d6a528",
+          "text_sha256": "d08a90bb1327d9f1e447cfad6272bde2a0ec29808680955453111290f02e15ea",
+          "source_manifest": "data/research/outlying/2026-12-19/pages.json",
+          "note": "FWS special-use permit; appropriateness and compatibility review; public access closed.",
+          "authority": "U.S. Fish and Wildlife Service",
+          "support_status": "selected primary agency guidance reviewed",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Access guidance is not a land grant, zoning entitlement or construction approval. Project-specific land control, compatibility, environmental, coastal/marine and other applicable approvals remain unreviewed.",
+          "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+          "source_capture_date": "2026-12-19T00:44:42.362411+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       },
       {
         "name": "Howland Island",
         "id": "UM-Howland",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Howland",
+          "name": "Howland Island",
+          "source_id": "howland-island",
+          "url": "https://www.fws.gov/locations/howland-island-national-wildlife-refuge",
+          "source_sha256": "f9cdc2d85c2e69a911c0f52d4177b523954b05743148ef2982c9334b1c0446b3",
+          "text_sha256": "87da7c92df534e576eb8d81b68e4b865f1f603a9d8cb99a8f47b28738539386c",
+          "source_manifest": "data/research/outlying/2026-12-19/pages.json",
+          "note": "FWS special-use permit; appropriateness and compatibility review; public access closed.",
+          "authority": "U.S. Fish and Wildlife Service",
+          "support_status": "selected primary agency guidance reviewed",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Access guidance is not a land grant, zoning entitlement or construction approval. Project-specific land control, compatibility, environmental, coastal/marine and other applicable approvals remain unreviewed.",
+          "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+          "source_capture_date": "2026-12-19T00:44:42.611184+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       },
       {
         "name": "Jarvis Island",
         "id": "UM-Jarvis",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Jarvis",
+          "name": "Jarvis Island",
+          "source_id": "jarvis-island",
+          "url": "https://www.fws.gov/locations/jarvis-island-national-wildlife-refuge",
+          "source_sha256": "f1d201d863213d4982674fd56526fa7ecb6869de7dd7158c7f3f0afaa68c28e0",
+          "text_sha256": "8886c36da022f64427ab21ff3f090b36b0ec9b0986959a0484f0725d20595b40",
+          "source_manifest": "data/research/outlying/2026-12-19/pages.json",
+          "note": "FWS special-use permit; appropriateness and compatibility review; public access closed.",
+          "authority": "U.S. Fish and Wildlife Service",
+          "support_status": "selected primary agency guidance reviewed",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Access guidance is not a land grant, zoning entitlement or construction approval. Project-specific land control, compatibility, environmental, coastal/marine and other applicable approvals remain unreviewed.",
+          "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+          "source_capture_date": "2026-12-19T00:44:42.880880+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       },
       {
         "name": "Johnston Atoll",
         "id": "UM-Johnston",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Johnston",
+          "name": "Johnston Atoll",
+          "source_id": "johnston-atoll",
+          "url": "https://www.fws.gov/locations/johnston-atoll-national-wildlife-refuge",
+          "source_sha256": "56151775696442b92e2b74bc5d6c461b073bc3a4346fa6c75d0f0119dbf93a32",
+          "text_sha256": "96a9608b36f7b3326c2e382dca2ca61dfc0467d0c001c131bcf749120371cfbf",
+          "source_manifest": "data/research/outlying/2026-12-19/pages.json",
+          "note": "FWS special-use permit plus Air Force land-access approval; public access closed.",
+          "authority": "U.S. Fish and Wildlife Service and U.S. Air Force",
+          "support_status": "selected primary agency guidance reviewed",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Access guidance is not a land grant, zoning entitlement or construction approval. Project-specific land control, compatibility, environmental, coastal/marine and other applicable approvals remain unreviewed.",
+          "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+          "source_capture_date": "2026-12-19T00:44:43.151300+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       },
       {
         "name": "Kingman Reef",
         "id": "UM-Kingman",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Kingman",
+          "name": "Kingman Reef",
+          "source_id": "kingman-reef",
+          "url": "https://www.fws.gov/locations/kingman-reef-national-wildlife-refuge",
+          "source_sha256": "c3481b3313beddbde7d636bac0f579d80988b3167c9e791c633852e69241cb15",
+          "text_sha256": "daba1c5e7d1fc79964d97989bbe8dae35668b01d06ca6586497820064484a6f6",
+          "source_manifest": "data/research/outlying/2026-12-19/pages.json",
+          "note": "FWS special-use permit for appropriate activities; public access closed.",
+          "authority": "U.S. Fish and Wildlife Service",
+          "support_status": "selected primary agency guidance reviewed",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Access guidance is not a land grant, zoning entitlement or construction approval. Project-specific land control, compatibility, environmental, coastal/marine and other applicable approvals remain unreviewed.",
+          "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+          "source_capture_date": "2026-12-19T00:44:43.441970+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       },
       {
         "name": "Midway Atoll",
         "id": "UM-Midway",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Midway",
+          "name": "Midway Atoll",
+          "source_id": "midway-atoll",
+          "url": "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge",
+          "source_sha256": "8e5cf9328bc41124d7aa047185d6c90f5005f914d960db5a74c3a1d39559b4f0",
+          "text_sha256": "2154df5e955deb847f6eaa12732e40aff1c66cea758546f7bd8f927077cc34d9",
+          "source_manifest": "data/research/outlying/2026-12-19/pages.json",
+          "note": "FWS says all activities and entry require a permit; public visitation currently closed.",
+          "authority": "U.S. Fish and Wildlife Service",
+          "support_status": "selected primary agency guidance reviewed",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Access guidance is not a land grant, zoning entitlement or construction approval. Project-specific land control, compatibility, environmental, coastal/marine and other applicable approvals remain unreviewed.",
+          "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+          "source_capture_date": "2026-12-19T00:44:43.706049+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       },
       {
         "name": "Navassa Island",
         "id": "UM-Navassa",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Navassa",
+          "name": "Navassa Island",
+          "source_id": "navassa-island",
+          "url": "https://www.fws.gov/locations/navassa-island-national-wildlife-refuge",
+          "source_sha256": "be6e7ca15c79d159336a1ca72eff3d5f3a971734060d690d17e8c49e71256d7e",
+          "text_sha256": "23cff9130226b4cfbd47d0afc67777ea2b8e5da2b2ce7065df104dc550101f1f",
+          "source_manifest": "data/research/outlying/2026-12-19/pages.json",
+          "note": "FWS refuge closed to public; the reviewed page does not specify a construction-permit procedure.",
+          "authority": "U.S. Fish and Wildlife Service",
+          "support_status": "selected primary agency guidance reviewed",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Access guidance is not a land grant, zoning entitlement or construction approval. Project-specific land control, compatibility, environmental, coastal/marine and other applicable approvals remain unreviewed.",
+          "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+          "source_capture_date": "2026-12-19T00:44:43.921523+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       },
       {
         "name": "Palmyra Atoll",
         "id": "UM-Palmyra",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Palmyra",
+          "name": "Palmyra Atoll",
+          "source_id": "palmyra-atoll",
+          "url": "https://www.fws.gov/locations/palmyra-atoll-national-wildlife-refuge",
+          "source_sha256": "b9b2097229e8fa957f9347679d7d3baf2ed485ff11c02c2a4af9bb7c227a62ce",
+          "text_sha256": "82bf52f3460ca14cc24ad9a853fb3552a0d229cc89d84c82b720eb90cdf78988",
+          "source_manifest": "data/research/outlying/2026-12-19/pages.json",
+          "note": "FWS special-use permits or specific partnerships; additional manager-presence and private-property access conditions.",
+          "authority": "U.S. Fish and Wildlife Service",
+          "support_status": "selected primary agency guidance reviewed",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Access guidance is not a land grant, zoning entitlement or construction approval. Project-specific land control, compatibility, environmental, coastal/marine and other applicable approvals remain unreviewed.",
+          "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+          "source_capture_date": "2026-12-19T00:44:44.198560+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       },
       {
         "name": "Wake Atoll",
         "id": "UM-Wake",
         "url": "https://www.doi.gov/oia/islands/politicatypes",
         "note": "No municipal issuer in the Census government roster",
-        "research_status": "exhaustive research not established"
+        "research_status": "exhaustive research not established",
+        "authority_review": {
+          "id": "UM-Wake",
+          "name": "Wake Atoll",
+          "source_id": "wake-island-code-2025",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title32-vol6/pdf/CFR-2025-title32-vol6-part935.pdf",
+          "source_sha256": "aae16eef2801c10f93091ddad6b3a5341ac85cc5ea245532f4c058a4d79d567e",
+          "text_sha256": "5425a4248d89a3154f812b1630d6bd0bf6875f8bfc7fa44394fe2a9390a7398b",
+          "source_manifest": "data/research/outlying/2026-12-19/pdfs.json",
+          "note": "2025 Wake Island Code: Commander island permits for profit activities and structures/major alterations; current amendments unverified.",
+          "authority": "Secretary of the Air Force; delegated civil administration under 32 CFR 935.10",
+          "support_status": "selected 2025 annual CFR sections reviewed; current edition unresolved",
+          "exhaustive": false,
+          "independent_review": "pending",
+          "limitations": "Annual edition only; current eCFR access failed. No finding about all current permits, real-property outgrants, military construction policy, refuge overlays, environmental approvals or actual project records.",
+          "reading_scope": "2025 annual CFR edition: PDF pages 2\u20133 (32 CFR 935.1, .3, .10\u2013.12), 15\u201316 (.150\u2013.165). Other pages extracted but not substantively reviewed. Later amendments and current Air Force instructions not validated.",
+          "source_capture_date": "2026-12-19T00:44:48.302254+00:00",
+          "review_file": "data/research/outlying/2026-12-19/authority-review.json"
+        }
       }
     ],
     "tribal_governments": 577,
