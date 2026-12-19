@@ -1,0 +1,1212 @@
+{
+  "schema_version": 1,
+  "draw_id": "2026-12-18",
+  "draw_sha256": "9ec4ba8d80a27b2c16759a42bfaabb10386114f97774423cb80bb7ccea9e6523",
+  "labels_sha256": "914ff6c177ff1415a98da40c0c356724853d9336d2de392ab104a1aeb1450b71",
+  "adjudications_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "sample_size": 150,
+  "review_dates": [],
+  "outcomes": {
+    "pending": 150
+  },
+  "review_minutes": 0,
+  "metrics": {
+    "discovery": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "wilson_95": null
+    },
+    "fields": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "wilson_95": null
+    },
+    "currency": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "wilson_95": null
+    }
+  },
+  "strata": [
+    {
+      "stratum": "county | unmapped | Cited ordinance or permit rule",
+      "population": 1,
+      "sampled": 1,
+      "outcomes": {
+        "pending": 1
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "county | unmapped | No municipal source joined",
+      "population": 6,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | high | Cited ordinance or permit rule",
+      "population": 33,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | high | No mention on pages read",
+      "population": 23,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | high | Possible mention on pages read",
+      "population": 1,
+      "sampled": 1,
+      "outcomes": {
+        "pending": 1
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | high | Website unavailable",
+      "population": 32,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | low | Cited ordinance or permit rule",
+      "population": 4,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | low | No mention on pages read",
+      "population": 84,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | low | Possible mention on pages read",
+      "population": 4,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | low | Website unavailable",
+      "population": 70,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | middle | Cited ordinance or permit rule",
+      "population": 5,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | middle | No mention on pages read",
+      "population": 12,
+      "sampled": 5,
+      "outcomes": {
+        "pending": 5
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | middle | Possible mention on pages read",
+      "population": 1,
+      "sampled": 1,
+      "outcomes": {
+        "pending": 1
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | middle | Website unavailable",
+      "population": 19,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | unmapped | Cited ordinance or permit rule",
+      "population": 27,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | unmapped | No mention on pages read",
+      "population": 8219,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | unmapped | No municipal source joined",
+      "population": 5081,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | unmapped | Possible mention on pages read",
+      "population": 140,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "municipality | unmapped | Website unavailable",
+      "population": 5793,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "special district | unmapped | Authority and discovery not established",
+      "population": 39313,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | high | Cited ordinance or permit rule",
+      "population": 3,
+      "sampled": 3,
+      "outcomes": {
+        "pending": 3
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | high | No mention on pages read",
+      "population": 4,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | high | No municipal source joined",
+      "population": 7,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | high | Website unavailable",
+      "population": 5,
+      "sampled": 5,
+      "outcomes": {
+        "pending": 5
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | low | Cited ordinance or permit rule",
+      "population": 3,
+      "sampled": 3,
+      "outcomes": {
+        "pending": 3
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | low | No mention on pages read",
+      "population": 21,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | low | No municipal source joined",
+      "population": 24,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | low | Possible mention on pages read",
+      "population": 1,
+      "sampled": 1,
+      "outcomes": {
+        "pending": 1
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | low | Website unavailable",
+      "population": 17,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | middle | Cited ordinance or permit rule",
+      "population": 1,
+      "sampled": 1,
+      "outcomes": {
+        "pending": 1
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | middle | No mention on pages read",
+      "population": 3,
+      "sampled": 3,
+      "outcomes": {
+        "pending": 3
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | middle | No municipal source joined",
+      "population": 3,
+      "sampled": 3,
+      "outcomes": {
+        "pending": 3
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | middle | Website unavailable",
+      "population": 3,
+      "sampled": 3,
+      "outcomes": {
+        "pending": 3
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | unmapped | Cited ordinance or permit rule",
+      "population": 15,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | unmapped | No mention on pages read",
+      "population": 1877,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | unmapped | No municipal source joined",
+      "population": 12323,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | unmapped | Possible mention on pages read",
+      "population": 112,
+      "sampled": 5,
+      "outcomes": {
+        "pending": 5
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "township | unmapped | Website unavailable",
+      "population": 1771,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "tribal | unmapped | No exact website match",
+      "population": 77,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "tribal | unmapped | No mention on pages read",
+      "population": 421,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "tribal | unmapped | Possible mention on pages read",
+      "population": 3,
+      "sampled": 3,
+      "outcomes": {
+        "pending": 3
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    },
+    {
+      "stratum": "tribal | unmapped | Website unavailable",
+      "population": 76,
+      "sampled": 4,
+      "outcomes": {
+        "pending": 4
+      },
+      "metrics": {
+        "discovery": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "fields": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        },
+        "currency": {
+          "numerator": 0,
+          "denominator": 0,
+          "percent": null,
+          "wilson_95": null
+        }
+      }
+    }
+  ],
+  "limits": "Unweighted agreement within the reviewed sample, not national precision or recall. Discovery denominator: reviewed jurisdictions with applicable documents. Fields and currency: explicit comparisons, clustered within jurisdictions. Wilson intervals are descriptive and do not adjust for clustering or unequal selection. Blocked, pending and no-applicable-document searches are reported separately; a no-document search is not proof of absence."
+}

@@ -589,5 +589,31 @@
     "authority": "City of Lowell Department of Planning and Development",
     "evidence": "Light Industrial (LI) zoning district",
     "effective_date": null
+  },
+  {
+    "id": "il-aurora-roof-chiller-setback",
+    "state": "IL",
+    "jurisdiction": "Aurora",
+    "geoid": "1703012",
+    "level": "city",
+    "topic": "setback",
+    "scope": "data center specific",
+    "summary": "Rooftop chillers must be separated from residential, hospital or educational uses by 1,500 feet, measured from the nearest part of the sound-attenuation screen or building parapet to the receiving property line. Later establishment of a neighboring protected use does not affect the existing conditional-use authorization.",
+    "status": "adopted",
+    "locator": "File 26-0112, exhibit A, §49-104.3(c)(25)(b)(ii), PDF p. 6",
+    "url": "https://aurora-il.legistar.com/View.ashx?M=F&ID=15344729&GUID=335E58EE-F2CE-4A65-A599-09C32F42233D",
+    "authority": "Aurora City Council",
+    "evidence": "one thousand five hundred (1,500’) feet",
+    "adopted": "2026-03-24",
+    "adoption_source": "https://aurora-il.legistar.com/LegislationDetail.aspx?ID=7952868&GUID=0E9BDDB4-3FA3-4C07-ADDD-4651228CF10B",
+    "thresholds": [
+      {
+        "metric": "roof-mounted chiller setback",
+        "operator": ">=",
+        "value": 1500,
+        "unit": "ft",
+        "context": "Residential, hospital or educational use; screen/parapet to receiving property line; later neighboring use does not undo the authorization."
+      }
+    ]
   }
 ]

@@ -17,6 +17,12 @@ AR,Arkansas,broadband_row_access,Broadband access and dig-once,core,found,1,0,ar
 AR,Arkansas,dc_network_tax,Data center network equipment tax,core,found,2,0,ar-dc-network-tax-data-center-equipment-exemption-names-ne ar-dc-network-tax-off-site-fiber-and-conduit-linking-data,
 AR,Arkansas,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://arkleg.state.ar.us/assembly/2025/2025R/Bills/HB1444.pdf
 AR,Arkansas,small_wireless,Small wireless,secondary,found,2,0,ar-small-wireless-arkansas-caps-small-wireless-permit-fees ar-small-wireless-arkansas-sets-a-60-day-decision-clock-fo,
+AS,American Samoa,dot_row_permit,State DOT permit,core,not_searched,0,0,,
+AS,American Samoa,local_row_authority,Local ROW authority,core,not_searched,0,0,,
+AS,American Samoa,broadband_row_access,Broadband access and dig-once,core,not_searched,0,0,,
+AS,American Samoa,dc_network_tax,Data center network equipment tax,core,not_searched,0,0,,
+AS,American Samoa,dc_specific_row,Data-center-specific telecom or ROW rule,core,not_searched,0,0,,
+AS,American Samoa,small_wireless,Small wireless,secondary,not_searched,0,0,,
 AZ,Arizona,dot_row_permit,State DOT permit,core,blocked,0,0,,https://azdot.gov/sites/default/files/2026-01/Encroachment-Permits-Guideline-Procedures.pdf
 AZ,Arizona,local_row_authority,Local ROW authority,core,blocked,0,0,,https://www.azleg.gov/ars/9/00582.htm
 AZ,Arizona,broadband_row_access,Broadband access and dig-once,core,blocked,0,0,,https://azdot.gov/sites/default/files/media/2022/10/AZ_HB2596_BROADBAND_FINAL-RULES.pdf
@@ -65,6 +71,12 @@ GA,Georgia,broadband_row_access,Broadband access and dig-once,core,found,1,0,ga-
 GA,Georgia,dc_network_tax,Data center network equipment tax,core,found,1,0,ga-dc-network-tax-data-center-sales-tax-exemption-names-sw,
 GA,Georgia,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://rules.sos.ga.gov/gac/560-12-2
 GA,Georgia,small_wireless,Small wireless,secondary,blocked,0,0,,https://www.legis.ga.gov/
+GU,Guam,dot_row_permit,State DOT permit,core,blocked,0,0,,https://www.guamcourts.org/compileroflaws/GCA/05gca/5gc053.pdf
+GU,Guam,local_row_authority,Local ROW authority,core,not_searched,0,0,,
+GU,Guam,broadband_row_access,Broadband access and dig-once,core,not_searched,0,0,,
+GU,Guam,dc_network_tax,Data center network equipment tax,core,not_searched,0,0,,
+GU,Guam,dc_specific_row,Data-center-specific telecom or ROW rule,core,not_searched,0,0,,
+GU,Guam,small_wireless,Small wireless,secondary,not_searched,0,0,,
 HI,Hawaii,dot_row_permit,State DOT permit,core,found,1,0,hi-dot-row-permit-hdot-requires-a-permit-for-ground-distur,
 HI,Hawaii,local_row_authority,Local ROW authority,core,found,1,0,hi-local-row-authority-counties-must-decide-broadband-permits-w,
 HI,Hawaii,broadband_row_access,Broadband access and dig-once,core,found,1,0,hi-broadband-row-access-state-broadband-permits-are-deemed-appro,
@@ -149,6 +161,12 @@ MO,Missouri,broadband_row_access,Broadband access and dig-once,core,found,1,0,mo
 MO,Missouri,dc_network_tax,Data center network equipment tax,core,found,1,0,mo-dc-tax-telecom-services,
 MO,Missouri,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://revisor.mo.gov/main/OneSection.aspx?section=67.1832
 MO,Missouri,small_wireless,Small wireless,secondary,found,2,0,mo-small-wireless-missouri-makes-small-wireless-collocatio mo-small-wireless-missouri-caps-small-wireless-application,
+MP,Northern Mariana Islands,dot_row_permit,State DOT permit,core,found,1,0,mp-public-row-work-permit,
+MP,Northern Mariana Islands,local_row_authority,Local ROW authority,core,not_searched,0,0,,
+MP,Northern Mariana Islands,broadband_row_access,Broadband access and dig-once,core,not_searched,0,0,,
+MP,Northern Mariana Islands,dc_network_tax,Data center network equipment tax,core,not_searched,0,0,,
+MP,Northern Mariana Islands,dc_specific_row,Data-center-specific telecom or ROW rule,core,not_searched,0,0,,
+MP,Northern Mariana Islands,small_wireless,Small wireless,secondary,not_searched,0,0,,
 MS,Mississippi,dot_row_permit,State DOT permit,core,found,2,0,ms-dot-row-permit-mdot-requires-36-inches-of-cover-for-bur ms-dot-row-permit-mdot-generally-bars-new-longitudinal-uti,
 MS,Mississippi,local_row_authority,Local ROW authority,core,found,1,0,ms-local-row-authority-mississippi-municipal-row-franchises-are,
 MS,Mississippi,broadband_row_access,Broadband access and dig-once,core,found,1,0,ms-broadband-row-access-mississippi-lets-broadband-use-electric,
@@ -233,6 +251,12 @@ PA,Pennsylvania,broadband_row_access,Broadband access and dig-once,core,found,1,
 PA,Pennsylvania,dc_network_tax,Data center network equipment tax,core,found,1,0,pa-dc-network-tax-pennsylvania-data-center-sales-tax-exemp,
 PA,Pennsylvania,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/programs-and-doing-business/permits/highwayoccupancypermits/utilities-fact-sheet.pdf
 PA,Pennsylvania,small_wireless,Small wireless,secondary,found,2,0,pa-small-wireless-pennsylvania-small-cell-collocations-are pa-small-wireless-pennsylvania-caps-annual-small-cell-righ,
+PR,Puerto Rico,dot_row_permit,State DOT permit,core,not_searched,0,0,,
+PR,Puerto Rico,local_row_authority,Local ROW authority,core,not_searched,0,0,,
+PR,Puerto Rico,broadband_row_access,Broadband access and dig-once,core,blocked,0,0,,https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/213-1996.pdf
+PR,Puerto Rico,dc_network_tax,Data center network equipment tax,core,not_searched,0,0,,
+PR,Puerto Rico,dc_specific_row,Data-center-specific telecom or ROW rule,core,not_searched,0,0,,
+PR,Puerto Rico,small_wireless,Small wireless,secondary,not_searched,0,0,,
 RI,Rhode Island,dot_row_permit,State DOT permit,core,found,2,0,ri-dot-row-permit-ridot-utility-permit-required-for-any-wo ri-dot-row-permit-freeway-and-railroad-row-utility-permit,
 RI,Rhode Island,local_row_authority,Local ROW authority,core,found,2,0,ri-local-row-authority-catv-companies-may-use-state-and-municip ri-local-row-authority-small-cell-application-fees-capped-at-ac,
 RI,Rhode Island,broadband_row_access,Broadband access and dig-once,core,found,1,0,ri-broadband-row-access-wireless-providers-may-use-any-public-ri,
@@ -242,7 +266,7 @@ RI,Rhode Island,small_wireless,Small wireless,secondary,found,2,0,ri-small-wirel
 SC,South Carolina,dot_row_permit,State DOT permit,core,found,2,0,sc-dot-row-permit-scdot-written-approval-or-encroachment-p sc-dot-row-permit-longitudinal-utilities-go-at-the-row-lin,
 SC,South Carolina,local_row_authority,Local ROW authority,core,found,2,0,sc-local-row-authority-cities-may-charge-only-a-capped-franchis sc-local-row-authority-cities-cannot-use-street-authority-to-re,https://www.scstatehouse.gov/code/t58c009.php
 SC,South Carolina,broadband_row_access,Broadband access and dig-once,core,found,1,0,sc-broadband-row-access-scdot-multi-county-fiber-broadband-permi,
-SC,South Carolina,dc_network_tax,Data center network equipment tax,core,found,1,0,sc-dc-network-tax-sc-datacenter-sales-tax-exemption-covers,https://www.scstatehouse.gov/code/t12c036.php
+SC,South Carolina,dc_network_tax,Data center network equipment tax,core,found,2,0,sc-dc-network-tax-sc-datacenter-sales-tax-exemption-covers sc-dc-service-provider-tax-exclusion,https://www.scstatehouse.gov/code/t12c036.php
 SC,South Carolina,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://www.scdot.org/content/dam/scdot-legacy/business/pdf/rightofway/Utility-Accommodation-Manua-2020a.pdf
 SC,South Carolina,small_wireless,Small wireless,secondary,found,3,0,sc-small-wireless-small-wireless-permit-decisions-are-due sc-small-wireless-small-wireless-application-fees-are-limi sc-small-wireless-local-governments-cannot-grant-exclusive,https://www.scstatehouse.gov/code/t58c011.php
 SD,South Dakota,dot_row_permit,State DOT permit,core,found,1,0,sd-dot-row-permit-sddot-permits-communication-lines-in-hig,
@@ -275,6 +299,12 @@ VA,Virginia,broadband_row_access,Broadband access and dig-once,core,found,1,0,va
 VA,Virginia,dc_network_tax,Data center network equipment tax,core,found,1,0,va-sales-tax-dc-network-equipment,
 VA,Virginia,dc_specific_row,Data-center-specific telecom or ROW rule,core,none_found,0,0,,https://law.lis.virginia.gov/vacodefull/title56/chapter15/
 VA,Virginia,small_wireless,Small wireless,secondary,found,4,0,va-telecom-small-cell-no-se va-telecom-small-cell-60-days va-telecom-vdot-small-cell-30-days va-telecom-wireless-no-moratorium,
+VI,U.S. Virgin Islands,dot_row_permit,State DOT permit,core,found,2,0,vi-dpw-utility-traffic-control-plan vi-dpw-highway-utility-relocation-plans,
+VI,U.S. Virgin Islands,local_row_authority,Local ROW authority,core,not_searched,0,0,,
+VI,U.S. Virgin Islands,broadband_row_access,Broadband access and dig-once,core,not_searched,0,0,,
+VI,U.S. Virgin Islands,dc_network_tax,Data center network equipment tax,core,not_searched,0,0,,
+VI,U.S. Virgin Islands,dc_specific_row,Data-center-specific telecom or ROW rule,core,not_searched,0,0,,
+VI,U.S. Virgin Islands,small_wireless,Small wireless,secondary,not_searched,0,0,,
 VT,Vermont,dot_row_permit,State DOT permit,core,found,1,0,vt-dot-row-permit-vermont-requires-a-permit-for-any-use-of,
 VT,Vermont,local_row_authority,Local ROW authority,core,found,1,0,vt-local-row-authority-selectboard-decides-where-telecom-lines,
 VT,Vermont,broadband_row_access,Broadband access and dig-once,core,found,1,0,vt-broadband-row-access-broadband-facilities-may-be-built-upon-o,

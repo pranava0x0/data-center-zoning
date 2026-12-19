@@ -25,11 +25,13 @@ def main():
     with (c.OUT/'priority_localities.csv').open() as f:priority=[r for r in csv.DictReader(f) if r['group']!='statistical place']
     matched=sum(int(r['reviewed_local_register_rows'])>0 for r in priority)
     hi['coverage']={'numerator':matched,'denominator':len(priority),'percent':round(100*matched/len(priority),1)}
-    from pipeline.national_map import national
+    from pipeline.national_map import national, prepare_labels
     if args.snapshot_geography:
         receipt=json.loads((c.R/'data/publication/geography-receipt.json').read_text());b=(c.R/receipt['path']).read_bytes()
         if hashlib.sha256(b).hexdigest()!=receipt['sha256']:raise ValueError('Display geometry snapshot changed')
-        snapshot=json.loads(gzip.decompress(b));geo=snapshot['geometry'];rules['geo']=snapshot['geo_labels']
+        snapshot=json.loads(gzip.decompress(b));geo=snapshot['geometry']
+        # Only the expensive display polygons are frozen. Evidence counts and labels follow current records.
+        prepare_labels(rules,hi)
     else:
         geo=national(rules,hi,assigned(V/'geography.js'))
     bundles=[pack('geo',geo),pack('rules',rules),pack('index',hi),pack('telecom',assigned(V/'telecom.js'))]

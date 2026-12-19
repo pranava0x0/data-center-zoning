@@ -1,0 +1,25 @@
+{
+  "tag": "v0.34.0",
+  "files": [
+    {
+      "path": "data_centers_schema.json",
+      "url": "https://raw.githubusercontent.com/NatLabRockies/COMPASS/v0.34.0/compass/extraction/data_centers/data_centers_schema.json",
+      "sha256": "229b484441d3e526cc555c5561fa142afca19ea0b79e7d388c0e96827526240d"
+    },
+    {
+      "path": "plugin_config.yaml",
+      "url": "https://raw.githubusercontent.com/NatLabRockies/COMPASS/v0.34.0/compass/extraction/data_centers/plugin_config.yaml",
+      "sha256": "dd080e719213c4ee92f172239d5c7ab2875e5732d051c2d29ef5807e98f4099b"
+    },
+    {
+      "path": "__init__.py",
+      "url": "https://raw.githubusercontent.com/NatLabRockies/COMPASS/v0.34.0/compass/extraction/data_centers/__init__.py",
+      "sha256": "7b9bcc2f25701721ee939093879393c1425e0babd891e6f8362519b35e68c072"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/NatLabRockies/COMPASS/v0.34.0/LICENSE",
+      "sha256": "4cd556211b33beacd3708a9c0dd58378be2cbe358fac40c0aa9e7676c5d2e1aa"
+    }
+  ]
+}

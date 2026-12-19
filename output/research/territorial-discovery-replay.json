@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "networking_disabled": true,
+  "outputs": {
+    "data/history/territories/territorial_review.json": "ea8e5fc26719c6c4621924d130e766d2ed2b95c169d89f2158cfc66eaba449e9",
+    "data/national/territory_history_checks.json": "28e6b441d6778495d6c5e376e575c84bdb4e741877d4ae27aad6ae341eb6bab8"
+  },
+  "meaning": "Byte-verified cache replay of bounded discovery only; not a live refresh, exhaustive research, or a legal absence finding.",
+  "transcript": [
+    "MP 111 unique documents 111 linked 0 text positive, 19 with weak pages 0 errors",
+    "VI 141 unique documents 139 linked 2 text positive, 2 with weak pages 0 errors",
+    "  https://www2.ntia.doc.gov/files/grantees/nt10bix5570096_virgin_islands_public_finance_authority_ppr2012_q4.pdf [{'page': 8, 'excerpt': 'ear Indefeasible Right of Use (IRU) and co-location agreements for New York City and Miami with Globa'}]",
+    "  https://www2.ntia.doc.gov/files/grantees/nt10bix5570096_virgin_islands_public_finance_authority_ppr2013_q1.pdf [{'page': 6, 'excerpt': 'Aggregation Services Router) at Level 3 co-location facilities in Miami and New York as of March 31, '}, {'page': 8, 'excerpt': 'ear Indefeasible Right of Use (IRU) and co-location agreements for New York City and Miami with Globa'}]",
+    "AS 34 unique documents 34 linked 0 text positive, 0 with weak pages 0 errors",
+    "[('MP', 88, 0), ('MP', 172, 0), ('VI', None, 0), ('PR', None, 0), ('AS', None, 0), ('GU', None, 0), ('PR', 530, 0), ('MP', None, 0), ('VI', None, 0), ('AS', None, 0), ('GU', None, 0)]"
+  ]
+}

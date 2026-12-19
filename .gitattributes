@@ -1,0 +1,2 @@
+# Preserve exact PDF-excerpt whitespace in the recorded upstream CSV; its full bytes are hash-verified.
+output/compass/upstream-finalized-candidates.csv -whitespace

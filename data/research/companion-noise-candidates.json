@@ -1,0 +1,113 @@
+{
+  "source_repository": "https://github.com/pranava0x0/datacentermodeling",
+  "source_commit": "8435f0d",
+  "source_file": "viz/iso9613.js",
+  "collection_status": "Research leads and hypothetical model settings only; excluded from published legal features and COMPASS interchange.",
+  "candidates": [
+    {
+      "id": "companion-noise-pwc-va",
+      "origin": "Antigravity companion noise screener",
+      "record_class": "uncited_preset_lead",
+      "publication_status": "held",
+      "review_status": "primary_instrument_and_field_provenance_required",
+      "preset": {
+        "id": "pwc-va",
+        "name": "Prince William County, VA (2025 style)",
+        "day_dba": 60,
+        "night_dba": 55,
+        "max_dbc": 65,
+        "max_ca_gap": 15,
+        "tonal_penalty": 0,
+        "setback_m": 152,
+        "measurement_point": "property_line",
+        "gen_test_rule": "daytime_only",
+        "baseline_required": true,
+        "note": "60 dB(A) day / 55 dB(A) night at residential property line, plus C-weighted low-frequency cap and HVAC exemption removed."
+      }
+    },
+    {
+      "id": "companion-noise-loudoun-va",
+      "origin": "Antigravity companion noise screener",
+      "record_class": "uncited_preset_lead",
+      "publication_status": "held",
+      "review_status": "primary_instrument_and_field_provenance_required",
+      "preset": {
+        "id": "loudoun-va",
+        "name": "Loudoun County, VA",
+        "day_dba": 55,
+        "night_dba": 55,
+        "max_dbc": null,
+        "max_ca_gap": 15,
+        "tonal_penalty": 0,
+        "setback_m": 61,
+        "measurement_point": "property_line",
+        "gen_test_rule": "exempt",
+        "baseline_required": false,
+        "note": "Plain 55 dB(A) day and night at residential property line; no C-weighted limit."
+      }
+    },
+    {
+      "id": "companion-noise-phoenix-az",
+      "origin": "Antigravity companion noise screener",
+      "record_class": "uncited_preset_lead",
+      "publication_status": "held",
+      "review_status": "primary_instrument_and_field_provenance_required",
+      "preset": {
+        "id": "phoenix-az",
+        "name": "Phoenix, AZ / McPherson County, SD",
+        "day_dba": 55,
+        "night_dba": 45,
+        "max_dbc": 60,
+        "max_ca_gap": 15,
+        "tonal_penalty": 5,
+        "setback_m": 152,
+        "measurement_point": "property_line",
+        "gen_test_rule": "daytime_only",
+        "baseline_required": true,
+        "note": "Strict 45 dB(A) residential night cap; 55 dB(A) daytime."
+      }
+    },
+    {
+      "id": "companion-noise-wa-mn-nj",
+      "origin": "Antigravity companion noise screener",
+      "record_class": "uncited_preset_lead",
+      "publication_status": "held",
+      "review_status": "primary_instrument_and_field_provenance_required",
+      "preset": {
+        "id": "wa-mn-nj",
+        "name": "State rules (WA / MN / NJ)",
+        "day_dba": 60,
+        "night_dba": 50,
+        "max_dbc": 65,
+        "max_ca_gap": 15,
+        "tonal_penalty": 0,
+        "setback_m": 91,
+        "measurement_point": "property_line",
+        "gen_test_rule": "daytime_only",
+        "baseline_required": false,
+        "note": "50 dB(A) night / 60-65 dB(A) day at residential receiving property."
+      }
+    },
+    {
+      "id": "companion-noise-protective-model",
+      "origin": "Antigravity companion noise screener",
+      "record_class": "hypothetical_model",
+      "publication_status": "held",
+      "review_status": "primary_instrument_and_field_provenance_required",
+      "preset": {
+        "id": "protective-model",
+        "name": "Model protective municipal ordinance",
+        "day_dba": 55,
+        "night_dba": 45,
+        "max_dbc": 60,
+        "max_ca_gap": 15,
+        "tonal_penalty": 5,
+        "setback_m": 305,
+        "measurement_point": "property_line",
+        "gen_test_rule": "daytime_only",
+        "baseline_required": true,
+        "note": "Combines 45 dB(A) night cap, 60 dB(C) low-frequency cap, +5 dB tonal penalty, 1,000 ft setback, pre-construction baseline, and post-CO audit."
+      }
+    }
+  ]
+}

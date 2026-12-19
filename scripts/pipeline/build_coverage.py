@@ -3,6 +3,7 @@ import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().par
 import csv, json, html
 from collections import defaultdict
 import lib.discovery as c
+from lib.outlying import authority_reviews
 from pipeline.build_viewer import pack
 D=c.R/'data/national';V=c.R/'viewer'
 def read(p):
@@ -32,8 +33,10 @@ def build():
         data['Tribal areas'].append([r['name'],r['layer'],r['geoid'],'Geographic reference',r['source']])
     for r in c.read(D/'tribal_site_checks.json',c.read(D/'tribal_governments.json',[])):
         data['Tribal governments'].append([r['name'],'Tribal government',r['id'],r.get('result','Government directory'),r.get('site') or r['url']])
+    reviewed_outlying = authority_reviews(c.R)
     for r in c.read(D/'outlying.json',[]):
-        data['US Minor Outlying Islands'].append([r['name'],'Federal island area',r['id'],r['note'],r['url']])
+        review = reviewed_outlying[r['id']]
+        data['US Minor Outlying Islands'].append([r['name'],'Federal island area',r['id'],review['note']+' Exhaustive research and independent review pending.',review['url']])
     states=read(c.OUT/'permit_history.csv');tot=defaultdict(int)
     for r in states:tot[r['state']]+=1
     opts=''.join(f'<option value="{s}">{html.escape(names.get(s,s))}</option>' for s in sorted(data,key=lambda s:names.get(s,s)))

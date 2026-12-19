@@ -1,0 +1,55 @@
+[
+  {
+    "item": "#3 TX El Paso: El Paso authorized a named data center conduit lease in 2019",
+    "outcome": "accepted",
+    "row": {
+      "id": "tx-elpaso-mcallen-dc-conduit-lease-2019",
+      "state": "TX",
+      "jurisdiction": "El Paso",
+      "geoid": "4824000",
+      "record_type": "ordinance",
+      "title": "El Paso authorized a named data center conduit lease in 2019",
+      "issuer": "El Paso City Council (Ordinance 018910)",
+      "brief": "In 2019 El Paso authorized McAllen Data Center LLC to lease one city conduit duct along Zaragoza Road for an internal fiber system.",
+      "summary": "Minutes record adoption of Ordinance 018910 for a single duct on Zaragoza Road between the international bridge and Chito Samaniego Drive and Rojas Drive, with a $19,019.70 lease fee and $25,000 annual fee. This historical, named-party authorization establishes neither current lease validity nor a generally available ROW rate.",
+      "source_id": "tx-el-paso-city-council-minutes-march-5",
+      "locator": "March 5, 2019 regular meeting, item 17.1, PDF p. 39 (minutes approved in March 19 packet)",
+      "evidence": "THE FOLLOWING CONSIDERATION IS TO BE PAID TO THE CITY: $19,019.70 (CONDUIT LEASE FEE) AND AN ANNUAL FEE ($25,000.00).",
+      "category": "Easements and agreements",
+      "scope_class": "data_center_specific",
+      "scope_basis": "Project-specific authorization for McAllen Data Center LLC to install its internal fiber telecommunications system in a city conduit duct; not a general data center ordinance.",
+      "status_reported": "Council minutes record adoption March 5, 2019; later amendments, execution, lease term and present validity not verified",
+      "jurisdiction_type": "municipality",
+      "document_status": "adopted",
+      "publication_status": "published",
+      "page": 39
+    }
+  },
+  {
+    "item": "#4 SC dc_network_tax: Certain new South Carolina data centers lose the provider tax refund",
+    "outcome": "accepted",
+    "row": {
+      "id": "sc-dc-service-provider-tax-exclusion",
+      "state": "SC",
+      "jurisdiction": "South Carolina",
+      "geoid": "45",
+      "record_type": "statute",
+      "title": "Certain new South Carolina data centers lose the provider tax refund",
+      "issuer": "South Carolina General Assembly",
+      "brief": "A data center with contracted peak demand of at least 50 MW becoming an electric customer after 2026 cannot use the section 58-9-3100 provider exemption/refund.",
+      "summary": "The exclusion covers data centers with at least 50 MW contracted peak demand becoming electric customers after December 31, 2026, excluding defined telecom-company facilities and facilities primarily supporting telecom service or network operations. It does not decide eligibility under the separate data center incentive in section 12-36-2120(79), whose compiled text remains blocked.",
+      "source_id": "sc-s-c-code-title-58-chapter-9-article-2",
+      "locator": "Section 58-9-3100(A)-(C), especially (C)(1)-(2); 2026 Act 242 section 1",
+      "evidence": "a data center may not claim or utilize the exemption or refund authorized pursuant to this section.",
+      "category": "Data center network equipment",
+      "scope_class": "data_center_specific",
+      "scope_basis": "Subsection C expressly excludes a narrowly defined class of data centers from the internet/communications provider equipment, supplies and electricity tax exemption/refund.",
+      "status_reported": "2026 Act 242 effective May 19, 2026; compiled chapter archived December 11 and live text reviewed December 18, 2026",
+      "jurisdiction_type": "state",
+      "document_status": "adopted",
+      "publication_status": "published",
+      "effective": "2026-05-19",
+      "state_dimension": "dc_network_tax"
+    }
+  }
+]

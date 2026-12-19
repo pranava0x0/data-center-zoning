@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-18",
+  "withdrawn_ids": [
+    "in-dc-network-equipment-ifa-report",
+    "in-dc-offsite-cabling-ifa-report",
+    "tx-dc-network-equipment-comptroller-guidance"
+  ],
+  "reason": "Semantic duplicates of existing Indiana report and Texas Comptroller provisions; Indiana official host aliases refer to the same report. Original provision IDs and source receipts retained.",
+  "existing_ids": [
+    "in-dc-network-tax-indiana-data-center-equipment-exemption",
+    "in-dc-network-tax-indiana-exemption-reaches-off-site-fiber",
+    "tx-dc-network-tax-texas-data-center-exemption-covers-netwo"
+  ]
+}

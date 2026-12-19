@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "provision",
+    "id": "vi-dpw-highway-utility-relocation-plans",
+    "state": "VI",
+    "dimension": "dot_row_permit",
+    "url": "https://dpw.vi.gov/wp-content/uploads/2025/06/VI-ROW-Manual-2025.pdf",
+    "source_title": "Virgin Islands DPW Right-of-Way Manual (2025 posted edition), Utility Coordination SOP",
+    "format": "pdf",
+    "quote": "Utility Owners submit these engineering plans and cost estimates for relocation and adjustments to DPW for review and approval.",
+    "page": 11,
+    "jurisdiction": "U.S. Virgin Islands",
+    "jurisdiction_type": "state",
+    "geoid": "78",
+    "record_type": "agency_guidance",
+    "title": "USVI highway projects require utility relocation plans and estimates",
+    "brief": "Submit utility relocation plans and cost estimates to DPW for approval on highway projects covered by its acquisition program.",
+    "summary": "DPW’s utility-coordination procedure covers its highway projects involving right-of-way acquisitions where utilities are present or may need relocation, including federally funded projects. Telecom owners provide as-built communication-line records and submit relocation engineering plans and cost estimates to DPW for review and approval. This is a bounded highway-project procedure, not a general private-fiber access entitlement or an individual permit.",
+    "locator": "Utility Coordination SOP: scope and telecom-owner responsibilities, PDF p. 9; final-design plan submission, PDF p. 11",
+    "category": "Utility relocation",
+    "issuer": "Virgin Islands Department of Public Works",
+    "scope_class": "general",
+    "scope_basis": "Highway acquisition-project coordination procedure expressly includes telecom companies and fiber, copper, conduits and poles; not written specifically for data centers.",
+    "status_reported": "2025 manual posted on official DPW website, selected pages 8–12 reviewed December 18, 2026; subsequent amendments not exhaustively reviewed",
+    "document_status": "agency_guidance"
+  }
+]

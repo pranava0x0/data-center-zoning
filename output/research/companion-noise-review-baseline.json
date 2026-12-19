@@ -1,0 +1,19 @@
+{
+  "revision": "8435f0db706f58e6cf90b50210627ceb12570126",
+  "custom_test_limits": "Hypothetical inputs only; not a test of any actual ordinance.",
+  "python_day_pass": true,
+  "python_setback_pass": true,
+  "javascript": {
+    "day_pass": false,
+    "empty_pass": true,
+    "setback_pass": false
+  },
+  "checks": {
+    "daytime_verdict_parity": false,
+    "no_positive_verdict_without_receivers": false,
+    "zoning_setback_verdict_parity": false
+  },
+  "integration_ready": false,
+  "repository_url": "https://github.com/pranava0x0/datacentermodeling",
+  "source_changes_made": false
+}

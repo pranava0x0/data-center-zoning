@@ -14,12 +14,11 @@ def thin(p,tol):
     i=max(range(1,len(p)-1),key=lambda k:sq(p[k]))
     if sq(p[i])>tol*tol:return thin(p[:i+1],tol)[:-1]+thin(p[i:],tol)
     return [p[0],p[-1]]
-def national(rules,hi,existing):
+def prepare_labels(rules,hi):
     root=c.R;rows=list(csv.DictReader((root/'data/national/jurisdictions.csv').open()))
     ledger={r['geoid']:r for r in csv.DictReader((c.OUT/'national_jurisdiction_checks.csv').open())}
     geo=rules['geo'];keys={p[0] for p in geo};name=lambda s:s.lower().strip().removesuffix(' city').removesuffix(' town').removesuffix(' village')
     names={st:{name(k) for k in areas} for st,areas in hi['areas'].items()}
-    wanted={st for st in hi['areas']}
     for g in rows:
         if g['geoid'] in keys:continue
         if g['layer'] in ('state','counties') or (g['layer'] in ('place','cousubs','statistical place','territory subdivisions') and name(g['name']) in names.get(g['state'],{})):
@@ -33,6 +32,12 @@ def national(rules,hi,existing):
         if int(rec['mentions'] or 0):g[6]='screened: candidate only'
         elif g[10]:g[6]='screened: limited discovery'
         elif 'read' in outcome.casefold() or 'unavailable' in outcome.casefold():g[6]='retrieval failed'
+    return geo
+
+def national(rules,hi,existing):
+    root=c.R
+    geo=prepare_labels(rules,hi)
+    wanted=set(hi['areas'])
     # Census 20m polygons cover the mainland and noncontiguous states. For island
     # units not in the generalized file, render a labeled location point in the inset.
     geo_ref={g[0]:g for g in geo};new={'state':[],'county':[]};seen=set()

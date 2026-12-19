@@ -1,0 +1,34 @@
+{
+  "revision": "8991ad69fe633826312a5787b7b65c40e1a799ff",
+  "working_tree_dirty": false,
+  "engine_sha256": {
+    "tools/screen_proposal.py": "b60ead9dd69529d2a1864e86d89d7ed3129df7d97b729cb9dd8a603db148ffb0",
+    "viz/iso9613.js": "ba111c4ab4e13f88f2de038a8662ec804322f854f9bf92d86f26bcf5e9683f8e"
+  },
+  "custom_test_limits": "Hypothetical inputs only; not a test of any actual ordinance.",
+  "python_day_pass": false,
+  "python_setback_pass": false,
+  "javascript": {
+    "day_pass": false,
+    "empty_pass": null,
+    "setback_pass": false
+  },
+  "checks": {
+    "daytime_verdict_parity": true,
+    "no_positive_verdict_without_receivers": true,
+    "zoning_setback_verdict_parity": true
+  },
+  "integration_ready": true,
+  "readiness_scope": "Three modeled numeric-engine regression checks only; not legal ingestion or acoustic accuracy validation.",
+  "adopted_legal_presets_validated": false,
+  "repository_url": "https://github.com/pranava0x0/datacentermodeling",
+  "source_changes_made": true,
+  "companion_branch": "codex/ordinance-verdict-parity",
+  "validation": {
+    "repository_tests": 59,
+    "proposal_tests": 14,
+    "shared_verdict_cases": 20,
+    "full_proposal_comparisons": 6
+  },
+  "browser_review": "Prior local browser inspection; no new Antigravity execution because the Mac is locked."
+}

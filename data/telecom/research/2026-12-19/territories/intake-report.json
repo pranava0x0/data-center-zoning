@@ -1,0 +1,29 @@
+[
+ {
+  "item": "#0 VI dot_row_permit: USVI highway projects require utility relocation plans and estimates",
+  "outcome": "accepted",
+  "row": {
+   "id": "vi-dpw-highway-utility-relocation-plans",
+   "state": "VI",
+   "jurisdiction": "U.S. Virgin Islands",
+   "geoid": "78",
+   "record_type": "agency_guidance",
+   "title": "USVI highway projects require utility relocation plans and estimates",
+   "issuer": "Virgin Islands Department of Public Works",
+   "brief": "Submit utility relocation plans and cost estimates to DPW for approval on highway projects covered by its acquisition program.",
+   "summary": "DPW\u2019s utility-coordination procedure covers its highway projects involving right-of-way acquisitions where utilities are present or may need relocation, including federally funded projects. Telecom owners provide as-built communication-line records and submit relocation engineering plans and cost estimates to DPW for review and approval. This is a bounded highway-project procedure, not a general private-fiber access entitlement or an individual permit.",
+   "source_id": "vi-virgin-islands-dpw-right-of-way-manua",
+   "locator": "Utility Coordination SOP: scope and telecom-owner responsibilities, PDF p. 9; final-design plan submission, PDF p. 11",
+   "evidence": "Utility Owners submit these engineering plans and cost estimates for relocation and adjustments to DPW for review and approval.",
+   "category": "Utility relocation",
+   "scope_class": "general",
+   "scope_basis": "Highway acquisition-project coordination procedure expressly includes telecom companies and fiber, copper, conduits and poles; not written specifically for data centers.",
+   "status_reported": "2025 manual posted on official DPW website, selected pages 8\u201312 reviewed December 18, 2026; subsequent amendments not exhaustively reviewed",
+   "jurisdiction_type": "state",
+   "document_status": "agency_guidance",
+   "publication_status": "published",
+   "page": 11,
+   "state_dimension": "dot_row_permit"
+  }
+ }
+]

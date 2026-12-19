@@ -114,6 +114,10 @@ Download datasets & coverage
 
 Methods & limits
 
+Accuracy audit
+
+Compare features
+
 Jurisdiction directory
 
 Ordinance methods
@@ -1327,6 +1331,12 @@ Setback: ground-mounted chillers 1,000 ft from homes, hospitals and schools
 Aurora City Council
 
 Measure from the nearest part of the equipment yard to the property line of a home, hospital or educational use.
+
+Setback: rooftop chillers 1,500 ft from homes, hospitals and schools
+
+Aurora City Council
+
+Measure the 1,500-foot separation from the chiller screen or building parapet to the property line of a home, hospital or educational use.
 
 Water consumption and quality model: third-party engineer report
 
@@ -2593,6 +2603,18 @@ Land use permit: work that could harm coastal resources
 American Samoa Coastal Management Program
 
 Work that could harm coastal resources needs a land use permit unless the law exempts it.
+
+Land-use permit before work affecting coastal resources
+
+American Samoa Department of Commerce, PNRS land-use review
+
+Projects that may adversely affect coastal resources require a land-use permit unless specifically exempt.
+
+Utility-line plans with the land-use application
+
+American Samoa Department of Commerce, PNRS land-use review
+
+A land-use application must identify utility connections and line locations, including their size and engineering requirements.
 
 Building permit application: Business License and Permit Center
 

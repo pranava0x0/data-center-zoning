@@ -27,8 +27,33 @@ class Publication(unittest.TestCase):
         with (self.d / name).open(newline='') as f:
             return list(csv.DictReader(f))
 
+    def test_audit_publication_uses_validated_labels(self):
+        from pipeline.audit_score import score
+        report = json.loads((self.d / 'audit-scores.json').read_text())
+        self.assertEqual(report, score(R / 'data/audit/2026-12-18'))
+        for name in ('draw', 'labels', 'adjudications'):
+            self.assertEqual((self.d / ('audit-' + name + '.json')).read_bytes(),
+                             (R / ('data/audit/2026-12-18/' + name + '.json')).read_bytes())
+        page = (self.site / 'accuracy.html').read_text()
+        self.assertIn('National accuracy and completeness are unknown', page)
+        if any(m['denominator'] == 0 for m in report['metrics'].values()):
+            self.assertIn('Not measured', page)
+        self.assertIn('accuracy.html', (self.site / 'index.html').read_text())
+        self.assertIn('accuracy.html', (self.site / 'sitemap.xml').read_text())
+
+    def test_published_upstream_contract_files_are_verifiable(self):
+        manifest = json.loads((self.d / 'compass-contract-manifest.json').read_text())
+        for item in manifest['files']:
+            self.assertEqual(hashlib.sha256((self.d/item['download_name']).read_bytes()).hexdigest(), item['sha256'])
+        status = json.loads((self.d/'national-research-status.json').read_text())
+        self.assertEqual(status['area_count'],56)
+        self.assertEqual(status['history_replay']['missing_jurisdictions'],['MP'])
+        self.assertIn('Feature', (self.site/'explorer.html').read_text())
+
     def test_manifest_and_zip_roundtrip(self):
         manifest = json.loads((self.d / 'manifest.json').read_text())
+        self.assertEqual(manifest['release'], '2026-12-18-v3')
+        self.assertEqual(manifest['schema_version'], '1.2.0')
         archive=next(self.d.glob('*.zip'))
         self.assertEqual((self.d/'archive.sha256').read_text().split()[0],hashlib.sha256(archive.read_bytes()).hexdigest())
         with zipfile.ZipFile(archive) as z:
@@ -101,16 +126,28 @@ class Publication(unittest.TestCase):
         held={r['id'] for r in self.csv('telecom-held.csv')}
         self.assertFalse(published & held)
         self.assertEqual(published | held,set(all_rows))
-        self.assertEqual(len(published),527)
+        self.assertEqual(len(published),532)
         self.assertEqual(len(held),17)
         self.assertTrue(all(all_rows[i]['document_status']!='adopted' and all_rows[i].get('hold_reason') for i in held))
         features=json.loads((self.d/'features.json').read_text())
         feature_ids={r['rule_id'] for r in features if r['technology']=='fiber_telecom'}
         self.assertFalse(feature_ids & held)
+        lease='tx-elpaso-mcallen-dc-conduit-lease-2019'
+        self.assertIn(lease,published)
+        self.assertNotIn(lease,feature_ids)
+        self.assertEqual(all_rows[lease]['record_type'],'lease_authorization')
+        self.assertEqual(all_rows[lease]['framework_role'],'project_condition')
         self.assertTrue(all(all_rows[i]['document_status']=='adopted' for i in feature_ids))
         self.assertTrue(any(all_rows[i]['jurisdiction_type']=='town' for i in feature_ids))
         self.assertTrue(any(all_rows[i]['jurisdiction_type']=='county' for i in feature_ids))
         self.assertFalse(any(all_rows[i]['record_type']=='agency_guidance' for i in feature_ids))
+        self.assertIn('mp-public-row-work-permit', feature_ids)
+        self.assertIn('vi-dpw-utility-traffic-control-plan', published)
+        self.assertNotIn('vi-dpw-utility-traffic-control-plan', feature_ids)
+        scope=json.loads((self.d/'telecom-scope.json').read_text())
+        self.assertEqual(set(scope['states']), {r['state'] for r in json.loads((self.d/'national-research-status.json').read_text())['jurisdictions']})
+        self.assertEqual(scope['progress']['core_cells'],280)
+        self.assertEqual(scope['progress']['by_status']['not_searched'],21)
         deadlines=[r for r in features if r['rule_id']=='va-telecom-small-cell-60-days']
         # Both the deadline and conditional extension must survive flattening.
         self.assertEqual({(r['value'],r['units']) for r in deadlines},{(60,'days'),(30,'days')})

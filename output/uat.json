@@ -1,5 +1,6 @@
 {
   "edition": "2026-11-15",
+  "standalone_sha256": "074d82f55053cf8e59f4cd1e6acca72f7b4fbbdf0d8b6b27e02d9784dc3599ef",
   "passed": true,
   "profiles": {
     "desktop": {
@@ -475,11 +476,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 300,
-      "coldAssetBytes": 2986861,
-      "portableByteBudget": 3157250,
-      "localHistoryMs": 490,
-      "filterMs": 8
+      "coldReadyMs": 318,
+      "coldAssetBytes": 2992247,
+      "portableByteBudget": 3162800,
+      "localHistoryMs": 537,
+      "filterMs": 20
     },
     "tablet": {
       "journeys": {
@@ -954,11 +955,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 391,
-      "coldAssetBytes": 2986861,
-      "portableByteBudget": 3157250,
-      "localHistoryMs": 504,
-      "filterMs": 14
+      "coldReadyMs": 373,
+      "coldAssetBytes": 2992247,
+      "portableByteBudget": 3162800,
+      "localHistoryMs": 541,
+      "filterMs": 25
     },
     "phone": {
       "journeys": {
@@ -1433,11 +1434,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 379,
-      "coldAssetBytes": 2986861,
-      "portableByteBudget": 3157250,
-      "localHistoryMs": 459,
-      "filterMs": 22
+      "coldReadyMs": 295,
+      "coldAssetBytes": 2992247,
+      "portableByteBudget": 3162800,
+      "localHistoryMs": 522,
+      "filterMs": 17
     },
     "small-phone": {
       "journeys": {
@@ -1912,11 +1913,11 @@
           "navigations": 0
         }
       },
-      "coldReadyMs": 378,
-      "coldAssetBytes": 2986861,
-      "portableByteBudget": 3157250,
-      "localHistoryMs": 482,
-      "filterMs": 12
+      "coldReadyMs": 273,
+      "coldAssetBytes": 2992247,
+      "portableByteBudget": 3162800,
+      "localHistoryMs": 537,
+      "filterMs": 15
     }
   },
   "checks": [
@@ -3294,6 +3295,7 @@
     "desktop: no horizontal overflow",
     "desktop: no uncaught browser errors",
     "desktop: no external startup dependencies",
+    "desktop: standalone bytes unchanged during browser validation",
     "tablet: cold-load budgets",
     "tablet: no separate script or stylesheet requests",
     "tablet: All-state overview with categories",
@@ -4668,6 +4670,7 @@
     "tablet: no horizontal overflow",
     "tablet: no uncaught browser errors",
     "tablet: no external startup dependencies",
+    "tablet: standalone bytes unchanged during browser validation",
     "phone: cold-load budgets",
     "phone: no separate script or stylesheet requests",
     "phone: All-state overview with categories",
@@ -6044,6 +6047,7 @@
     "phone: no horizontal overflow",
     "phone: no uncaught browser errors",
     "phone: no external startup dependencies",
+    "phone: standalone bytes unchanged during browser validation",
     "small-phone: cold-load budgets",
     "small-phone: no separate script or stylesheet requests",
     "small-phone: All-state overview with categories",
@@ -7420,6 +7424,7 @@
     "small-phone: no horizontal overflow",
     "small-phone: no uncaught browser errors",
     "small-phone: no external startup dependencies",
+    "small-phone: standalone bytes unchanged during browser validation",
     "small-phone: .history-card summary in viewport",
     "small-phone: .history-card summary unobscured",
     "small-phone: .case-timeline summary in viewport",
@@ -7547,9 +7552,13 @@
     "reliability: national directory covers states, DC and five inhabited territories",
     "reliability: Guam search finds cited local geography",
     "reliability: sovereign government roster separate from geographic areas",
+    "reliability: all nine outlying islands link to reviewed primary sources",
+    "reliability: outlying notes retain overlapping authority, edition and review limits",
     "reliability: national directory covers states, DC and five inhabited territories",
     "reliability: Guam search finds cited local geography",
     "reliability: sovereign government roster separate from geographic areas",
+    "reliability: all nine outlying islands link to reviewed primary sources",
+    "reliability: outlying notes retain overlapping authority, edition and review limits",
     "telecom: dedicated telecom deep link 1320",
     "telecom: telecom authority and dates retain source roles 1320",
     "telecom: telecom scope and coverage 1320",
@@ -7626,8 +7635,54 @@
     "telecom: isolated offline telecom fixture",
     "telecom: reset preserves telecom collection and restores its metric",
     "telecom: return to data-center collection preserves isolation",
-    "telecom: no uncaught browser errors",
-    "telecom: no external startup dependencies"
+    "accuracy: accuracy page states review progress and national limits 1320",
+    "accuracy: accuracy sample strata are visible 1320",
+    "accuracy: accuracy page has no document overflow 1320",
+    "accuracy: accuracy page states review progress and national limits 1320",
+    "accuracy: accuracy sample strata are visible 1320",
+    "accuracy: accuracy page has no document overflow 1320",
+    "accuracy: accuracy page states review progress and national limits 768",
+    "accuracy: accuracy sample strata are visible 768",
+    "accuracy: accuracy page has no document overflow 768",
+    "accuracy: accuracy page states review progress and national limits 768",
+    "accuracy: accuracy sample strata are visible 768",
+    "accuracy: accuracy page has no document overflow 768",
+    "accuracy: accuracy page states review progress and national limits 390",
+    "accuracy: accuracy sample strata are visible 390",
+    "accuracy: accuracy page has no document overflow 390",
+    "accuracy: accuracy page states review progress and national limits 390",
+    "accuracy: accuracy sample strata are visible 390",
+    "accuracy: accuracy page has no document overflow 390",
+    "accuracy: accuracy page states review progress and national limits 360",
+    "accuracy: accuracy sample strata are visible 360",
+    "accuracy: accuracy page has no document overflow 360",
+    "accuracy: accuracy page states review progress and national limits 360",
+    "accuracy: accuracy sample strata are visible 360",
+    "accuracy: accuracy page has no document overflow 360",
+    "explorer: feature explorer includes all 56 areas 1320",
+    "explorer: feature explorer deep link and research status 1320",
+    "explorer: feature filter groups vocabulary variants without dropping conditions 1320",
+    "explorer: feature CSV preserves the selected collection and source identity 1320",
+    "explorer: territory gap and map handoff remain explicit 1320",
+    "explorer: feature search handles empty results safely 1320",
+    "explorer: feature explorer no document overflow 1320",
+    "explorer: feature explorer includes all 56 areas 390",
+    "explorer: feature explorer deep link and research status 390",
+    "explorer: feature filter groups vocabulary variants without dropping conditions 390",
+    "explorer: feature CSV preserves the selected collection and source identity 390",
+    "explorer: territory gap and map handoff remain explicit 390",
+    "explorer: feature search handles empty results safely 390",
+    "explorer: feature explorer no document overflow 390",
+    "explorer: feature explorer includes all 56 areas 360",
+    "explorer: feature explorer deep link and research status 360",
+    "explorer: feature filter groups vocabulary variants without dropping conditions 360",
+    "explorer: feature CSV preserves the selected collection and source identity 360",
+    "explorer: territory gap and map handoff remain explicit 360",
+    "explorer: feature search handles empty results safely 360",
+    "explorer: feature explorer no document overflow 360",
+    "explorer: no uncaught browser errors",
+    "explorer: no external startup dependencies",
+    "explorer: standalone bytes unchanged during browser validation"
   ],
   "errors": []
 }

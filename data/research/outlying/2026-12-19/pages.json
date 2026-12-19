@@ -1,0 +1,194 @@
+[
+  {
+    "id": "baker-island",
+    "name": "Baker Island",
+    "url": "https://www.fws.gov/locations/baker-island-national-wildlife-refuge",
+    "raw_path": "cache/research-outlying/2026-12-19/baker-island.html",
+    "text_path": "data/research/outlying/2026-12-19/baker-island.txt",
+    "required_text": [
+      "Baker Island",
+      "Fish & Wildlife"
+    ],
+    "access_outcome": "retrieved_html",
+    "attempted_at": "2026-12-19T00:44:42.362411+00:00",
+    "sha256": "615c1816f791c32e3d78378dfb8d2ac353a30048cfed1687eb959251c0d6a528",
+    "bytes": 136559,
+    "final_url": "https://www.fws.gov/locations/baker-island-national-wildlife-refuge",
+    "text_sha256": "d08a90bb1327d9f1e447cfad6272bde2a0ec29808680955453111290f02e15ea",
+    "extractor": "stdlib HTMLParser; scripts/styles omitted; text nodes separated by newlines",
+    "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+    "reviewed_anchors": [
+      "Refuge access is solely managed through the issuance of a Special Use Permit when the activity is deemed compatible and appropriate with the purposes of refuge establishment."
+    ],
+    "author_review_date": "2026-12-19",
+    "independent_review": "pending"
+  },
+  {
+    "id": "howland-island",
+    "name": "Howland Island",
+    "url": "https://www.fws.gov/locations/howland-island-national-wildlife-refuge",
+    "raw_path": "cache/research-outlying/2026-12-19/howland-island.html",
+    "text_path": "data/research/outlying/2026-12-19/howland-island.txt",
+    "required_text": [
+      "Howland Island",
+      "Fish & Wildlife"
+    ],
+    "access_outcome": "retrieved_html",
+    "attempted_at": "2026-12-19T00:44:42.611184+00:00",
+    "sha256": "f9cdc2d85c2e69a911c0f52d4177b523954b05743148ef2982c9334b1c0446b3",
+    "bytes": 139607,
+    "final_url": "https://www.fws.gov/locations/howland-island-national-wildlife-refuge",
+    "text_sha256": "87da7c92df534e576eb8d81b68e4b865f1f603a9d8cb99a8f47b28738539386c",
+    "extractor": "stdlib HTMLParser; scripts/styles omitted; text nodes separated by newlines",
+    "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+    "reviewed_anchors": [
+      "Refuge access is solely managed through the issuance of a Special Use Permit when the activity is deemed compatible and appropriate with the purposes of refuge establishment."
+    ],
+    "author_review_date": "2026-12-19",
+    "independent_review": "pending"
+  },
+  {
+    "id": "jarvis-island",
+    "name": "Jarvis Island",
+    "url": "https://www.fws.gov/locations/jarvis-island-national-wildlife-refuge",
+    "raw_path": "cache/research-outlying/2026-12-19/jarvis-island.html",
+    "text_path": "data/research/outlying/2026-12-19/jarvis-island.txt",
+    "required_text": [
+      "Jarvis Island",
+      "Fish & Wildlife"
+    ],
+    "access_outcome": "retrieved_html",
+    "attempted_at": "2026-12-19T00:44:42.880880+00:00",
+    "sha256": "f1d201d863213d4982674fd56526fa7ecb6869de7dd7158c7f3f0afaa68c28e0",
+    "bytes": 138423,
+    "final_url": "https://www.fws.gov/locations/jarvis-island-national-wildlife-refuge",
+    "text_sha256": "8886c36da022f64427ab21ff3f090b36b0ec9b0986959a0484f0725d20595b40",
+    "extractor": "stdlib HTMLParser; scripts/styles omitted; text nodes separated by newlines",
+    "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+    "reviewed_anchors": [
+      "Refuge access is solely managed through the issuance of a Special Use Permit when the activity is deemed compatible and appropriate with the purposes of refuge establishment."
+    ],
+    "author_review_date": "2026-12-19",
+    "independent_review": "pending"
+  },
+  {
+    "id": "johnston-atoll",
+    "name": "Johnston Atoll",
+    "url": "https://www.fws.gov/locations/johnston-atoll-national-wildlife-refuge",
+    "raw_path": "cache/research-outlying/2026-12-19/johnston-atoll.html",
+    "text_path": "data/research/outlying/2026-12-19/johnston-atoll.txt",
+    "required_text": [
+      "Johnston Atoll",
+      "Fish & Wildlife"
+    ],
+    "access_outcome": "retrieved_html",
+    "attempted_at": "2026-12-19T00:44:43.151300+00:00",
+    "sha256": "56151775696442b92e2b74bc5d6c461b073bc3a4346fa6c75d0f0119dbf93a32",
+    "bytes": 155588,
+    "final_url": "https://www.fws.gov/locations/johnston-atoll-national-wildlife-refuge",
+    "text_sha256": "96a9608b36f7b3326c2e382dca2ca61dfc0467d0c001c131bcf749120371cfbf",
+    "extractor": "stdlib HTMLParser; scripts/styles omitted; text nodes separated by newlines",
+    "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+    "reviewed_anchors": [
+      "Access to the land also requires approval from the U.S. Air Force because it is part of a closed U.S. Air Force installation."
+    ],
+    "author_review_date": "2026-12-19",
+    "independent_review": "pending"
+  },
+  {
+    "id": "kingman-reef",
+    "name": "Kingman Reef",
+    "url": "https://www.fws.gov/locations/kingman-reef-national-wildlife-refuge",
+    "raw_path": "cache/research-outlying/2026-12-19/kingman-reef.html",
+    "text_path": "data/research/outlying/2026-12-19/kingman-reef.txt",
+    "required_text": [
+      "Kingman Reef",
+      "Fish & Wildlife"
+    ],
+    "access_outcome": "retrieved_html",
+    "attempted_at": "2026-12-19T00:44:43.441970+00:00",
+    "sha256": "c3481b3313beddbde7d636bac0f579d80988b3167c9e791c633852e69241cb15",
+    "bytes": 104892,
+    "final_url": "https://www.fws.gov/locations/kingman-reef-national-wildlife-refuge",
+    "text_sha256": "daba1c5e7d1fc79964d97989bbe8dae35668b01d06ca6586497820064484a6f6",
+    "extractor": "stdlib HTMLParser; scripts/styles omitted; text nodes separated by newlines",
+    "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+    "reviewed_anchors": [
+      "Kingman Reef National Wildlife Refuge is not open to the public and entry is only allowed through a Special Use Permit when the activity is deemed appropriate with purposes to the refuge establishment."
+    ],
+    "author_review_date": "2026-12-19",
+    "independent_review": "pending"
+  },
+  {
+    "id": "midway-atoll",
+    "name": "Midway Atoll",
+    "url": "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge",
+    "raw_path": "cache/research-outlying/2026-12-19/midway-atoll.html",
+    "text_path": "data/research/outlying/2026-12-19/midway-atoll.txt",
+    "required_text": [
+      "Midway Atoll",
+      "Fish & Wildlife"
+    ],
+    "access_outcome": "retrieved_html",
+    "attempted_at": "2026-12-19T00:44:43.706049+00:00",
+    "sha256": "8e5cf9328bc41124d7aa047185d6c90f5005f914d960db5a74c3a1d39559b4f0",
+    "bytes": 122953,
+    "final_url": "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge",
+    "text_sha256": "2154df5e955deb847f6eaa12732e40aff1c66cea758546f7bd8f927077cc34d9",
+    "extractor": "stdlib HTMLParser; scripts/styles omitted; text nodes separated by newlines",
+    "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+    "reviewed_anchors": [
+      "All activities and entrance into the refuge require a permit."
+    ],
+    "author_review_date": "2026-12-19",
+    "independent_review": "pending"
+  },
+  {
+    "id": "navassa-island",
+    "name": "Navassa Island",
+    "url": "https://www.fws.gov/locations/navassa-island-national-wildlife-refuge",
+    "raw_path": "cache/research-outlying/2026-12-19/navassa-island.html",
+    "text_path": "data/research/outlying/2026-12-19/navassa-island.txt",
+    "required_text": [
+      "Navassa Island",
+      "Fish & Wildlife"
+    ],
+    "access_outcome": "retrieved_html",
+    "attempted_at": "2026-12-19T00:44:43.921523+00:00",
+    "sha256": "be6e7ca15c79d159336a1ca72eff3d5f3a971734060d690d17e8c49e71256d7e",
+    "bytes": 97950,
+    "final_url": "https://www.fws.gov/locations/navassa-island-national-wildlife-refuge",
+    "text_sha256": "23cff9130226b4cfbd47d0afc67777ea2b8e5da2b2ce7065df104dc550101f1f",
+    "extractor": "stdlib HTMLParser; scripts/styles omitted; text nodes separated by newlines",
+    "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+    "reviewed_anchors": [
+      "The refuge is closed to the public"
+    ],
+    "author_review_date": "2026-12-19",
+    "independent_review": "pending"
+  },
+  {
+    "id": "palmyra-atoll",
+    "name": "Palmyra Atoll",
+    "url": "https://www.fws.gov/locations/palmyra-atoll-national-wildlife-refuge",
+    "raw_path": "cache/research-outlying/2026-12-19/palmyra-atoll.html",
+    "text_path": "data/research/outlying/2026-12-19/palmyra-atoll.txt",
+    "required_text": [
+      "Palmyra Atoll",
+      "Fish & Wildlife"
+    ],
+    "access_outcome": "retrieved_html",
+    "attempted_at": "2026-12-19T00:44:44.198560+00:00",
+    "sha256": "b9b2097229e8fa957f9347679d7d3baf2ed485ff11c02c2a4af9bb7c227a62ce",
+    "bytes": 152082,
+    "final_url": "https://www.fws.gov/locations/palmyra-atoll-national-wildlife-refuge",
+    "text_sha256": "82bf52f3460ca14cc24ad9a853fb3552a0d229cc89d84c82b720eb90cdf78988",
+    "extractor": "stdlib HTMLParser; scripts/styles omitted; text nodes separated by newlines",
+    "reading_scope": "Selected access, Plan Your Visit and Pass Details text; relevant About text for authority allocation. Not a full review of linked permits, compatibility determinations or federal regulations.",
+    "reviewed_anchors": [
+      "Access to the refuge is currently only available through a Special Use Permit (SUP) from the U.S. Fish and Wildlife Service or via specific partnerships."
+    ],
+    "author_review_date": "2026-12-19",
+    "independent_review": "pending"
+  }
+]

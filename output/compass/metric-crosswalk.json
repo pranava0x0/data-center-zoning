@@ -1,0 +1,42 @@
+{
+  "building_residential_setback": [
+    "setback - residential",
+    "max"
+  ],
+  "equipment_residential_setback": [
+    "setback for mechanical equipment",
+    "max"
+  ],
+  "residential_setback": [
+    "setback - residential",
+    "max"
+  ],
+  "residential separation": [
+    "setback - residential",
+    "max"
+  ],
+  "residential setback": [
+    "setback - residential",
+    "max"
+  ],
+  "ground-mounted chiller setback": [
+    "setback for mechanical equipment",
+    "max"
+  ],
+  "roof-mounted chiller setback": [
+    "setback for mechanical equipment",
+    "max"
+  ],
+  "minimum_data_center_lot": [
+    "minimum lot size",
+    "max"
+  ],
+  "minimum lot area": [
+    "minimum lot size",
+    "max"
+  ],
+  "boundary sound level": [
+    "noise",
+    "min"
+  ]
+}

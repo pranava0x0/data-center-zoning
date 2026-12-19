@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-11",
-  "method": "One cell per state and question. A cell is found when at least one reviewed provision (jurisdiction_type state, matching state_dimension) is in data/telecom/provisions.json; that status is derived, never typed here. This file records only searches that found nothing applicable (none_found) and sources that could not be retrieved (blocked), each with the official URL checked, the date and what was found. none_found is a statement about the cited sources, not a legal negative. Local rules are counted separately and do not fill a state cell.",
+  "as_of": "2026-12-18",
+  "method": "One cell per state or inhabited territory and question (50 states, DC and five inhabited territories). The state field and state-level classification include territorial governments for compatibility. Unanswered territory cells remain not_searched; source leads alone do not resolve them. A cell is found when at least one reviewed provision (jurisdiction_type state, matching state_dimension) is in data/telecom/provisions.json; that status is derived, never typed here. This file records only searches that found nothing applicable (none_found) and sources that could not be retrieved (blocked), each with the official URL checked, the date and what was found. none_found is a statement about the cited sources, not a legal negative. Local rules are counted separately and do not fill a state cell.",
   "dimensions": [
     {
       "key": "dot_row_permit",
@@ -1583,6 +1583,52 @@
           ]
         }
       }
+    },
+    "AS": {
+      "name": "American Samoa",
+      "cells": {}
+    },
+    "GU": {
+      "name": "Guam",
+      "cells": {
+        "dot_row_permit": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://www.guamcourts.org/compileroflaws/GCA/05gca/5gc053.pdf",
+              "source_title": "5 GCA Chapter 53 Care and Protection of Highways",
+              "date": "2026-12-18",
+              "result": "The project’s polite fetcher refused retrieval (robots.txt disallows this URL). No original text was captured or verified in this pass; search-index text was used only to identify the lead. The permit rule and current edition remain unverified.",
+              "kind": "blocked"
+            }
+          ]
+        }
+      }
+    },
+    "MP": {
+      "name": "Northern Mariana Islands",
+      "cells": {}
+    },
+    "PR": {
+      "name": "Puerto Rico",
+      "cells": {
+        "broadband_row_access": {
+          "status": "blocked",
+          "searched": [
+            {
+              "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/LeyesOrganicas/pdf/213-1996.pdf",
+              "source_title": "Ley de Telecomunicaciones de Puerto Rico de 1996, Ley 213-1996",
+              "date": "2026-12-18",
+              "result": "The project’s polite fetcher refused retrieval (robots.txt disallows this URL). The search lead points to public-property and conduit access, but no original text was captured or verified in this pass. No access entitlement or current-law conclusion is entered.",
+              "kind": "blocked"
+            }
+          ]
+        }
+      }
+    },
+    "VI": {
+      "name": "U.S. Virgin Islands",
+      "cells": {}
     }
   }
 }

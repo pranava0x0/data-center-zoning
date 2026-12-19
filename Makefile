@@ -1,8 +1,20 @@
 PYTHON ?= python3
 .DEFAULT_GOAL := build
 .PHONY: build verify uat uat-serial build-timed history collect geography discover-va replay-sample jurisdictions check-all
+.PHONY: replay-territory-discovery
+replay-territory-discovery:
+	$(PYTHON) scripts/review/territorial_discovery_replay.py
+.PHONY: research-source-checks
+research-source-checks:
+	$(PYTHON) scripts/review/capture_public_pdfs.py data/research/territories/2026-12-19/sources.json
+	$(PYTHON) scripts/review/capture_public_pages.py data/research/outlying/2026-12-19/pages.json
+	$(PYTHON) scripts/review/capture_public_pdfs.py data/research/outlying/2026-12-19/pdfs.json
+.PHONY: viewer-build-parity
+viewer-build-parity:
+	$(PYTHON) scripts/review/viewer_build_parity.py
 # Every published site build goes through data checks and browser journeys.
 build:
+	$(PYTHON) scripts/pipeline/cache_preflight.py
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
 	$(PYTHON) scripts/pipeline/telecom_state_scope.py
 	$(PYTHON) scripts/ordinances/discovery/screen_local_sites.py
@@ -39,6 +51,7 @@ build:
 	$(PYTHON) scripts/pipeline/national_gate.py
 	$(PYTHON) scripts/pipeline/validate_federal.py
 	$(PYTHON) scripts/pipeline/screen_recall.py
+	$(MAKE) research-source-checks
 	$(PYTHON) scripts/pipeline/state_scorecard.py
 	$(PYTHON) scripts/pipeline/build_coverage.py
 	$(PYTHON) scripts/pipeline/build_viewer.py
@@ -204,8 +217,33 @@ telecom-live-check:
 telecom:
 	$(PYTHON) scripts/pipeline/jurisdiction.py telecom
 site:
+	$(PYTHON) -m unittest tests.test_audit
 	$(PYTHON) scripts/collectors/virginia/statewide/telecom_right_of_way.py
 	$(PYTHON) scripts/pipeline/telecom_state_scope.py --check
 	$(PYTHON) scripts/pipeline/build_viewer.py --snapshot-geography
+	$(PYTHON) -m unittest tests.test_map_summary
 	$(PYTHON) scripts/pipeline/publish_site.py
 	$(PYTHON) -m unittest discover -s tests -p test_publication.py
+
+.PHONY: audit
+# Validate the frozen independent-review worksheet and regenerate its score report.
+audit:
+	$(PYTHON) scripts/pipeline/audit_score.py data/audit/2026-12-18 --out output/audit/2026-12-18.json
+	$(PYTHON) -m unittest tests.test_audit
+
+.PHONY: audit-uat
+audit-uat:
+	node tests/viewer.mjs --audit-only
+
+.PHONY: research-status research-gate compass-interchange
+.PHONY: compass-upstream-smoke
+COMPASS_PYTHON ?= python3.12
+compass-upstream-smoke:
+	$(COMPASS_PYTHON) scripts/review/compass_upstream_smoke.py --out "$(or $(OUT),/tmp/atlas-compass-upstream)"
+research-status:
+	$(PYTHON) scripts/pipeline/national_research_status.py
+research-gate:
+	$(PYTHON) scripts/pipeline/national_research_status.py --require-exhaustive
+compass-interchange:
+	$(PYTHON) scripts/pipeline/export_compass_contract.py
+	$(PYTHON) -m unittest tests.test_national_interchange

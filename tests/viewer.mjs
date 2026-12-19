@@ -1,12 +1,15 @@
 // Browser acceptance and performance gate. No packages, network services or model calls.
 import {spawn} from 'node:child_process';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs';import path from 'node:path';import http from 'node:http';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 fs.mkdirSync(path.join(root,'cache'),{recursive:true});
 const tmp=fs.mkdtempSync(path.join(root,'cache/chrome-test-'));
 const B=JSON.parse(fs.readFileSync(path.join(root,'tests/uat-budgets.json'))),wait=ms=>new Promise(r=>setTimeout(r,ms));
-const report={edition:'2026-11-15',passed:false,profiles:{},checks:[],errors:[]};
+const auditOnly=process.argv.includes('--audit-only');
+const standaloneHash=()=>createHash('sha256').update(fs.readFileSync(path.join(root,'viewer/index.html'))).digest('hex');
+const report={edition:'2026-11-15',standalone_sha256:standaloneHash(),passed:false,profiles:{},checks:[],errors:[]};
 // UAT_PROFILES=desktop,phone runs only those viewports ('-' for none); UAT_REST=0 skips the journeys after them
 // (reliability, coverage, telecom); UAT_REPORT moves the report. tests/uat-parallel.mjs uses these to run
 // independent parts in separate Chrome processes. With none set, this is the full serial run.
@@ -32,7 +35,7 @@ try{
  const q=JSON.stringify,sel=s=>'document.querySelector('+q(s)+')';
  await c('Runtime.enable');await c('Network.enable');await c('Network.setCacheDisabled',{cacheDisabled:true});await c('Page.enable');
  const raf=()=>ev('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(true))))');
- const shot=async name=>{if(!process.env.ATLAS_ALL_SCREENSHOTS&&!/^(home|botetourt|evidence|map-insets|telecom-)/.test(name))return;await raf();const {data}=await c('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(root,'uat-screenshots',profile+'-'+name+'.png'),Buffer.from(data,'base64'))};
+ const shot=async name=>{if(!process.env.ATLAS_ALL_SCREENSHOTS&&!/^(home|botetourt|evidence|map-insets|telecom-|features-)/.test(name))return;await raf();const {data}=await c('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(root,'uat-screenshots',profile+'-'+name+'.png'),Buffer.from(data,'base64'))};
  async function navigate(url){await c('Page.navigate',{url});await until("document.readyState==='complete' && !!document.querySelector('.rowcard')");await raf()}
  async function startTask(name){navStamp=await ev('performance.timeOrigin');active=name;cost={actions:0,swipes:0,navigations:0}}
  async function finish(){if(await ev('performance.timeOrigin')!==navStamp)cost.navigations++;const b=B.journeys[active];for(const k in cost)assert(cost[k]<=b[k],active+' '+k+' '+cost[k]+' <= '+b[k]);report.profiles[profile].journeys[active]={...cost}}
@@ -41,6 +44,7 @@ try{
  async function click(s){const [x,y]=await xy(s);assert(await ev('(()=>{const t=document.elementFromPoint('+x+','+y+');return '+sel(s)+'.contains(t)})()'),s+' unobscured');await c('Input.dispatchMouseEvent',{type:'mousePressed',x,y,button:'left',clickCount:1});await c('Input.dispatchMouseEvent',{type:'mouseReleased',x,y,button:'left',clickCount:1});cost.actions++}
  async function select(s,value){await xy(s);assert(await ev('Array.from('+sel(s)+'.options).some(o=>o.value==='+q(value)+')'),s+' offers '+value);await ev(sel(s)+'.value='+q(value)+';'+sel(s)+'.dispatchEvent(new Event("change",{bubbles:true}))');cost.actions+=2}
  async function type(s,value){await click(s);await c('Input.insertText',{text:value});cost.actions++}
+ if(!auditOnly){
  for(const [name,width,height] of [['desktop',1320,900],['tablet',768,900],['phone',390,844],['small-phone',360,740]].filter(([n])=>!ONLY||ONLY.includes(n))){
  console.log('Browser profile: '+name);profile=name;const result=report.profiles[profile]={journeys:{}};await c('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<651});
  const start=performance.now();await navigate(base+'index.html');result.coldReadyMs=Math.round(performance.now()-start);
@@ -122,6 +126,9 @@ try{
   await ev("sel.value='GU';sel.onchange();q.value='Tamuning';search()");await until("root.textContent.includes('Tamuning')");
   assert(await ev("root.querySelector('a').href.startsWith('https://') && found.every(([s,r])=>s==='GU')"),'Guam search finds cited local geography');
   await ev("sel.value='Tribal governments';q.value='';search()");assert(await ev("found.length>500 && found.every(([s,r])=>r[1]==='Tribal government')"),'sovereign government roster separate from geographic areas');
+  await ev("sel.value='US Minor Outlying Islands';q.value='';search()");
+  assert(await ev("found.length===9 && new Set(found.map(([s,r])=>r[2])).size===9 && found.filter(([s,r])=>r[4].startsWith('https://www.fws.gov/locations/')).length===8 && found.filter(([s,r])=>r[4].startsWith('https://www.govinfo.gov/')).length===1"),'all nine outlying islands link to reviewed primary sources');
+  assert(await ev("found.find(([s,r])=>r[2]==='UM-Johnston')[1][3].includes('Air Force') && found.find(([s,r])=>r[2]==='UM-Wake')[1][3].includes('2025') && found.every(([s,r])=>r[3].includes('Exhaustive research and independent review pending'))"),'outlying notes retain overlapping authority, edition and review limits');
  }
  // Separate technology, source dates, authority, CSV parity and printable maps.
  profile='telecom';
@@ -173,7 +180,7 @@ try{
  assert(classColumn>=0 && historyRows.length-1===await ev('visible.length') && exportedClasses.size===2 && exportedClasses.has('land_use') && exportedClasses.has('other'),'filtered history CSV uses the same workflow labels as the bulk dataset');
  await ev("setMode('telecom')");
  await ev("$('telecomScope').value='';$('telecomKind').value='requirement';choose('');update()");
- assert(await ev("visible.length===527 && visible.every(r=>r.publication_status==='published') && !visible.some(r=>r.record_type==='rezoning_proffer'||r.document_status==='filed_proposal')"),'published telecom requirements exclude held proposals');
+ assert(await ev("visible.length===532 && visible.every(r=>r.publication_status==='published') && !visible.some(r=>r.record_type==='rezoning_proffer'||r.document_status==='filed_proposal')"),'published telecom requirements exclude held proposals');
  await ev("choose('VA','51107')");
  assert(await ev("visible.length===7 && visible.every(r=>r.jurisdiction_type==='county' && r.applies_to.toLowerCase().includes('cable'))"),'Loudoun cable requirements retain county authority and limited provider class');
  await ev("choose('VA','5144984')");
@@ -189,6 +196,40 @@ try{
  await navigate(base+'index.html');
  assert(await ev("mode==='rules' && !visible.some(r=>r.technology==='fiber_telecom')"),'return to data-center collection preserves isolation');
  }
- assert(report.errors.length===0,'no uncaught browser errors');assert(external<=B.max.unexpectedExternalRequests,'no external startup dependencies');report.passed=true;console.log('UAT passed: '+report.checks.length+' assertions across '+Object.keys(report.profiles).length+' viewports'+(REST?', HTTP and file://.':'.'));
+ }
+ if(REST||auditOnly){
+ profile='accuracy';
+ for(const width of [1320,768,390,360]){
+  await c('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<651});
+  for(const prefix of [base,base.replace('/viewer/','/_site/')]){
+   await c('Page.navigate',{url:prefix+'accuracy.html'});
+   await until("document.readyState==='complete' && document.querySelector('h1')?.textContent==='Accuracy and independent review'");
+   assert(await ev("document.body.textContent.includes('National accuracy and completeness are unknown') && document.body.textContent.includes('Independent review progress')"),'accuracy page states review progress and national limits '+width);
+   assert(await ev("document.querySelectorAll('table').length===2 && document.querySelectorAll('table')[1].querySelectorAll('tbody tr').length===42"),'accuracy sample strata are visible '+width);
+   assert(await ev("document.documentElement.scrollWidth<=innerWidth+1"),'accuracy page has no document overflow '+width);
+  }
+ }
+ profile='explorer';
+ for(const width of [1320,390,360]){
+  await c('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<651});
+  await c('Page.navigate',{url:base+'explorer.html#technology=data_center&state=VA'});
+  await until("document.readyState==='complete' && document.querySelector('#count')?.textContent.includes('Virginia')");
+  assert(await ev("document.querySelector('#state').options.length===57 && document.querySelectorAll('#areas button').length===56"),'feature explorer includes all 56 areas '+width);
+  assert(await ev("filtered.length>0 && filtered.every(r=>r.state==='VA'&&r.technology==='data_center') && document.querySelector('#research').textContent.includes('Exhaustive review remains open')"),'feature explorer deep link and research status '+width);
+  if(width===1320||width===360)await shot('features-'+width);
+  await ev("document.querySelector('#feature').value=featureKey(filtered[0].feature);document.querySelector('#feature').dispatchEvent(new Event('input',{bubbles:true}))");
+  assert(await ev("filtered.length>0 && filtered.every(r=>featureKey(r.feature)===document.querySelector('#feature').value)"),'feature filter groups vocabulary variants without dropping conditions '+width);
+  await ev("document.querySelector('#feature').value='';document.querySelector('#feature').dispatchEvent(new Event('input',{bubbles:true}))");
+  await ev("window.exportText='';URL.createObjectURL=b=>{b.text().then(t=>window.exportText=t);return 'blob:explorer-test'};HTMLAnchorElement.prototype.click=()=>{};document.querySelector('#export').click()");
+  await until("exportText.includes('source_sha256')");
+  assert(await ev("exportText.startsWith('\"technology\",\"state\"') && exportText.includes(filtered[0].rule_id) && !exportText.includes('\"fiber_telecom\"')"),'feature CSV preserves the selected collection and source identity '+width);
+  await ev("document.querySelector('#state').value='MP';document.querySelector('#state').dispatchEvent(new Event('input',{bubbles:true}))");
+  assert(await ev("document.querySelector('#research').textContent.includes('bounded discovery reviewed; no verified event series') && document.querySelector('#map').getAttribute('href').includes('state=MP')"),'territory gap and map handoff remain explicit '+width);
+  await ev("document.querySelector('#search').value='<script>missing';document.querySelector('#search').dispatchEvent(new Event('input',{bubbles:true}))");
+  assert(await ev("filtered.length===0 && document.querySelector('#rows').textContent.includes('not a no-rule finding')"),'feature search handles empty results safely '+width);
+  assert(await ev("document.documentElement.scrollWidth<=innerWidth+1"),'feature explorer no document overflow '+width);
+ }
+ }
+ assert(report.errors.length===0,'no uncaught browser errors');assert(external<=B.max.unexpectedExternalRequests,'no external startup dependencies');assert(standaloneHash()===report.standalone_sha256,'standalone bytes unchanged during browser validation');report.passed=true;console.log(auditOnly?'Audit and explorer checks passed: '+report.checks.length+' assertions.':'UAT passed: '+report.checks.length+' assertions across '+Object.keys(report.profiles).length+' viewports'+(REST?', HTTP and file://.':'.'));
 }catch(e){report.errors.push(String(e));console.error(e);process.exitCode=1}
-finally{fs.writeFileSync(REPORT,JSON.stringify(report,null,2)+'\n');ws?.close();proc.kill('SIGTERM');server.close();await wait(400);fs.rmSync(tmp,{recursive:true,force:true,maxRetries:5,retryDelay:150})}
+finally{fs.writeFileSync(auditOnly?path.join(root,'output/audit-browser.json'):REPORT,JSON.stringify(report,null,2)+'\n');ws?.close();proc.kill('SIGTERM');proc.stderr?.destroy();server.closeAllConnections();server.close();await wait(400);fs.rmSync(tmp,{recursive:true,force:true,maxRetries:5,retryDelay:150})}

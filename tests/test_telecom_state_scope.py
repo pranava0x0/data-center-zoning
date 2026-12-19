@@ -77,11 +77,23 @@ class StateScope(unittest.TestCase):
         rows, _ = tss.matrix(self.registry, [provision()])
         prog = tss.progress(rows)
         core = sum(d['priority'] == 'core' for d in self.registry['dimensions'])
-        self.assertEqual(prog['core_cells'], 51 * core)
+        self.assertEqual(prog['core_cells'], 56 * core)
+        self.assertEqual(prog['jurisdiction_count'], 56)
         self.assertEqual(prog['by_status']['found'], 1)
         held, _ = tss.matrix(self.registry, [provision(publication_status='held')])
         cell = next(r for r in held if r['state'] == 'VA' and r['dimension'] == 'dot_row_permit')
         self.assertEqual((cell['status'], cell['published'], cell['held'], cell['briefs']), ('found', 0, 1, []))
+
+    def test_territories_remain_open_and_missing_area_is_rejected(self):
+        rows, _ = tss.matrix(self.registry, self.provisions)
+        territory = [r for r in rows if r['state'] in {'AS', 'GU', 'MP', 'PR', 'VI'}]
+        self.assertEqual(len(territory), 5 * len(self.registry['dimensions']))
+        core = [r for r in territory if r['priority'] == 'core']
+        self.assertEqual(tss.progress(core)['by_status'], dict(found=2, none_found=0, blocked=2, not_searched=21))
+        self.assertTrue(all(r['status'] == 'not_searched' and not r['provision_ids'] for r in territory if r['state'] == 'AS'))
+        reg = copy.deepcopy(self.registry)
+        reg['states']['XX'] = reg['states'].pop('MP')
+        self.assertTrue(any("missing ['MP'], unexpected ['XX']" in e for e in tss.problems(reg, self.provisions, self.sources)))
 
 
     def test_row_rules_match_the_publication_tests(self):

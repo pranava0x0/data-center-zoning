@@ -15,7 +15,7 @@ from lib.paths import ROOT
 
 CACHE = ROOT / 'cache'
 INV = CACHE / 'INVENTORY.tsv'
-SKIP = ('chrome-test-',)
+SKIP = ('chrome-test-', 'uat-parts-')  # transient browser processes/reports are not evidence inputs
 
 
 def sha(p):
@@ -40,10 +40,16 @@ def inventory():
 
 
 def pack(dest):
+    dest = Path(dest).resolve()
+    cache_root = CACHE.resolve()
+    if dest == cache_root or cache_root in dest.parents:
+        raise ValueError('Cache bundle destination must be outside the source cache')
     inventory()
-    dest = Path(dest); dest.mkdir(parents=True, exist_ok=True)
+    dest.mkdir(parents=True, exist_ok=True)
     out = dest / f'cache-{date.today().isoformat()}.tar'
-    with tarfile.open(out, 'w') as t:
+    # Source recovery can create hard-linked cache aliases. Store their bytes as regular members;
+    # restore deliberately rejects link members and must be able to read bundles made here.
+    with tarfile.open(out, 'w', dereference=True) as t:
         t.add(INV, arcname='INVENTORY.tsv')
         for p, rel in files():
             t.add(p, arcname=str(rel))

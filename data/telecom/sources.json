@@ -5258,5 +5258,70 @@
     "content_type": "application/pdf",
     "retrieved_at": "2026-12-11T19:50:05+00:00",
     "status": "retrieved"
+  },
+  "tx-el-paso-city-council-minutes-march-5": {
+    "url": "https://www2.elpasotexas.gov/municipal-clerk/agenda/03-19-19/1.1.3.pdf",
+    "title": "El Paso City Council minutes, March 5, 2019, item 17.1, Ordinance 018910",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/tx-el-paso-city-council-minutes-march-5.json",
+    "text_sha256": "cd9fcfb956aef8024c6aca56837afcd15f8d643b4fe3c50550d0804002a197e8",
+    "sha256": "7e2d11dfc3fa877ba34e4ef7d260094a847c5eac334bbea1d730df455651d1c8",
+    "bytes": 496163,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-18T17:07:07+00:00",
+    "status": "retrieved"
+  },
+  "az-page-dc-overlay-revised-2026-11-18": {
+    "url": "https://cityofpage.org/wp-content/uploads/2026/12/Data-Center-Overlay-Final-Tracked-Changes-11-18-26.pdf",
+    "title": "Page public hearing draft, Data Center Overlay Zone and Standards, revised November 18, 2026",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/az-page-dc-overlay-revised-2026-11-18.json",
+    "text_sha256": "932916600ae470e05e5002a67d86d8fb32c37ed814dfd5a2355c6297c12b5831",
+    "sha256": "ca8ac5009424c3a246e31b26fee9e235e975815748ee098f3ad79fd7a4cf5eaa",
+    "bytes": 313727,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-18T17:07:24+00:00",
+    "status": "retrieved"
+  },
+  "mp-nmiac-155-20-1-public-rights-of-way-a": {
+    "url": "https://www.cnmilaw.gov/docs/admincode/T155/T155-20.1.pdf",
+    "title": "NMIAC 155-20.1 Public Rights-of-way and Related Facilities Regulations (February 15, 2025 codification)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/mp-nmiac-155-20-1-public-rights-of-way-a.json",
+    "text_sha256": "28dca4c2d43177d6cb5d6a2c6d10780b393b2543a10679e10818d2658eb99f8b",
+    "sha256": "7c48620264e084aff81a956b6e6e461fc8455d584f98569145471c8b069f5793",
+    "bytes": 201334,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-18T23:46:16+00:00",
+    "status": "retrieved"
+  },
+  "vi-virgin-islands-dpw-road-excavation-pe": {
+    "url": "https://dpw.vi.gov/wp-content/uploads/2024/02/Road-Excavation-Permit-Application-2021-renewed-002.pdf",
+    "title": "Virgin Islands DPW Road Excavation Permit Requirements (currently linked application packet)",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/vi-virgin-islands-dpw-road-excavation-pe.json",
+    "text_sha256": "fa9d61bd81df376b524e8c8e0bb64866d067c52d50a3bc0231e0eacd6eaf4cd9",
+    "sha256": "421f7dea4a3c9ade379492b34409e4d2453cb6cbbb4c78396bd8afe2584fd923",
+    "bytes": 2472995,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-18T23:46:17+00:00",
+    "status": "retrieved"
+  },
+  "vi-virgin-islands-dpw-right-of-way-manua": {
+    "url": "https://dpw.vi.gov/wp-content/uploads/2025/06/VI-ROW-Manual-2025.pdf",
+    "title": "Virgin Islands DPW Right-of-Way Manual (2025 posted edition), Utility Coordination SOP",
+    "capture_method": "HTTP response",
+    "text_path": "data/telecom/text/vi-virgin-islands-dpw-right-of-way-manua.json",
+    "text_sha256": "8ebbd99af75a5cf20a4bc39f90ecee0ddeb10b6bb37d2037e62d3102bb51abb4",
+    "sha256": "15163bbe28714ceb5f960ad1e69761ec83936ffa00db448d0707dd01ae36b97d",
+    "bytes": 626268,
+    "format": "pdf",
+    "content_type": "application/pdf",
+    "retrieved_at": "2026-12-19T00:27:50+00:00",
+    "status": "retrieved"
   }
 }

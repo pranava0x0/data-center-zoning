@@ -1,0 +1,23 @@
+{
+  "upstream_version": "0.34.0",
+  "upstream_tag": "v0.34.0",
+  "upstream_commit": "28d015c64b5cdcb616a4cd8fcf6fa5433299a08a",
+  "operation": "COMPASSDataCentersExtractor.save_structured_data (unmodified installed upstream plugin)",
+  "networking_disabled_during_finalizer": true,
+  "import_bootstrap_may_download_nltk_corpora": true,
+  "installed_contract_hashes_match": true,
+  "extraction_executed": false,
+  "hosted_viewer_ingestion_tested": false,
+  "input_sha256": "cf2ef5ff25f6b8720bd3604fba04f7f3c6963c2b9376e70e5e27841499cad06e",
+  "output_sha256": "76970ba63119babdef8b97b70652d95e6f42af088af68fb9957bf439df66840a",
+  "output_rows": 10,
+  "contributing_bundles": 7,
+  "checks": {
+    "all_candidate_values_and_sources_preserved": true,
+    "exact_row_count": true,
+    "contributing_bundles": true,
+    "full_excerpts_preserved": true
+  },
+  "passed": true,
+  "legal_review": "Candidates only. Author excerpt review is recorded separately; independent semantic/adoption review remains pending."
+}
