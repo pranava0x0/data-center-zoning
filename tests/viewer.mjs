@@ -198,6 +198,28 @@ try{
  }
  }
  if(REST||auditOnly){
+ profile='moratoria';
+ for(const width of [1320,768,390,360]){
+  await c('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<651});
+  await c('Page.navigate',{url:base.replace('/viewer/','/_site/')+'moratoria.html'});
+  await until("document.readyState==='complete' && !!document.querySelector('.moratorium-table')");
+  assert(await ev("document.documentElement.scrollWidth")<=width+1,'moratoria stays within viewport '+width);
+  assert(await ev("document.querySelector('.moratorium-table').getAttribute('aria-label')==='Moratorium timeline' && document.querySelector('.moratorium-table').tabIndex===0"),'timeline scroll region is named and focusable '+width);
+  await ev("document.querySelector('.moratorium-table').focus()");
+  if(await ev("document.querySelector('.moratorium-table').scrollWidth>document.querySelector('.moratorium-table').clientWidth")){
+   await c('Input.dispatchKeyEvent',{type:'keyDown',key:'ArrowRight',code:'ArrowRight',windowsVirtualKeyCode:39});
+   await c('Input.dispatchKeyEvent',{type:'keyUp',key:'ArrowRight',code:'ArrowRight',windowsVirtualKeyCode:39});
+   await until("document.querySelector('.moratorium-table').scrollLeft>0");
+   assert(true,'keyboard scroll reaches overflowing timeline columns '+width);
+  }
+  const rule=await ev("document.querySelector('a[href^=\"records.html#\"]').getAttribute('href').split('#')[1]");
+  await ev("document.querySelector('a[href^=\"records.html#\"]').click()");
+  await until("document.readyState==='complete' && location.pathname.endsWith('/records.html') && !!document.getElementById(location.hash.slice(1))");
+  assert(await ev('location.hash')==='#'+rule,'recent adopted rule opens matching record '+width);
+  await ev("document.querySelector('nav a[href=\"moratoria.html\"]').click()");
+  await until("document.readyState==='complete' && !!document.querySelector('.moratorium-table')");
+  assert(true,'moratoria navigation returns after opening adopted rule '+width);
+ }
  profile='accuracy';
  for(const width of [1320,768,390,360]){
   await c('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:width<651});
