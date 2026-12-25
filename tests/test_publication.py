@@ -11,7 +11,7 @@ from urllib.parse import urlsplit, unquote
 
 R = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(R / 'scripts'))
-from pipeline.publish_site import feature_rows, build, BASE
+from pipeline.publish_site import feature_rows, build, moratorium_page, BASE
 from lib.telecom_evidence import parse_vdot
 
 
@@ -40,6 +40,25 @@ class Publication(unittest.TestCase):
             self.assertIn('Not measured', page)
         self.assertIn('accuracy.html', (self.site / 'index.html').read_text())
         self.assertIn('accuracy.html', (self.site / 'sitemap.xml').read_text())
+
+    def test_recent_rules_require_adopted_status_and_passing_source_check(self):
+        base = dict(state='VA', jurisdiction='Example', topic='noise',
+                    adopted='2026-01-01', check='snapshot_match')
+        rows = [dict(base, id='adopted-rule', document_status='adopted'),
+                dict(base, id='visual-rule', document_status='adopted', check='visual_source_check')]
+        for status in ('agency_guidance', 'official_adoption_summary', 'issued_permit'):
+            rows.append(dict(base, id=status, document_status=status))
+        rows.append(dict(base, id='held-rule', document_status='adopted', check='source_changed'))
+        page = moratorium_page(rows)
+        self.assertIn('records.html#adopted-rule', page)
+        self.assertIn('records.html#visual-rule', page)
+        for row in rows[2:]:
+            self.assertNotIn('records.html#' + row['id'], page)
+        actual = (self.site / 'moratoria.html').read_text().split('<h2>Most recently adopted')[1]
+        rules = {r['id']: r for r in json.loads((self.d / 'data-center-research.json').read_text())}
+        ids = re.findall(r'records.html#([^"<>]+)', actual)
+        self.assertTrue(ids)
+        self.assertTrue(all(rules[i]['document_status'] == 'adopted' for i in ids))
 
     def test_published_upstream_contract_files_are_verifiable(self):
         manifest = json.loads((self.d / 'compass-contract-manifest.json').read_text())
