@@ -41,6 +41,11 @@ class Publication(unittest.TestCase):
         self.assertIn('accuracy.html', (self.site / 'index.html').read_text())
         self.assertIn('accuracy.html', (self.site / 'sitemap.xml').read_text())
 
+    def test_timeline_has_labeled_keyboard_accessible_scroll_region(self):
+        page = (self.site / 'moratoria.html').read_text()
+        self.assertIn('class="moratorium-table" role="region" aria-label="Moratorium timeline" tabindex="0"><table>', page)
+        self.assertIn('.moratorium-table{max-width:100%;overflow-x:auto}', page)
+
     def test_recent_rules_require_adopted_status_and_passing_source_check(self):
         base = dict(state='VA', jurisdiction='Example', topic='noise',
                     adopted='2026-01-01', check='snapshot_match')
