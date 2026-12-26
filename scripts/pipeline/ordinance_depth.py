@@ -126,7 +126,7 @@ def load_register(rules):
     return data.get('as_of'), measures, actions
 
 
-TRACKER_LINK = 'https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/{id}'
+TRACKER_LINK = 'https://pranava0x0.github.io/datacenterpolicy/#moratorium/{id}'
 
 
 def tracker_links(measures):

@@ -129,7 +129,7 @@ class Register(unittest.TestCase):
     def test_tracker_ids_become_deep_links(self):
         ms = [dict(measure_id='m', tracker_ids=['reno-city-2026-05']), dict(measure_id='n')]
         self.assertEqual(od.tracker_links(ms), 1)
-        self.assertEqual(ms[0]['tracker_links'], ['https://pranava0x0.github.io/datacenterpolicytracker/#moratorium/reno-city-2026-05'])
+        self.assertEqual(ms[0]['tracker_links'], ['https://pranava0x0.github.io/datacenterpolicy/#moratorium/reno-city-2026-05'])
         self.assertEqual(ms[1]['tracker_links'], [])
         with self.assertRaises(ValueError):
             od.tracker_links([dict(measure_id='x', tracker_ids='reno')])
