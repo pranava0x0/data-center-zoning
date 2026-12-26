@@ -1,6 +1,6 @@
 # Data center zoning and telecom rights-of-way
 
-**[Live atlas](https://pranava0x0.github.io/data-center-zoning/)** · [Downloads and coverage](https://pranava0x0.github.io/data-center-zoning/downloads.html) · [Virginia telecom ROW collection](https://pranava0x0.github.io/data-center-zoning/#view=telecom&state=VA) · [November 21 source review](docs/2026-11-21-virginia-row-expansion.md)
+**[Live atlas](https://pranava0x0.github.io/datacenterzoning/)** · [Downloads and coverage](https://pranava0x0.github.io/datacenterzoning/downloads.html) · [Virginia telecom ROW collection](https://pranava0x0.github.io/datacenterzoning/#view=telecom&state=VA) · [November 21 source review](docs/2026-11-21-virginia-row-expansion.md)
 
 Data centers and fiber/telecom ROW are separate collections. The telecom view distinguishes data center connectivity from general provider requirements. Virginia source checks cover 10 of 323 entries (3.1%) in a pinned 2022 government roster plus VDOT; the original four-authority pilot is 3/4 (75%). Leesburg charter review is partial and its permit-process page remains blocked. These are source-review measures, not ordinance or permit-history completeness. National completeness is unknown. The site states measured evidence coverage with its denominator. `make site` builds the public artifact from committed snapshots without the research cache; `make verify` runs the full research and browser gate with the cache. GitHub Actions validates exports and the browser journeys before publishing Pages.
 

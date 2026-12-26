@@ -1,6 +1,6 @@
 """Reproduce companion noise-engine integration findings without changing its workspace.
 
-python3 scripts/review/companion_noise.py --repo '/path/to/data center digital twin'
+python3 scripts/review/companion_noise.py --repo ~/Projects/datacenternoise
 An exit code of 1 means an integration check failed, not that the atlas build failed.
 """
 import argparse

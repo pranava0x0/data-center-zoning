@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 R=Path(__file__).resolve().parents[2]
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('base',nargs='?',default='https://pranava0x0.github.io/data-center-zoning/');a=ap.parse_args();base=a.base.rstrip('/')+'/'
+ ap=argparse.ArgumentParser();ap.add_argument('base',nargs='?',default='https://pranava0x0.github.io/datacenterzoning/');a=ap.parse_args();base=a.base.rstrip('/')+'/'
  def fetch(path):
   begin=time.perf_counter()
   with urllib.request.urlopen(base+path,timeout=40) as r:b=r.read();headers=dict(r.headers)
